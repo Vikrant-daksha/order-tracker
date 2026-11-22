@@ -1,11 +1,12 @@
 import { v2 as cloudinary, UploadApiResponse } from "cloudinary";
 import multer from "multer";
+import { env } from "./env";
 
-// 1. Configure Cloudinary with environment variables
+// 1. Configure Cloudinary with validated environment variables
 cloudinary.config({
-  cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
-  api_key: process.env.CLOUDINARY_API_KEY,
-  api_secret: process.env.CLOUDINARY_API_SECRET,
+  cloud_name: env.CLOUDINARY_CLOUD_NAME,
+  api_key: env.CLOUDINARY_API_KEY,
+  api_secret: env.CLOUDINARY_API_SECRET,
   secure: true,
 });
 
@@ -74,6 +75,38 @@ export const uploadProductImages = async (
     .trim()
     .replace(/[^a-zA-Z0-9_-]/g, "_");
   const targetFolder = `orderflow/products/${cleanName}`;
+
+  const uploadPromises = files.map((file) =>
+    uploadBufferToCloudinary(file.buffer, targetFolder),
+  );
+  return Promise.all(uploadPromises);
+};
+
+// 6. Helper: Upload shop images into cherrybrush/shops/<shopName>
+export const uploadShopImages = async (
+  shopName: string,
+  files: Express.Multer.File[],
+): Promise<UploadApiResponse[]> => {
+  const cleanName = (shopName || "cherrybrush_shop")
+    .trim()
+    .replace(/[^a-zA-Z0-9_-]/g, "_");
+  const targetFolder = `cherrybrush/shops/${cleanName}`;
+
+  const uploadPromises = files.map((file) =>
+    uploadBufferToCloudinary(file.buffer, targetFolder),
+  );
+  return Promise.all(uploadPromises);
+};
+
+// 7. Helper: Upload service images into cherrybrush/services/<serviceName>
+export const uploadServiceImages = async (
+  serviceName: string,
+  files: Express.Multer.File[],
+): Promise<UploadApiResponse[]> => {
+  const cleanName = (serviceName || "unnamed_service")
+    .trim()
+    .replace(/[^a-zA-Z0-9_-]/g, "_");
+  const targetFolder = `cherrybrush/services/${cleanName}`;
 
   const uploadPromises = files.map((file) =>
     uploadBufferToCloudinary(file.buffer, targetFolder),

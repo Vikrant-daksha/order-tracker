@@ -1,5 +1,6 @@
-import { NextFunction, Request, Response, Router } from "express";
+import { NextFunction, Request, Response } from "express";
 import jwt, { JwtPayload } from "jsonwebtoken";
+import { env } from "../lib/env";
 
 // Define the shape of your custom JWT payload
 export interface CustomJwtPayload extends JwtPayload {
@@ -34,9 +35,7 @@ const authenticate = async (
       message: "Access Denied! No Access or Auth Token found!",
     });
 
-  console.log(process.env.JWT_SECRET);
-
-  jwt.verify(token, process.env.JWT_SECRET || "NO SECRET", (err, decoded) => {
+  jwt.verify(token, env.JWT_SECRET, (err, decoded) => {
     if (err) {
       return res.status(401).json({
         success: false,

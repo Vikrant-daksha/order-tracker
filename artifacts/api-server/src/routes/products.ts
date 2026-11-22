@@ -105,11 +105,16 @@ productRouter.post(
   upload.array("images", 10),
   async (req: Request, res: Response) => {
     try {
-      const productName = (req.body.productName || req.body.name || req.query.name || "general_product") as string;
+      const productName = (req.body.productName ||
+        req.body.name ||
+        req.query.name ||
+        "general_product") as string;
       const files = req.files as Express.Multer.File[];
 
       if (!files || files.length === 0) {
-        return res.status(400).json({ success: false, error: "No images provided" });
+        return res
+          .status(400)
+          .json({ success: false, error: "No images provided" });
       }
 
       const uploadResults = await uploadProductImages(productName, files);
@@ -122,15 +127,17 @@ productRouter.post(
       });
     } catch (error) {
       console.error("Error uploading product images to Cloudinary:", error);
-      return res.status(500).json({ success: false, error: "Cloudinary upload failed" });
+      return res
+        .status(500)
+        .json({ success: false, error: "Cloudinary upload failed" });
     }
-  }
+  },
 );
 
 // =========================================================================
 // 2. GET ALL PRODUCTS (Excluding Soft-Deleted)
 // =========================================================================
-productRouter.get("/get-products", async (_req: Request, res: Response) => {
+productRouter.get("/get-products", async (req: Request, res: Response) => {
   try {
     const products = await collection
       .find({ deleted: { $ne: true } })
@@ -140,7 +147,9 @@ productRouter.get("/get-products", async (_req: Request, res: Response) => {
     return res.status(200).json(products);
   } catch (error) {
     console.error("Error fetching products:", error);
-    return res.status(500).json({ success: false, error: "Failed to fetch products" });
+    return res
+      .status(500)
+      .json({ success: false, error: "Failed to fetch products" });
   }
 });
 
@@ -177,58 +186,61 @@ productRouter.post("/create-product", async (req: Request, res: Response) => {
 // =========================================================================
 // 4. UPDATE PRODUCT (PUT /update-product/:id)
 // =========================================================================
-productRouter.put("/update-product/:id", async (req: Request, res: Response) => {
-  try {
-    const { id } = req.params;
-    const updates = req.body;
-    const updatedAt = new Date().toISOString();
+productRouter.put(
+  "/update-product/:id",
+  async (req: Request, res: Response) => {
+    try {
+      const { id } = req.params;
+      const updates = req.body;
+      const updatedAt = new Date().toISOString();
 
-    if (!id || !updates || Object.keys(updates).length === 0) {
-      return res.status(400).json({
+      if (!id || !updates || Object.keys(updates).length === 0) {
+        return res.status(400).json({
+          success: false,
+          error: "Product ID and update fields are required!",
+        });
+      }
+
+      const sanitizedUpdates: Partial<Product> = {
+        ...updates,
+        updatedAt,
+      };
+
+      if (updates.productName && !updates.name) {
+        sanitizedUpdates.name = updates.productName;
+      }
+      if (updates.images && !updates.imagePaths) {
+        sanitizedUpdates.imagePaths = updates.images;
+      }
+      if (updates.defaultPrice !== undefined && updates.price === undefined) {
+        sanitizedUpdates.price = Number(updates.defaultPrice);
+      }
+
+      const result = await collection.updateOne(
+        { _id: id as any },
+        { $set: sanitizedUpdates },
+      );
+
+      if (result.matchedCount === 0) {
+        return res.status(404).json({
+          success: false,
+          error: `Product ${id} not found`,
+        });
+      }
+
+      return res.status(200).json({
+        success: true,
+        message: `Product ${id} updated successfully!`,
+      });
+    } catch (error) {
+      console.error("Error Updating Product:", error);
+      return res.status(500).json({
         success: false,
-        error: "Product ID and update fields are required!",
+        error: "Failed to update product",
       });
     }
-
-    const sanitizedUpdates: Partial<Product> = {
-      ...updates,
-      updatedAt,
-    };
-
-    if (updates.productName && !updates.name) {
-      sanitizedUpdates.name = updates.productName;
-    }
-    if (updates.images && !updates.imagePaths) {
-      sanitizedUpdates.imagePaths = updates.images;
-    }
-    if (updates.defaultPrice !== undefined && updates.price === undefined) {
-      sanitizedUpdates.price = Number(updates.defaultPrice);
-    }
-
-    const result = await collection.updateOne(
-      { _id: id as any },
-      { $set: sanitizedUpdates }
-    );
-
-    if (result.matchedCount === 0) {
-      return res.status(404).json({
-        success: false,
-        error: `Product ${id} not found`,
-      });
-    }
-
-    return res.status(200).json({
-      success: true,
-      message: `Product ${id} updated successfully!`,
-    });
-  } catch (error) {
-    console.error("Error Updating Product:", error);
-    return res.status(500).json({
-      success: false,
-      error: "Failed to update product",
-    });
-  }
-});
+  },
+);
 
 // =========================================================================
 // 5. DELETE PRODUCT (Soft-Delete)
@@ -240,7 +252,7 @@ productRouter.delete("/products/:id", async (req: Request, res: Response) => {
 
     const result = await collection.updateOne(
       { _id: id as any },
-      { $set: { deleted: true, updatedAt } }
+      { $set: { deleted: true, updatedAt } },
     );
 
     if (result.matchedCount === 0) {

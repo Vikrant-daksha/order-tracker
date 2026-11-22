@@ -1,19 +1,30 @@
 import express, { type Express } from "express";
 import cors from "cors";
+import cookieParser from "cookie-parser";
+import { env } from "./lib/env";
 import router from "./routes";
 
 const app: Express = express();
 
-// Allow ALL origins, methods, and headers (cors() middleware automatically handles OPTIONS pre-flight)
+const ALLOWED_ORIGINS = env.ALLOWED_ORIGINS.split(",").map((o) => o.trim());
+
 app.use(
   cors({
-    origin: "*",
+    origin: (origin, callback) => {
+      if (!origin || ALLOWED_ORIGINS.includes(origin)) {
+        callback(null, true);
+      } else {
+        callback(new Error(`CORS: origin '${origin}' not allowed`));
+      }
+    },
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-    allowedHeaders: ["*"],
-    credentials: false,
+    allowedHeaders: ["Content-Type", "Authorization"],
+    credentials: true,
     optionsSuccessStatus: 200,
   }),
 );
+
+app.use(cookieParser());
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));

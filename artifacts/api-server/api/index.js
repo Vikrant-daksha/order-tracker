@@ -30467,11 +30467,11 @@ var require_router = __commonJS({
     var slice = Array.prototype.slice;
     var flatten = Array.prototype.flat;
     var methods = METHODS.map((method) => method.toLowerCase());
-    module.exports = Router8;
+    module.exports = Router10;
     module.exports.Route = Route;
-    function Router8(options) {
-      if (!(this instanceof Router8)) {
-        return new Router8(options);
+    function Router10(options) {
+      if (!(this instanceof Router10)) {
+        return new Router10(options);
       }
       const opts = options || {};
       function router3(req, res, next) {
@@ -30485,9 +30485,9 @@ var require_router = __commonJS({
       router3.stack = [];
       return router3;
     }
-    Router8.prototype = function() {
+    Router10.prototype = function() {
     };
-    Router8.prototype.param = function param(name, fn) {
+    Router10.prototype.param = function param(name, fn) {
       if (!name) {
         throw new TypeError("argument name is required");
       }
@@ -30507,7 +30507,7 @@ var require_router = __commonJS({
       params.push(fn);
       return this;
     };
-    Router8.prototype.handle = function handle(req, res, callback) {
+    Router10.prototype.handle = function handle(req, res, callback) {
       if (!callback) {
         throw new TypeError("argument callback is required");
       }
@@ -30634,7 +30634,7 @@ var require_router = __commonJS({
         }
       }
     };
-    Router8.prototype.use = function use(handler) {
+    Router10.prototype.use = function use(handler) {
       let offset = 0;
       let path = "/";
       if (typeof handler !== "function") {
@@ -30667,7 +30667,7 @@ var require_router = __commonJS({
       }
       return this;
     };
-    Router8.prototype.route = function route(path) {
+    Router10.prototype.route = function route(path) {
       const route2 = new Route(path);
       const layer = new Layer(path, {
         sensitive: this.caseSensitive,
@@ -30682,7 +30682,7 @@ var require_router = __commonJS({
       return route2;
     };
     methods.concat("all").forEach(function(method) {
-      Router8.prototype[method] = function(path) {
+      Router10.prototype[method] = function(path) {
         const route = this.route(path);
         route[method].apply(route, slice.call(arguments, 1));
         return this;
@@ -30865,7 +30865,7 @@ var require_application = __commonJS({
     var compileTrust = require_utils3().compileTrust;
     var resolve = __require("node:path").resolve;
     var once = require_once();
-    var Router8 = require_router();
+    var Router10 = require_router();
     var slice = Array.prototype.slice;
     var flatten = Array.prototype.flat;
     var app2 = exports = module.exports = {};
@@ -30881,7 +30881,7 @@ var require_application = __commonJS({
         enumerable: true,
         get: function getrouter() {
           if (router3 === null) {
-            router3 = new Router8({
+            router3 = new Router10({
               caseSensitive: this.enabled("case sensitive routing"),
               strict: this.enabled("strict routing")
             });
@@ -52564,7 +52564,7 @@ var require_express = __commonJS({
     var EventEmitter = __require("node:events").EventEmitter;
     var mixin = require_merge_descriptors();
     var proto = require_application();
-    var Router8 = require_router();
+    var Router10 = require_router();
     var req = require_request();
     var res = require_response();
     exports = module.exports = createApplication;
@@ -52586,8 +52586,8 @@ var require_express = __commonJS({
     exports.application = proto;
     exports.request = req;
     exports.response = res;
-    exports.Route = Router8.Route;
-    exports.Router = Router8;
+    exports.Route = Router10.Route;
+    exports.Router = Router10;
     exports.json = bodyParser.json;
     exports.raw = bodyParser.raw;
     exports.static = require_serve_static();
@@ -60096,8 +60096,8 @@ var require_utils4 = __commonJS({
       }
       return keys.length > 0 && keys[0][0] === "$";
     }
-    function resolveTimeoutOptions(client, options) {
-      const { socketTimeoutMS, serverSelectionTimeoutMS, waitQueueTimeoutMS } = client.s.options;
+    function resolveTimeoutOptions(client2, options) {
+      const { socketTimeoutMS, serverSelectionTimeoutMS, waitQueueTimeoutMS } = client2.s.options;
       return {
         socketTimeoutMS,
         serverSelectionTimeoutMS,
@@ -61318,21 +61318,21 @@ var require_execute_operation = __commonJS({
     var run_command_1 = require_run_command();
     var MMAPv1_RETRY_WRITES_ERROR_CODE = error_1.MONGODB_ERROR_CODES.IllegalOperation;
     var MMAPv1_RETRY_WRITES_ERROR_MESSAGE = "This MongoDB deployment does not support retryable writes. Please add retryWrites=false to your connection string.";
-    async function executeOperation(client, operation, timeoutContext) {
+    async function executeOperation(client2, operation, timeoutContext) {
       if (!(operation instanceof operation_1.AbstractOperation)) {
         throw new error_1.MongoRuntimeError("This method requires a valid operation instance");
       }
-      const topology = client.topology == null ? await (0, utils_1.abortable)(autoConnect(client), operation.options) : client.topology;
+      const topology = client2.topology == null ? await (0, utils_1.abortable)(autoConnect(client2), operation.options) : client2.topology;
       let session = operation.session;
       let owner;
       if (session == null) {
         owner = /* @__PURE__ */ Symbol();
-        session = client.startSession({ owner, explicit: false });
+        session = client2.startSession({ owner, explicit: false });
       } else if (session.hasEnded) {
         throw new error_1.MongoExpiredSessionError("Use of expired sessions is not permitted");
       } else if (session.snapshotEnabled && (0, utils_1.maxWireVersion)(topology) < constants_1.MIN_SUPPORTED_SNAPSHOT_READS_WIRE_VERSION) {
         throw new error_1.MongoCompatibilityError("Snapshot reads require MongoDB 5.0 or later");
-      } else if (session.client !== client) {
+      } else if (session.client !== client2) {
         throw new error_1.MongoInvalidArgumentError("ClientSession must be from the same MongoClient");
       }
       operation.session ??= session;
@@ -61347,8 +61347,8 @@ var require_execute_operation = __commonJS({
       }
       timeoutContext ??= timeout_1.TimeoutContext.create({
         session,
-        serverSelectionTimeoutMS: client.s.options.serverSelectionTimeoutMS,
-        waitQueueTimeoutMS: client.s.options.waitQueueTimeoutMS,
+        serverSelectionTimeoutMS: client2.s.options.serverSelectionTimeoutMS,
+        waitQueueTimeoutMS: client2.s.options.waitQueueTimeoutMS,
         timeoutMS: operation.options.timeoutMS
       });
       try {
@@ -61364,23 +61364,23 @@ var require_execute_operation = __commonJS({
         }
       }
     }
-    async function autoConnect(client) {
-      if (client.topology == null) {
-        if (client.s.hasBeenClosed) {
+    async function autoConnect(client2) {
+      if (client2.topology == null) {
+        if (client2.s.hasBeenClosed) {
           throw new error_1.MongoNotConnectedError("Client must be connected before running operations");
         }
-        client.s.options.__skipPingOnConnect = true;
+        client2.s.options.__skipPingOnConnect = true;
         try {
-          await client.connect();
-          if (client.topology == null) {
+          await client2.connect();
+          if (client2.topology == null) {
             throw new error_1.MongoRuntimeError("client.connect did not create a topology but also did not throw");
           }
-          return client.topology;
+          return client2.topology;
         } finally {
-          delete client.s.options.__skipPingOnConnect;
+          delete client2.s.options.__skipPingOnConnect;
         }
       }
-      return client.topology;
+      return client2.topology;
     }
     exports.BASE_BACKOFF_MS = 100;
     var MAX_BACKOFF_MS = 1e4;
@@ -64832,11 +64832,11 @@ var require_sessions = __commonJS({
        * @param options - Optional settings
        * @param clientOptions - Optional settings provided when creating a MongoClient
        */
-      constructor(client, sessionPool, options, clientOptions) {
+      constructor(client2, sessionPool, options, clientOptions) {
         super();
         this.timeoutContext = null;
         this.on("error", utils_1.noop);
-        if (client == null) {
+        if (client2 == null) {
           throw new error_1.MongoRuntimeError("ClientSession requires a MongoClient");
         }
         if (sessionPool == null || !(sessionPool instanceof ServerSessionPool)) {
@@ -64847,7 +64847,7 @@ var require_sessions = __commonJS({
         if (options.causalConsistency === true && this.snapshotEnabled) {
           throw new error_1.MongoInvalidArgumentError('Properties "causalConsistency" and "snapshot" are mutually exclusive');
         }
-        this.client = client;
+        this.client = client2;
         this.sessionPool = sessionPool;
         this.hasEnded = false;
         this.clientOptions = clientOptions;
@@ -65391,11 +65391,11 @@ var require_sessions = __commonJS({
     };
     exports.ServerSession = ServerSession;
     var ServerSessionPool = class {
-      constructor(client) {
-        if (client == null) {
+      constructor(client2) {
+        if (client2 == null) {
           throw new error_1.MongoRuntimeError("ServerSessionPool requires a MongoClient");
         }
-        this.client = client;
+        this.client = client2;
         this.sessions = new utils_1.List();
       }
       /**
@@ -65565,17 +65565,17 @@ var require_abstract_cursor = __commonJS({
         this.CLOSE = "close";
       }
       /** @internal */
-      constructor(client, namespace, options = {}) {
+      constructor(client2, namespace, options = {}) {
         super();
         this.documents = null;
         this.hasEmittedClose = false;
         this.on("error", utils_1.noop);
         options.timeoutMS = void 0;
         options.timeoutMode = void 0;
-        if (!client.s.isMongoClient) {
+        if (!client2.s.isMongoClient) {
           throw new error_1.MongoRuntimeError("Cursor must be constructed with MongoClient");
         }
-        this.cursorClient = client;
+        this.cursorClient = client2;
         this.cursorNamespace = namespace;
         this.cursorId = null;
         this.initialized = false;
@@ -66348,8 +66348,8 @@ var require_aggregation_cursor = __commonJS({
     var explainable_cursor_1 = require_explainable_cursor();
     var AggregationCursor = class _AggregationCursor extends explainable_cursor_1.ExplainableCursor {
       /** @internal */
-      constructor(client, namespace, pipeline = [], options = {}) {
-        super(client, namespace, options);
+      constructor(client2, namespace, pipeline = [], options = {}) {
+        super(client2, namespace, options);
         this.pipeline = pipeline;
         this.aggregateOptions = options;
         const lastStage = this.pipeline[this.pipeline.length - 1];
@@ -66698,8 +66698,8 @@ var require_find_cursor = __commonJS({
     ];
     var FindCursor = class _FindCursor extends explainable_cursor_1.ExplainableCursor {
       /** @internal */
-      constructor(client, namespace, filter = {}, options = {}) {
-        super(client, namespace, options);
+      constructor(client2, namespace, filter = {}, options = {}) {
+        super(client2, namespace, options);
         this.numReturned = 0;
         this.cursorFilter = filter;
         this.findOptions = options;
@@ -67281,9 +67281,9 @@ var require_list_search_indexes_cursor = __commonJS({
     var aggregation_cursor_1 = require_aggregation_cursor();
     var ListSearchIndexesCursor = class extends aggregation_cursor_1.AggregationCursor {
       /** @internal */
-      constructor({ fullNamespace: ns, client }, name, options = {}) {
+      constructor({ fullNamespace: ns, client: client2 }, name, options = {}) {
         const pipeline = name == null ? [{ $listSearchIndexes: {} }] : [{ $listSearchIndexes: { name } }];
-        super(client, ns, pipeline, options);
+        super(client2, ns, pipeline, options);
       }
     };
     exports.ListSearchIndexesCursor = ListSearchIndexesCursor;
@@ -68326,8 +68326,8 @@ var require_change_stream_cursor = __commonJS({
     var utils_1 = require_utils4();
     var abstract_cursor_1 = require_abstract_cursor();
     var ChangeStreamCursor = class _ChangeStreamCursor extends abstract_cursor_1.AbstractCursor {
-      constructor(client, namespace, pipeline = [], options = {}) {
-        super(client, namespace, { ...options, tailable: true, awaitData: true });
+      constructor(client2, namespace, pipeline = [], options = {}) {
+        super(client2, namespace, { ...options, tailable: true, awaitData: true });
         this.pipeline = pipeline;
         this.changeStreamCursorOptions = options;
         this._resumeToken = null;
@@ -69011,7 +69011,7 @@ var require_db5 = __commonJS({
        * @param databaseName - The name of the database this instance represents.
        * @param options - Optional settings for Db construction.
        */
-      constructor(client, databaseName, options) {
+      constructor(client2, databaseName, options) {
         options = options ?? {};
         options = (0, utils_1.filterOptions)(options, DB_OPTIONS_ALLOW_LIST);
         if (typeof databaseName === "string" && databaseName.includes(".")) {
@@ -69023,7 +69023,7 @@ var require_db5 = __commonJS({
           // Unpack read preference
           readPreference: read_preference_1.ReadPreference.fromOptions(options),
           // Merge bson options
-          bsonOptions: (0, bson_1.resolveBSONOptions)(options, client),
+          bsonOptions: (0, bson_1.resolveBSONOptions)(options, client2),
           // Set up the primary key factory or fallback to ObjectId
           pkFactory: options?.pkFactory ?? utils_1.DEFAULT_PK_FACTORY,
           // ReadConcern
@@ -69032,7 +69032,7 @@ var require_db5 = __commonJS({
           // Namespace
           namespace: new utils_1.MongoDBNamespace(databaseName)
         };
-        this.client = client;
+        this.client = client2;
       }
       get databaseName() {
         return this.s.namespace.db;
@@ -69362,12 +69362,12 @@ var require_gssapi = __commonJS({
           throw new error_1.MongoMissingCredentialsError("Credentials required for GSSAPI authentication");
         }
         const { username } = credentials;
-        const client = await makeKerberosClient(authContext);
-        const payload = await client.step("");
+        const client2 = await makeKerberosClient(authContext);
+        const payload = await client2.step("");
         const saslStartResponse = await externalCommand(connection, saslStart(payload));
-        const negotiatedPayload = await negotiate(client, 10, saslStartResponse.payload);
+        const negotiatedPayload = await negotiate(client2, 10, saslStartResponse.payload);
         const saslContinueResponse = await externalCommand(connection, saslContinue(negotiatedPayload, saslStartResponse.conversationId));
-        const finalizePayload = await finalize(client, username, saslContinueResponse.payload);
+        const finalizePayload = await finalize(client2, username, saslContinueResponse.payload);
         await externalCommand(connection, {
           saslContinue: 1,
           conversationId: saslContinueResponse.conversationId,
@@ -69416,20 +69416,20 @@ var require_gssapi = __commonJS({
         payload
       };
     }
-    async function negotiate(client, retries, payload) {
+    async function negotiate(client2, retries, payload) {
       try {
-        const response = await client.step(payload);
+        const response = await client2.step(payload);
         return response || "";
       } catch (error) {
         if (retries === 0) {
           throw error;
         }
-        return await negotiate(client, retries - 1, payload);
+        return await negotiate(client2, retries - 1, payload);
       }
     }
-    async function finalize(client, user, payload) {
-      const response = await client.unwrap(payload);
-      return await client.wrap(response || "", { user });
+    async function finalize(client2, user, payload) {
+      const response = await client2.unwrap(payload);
+      return await client2.wrap(response || "", { user });
     }
     async function performGSSAPICanonicalizeHostName(host, mechanismProperties) {
       const mode = mechanismProperties.CANONICALIZE_HOST_NAME;
@@ -74695,9 +74695,9 @@ var require_state_machine = __commonJS({
        * @param filter - A filter for the listCollections command
        * @param callback - Invoked with the info of the requested collection, or with an error
        */
-      fetchCollectionInfo(client, ns, filter, options) {
+      fetchCollectionInfo(client2, ns, filter, options) {
         const { db: db2 } = utils_1.MongoDBCollectionNamespace.fromString(ns);
-        const cursor = client.db(db2).listCollections(filter, {
+        const cursor = client2.db(db2).listCollections(filter, {
           promoteLongs: false,
           promoteValues: false,
           timeoutContext: options?.timeoutContext && new abstract_cursor_1.CursorTimeoutContext(options?.timeoutContext, /* @__PURE__ */ Symbol()),
@@ -74714,7 +74714,7 @@ var require_state_machine = __commonJS({
        * @param command - The command to execute.
        * @param callback - Invoked with the serialized and marked bson command, or with an error
        */
-      async markCommand(client, ns, command, options) {
+      async markCommand(client2, ns, command, options) {
         const { db: db2 } = utils_1.MongoDBCollectionNamespace.fromString(ns);
         const bsonOptions = { promoteLongs: false, promoteValues: false };
         const rawCommand = (0, bson_1.deserialize)(command, bsonOptions);
@@ -74728,7 +74728,7 @@ var require_state_machine = __commonJS({
         if (options?.signal) {
           commandOptions.signal = options.signal;
         }
-        const response = await client.db(db2).command(rawCommand, {
+        const response = await client2.db(db2).command(rawCommand, {
           ...bsonOptions,
           ...commandOptions
         });
@@ -74742,7 +74742,7 @@ var require_state_machine = __commonJS({
        * @param filter - The filter for the find query against the keyVault Collection
        * @param callback - Invoked with the found keys, or with an error
        */
-      fetchKeys(client, keyVaultNamespace, filter, options) {
+      fetchKeys(client2, keyVaultNamespace, filter, options) {
         const { db: dbName, collection: collectionName } = utils_1.MongoDBCollectionNamespace.fromString(keyVaultNamespace);
         const commandOptions = {
           timeoutContext: void 0,
@@ -74754,7 +74754,7 @@ var require_state_machine = __commonJS({
         if (options?.signal != null) {
           commandOptions.signal = options.signal;
         }
-        return client.db(dbName).collection(collectionName, { readConcern: { level: "majority" } }).find((0, bson_1.deserialize)(filter), commandOptions).toArray();
+        return client2.db(dbName).collection(collectionName, { readConcern: { level: "majority" } }).find((0, bson_1.deserialize)(filter), commandOptions).toArray();
       }
     };
     exports.StateMachine = StateMachine;
@@ -74812,8 +74812,8 @@ var require_client_encryption = __commonJS({
        * });
        * ```
        */
-      constructor(client, options) {
-        this._client = client;
+      constructor(client2, options) {
+        this._client = client2;
         this._proxyOptions = options.proxyOptions ?? {};
         if (this._proxyOptions.proxyHost && options.kmsConnectCallback) {
           throw new errors_1.MongoCryptInvalidArgumentError("Cannot set both proxyOptions and kmsConnectCallback");
@@ -74821,7 +74821,7 @@ var require_client_encryption = __commonJS({
         this._tlsOptions = options.tlsOptions ?? {};
         this._kmsConnectCallback = options.kmsConnectCallback;
         this._kmsProviders = options.kmsProviders || {};
-        const { timeoutMS } = (0, utils_1.resolveTimeoutOptions)(client, options);
+        const { timeoutMS } = (0, utils_1.resolveTimeoutOptions)(client2, options);
         this._timeoutMS = timeoutMS;
         this._credentialProviders = options.credentialProviders;
         if (options.credentialProviders?.aws && !(0, index_1.isEmptyCredentials)("aws", this._kmsProviders)) {
@@ -74836,7 +74836,7 @@ var require_client_encryption = __commonJS({
           errorWrapper: errors_1.defaultErrorWrapper
         };
         this._keyVaultNamespace = options.keyVaultNamespace;
-        this._keyVaultClient = options.keyVaultClient || client;
+        this._keyVaultClient = options.keyVaultClient || client2;
         const MongoCrypt = _ClientEncryption.getMongoCrypt();
         this._mongoCrypt = new MongoCrypt(mongoCryptOptions);
       }
@@ -75484,13 +75484,13 @@ var require_auto_encrypter = __commonJS({
        * await client.connect();
        * // From here on, the client will be encrypting / decrypting automatically
        */
-      constructor(client, options) {
+      constructor(client2, options) {
         this[_a] = false;
-        this._client = client;
+        this._client = client2;
         this._bypassEncryption = options.bypassAutoEncryption === true;
         this._keyVaultNamespace = options.keyVaultNamespace || "admin.datakeys";
-        this._keyVaultClient = options.keyVaultClient || client;
-        this._metaDataClient = options.metadataClient || client;
+        this._keyVaultClient = options.keyVaultClient || client2;
+        this._metaDataClient = options.metadataClient || client2;
         this._proxyOptions = options.proxyOptions || {};
         if (this._proxyOptions.proxyHost && options.kmsConnectCallback) {
           throw new errors_1.MongoCryptInvalidArgumentError("Cannot set both proxyOptions and kmsConnectCallback");
@@ -75581,8 +75581,8 @@ var require_auto_encrypter = __commonJS({
           await this._mongocryptdManager.spawn();
         }
         try {
-          const client = await this._mongocryptdClient.connect();
-          return client;
+          const client2 = await this._mongocryptdClient.connect();
+          return client2;
         } catch (error) {
           throw new error_1.MongoRuntimeError("Unable to connect to `mongocryptd`, please make sure it is running or in your PATH for auto-spawn", { cause: error });
         }
@@ -75673,7 +75673,7 @@ var require_encrypter = __commonJS({
     var error_1 = require_error();
     var mongo_client_1 = require_mongo_client();
     var Encrypter = class {
-      constructor(client, uri2, options) {
+      constructor(client2, uri2, options) {
         if (typeof options.autoEncryption !== "object") {
           throw new error_1.MongoInvalidArgumentError('Option "autoEncryption" must be specified');
         }
@@ -75681,16 +75681,16 @@ var require_encrypter = __commonJS({
         this.bypassAutoEncryption = !!options.autoEncryption.bypassAutoEncryption;
         this.needsConnecting = false;
         if (options.maxPoolSize === 0 && options.autoEncryption.keyVaultClient == null) {
-          options.autoEncryption.keyVaultClient = client;
+          options.autoEncryption.keyVaultClient = client2;
         } else if (options.autoEncryption.keyVaultClient == null) {
-          options.autoEncryption.keyVaultClient = this.getInternalClient(client, uri2, options);
+          options.autoEncryption.keyVaultClient = this.getInternalClient(client2, uri2, options);
         }
         if (this.bypassAutoEncryption) {
           options.autoEncryption.metadataClient = void 0;
         } else if (options.maxPoolSize === 0) {
-          options.autoEncryption.metadataClient = client;
+          options.autoEncryption.metadataClient = client2;
         } else {
-          options.autoEncryption.metadataClient = this.getInternalClient(client, uri2, options);
+          options.autoEncryption.metadataClient = this.getInternalClient(client2, uri2, options);
         }
         if (options.proxyHost) {
           options.autoEncryption.proxyOptions = {
@@ -75700,9 +75700,9 @@ var require_encrypter = __commonJS({
             proxyPassword: options.proxyPassword
           };
         }
-        this.autoEncrypter = new auto_encrypter_1.AutoEncrypter(client, options.autoEncryption);
+        this.autoEncrypter = new auto_encrypter_1.AutoEncrypter(client2, options.autoEncryption);
       }
-      getInternalClient(client, uri2, options) {
+      getInternalClient(client2, uri2, options) {
         let internalClient = this.internalClient;
         if (internalClient == null) {
           const clonedOptions = {};
@@ -75718,11 +75718,11 @@ var require_encrypter = __commonJS({
           internalClient = new mongo_client_1.MongoClient(uri2, clonedOptions);
           this.internalClient = internalClient;
           for (const eventName of constants_1.MONGO_CLIENT_EVENTS) {
-            for (const listener of client.listeners(eventName)) {
+            for (const listener of client2.listeners(eventName)) {
               internalClient.on(eventName, listener);
             }
           }
-          client.on("newListener", (eventName, listener) => {
+          client2.on("newListener", (eventName, listener) => {
             internalClient?.on(eventName, listener);
           });
           this.needsConnecting = true;
@@ -75736,7 +75736,7 @@ var require_encrypter = __commonJS({
           await internalClient.connect();
         }
       }
-      async close(client) {
+      async close(client2) {
         let error;
         try {
           await this.autoEncrypter.close();
@@ -75744,7 +75744,7 @@ var require_encrypter = __commonJS({
           error = autoEncrypterError;
         }
         const internalClient = this.internalClient;
-        if (internalClient != null && client !== internalClient) {
+        if (internalClient != null && client2 !== internalClient) {
           return await internalClient.close();
         }
         if (error != null) {
@@ -81854,8 +81854,8 @@ var require_client_bulk_write_cursor = __commonJS({
     var abstract_cursor_1 = require_abstract_cursor();
     var ClientBulkWriteCursor = class _ClientBulkWriteCursor extends abstract_cursor_1.AbstractCursor {
       /** @internal */
-      constructor(client, commandBuilder, options = {}) {
-        super(client, new utils_1.MongoDBNamespace("admin", "$cmd"), options);
+      constructor(client2, commandBuilder, options = {}) {
+        super(client2, new utils_1.MongoDBNamespace("admin", "$cmd"), options);
         this.commandBuilder = commandBuilder;
         this.clientBulkWriteOptions = options;
       }
@@ -82355,11 +82355,11 @@ var require_executor = __commonJS({
        * @param operations - The user supplied bulk write models.
        * @param options - The bulk write options.
        */
-      constructor(client, operations, options) {
+      constructor(client2, operations, options) {
         if (operations.length === 0) {
           throw new error_1.MongoClientBulkWriteExecutionError("No client bulk write models were provided.");
         }
-        this.client = client;
+        this.client = client2;
         this.operations = operations;
         this.options = {
           ordered: true,
@@ -82713,10 +82713,10 @@ var require_topology = __commonJS({
       /**
        * @param seedlist - a list of HostAddress instances to connect to
        */
-      constructor(client, seeds, options) {
+      constructor(client2, seeds, options) {
         super();
         this.on("error", utils_1.noop);
-        this.client = client;
+        this.client = client2;
         options = options ?? {
           hosts: [utils_1.HostAddress.fromString("localhost:27017")],
           ...Object.fromEntries(connection_string_1.DEFAULT_OPTIONS.entries())
@@ -82765,7 +82765,7 @@ var require_topology = __commonJS({
           detectShardedTopology: (ev) => this.detectShardedTopology(ev),
           detectSrvRecords: (ev) => this.detectSrvRecords(ev)
         };
-        this.mongoLogger = client.mongoLogger;
+        this.mongoLogger = client2.mongoLogger;
         this.component = "topology";
         if (options.srvHost && !options.loadBalanced) {
           this.s.srvPoller = options.srvPoller ?? new srv_polling_1.SrvPoller({
@@ -83284,7 +83284,7 @@ var require_mongo_client = __commonJS({
         this.appendMetadata(this.options.driverInfo);
         const shouldSetLogger = Object.values(this.options.mongoLoggerOptions.componentSeverities).some((value) => value !== mongo_logger_1.SeverityLevel.OFF);
         this.mongoLogger = shouldSetLogger ? new mongo_logger_1.MongoLogger(this.options.mongoLoggerOptions) : void 0;
-        const client = this;
+        const client2 = this;
         this.s = {
           url,
           bsonOptions: (0, bson_1.resolveBSONOptions)(this.options),
@@ -83295,16 +83295,16 @@ var require_mongo_client = __commonJS({
           activeCursors: /* @__PURE__ */ new Set(),
           authProviders: new mongo_client_auth_providers_1.MongoClientAuthProviders(),
           get options() {
-            return client.options;
+            return client2.options;
           },
           get readConcern() {
-            return client.options.readConcern;
+            return client2.options.readConcern;
           },
           get writeConcern() {
-            return client.options.writeConcern;
+            return client2.options.writeConcern;
           },
           get readPreference() {
-            return client.options.readPreference;
+            return client2.options.readPreference;
           },
           get isMongoClient() {
             return true;
@@ -83557,15 +83557,15 @@ var require_mongo_client = __commonJS({
         if (encrypter) {
           await encrypter.close(this);
         }
-        async function endSessions(client, { description: topologyDescription }) {
+        async function endSessions(client2, { description: topologyDescription }) {
           const selector = (0, server_selection_1.readPreferenceServerSelector)(read_preference_1.ReadPreference.primaryPreferred);
           const serverDescriptions = Array.from(topologyDescription.servers.values());
           const servers = selector(topologyDescription, serverDescriptions, new server_selection_1.DeprioritizedServers());
           if (servers.length !== 0) {
-            const endSessions2 = Array.from(client.s.sessionPool.sessions, ({ id }) => id);
+            const endSessions2 = Array.from(client2.s.sessionPool.sessions, ({ id }) => id);
             if (endSessions2.length !== 0) {
               try {
-                await (0, execute_operation_1.executeOperation)(client, new end_sessions_1.EndSessionsOperation(endSessions2));
+                await (0, execute_operation_1.executeOperation)(client2, new end_sessions_1.EndSessionsOperation(endSessions2));
               } catch (error) {
                 (0, utils_1.squashError)(error);
               }
@@ -83616,8 +83616,8 @@ var require_mongo_client = __commonJS({
        * @see https://www.mongodb.com/docs/manual/reference/connection-string/
        */
       static async connect(url, options) {
-        const client = new this(url, options);
-        return await client.connect();
+        const client2 = new this(url, options);
+        return await client2.connect();
       }
       /**
        * Creates a new ClientSession. When using the returned session in an operation
@@ -83958,11 +83958,11 @@ var require_change_stream = __commonJS({
           changeStreamStageOptions.allChangesForCluster = true;
         }
         const pipeline = [{ $changeStream: changeStreamStageOptions }, ...this.pipeline];
-        const client = this.type === CHANGE_DOMAIN_TYPES.CLUSTER ? this.parent : this.type === CHANGE_DOMAIN_TYPES.DATABASE ? this.parent.client : this.type === CHANGE_DOMAIN_TYPES.COLLECTION ? this.parent.client : null;
-        if (client == null) {
+        const client2 = this.type === CHANGE_DOMAIN_TYPES.CLUSTER ? this.parent : this.type === CHANGE_DOMAIN_TYPES.DATABASE ? this.parent.client : this.type === CHANGE_DOMAIN_TYPES.COLLECTION ? this.parent.client : null;
+        if (client2 == null) {
           throw new error_1.MongoRuntimeError(`Changestream type should only be one of cluster, database, collection. Found ${this.type.toString()}`);
         }
-        const changeStreamCursor = new change_stream_cursor_1.ChangeStreamCursor(client, this.namespace, pipeline, {
+        const changeStreamCursor = new change_stream_cursor_1.ChangeStreamCursor(client2, this.namespace, pipeline, {
           ...options,
           timeoutContext: this.timeoutContext ? new abstract_cursor_1.CursorTimeoutContext(this.timeoutContext, this.contextOwner) : void 0
         });
@@ -113148,9 +113148,9 @@ var require_jws = __commonJS({
 var require_decode = __commonJS({
   "node_modules/jsonwebtoken/decode.js"(exports, module) {
     var jws = require_jws();
-    module.exports = function(jwt4, options) {
+    module.exports = function(jwt5, options) {
       options = options || {};
-      var decoded = jws.decode(jwt4, options);
+      var decoded = jws.decode(jwt5, options);
       if (!decoded) {
         return null;
       }
@@ -116412,11 +116412,11 @@ var require_jsonwebtoken = __commonJS({
 });
 
 // src/app.ts
-var import_express8 = __toESM(require_express2(), 1);
+var import_express10 = __toESM(require_express2(), 1);
 var import_cors = __toESM(require_lib3(), 1);
 
 // src/routes/index.ts
-var import_express7 = __toESM(require_express2(), 1);
+var import_express9 = __toESM(require_express2(), 1);
 
 // src/routes/health.ts
 var import_express = __toESM(require_express2(), 1);
@@ -117408,11 +117408,11 @@ function isValidIP(ip, version) {
   }
   return false;
 }
-function isValidJWT(jwt4, alg) {
-  if (!jwtRegex.test(jwt4))
+function isValidJWT(jwt5, alg) {
+  if (!jwtRegex.test(jwt5))
     return false;
   try {
-    const [header] = jwt4.split(".");
+    const [header] = jwt5.split(".");
     if (!header)
       return false;
     const base64 = header.replace(/-/g, "+").replace(/_/g, "/").padEnd(header.length + (4 - header.length % 4) % 4, "=");
@@ -120481,37 +120481,53 @@ var import_express4 = __toESM(require_express2(), 1);
 // src/lib/mongo.ts
 var import_mongodb = __toESM(require_lib6(), 1);
 var uri = process.env.MONGODB_URI || "";
+var client = null;
+async function getClient() {
+  if (!client) {
+    client = new import_mongodb.MongoClient(uri);
+    await client.connect();
+    console.log("MongoDB client connected.");
+  }
+  return client;
+}
 var db = null;
 async function getDb() {
-  try {
-    console.log("uri", uri);
-    const client = new import_mongodb.MongoClient(uri);
-    if (!db) {
-      await client.connect();
-      db = client.db(process.env.MONGODB_DB_NAME || "orderflow");
-      console.log("Connected to MongoDB successfully!");
-    }
-    return db;
-  } catch (error) {
-    console.error("Error connecting to MongoDB!");
-    return error;
+  if (!db) {
+    const c = await getClient();
+    db = c.db(process.env.MONGODB_DB_NAME || "orderflow");
+    console.log("Connected to orderflow DB.");
   }
+  return db;
 }
 async function getOrdersCollection() {
-  const database = await getDb();
-  return database.collection("orders");
+  return (await getDb()).collection("orders");
 }
 async function getCustomersCollection() {
-  const database = await getDb();
-  return database.collection("customers");
+  return (await getDb()).collection("customers");
 }
 async function getProductsCollection() {
-  const database = await getDb();
-  return database.collection("products");
+  return (await getDb()).collection("products");
 }
 async function getUsersCollection() {
-  const database = await getDb();
-  return database.collection("users");
+  return (await getDb()).collection("users");
+}
+var bookingsDb = null;
+async function getBookingsDb() {
+  if (!bookingsDb) {
+    const c = await getClient();
+    bookingsDb = c.db(process.env.MONGODB_BOOKINGS_DB_NAME || "bookings");
+    console.log("Connected to bookings DB.");
+  }
+  return bookingsDb;
+}
+async function getBookingsCollection() {
+  return (await getBookingsDb()).collection("bookings");
+}
+async function getAdminsCollection() {
+  return (await getBookingsDb()).collection("admins");
+}
+async function getServicesCollection() {
+  return (await getBookingsDb()).collection("services");
 }
 
 // src/lib/customers.ts
@@ -120676,6 +120692,22 @@ var uploadProductImages = async (productName, files) => {
   );
   return Promise.all(uploadPromises);
 };
+var uploadShopImages = async (shopName, files) => {
+  const cleanName = (shopName || "cherrybrush_shop").trim().replace(/[^a-zA-Z0-9_-]/g, "_");
+  const targetFolder = `cherrybrush/shops/${cleanName}`;
+  const uploadPromises = files.map(
+    (file) => uploadBufferToCloudinary(file.buffer, targetFolder)
+  );
+  return Promise.all(uploadPromises);
+};
+var uploadServiceImages = async (serviceName, files) => {
+  const cleanName = (serviceName || "unnamed_service").trim().replace(/[^a-zA-Z0-9_-]/g, "_");
+  const targetFolder = `cherrybrush/services/${cleanName}`;
+  const uploadPromises = files.map(
+    (file) => uploadBufferToCloudinary(file.buffer, targetFolder)
+  );
+  return Promise.all(uploadPromises);
+};
 
 // src/routes/products.ts
 var productRouter = (0, import_express3.Router)();
@@ -120752,7 +120784,7 @@ productRouter.post(
     }
   }
 );
-productRouter.get("/get-products", async (_req, res) => {
+productRouter.get("/get-products", async (req, res) => {
   try {
     const products = await collection2.find({ deleted: { $ne: true } }).sort({ createdAt: -1 }).toArray();
     return res.status(200).json(products);
@@ -120783,52 +120815,55 @@ productRouter.post("/create-product", async (req, res) => {
     });
   }
 });
-productRouter.put("/update-product/:id", async (req, res) => {
-  try {
-    const { id } = req.params;
-    const updates = req.body;
-    const updatedAt = (/* @__PURE__ */ new Date()).toISOString();
-    if (!id || !updates || Object.keys(updates).length === 0) {
-      return res.status(400).json({
+productRouter.put(
+  "/update-product/:id",
+  async (req, res) => {
+    try {
+      const { id } = req.params;
+      const updates = req.body;
+      const updatedAt = (/* @__PURE__ */ new Date()).toISOString();
+      if (!id || !updates || Object.keys(updates).length === 0) {
+        return res.status(400).json({
+          success: false,
+          error: "Product ID and update fields are required!"
+        });
+      }
+      const sanitizedUpdates = {
+        ...updates,
+        updatedAt
+      };
+      if (updates.productName && !updates.name) {
+        sanitizedUpdates.name = updates.productName;
+      }
+      if (updates.images && !updates.imagePaths) {
+        sanitizedUpdates.imagePaths = updates.images;
+      }
+      if (updates.defaultPrice !== void 0 && updates.price === void 0) {
+        sanitizedUpdates.price = Number(updates.defaultPrice);
+      }
+      const result = await collection2.updateOne(
+        { _id: id },
+        { $set: sanitizedUpdates }
+      );
+      if (result.matchedCount === 0) {
+        return res.status(404).json({
+          success: false,
+          error: `Product ${id} not found`
+        });
+      }
+      return res.status(200).json({
+        success: true,
+        message: `Product ${id} updated successfully!`
+      });
+    } catch (error) {
+      console.error("Error Updating Product:", error);
+      return res.status(500).json({
         success: false,
-        error: "Product ID and update fields are required!"
+        error: "Failed to update product"
       });
     }
-    const sanitizedUpdates = {
-      ...updates,
-      updatedAt
-    };
-    if (updates.productName && !updates.name) {
-      sanitizedUpdates.name = updates.productName;
-    }
-    if (updates.images && !updates.imagePaths) {
-      sanitizedUpdates.imagePaths = updates.images;
-    }
-    if (updates.defaultPrice !== void 0 && updates.price === void 0) {
-      sanitizedUpdates.price = Number(updates.defaultPrice);
-    }
-    const result = await collection2.updateOne(
-      { _id: id },
-      { $set: sanitizedUpdates }
-    );
-    if (result.matchedCount === 0) {
-      return res.status(404).json({
-        success: false,
-        error: `Product ${id} not found`
-      });
-    }
-    return res.status(200).json({
-      success: true,
-      message: `Product ${id} updated successfully!`
-    });
-  } catch (error) {
-    console.error("Error Updating Product:", error);
-    return res.status(500).json({
-      success: false,
-      error: "Failed to update product"
-    });
   }
-});
+);
 productRouter.delete("/products/:id", async (req, res) => {
   try {
     const { id } = req.params;
@@ -121374,18 +121409,534 @@ authRouter.post("/register", async (req, res) => {
 });
 var auth_default = authRouter;
 
+// src/routes/booking.ts
+var import_express7 = __toESM(require_express2(), 1);
+
+// src/lib/adminAuth.ts
+var import_jsonwebtoken4 = __toESM(require_jsonwebtoken(), 1);
+var JWT_SECRET = process.env.JWT_SECRET || "NO SECRET";
+function signAdminTokens(admin) {
+  const payload = {
+    adminId: admin.id,
+    email: admin.email,
+    role: admin.role,
+    shopName: admin.shopName
+  };
+  const accessToken = import_jsonwebtoken4.default.sign(payload, JWT_SECRET, { expiresIn: "15m" });
+  const refreshToken = import_jsonwebtoken4.default.sign(
+    payload,
+    process.env.REFRESH_JWT_SECRET || JWT_SECRET,
+    { expiresIn: "7d" }
+  );
+  return { accessToken, refreshToken, payload };
+}
+function requireAdmin(req, res, next) {
+  const authHeader = req.headers.authorization;
+  if (!authHeader || !authHeader.startsWith("Bearer ")) {
+    return res.status(401).json({
+      success: false,
+      message: "Authorization header missing or malformed"
+    });
+  }
+  const token = authHeader.split(" ")[1];
+  try {
+    const decoded = import_jsonwebtoken4.default.verify(token, JWT_SECRET);
+    req.admin = decoded;
+    return next();
+  } catch {
+    return res.status(401).json({
+      success: false,
+      message: "Invalid or expired token"
+    });
+  }
+}
+
+// src/routes/booking.ts
+var bookingRouter = (0, import_express7.Router)();
+var bookingsCol = await getBookingsCollection();
+var CartItemSchema = external_exports.object({
+  serviceId: external_exports.string().min(1),
+  serviceName: external_exports.string().min(1),
+  selectedOptions: external_exports.array(
+    external_exports.object({
+      featureName: external_exports.string(),
+      price: external_exports.string(),
+      additive: external_exports.boolean()
+    })
+  ).default([]),
+  totalPrice: external_exports.number().min(0)
+});
+var BookingCreateSchema = external_exports.object({
+  customerName: external_exports.string().min(1, "Customer name is required"),
+  customerPhone: external_exports.string().min(1, "Customer phone is required"),
+  shopId: external_exports.string().min(1, "shopId is required"),
+  date: external_exports.string().regex(/^\d{4}-\d{2}-\d{2}$/, "Date must be in YYYY-MM-DD format"),
+  timeSlot: external_exports.string().min(1, "Time slot is required"),
+  cart: external_exports.array(CartItemSchema).min(1, "Cart must have at least one service"),
+  notes: external_exports.string().optional()
+});
+bookingRouter.post("/bookings/create", async (req, res) => {
+  const check = BookingCreateSchema.safeParse(req.body);
+  if (!check.success) {
+    return res.status(400).json({
+      success: false,
+      message: check.error.flatten().fieldErrors
+    });
+  }
+  const data = check.data;
+  const conflict = await bookingsCol.findOne({
+    shopId: data.shopId,
+    date: data.date,
+    timeSlot: data.timeSlot,
+    deleted: { $ne: true }
+  });
+  if (conflict) {
+    return res.status(409).json({
+      success: false,
+      message: "This time slot is already booked. Please choose another."
+    });
+  }
+  const createdAt = (/* @__PURE__ */ new Date()).toISOString();
+  const newBooking = {
+    customerName: data.customerName,
+    customerPhone: data.customerPhone,
+    shopId: data.shopId,
+    date: data.date,
+    timeSlot: data.timeSlot,
+    cart: data.cart,
+    notes: data.notes,
+    createdAt,
+    deleted: false,
+    status: "CONFIRMED"
+  };
+  await bookingsCol.insertOne(newBooking);
+  return res.status(201).json({
+    success: true,
+    message: "Booking confirmed!",
+    booking: newBooking
+  });
+});
+bookingRouter.get(
+  "/bookings/taken-slots",
+  async (req, res) => {
+    const { date, shopId } = req.query;
+    if (!date || !shopId) {
+      return res.status(400).json({
+        success: false,
+        message: "Both 'date' (YYYY-MM-DD) and 'shopId' query params are required"
+      });
+    }
+    const bookings = await bookingsCol.find({ date, shopId, deleted: { $ne: true } }).project({ timeSlot: 1, _id: 0 }).toArray();
+    return res.status(200).json({
+      success: true,
+      takenSlots: bookings.map((b) => b.timeSlot)
+    });
+  }
+);
+bookingRouter.get(
+  "/bookings/get-bookings",
+  requireAdmin,
+  async (req, res) => {
+    const { date, shopId } = req.query;
+    const filter = { deleted: { $ne: true } };
+    if (date) filter.date = date;
+    if (shopId) filter.shopId = shopId;
+    const bookings = await bookingsCol.find(filter).sort({ createdAt: -1 }).toArray();
+    return res.status(200).json({ success: true, bookings });
+  }
+);
+var booking_default = bookingRouter;
+
+// src/routes/admin.ts
+var import_express8 = __toESM(require_express2(), 1);
+import bcrypt3 from "bcrypt";
+var adminRouter = (0, import_express8.Router)();
+function parseIfJson(val) {
+  if (typeof val === "string") {
+    try {
+      return JSON.parse(val);
+    } catch {
+      return val;
+    }
+  }
+  return val;
+}
+var adminsCol = await getAdminsCollection();
+var servicesCol = await getServicesCollection();
+function safeAdmin(admin) {
+  const { password, ...safe } = admin;
+  return safe;
+}
+var OpeningTimingsSchema = external_exports.object({
+  monday: external_exports.string().optional(),
+  tuesday: external_exports.string().optional(),
+  wednesday: external_exports.string().optional(),
+  thursday: external_exports.string().optional(),
+  friday: external_exports.string().optional(),
+  saturday: external_exports.string().optional(),
+  sunday: external_exports.string().optional()
+});
+var AdminRegisterSchema = external_exports.object({
+  email: external_exports.string().email("Valid email is required"),
+  password: external_exports.string().min(6, "Password must be at least 6 characters"),
+  role: external_exports.enum(["admin", "superadmin"]).default("admin"),
+  shopName: external_exports.string().min(1, "Shop name is required"),
+  openingTimings: OpeningTimingsSchema,
+  location: external_exports.string().min(1, "Location is required"),
+  phone: external_exports.string().min(1, "Phone is required"),
+  shopImages: external_exports.array(external_exports.string()).default([])
+});
+var AdminLoginSchema = external_exports.object({
+  email: external_exports.string().email("Valid email is required"),
+  password: external_exports.string().min(1, "Password is required")
+});
+var ShopUpdateSchema = external_exports.object({
+  shopName: external_exports.string().min(1).optional(),
+  openingTimings: OpeningTimingsSchema.optional(),
+  location: external_exports.string().min(1).optional(),
+  phone: external_exports.string().min(1).optional(),
+  shopImages: external_exports.array(external_exports.string()).optional()
+});
+var ServiceFeatureSchema = external_exports.object({
+  name: external_exports.string().min(1),
+  price: external_exports.string().min(1),
+  additive: external_exports.boolean(),
+  required: external_exports.boolean(),
+  oneOrMany: external_exports.number().int().min(1)
+});
+var ServiceCreateSchema = external_exports.object({
+  shopId: external_exports.string().min(1, "shopId is required"),
+  serviceName: external_exports.string().min(1, "Service name is required"),
+  serviceImages: external_exports.array(external_exports.string()).default([]),
+  serviceType: external_exports.string().min(1, "Service type is required"),
+  serviceDuration: external_exports.string().min(1, "Duration is required"),
+  serviceOptions: external_exports.record(external_exports.array(ServiceFeatureSchema)).default({}),
+  serviceDown: external_exports.boolean().default(false)
+});
+adminRouter.post(
+  "/admin/register",
+  upload.array("images", 10),
+  async (req, res) => {
+    try {
+      if (typeof req.body.openingTimings === "string") {
+        req.body.openingTimings = parseIfJson(req.body.openingTimings);
+      }
+      if (typeof req.body.shopImages === "string") {
+        req.body.shopImages = parseIfJson(req.body.shopImages);
+      } else if (!req.body.shopImages) {
+        req.body.shopImages = [];
+      }
+      const check = AdminRegisterSchema.safeParse(req.body);
+      if (!check.success) {
+        return res.status(400).json({
+          success: false,
+          message: check.error.flatten().fieldErrors
+        });
+      }
+      const data = check.data;
+      const existing = await adminsCol.findOne({ email: data.email });
+      if (existing) {
+        return res.status(409).json({
+          success: false,
+          message: "Admin with this email already exists"
+        });
+      }
+      const files = req.files;
+      let uploadedUrls = [];
+      if (files && files.length > 0) {
+        const uploadResults = await uploadShopImages(data.shopName, files);
+        uploadedUrls = uploadResults.map((r) => r.secure_url);
+      }
+      const finalShopImages = [
+        ...Array.isArray(data.shopImages) ? data.shopImages : [],
+        ...uploadedUrls
+      ];
+      const hashedPassword = await bcrypt3.hash(data.password, 12);
+      const createdAt = (/* @__PURE__ */ new Date()).toISOString();
+      const newAdmin = {
+        email: data.email,
+        password: hashedPassword,
+        role: "user",
+        shopName: data.shopName,
+        openingTimings: data.openingTimings,
+        location: data.location,
+        phone: data.phone,
+        shopImages: finalShopImages,
+        createdAt
+      };
+      const insertedDoc = await adminsCol.insertOne(newAdmin);
+      const tokens = signAdminTokens({
+        id: insertedDoc.insertedId.toString(),
+        email: data.email,
+        role: data.role,
+        shopName: data.shopName
+      });
+      return res.status(201).json({
+        success: true,
+        message: "Admin registered successfully",
+        admin: safeAdmin(newAdmin),
+        ...tokens
+      });
+    } catch (error) {
+      console.error("Error in admin register:", error);
+      return res.status(500).json({ success: false, error: "Registration failed" });
+    }
+  }
+);
+adminRouter.post("/admin/login", async (req, res) => {
+  const check = AdminLoginSchema.safeParse(req.body);
+  if (!check.success) {
+    return res.status(400).json({
+      success: false,
+      message: check.error.flatten().fieldErrors
+    });
+  }
+  const { email, password } = check.data;
+  const admin = await adminsCol.findOne({ email });
+  if (!admin) {
+    return res.status(401).json({ success: false, message: "Invalid credentials" });
+  }
+  const isMatch = await bcrypt3.compare(password, admin.password);
+  if (!isMatch) {
+    return res.status(401).json({ success: false, message: "Invalid credentials" });
+  }
+  const tokens = signAdminTokens({
+    id: admin._id,
+    email: admin.email,
+    role: admin.role,
+    shopName: admin.shopName
+  });
+  return res.status(200).json({
+    success: true,
+    message: "Login successful",
+    admin: safeAdmin(admin),
+    ...tokens
+  });
+});
+var DEFAULT_SHOP_EMAIL = "cherrybrush.in@gmail.com";
+adminRouter.get(
+  ["/admin/shop", "/admin/shop/:id", "/admin/get-shop"],
+  async (req, res) => {
+    const identifier = req.params.id || req.query.email || req.query.id || DEFAULT_SHOP_EMAIL;
+    const admin = await adminsCol.findOne({
+      $or: [
+        { email: identifier },
+        { id: identifier },
+        { _id: identifier }
+      ]
+    });
+    if (!admin) {
+      return res.status(404).json({
+        success: false,
+        message: `Shop not found for ${identifier}`
+      });
+    }
+    return res.status(200).json({ success: true, shop: safeAdmin(admin) });
+  }
+);
+adminRouter.put(
+  ["/admin/shop", "/admin/shop/:id"],
+  requireAdmin,
+  upload.array("images", 10),
+  async (req, res) => {
+    try {
+      if (typeof req.body.openingTimings === "string") {
+        req.body.openingTimings = parseIfJson(req.body.openingTimings);
+      }
+      if (typeof req.body.shopImages === "string") {
+        req.body.shopImages = parseIfJson(req.body.shopImages);
+      }
+      const check = ShopUpdateSchema.safeParse(req.body);
+      if (!check.success) {
+        return res.status(400).json({
+          success: false,
+          message: check.error.flatten().fieldErrors
+        });
+      }
+      const updates = check.data;
+      const files = req.files;
+      if (Object.keys(updates).length === 0 && (!files || files.length === 0)) {
+        return res.status(400).json({
+          success: false,
+          message: "No fields or images provided to update"
+        });
+      }
+      const adminUser = req.admin;
+      const targetIdentifier = req.params.id || adminUser?.email || adminUser?.adminId || DEFAULT_SHOP_EMAIL;
+      const filter = {
+        $or: [
+          { email: targetIdentifier },
+          { id: targetIdentifier },
+          { _id: targetIdentifier }
+        ]
+      };
+      if (files && files.length > 0) {
+        const shopName = updates.shopName || adminUser?.shopName || "cherrybrush_shop";
+        const uploadResults = await uploadShopImages(shopName, files);
+        const newUrls = uploadResults.map((r) => r.secure_url);
+        const existingShop = await adminsCol.findOne(filter);
+        const currentImages = Array.isArray(updates.shopImages) ? updates.shopImages : existingShop?.shopImages || [];
+        updates.shopImages = [...currentImages, ...newUrls];
+      }
+      const updateResult = await adminsCol.updateOne(filter, {
+        $set: { ...updates, updatedAt: (/* @__PURE__ */ new Date()).toISOString() }
+      });
+      if (updateResult.matchedCount === 0) {
+        return res.status(404).json({ success: false, message: "Shop not found" });
+      }
+      const updatedShop = await adminsCol.findOne(filter);
+      return res.status(200).json({
+        success: true,
+        message: "Shop updated successfully",
+        shop: safeAdmin(updatedShop)
+      });
+    } catch (error) {
+      console.error("Error updating shop:", error);
+      return res.status(500).json({ success: false, error: "Failed to update shop" });
+    }
+  }
+);
+adminRouter.post(
+  "/admin/services/create",
+  requireAdmin,
+  upload.array("images", 10),
+  async (req, res) => {
+    try {
+      if (typeof req.body.serviceOptions === "string") {
+        req.body.serviceOptions = parseIfJson(req.body.serviceOptions);
+      }
+      if (typeof req.body.serviceImages === "string") {
+        req.body.serviceImages = parseIfJson(req.body.serviceImages);
+      } else if (!req.body.serviceImages) {
+        req.body.serviceImages = [];
+      }
+      if (typeof req.body.serviceDown === "string") {
+        req.body.serviceDown = req.body.serviceDown === "true";
+      }
+      const check = ServiceCreateSchema.safeParse(req.body);
+      if (!check.success) {
+        return res.status(400).json({
+          success: false,
+          message: check.error.flatten().fieldErrors
+        });
+      }
+      const data = check.data;
+      const shop = await adminsCol.findOne({
+        $or: [
+          { id: data.shopId },
+          { _id: data.shopId },
+          { email: data.shopId }
+        ]
+      });
+      if (!shop) {
+        return res.status(404).json({
+          success: false,
+          message: "Shop not found for provided shopId"
+        });
+      }
+      const files = req.files;
+      let uploadedUrls = [];
+      if (files && files.length > 0) {
+        const uploadResults = await uploadServiceImages(data.serviceName, files);
+        uploadedUrls = uploadResults.map((r) => r.secure_url);
+      }
+      const finalServiceImages = [
+        ...Array.isArray(data.serviceImages) ? data.serviceImages : [],
+        ...uploadedUrls
+      ];
+      const createdAt = (/* @__PURE__ */ new Date()).toISOString();
+      const newService = {
+        serviceName: data.serviceName,
+        serviceImages: finalServiceImages,
+        serviceType: data.serviceType,
+        serviceDuration: data.serviceDuration,
+        serviceOptions: data.serviceOptions,
+        serviceDown: data.serviceDown,
+        shopId: (shop.id || shop._id || data.shopId).toString(),
+        createdAt
+      };
+      await servicesCol.insertOne(newService);
+      return res.status(201).json({ success: true, service: newService });
+    } catch (error) {
+      console.error("Error creating service:", error);
+      return res.status(500).json({ success: false, error: "Failed to create service" });
+    }
+  }
+);
+adminRouter.post(
+  "/admin/upload-shop-images",
+  requireAdmin,
+  upload.array("images", 10),
+  async (req, res) => {
+    try {
+      const shopName = req.body.shopName || req.admin?.shopName || "cherrybrush_shop";
+      const files = req.files;
+      if (!files || files.length === 0) {
+        return res.status(400).json({ success: false, error: "No image files provided" });
+      }
+      const uploadResults = await uploadShopImages(shopName, files);
+      const imageUrls = uploadResults.map((result) => result.secure_url);
+      return res.status(200).json({
+        success: true,
+        shopName,
+        imageUrls
+      });
+    } catch (error) {
+      console.error("Error uploading shop images:", error);
+      return res.status(500).json({ success: false, error: "Failed to upload shop images" });
+    }
+  }
+);
+adminRouter.post(
+  "/admin/upload-service-images",
+  requireAdmin,
+  upload.array("images", 10),
+  async (req, res) => {
+    try {
+      const serviceName = req.body.serviceName || req.query.serviceName || "general_service";
+      const files = req.files;
+      if (!files || files.length === 0) {
+        return res.status(400).json({ success: false, error: "No image files provided" });
+      }
+      const uploadResults = await uploadServiceImages(serviceName, files);
+      const imageUrls = uploadResults.map((result) => result.secure_url);
+      return res.status(200).json({
+        success: true,
+        serviceName,
+        imageUrls
+      });
+    } catch (error) {
+      console.error("Error uploading service images:", error);
+      return res.status(500).json({ success: false, error: "Failed to upload service images" });
+    }
+  }
+);
+adminRouter.get("/admin/services", async (req, res) => {
+  const { shopId, includeDown } = req.query;
+  const filter = {};
+  if (shopId) filter.shopId = shopId;
+  if (includeDown !== "true") {
+    filter.serviceDown = { $ne: true };
+  }
+  const services = await servicesCol.find(filter).sort({ createdAt: -1 }).toArray();
+  return res.status(200).json({ success: true, services });
+});
+var admin_default = adminRouter;
+
 // src/routes/index.ts
-var router2 = (0, import_express7.Router)();
+var router2 = (0, import_express9.Router)();
 router2.use(health_default);
 router2.use(orders_default);
 router2.use(customers_default);
 router2.use(products_default);
 router2.use(register_default);
 router2.use("/auth", auth_default);
+router2.use(booking_default);
+router2.use(admin_default);
 var routes_default = router2;
 
 // src/app.ts
-var app = (0, import_express8.default)();
+var app = (0, import_express10.default)();
 app.use(
   (0, import_cors.default)({
     origin: "*",
@@ -121395,8 +121946,8 @@ app.use(
     optionsSuccessStatus: 200
   })
 );
-app.use(import_express8.default.json());
-app.use(import_express8.default.urlencoded({ extended: true }));
+app.use(import_express10.default.json());
+app.use(import_express10.default.urlencoded({ extended: true }));
 app.use((req, _res, next) => {
   console.log(`[${(/* @__PURE__ */ new Date()).toISOString()}] ${req.method} ${req.path}`);
   next();

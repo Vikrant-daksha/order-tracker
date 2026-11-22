@@ -1,0 +1,713 @@
+import { Router, Request, Response } from "express";
+import { z } from "zod";
+import bcrypt from "bcrypt";
+import { ObjectId } from "mongodb";
+import { getAdminsCollection, getServicesCollection } from "../lib/mongo";
+
+/** Safely convert a string to ObjectId. Returns undefined if the string isn't a
+ *  valid 24-char hex ObjectId — callers spread the result so undefined is safe. */
+function toObjectId(id: string): ObjectId | undefined {
+  return ObjectId.isValid(id) ? new ObjectId(id) : undefined;
+}
+import {
+  signAdminTokens,
+  setAuthCookies,
+  clearAuthCookies,
+  requireAdmin,
+  verifyRefreshToken,
+} from "../lib/adminAuth";
+import {
+  upload,
+  uploadShopImages,
+  uploadServiceImages,
+} from "../lib/cloudinary";
+
+const adminRouter: Router = Router();
+
+/** Safely parse stringified JSON from multipart/form-data */
+function parseIfJson(val: any) {
+  if (typeof val === "string") {
+    try {
+      return JSON.parse(val);
+    } catch {
+      return val;
+    }
+  }
+  return val;
+}
+
+const adminsCol = await getAdminsCollection();
+const servicesCol = await getServicesCollection();
+
+// =========================================================================
+// INTERFACES
+// =========================================================================
+
+type DaySchedule = string; // e.g. "10am – 6pm" | "Closed"
+
+export interface OpeningTimings {
+  monday?: DaySchedule;
+  tuesday?: DaySchedule;
+  wednesday?: DaySchedule;
+  thursday?: DaySchedule;
+  friday?: DaySchedule;
+  saturday?: DaySchedule;
+  sunday?: DaySchedule;
+}
+
+export interface Admin {
+  _id?: string;
+  id?: string;
+  email: string;
+  password: string; // always stored as bcrypt hash
+  role: "user" | "admin";
+  shopName: string;
+  openingTimings: OpeningTimings;
+  location: string;
+  phone: string;
+  shopImages: string[]; // Cloudinary URLs
+  createdAt?: string;
+}
+
+export interface ServiceFeature {
+  name: string;
+  price: string; // e.g. "₹500" | "Free"
+  additive: boolean; // true = adds to base price; false = replaces it
+  required: boolean; // customer must pick from this group
+  oneOrMany: number; // 1 = pick exactly one; >1 = pick up to N
+}
+
+export interface ServiceOptions {
+  // Each key is a feature-group label; value is an array of choices.
+  // e.g. { "Colour": [ {name:"Balayage",...}, {name:"Highlights",...} ] }
+  [featureGroupName: string]: ServiceFeature[];
+}
+
+export interface Service {
+  _id?: string;
+  id?: string;
+  serviceName: string;
+  serviceImages: string[]; // Cloudinary URLs
+  serviceType: string; // e.g. "Hair" | "Nails" | "Skin"
+  serviceDuration: string; // e.g. "45 mins" | "1.5 hours"
+  basePrice: string; // e.g. "500" or "₹500"
+  serviceOptions: ServiceOptions;
+  serviceDown: boolean; // true = hidden from customers
+  shopId: string; // Admin._id
+  createdAt?: string;
+}
+
+/** Strip password before sending any Admin document to the client. */
+function safeAdmin(admin: any) {
+  const { password, ...safe } = admin;
+  return safe;
+}
+
+// =========================================================================
+// ZOD SCHEMAS
+// =========================================================================
+
+const OpeningTimingsSchema = z.object({
+  monday: z.string().optional(),
+  tuesday: z.string().optional(),
+  wednesday: z.string().optional(),
+  thursday: z.string().optional(),
+  friday: z.string().optional(),
+  saturday: z.string().optional(),
+  sunday: z.string().optional(),
+});
+
+const AdminRegisterSchema = z.object({
+  email: z.string().email("Valid email is required"),
+  password: z.string().min(6, "Password must be at least 6 characters"),
+  role: z.enum(["admin", "superadmin"]).default("admin"),
+  shopName: z.string().min(1, "Shop name is required"),
+  openingTimings: OpeningTimingsSchema,
+  location: z.string().min(1, "Location is required"),
+  phone: z.string().min(1, "Phone is required"),
+  shopImages: z.array(z.string()).default([]),
+});
+
+const AdminLoginSchema = z.object({
+  email: z.string().email("Valid email is required"),
+  password: z.string().min(1, "Password is required"),
+});
+
+const ShopUpdateSchema = z.object({
+  shopName: z.string().min(1).optional(),
+  openingTimings: OpeningTimingsSchema.optional(),
+  location: z.string().min(1).optional(),
+  phone: z.string().min(1).optional(),
+  shopImages: z.array(z.string()).optional(),
+});
+
+const ServiceFeatureSchema = z.object({
+  name: z.string().min(1),
+  price: z.string(),
+  additive: z.boolean(),
+  required: z.boolean(),
+  oneOrMany: z.number().int().min(1),
+});
+
+const ServiceCreateSchema = z.object({
+  shopId: z.string().min(1, "shopId is required").optional(),
+  serviceName: z.string().min(1, "Service name is required"),
+  serviceImages: z.array(z.string()).default([]),
+  serviceType: z.string().min(1, "Service type is required"),
+  serviceDuration: z.string().min(1, "Duration is required"),
+  basePrice: z
+    .union([z.string().min(1, "Base price is required"), z.number()])
+    .transform((val) => String(val)),
+  serviceOptions: z.record(z.array(ServiceFeatureSchema)).default({}),
+  serviceDown: z.boolean().default(false),
+});
+
+// =========================================================================
+// 1. POST /admin/register  (Direct file upload or URL)
+// Supports multipart/form-data with "images" field to upload directly to Cloudinary
+// =========================================================================
+adminRouter.post(
+  "/admin/register",
+  upload.array("images", 10),
+  async (req: Request, res: Response) => {
+    try {
+      if (typeof req.body.openingTimings === "string") {
+        req.body.openingTimings = parseIfJson(req.body.openingTimings);
+      }
+      if (typeof req.body.shopImages === "string") {
+        req.body.shopImages = parseIfJson(req.body.shopImages);
+      } else if (!req.body.shopImages) {
+        req.body.shopImages = [];
+      }
+
+      const check = AdminRegisterSchema.safeParse(req.body);
+      if (!check.success) {
+        return res.status(400).json({
+          success: false,
+          message: check.error.flatten().fieldErrors,
+        });
+      }
+
+      const data = check.data;
+
+      // Prevent duplicate emails
+      const existing = await adminsCol.findOne({ email: data.email });
+      if (existing) {
+        return res.status(409).json({
+          success: false,
+          message: "Admin with this email already exists",
+        });
+      }
+
+      // Upload raw image files if provided via multipart/form-data
+      const files = req.files as Express.Multer.File[];
+      let uploadedUrls: string[] = [];
+      if (files && files.length > 0) {
+        const uploadResults = await uploadShopImages(data.shopName, files);
+        uploadedUrls = uploadResults.map((r) => r.secure_url);
+      }
+
+      const finalShopImages = [
+        ...(Array.isArray(data.shopImages) ? data.shopImages : []),
+        ...uploadedUrls,
+      ];
+
+      const hashedPassword = await bcrypt.hash(data.password, 12);
+      const createdAt = new Date().toISOString();
+
+      const newAdmin: Admin = {
+        email: data.email,
+        password: hashedPassword,
+        role: "user",
+        shopName: data.shopName,
+        openingTimings: data.openingTimings,
+        location: data.location,
+        phone: data.phone,
+        shopImages: finalShopImages,
+        createdAt,
+      };
+
+      const insertedDoc = await adminsCol.insertOne(newAdmin as any);
+
+      // Write the generated _id back so safeAdmin() includes it in the response.
+      // The frontend uses this as the shopId when creating services.
+      (newAdmin as any)._id = insertedDoc.insertedId.toString();
+
+      const tokens = signAdminTokens({
+        id: insertedDoc.insertedId.toString(),
+        email: data.email,
+        role: data.role,
+        shopName: data.shopName,
+      });
+
+      setAuthCookies(res, tokens);
+
+      return res.status(201).json({
+        success: true,
+        message: "Admin registered successfully",
+        admin: safeAdmin(newAdmin),
+        accessToken: tokens.accessToken,
+        refreshToken: tokens.refreshToken,
+      });
+    } catch (error) {
+      console.error("Error in admin register:", error);
+      return res
+        .status(500)
+        .json({ success: false, error: "Registration failed" });
+    }
+  },
+);
+
+// =========================================================================
+// 2. POST /admin/login  (Public)
+// =========================================================================
+adminRouter.post("/admin/login", async (req: Request, res: Response) => {
+  const check = AdminLoginSchema.safeParse(req.body);
+  if (!check.success) {
+    return res.status(400).json({
+      success: false,
+      message: check.error.flatten().fieldErrors,
+    });
+  }
+
+  const { email, password } = check.data;
+
+  const admin: any = await adminsCol.findOne({ email });
+  if (!admin) {
+    return res
+      .status(401)
+      .json({ success: false, message: "Invalid credentials" });
+  }
+
+  const isMatch = await bcrypt.compare(password, admin.password);
+  if (!isMatch) {
+    return res
+      .status(401)
+      .json({ success: false, message: "Invalid credentials" });
+  }
+
+  const tokens = signAdminTokens({
+    id: admin._id,
+    email: admin.email,
+    role: admin.role,
+    shopName: admin.shopName,
+  });
+
+  setAuthCookies(res, tokens);
+
+  return res.status(200).json({
+    success: true,
+    message: "Login successful",
+    admin: safeAdmin(admin),
+    accessToken: tokens.accessToken,
+    refreshToken: tokens.refreshToken,
+  });
+});
+
+const DEFAULT_SHOP_EMAIL = "some@gmail.com";
+
+// =========================================================================
+// 3. GET /admin/shop  (Public — Anyone can view the shop)
+// Public route for customers (and admin) to view the shop storefront.
+// Defaults to "cherrybrush.in@gmail.com" if no id/query provided.
+// Supports: /admin/shop, /admin/shop/:id, /admin/get-shop
+// Password is never included.
+// =========================================================================
+adminRouter.get(
+  ["/admin/shop", "/admin/shop/:id", "/admin/get-shop"],
+  async (req: Request, res: Response) => {
+    // req.params.id is string | string[] — coerce to string
+    const identifier: string =
+      (Array.isArray(req.params.id) ? req.params.id[0] : req.params.id) ||
+      (req.query.email as string) ||
+      (req.query.id as string) ||
+      DEFAULT_SHOP_EMAIL;
+
+    const oid = toObjectId(identifier);
+    const admin: any = await adminsCol.findOne({
+      $or: [
+        { email: identifier },
+        { id: identifier },
+        ...(oid ? [{ _id: oid }] : []),
+      ],
+    });
+    if (!admin) {
+      return res.status(404).json({
+        success: false,
+        message: `Shop not found for ${identifier}`,
+      });
+    }
+
+    return res.status(200).json({ success: true, shop: safeAdmin(admin) });
+  },
+);
+
+// =========================================================================
+// 4. PUT /admin/shop  (Protected — Admin only on edit)
+// Admin only needs shop access on edit to update shop profile.
+// Supports multipart/form-data with "images" field to directly upload to Cloudinary
+// =========================================================================
+adminRouter.put(
+  ["/admin/shop", "/admin/shop/:id"],
+  requireAdmin,
+  upload.array("images", 10),
+  async (req: Request, res: Response) => {
+    try {
+      if (typeof req.body.openingTimings === "string") {
+        req.body.openingTimings = parseIfJson(req.body.openingTimings);
+      }
+      if (typeof req.body.shopImages === "string") {
+        req.body.shopImages = parseIfJson(req.body.shopImages);
+      }
+
+      const check = ShopUpdateSchema.safeParse(req.body);
+      if (!check.success) {
+        return res.status(400).json({
+          success: false,
+          message: check.error.flatten().fieldErrors,
+        });
+      }
+
+      const updates = check.data;
+      const files = req.files as Express.Multer.File[];
+
+      if (Object.keys(updates).length === 0 && (!files || files.length === 0)) {
+        return res.status(400).json({
+          success: false,
+          message: "No fields or images provided to update",
+        });
+      }
+
+      const adminUser = (req as any).admin;
+      const targetIdentifier =
+        req.params.id ||
+        adminUser?.email ||
+        adminUser?.adminId ||
+        DEFAULT_SHOP_EMAIL;
+
+      const toid = toObjectId(targetIdentifier);
+      const filter: Record<string, any> = {
+        $or: [
+          { email: targetIdentifier },
+          { id: targetIdentifier },
+          ...(toid ? [{ _id: toid }] : []),
+        ],
+      };
+
+      if (files && files.length > 0) {
+        const shopName =
+          updates.shopName || adminUser?.shopName || "cherrybrush_shop";
+        const uploadResults = await uploadShopImages(shopName, files);
+        const newUrls = uploadResults.map((r) => r.secure_url);
+
+        const existingShop = await adminsCol.findOne(filter);
+        const currentImages = Array.isArray(updates.shopImages)
+          ? updates.shopImages
+          : existingShop?.shopImages || [];
+        updates.shopImages = [...currentImages, ...newUrls];
+      }
+
+      const updateResult = await adminsCol.updateOne(filter, {
+        $set: { ...updates, updatedAt: new Date().toISOString() },
+      });
+
+      if (updateResult.matchedCount === 0) {
+        return res
+          .status(404)
+          .json({ success: false, message: "Shop not found" });
+      }
+
+      const updatedShop = await adminsCol.findOne(filter);
+      return res.status(200).json({
+        success: true,
+        message: "Shop updated successfully",
+        shop: safeAdmin(updatedShop),
+      });
+    } catch (error) {
+      console.error("Error updating shop:", error);
+      return res
+        .status(500)
+        .json({ success: false, error: "Failed to update shop" });
+    }
+  },
+);
+
+// =========================================================================
+// 5. POST /admin/services/create  (Protected — admin only)
+// Supports multipart/form-data with "images" field to directly upload to Cloudinary
+// =========================================================================
+adminRouter.post(
+  "/admin/services/create",
+  requireAdmin,
+  upload.array("images", 10),
+  async (req: Request, res: Response) => {
+    try {
+      if (typeof req.body.serviceOptions === "string") {
+        req.body.serviceOptions = parseIfJson(req.body.serviceOptions);
+      }
+      if (typeof req.body.serviceImages === "string") {
+        req.body.serviceImages = parseIfJson(req.body.serviceImages);
+      } else if (!req.body.serviceImages) {
+        req.body.serviceImages = [];
+      }
+      if (typeof req.body.serviceDown === "string") {
+        req.body.serviceDown = req.body.serviceDown === "true";
+      }
+
+      const check = ServiceCreateSchema.safeParse(req.body);
+      if (!check.success) {
+        return res.status(400).json({
+          success: false,
+          message: check.error.flatten().fieldErrors,
+        });
+      }
+
+      const data = check.data;
+
+      const targetShopId = data.shopId || (req as any).admin?.adminId;
+      if (!targetShopId) {
+        return res.status(400).json({
+          success: false,
+          message: "shopId is required or you must be logged in as an admin",
+        });
+      }
+
+      // Verify the shopId points to a real admin
+      const shopOid = toObjectId(targetShopId);
+      const shop = await adminsCol.findOne({
+        $or: [
+          { id: targetShopId },
+          ...(shopOid ? [{ _id: shopOid }] : []),
+          { email: targetShopId },
+        ],
+      });
+      if (!shop) {
+        return res.status(404).json({
+          success: false,
+          message: "Shop not found for provided shopId",
+        });
+      }
+
+      const files = req.files as Express.Multer.File[];
+      let uploadedUrls: string[] = [];
+      if (files && files.length > 0) {
+        const uploadResults = await uploadServiceImages(
+          data.serviceName,
+          files,
+        );
+        uploadedUrls = uploadResults.map((r) => r.secure_url);
+      }
+
+      const finalServiceImages = [
+        ...(Array.isArray(data.serviceImages) ? data.serviceImages : []),
+        ...uploadedUrls,
+      ];
+
+      const createdAt = new Date().toISOString();
+
+      const newService: Service = {
+        serviceName: data.serviceName,
+        serviceImages: finalServiceImages,
+        serviceType: data.serviceType,
+        serviceDuration: data.serviceDuration,
+        basePrice: data.basePrice,
+        serviceOptions: data.serviceOptions,
+        serviceDown: data.serviceDown,
+        shopId: (shop.id || shop._id || targetShopId).toString(),
+        createdAt,
+      };
+
+      await servicesCol.insertOne(newService as any);
+
+      return res.status(201).json({ success: true, service: newService });
+    } catch (error) {
+      console.error("Error creating service:", error);
+      return res
+        .status(500)
+        .json({ success: false, error: "Failed to create service" });
+    }
+  },
+);
+
+// =========================================================================
+// 6. POST /admin/upload-shop-images  (Protected — admin only)
+// Uploads standalone shop images into: cherrybrush/shops/<shopName>
+// =========================================================================
+adminRouter.post(
+  "/admin/upload-shop-images",
+  requireAdmin,
+  upload.array("images", 10),
+  async (req: Request, res: Response) => {
+    try {
+      const shopName = (req.body.shopName ||
+        (req as any).admin?.shopName ||
+        "cherrybrush_shop") as string;
+      const files = req.files as Express.Multer.File[];
+
+      if (!files || files.length === 0) {
+        return res
+          .status(400)
+          .json({ success: false, error: "No image files provided" });
+      }
+
+      const uploadResults = await uploadShopImages(shopName, files);
+      const imageUrls = uploadResults.map((result) => result.secure_url);
+
+      return res.status(200).json({
+        success: true,
+        shopName,
+        imageUrls,
+      });
+    } catch (error) {
+      console.error("Error uploading shop images:", error);
+      return res
+        .status(500)
+        .json({ success: false, error: "Failed to upload shop images" });
+    }
+  },
+);
+
+// =========================================================================
+// 7. POST /admin/upload-service-images  (Protected — admin only)
+// Uploads standalone service images into: cherrybrush/services/<serviceName>
+// =========================================================================
+adminRouter.post(
+  "/admin/upload-service-images",
+  requireAdmin,
+  upload.array("images", 10),
+  async (req: Request, res: Response) => {
+    try {
+      const serviceName = (req.body.serviceName ||
+        req.query.serviceName ||
+        "general_service") as string;
+      const files = req.files as Express.Multer.File[];
+
+      if (!files || files.length === 0) {
+        return res
+          .status(400)
+          .json({ success: false, error: "No image files provided" });
+      }
+
+      const uploadResults = await uploadServiceImages(serviceName, files);
+      const imageUrls = uploadResults.map((result) => result.secure_url);
+
+      return res.status(200).json({
+        success: true,
+        serviceName,
+        imageUrls,
+      });
+    } catch (error) {
+      console.error("Error uploading service images:", error);
+      return res
+        .status(500)
+        .json({ success: false, error: "Failed to upload service images" });
+    }
+  },
+);
+
+// =========================================================================
+// 6. GET /admin/services  (Public)
+// ?shopId=  — filter by shop (required for frontend slot booking page)
+// ?includeDown=true  — admin can pass this to also see downed services
+// =========================================================================
+adminRouter.get("/admin/services", async (req: Request, res: Response) => {
+  const { shopId, includeDown } = req.query;
+
+  const filter: Record<string, any> = {};
+  if (shopId) filter.shopId = shopId;
+
+  // By default, hide services that are down (unavailable) from customers.
+  // Admins can pass ?includeDown=true to see everything.
+  if (includeDown !== "true") {
+    filter.serviceDown = { $ne: true };
+  }
+
+  const services = await servicesCol
+    .find(filter)
+    .sort({ createdAt: -1 })
+    .toArray();
+
+  return res.status(200).json({ success: true, services });
+});
+
+// =========================================================================
+// 8. POST /admin/refresh-token  (Public — called when access token expires)
+// The frontend sends the refresh token either via the admin_refresh cookie
+// (automatic in browsers) or as { refreshToken } in the JSON body (API
+// clients). A fresh access + refresh token pair is issued and written back
+// into cookies so the frontend never has to touch token storage manually.
+// =========================================================================
+adminRouter.post(
+  "/admin/refresh-token",
+  async (req: Request, res: Response) => {
+    // Prefer cookie, fall back to JSON body (for non-browser API clients)
+    const rawToken: string | undefined =
+      req.cookies?.admin_refresh || req.body?.refreshToken;
+
+    if (!rawToken) {
+      return res.status(401).json({
+        success: false,
+        message: "No refresh token provided. Please log in again.",
+      });
+    }
+
+    const decoded = verifyRefreshToken(rawToken);
+    if (!decoded) {
+      clearAuthCookies(res); // wipe stale cookies if present
+      return res.status(401).json({
+        success: false,
+        message: "Refresh token invalid or expired. Please log in again.",
+      });
+    }
+
+    // Confirm the admin still exists in the DB (handles deleted / deactivated accounts)
+    const adminOid = toObjectId(decoded.adminId);
+    const admin: any = await adminsCol.findOne({
+      $or: [
+        ...(adminOid ? [{ _id: adminOid }] : []),
+        { id: decoded.adminId },
+        { email: decoded.email },
+      ],
+    });
+
+    if (!admin) {
+      clearAuthCookies(res);
+      return res.status(401).json({
+        success: false,
+        message: "Admin account not found. Please log in again.",
+      });
+    }
+
+    const tokens = signAdminTokens({
+      id: (admin._id || admin.id).toString(),
+      email: admin.email,
+      role: admin.role,
+      shopName: admin.shopName,
+    });
+
+    setAuthCookies(res, tokens);
+
+    return res.status(200).json({
+      success: true,
+      message: "Tokens refreshed successfully",
+      accessToken: tokens.accessToken,
+      refreshToken: tokens.refreshToken,
+    });
+  },
+);
+
+// =========================================================================
+// 9. POST /admin/logout  (Protected — clears auth cookies)
+// =========================================================================
+adminRouter.post(
+  "/admin/logout",
+  requireAdmin,
+  (req: Request, res: Response) => {
+    clearAuthCookies(res);
+    return res
+      .status(200)
+      .json({ success: true, message: "Logged out successfully" });
+  },
+);
+
+export default adminRouter;

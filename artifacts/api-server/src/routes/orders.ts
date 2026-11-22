@@ -270,7 +270,7 @@ ordersRouter.post(
         customerId: customerId.toString(),
         createdAt: createdAt,
         deleted: false,
-        userEmailId: user?.emailId || "cherrybrush.in@gmail.com",
+        userEmailId: user?.emailId || "some@gmail.com",
       } as any;
 
       await collection.insertOne(newOrder as any);

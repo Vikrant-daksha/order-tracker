@@ -3,6 +3,7 @@ import { getUsersCollection } from "../lib/mongo";
 import { z } from "zod";
 import jwt from "jsonwebtoken";
 import bcrypt from "bcrypt";
+import { env, REFRESH_SECRET } from "../lib/env";
 
 const collection = await getUsersCollection();
 
@@ -39,10 +40,7 @@ authRouter.post("/refresh", async (req: Request, res: Response) => {
   // Verify the refresh token
   let decoded: any;
   try {
-    decoded = jwt.verify(
-      refreshToken,
-      process.env.REFRESH_JWT_SECRET || process.env.JWT_SECRET || "NO SECRET",
-    );
+    decoded = jwt.verify(refreshToken, REFRESH_SECRET);
   } catch {
     return res.status(401).json({
       success: false,
@@ -82,11 +80,9 @@ authRouter.post("/refresh", async (req: Request, res: Response) => {
   };
 
   // Sign a new access token
-  const newAccessToken = jwt.sign(
-    payload,
-    process.env.JWT_SECRET || "NO SECRET",
-    { expiresIn: "15m" },
-  );
+  const newAccessToken = jwt.sign(payload, env.JWT_SECRET, {
+    expiresIn: "15m",
+  });
 
   return res.status(200).json({
     success: true,
@@ -138,15 +134,13 @@ authRouter.post("/login", async (req: Request, res: Response) => {
     emailId: user.emailId,
   };
 
-  const accessToken = jwt.sign(payload, process.env.JWT_SECRET || "NO SECRET", {
+  const accessToken = jwt.sign(payload, env.JWT_SECRET, {
     expiresIn: "15m",
   });
 
-  const refreshToken = jwt.sign(
-    payload,
-    process.env.REFRESH_JWT_SECRET || process.env.JWT_SECRET || "NO SECRET",
-    { expiresIn: "7d" },
-  );
+  const refreshToken = jwt.sign(payload, REFRESH_SECRET, {
+    expiresIn: "7d",
+  });
 
   return res.status(200).json({
     success: true,
@@ -217,15 +211,13 @@ authRouter.post("/register", async (req: Request, res: Response) => {
     role: user.role,
   };
 
-  const accessToken = jwt.sign(payload, process.env.JWT_SECRET || "NO SECRET", {
+  const accessToken = jwt.sign(payload, env.JWT_SECRET, {
     expiresIn: "15m",
   });
 
-  const refreshToken = jwt.sign(
-    payload,
-    process.env.REFRESH_JWT_SECRET || process.env.JWT_SECRET || "NO SECRET",
-    { expiresIn: "7d" },
-  );
+  const refreshToken = jwt.sign(payload, REFRESH_SECRET, {
+    expiresIn: "7d",
+  });
 
   return res.status(200).json({
     success: true,

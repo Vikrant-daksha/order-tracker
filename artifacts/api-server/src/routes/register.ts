@@ -3,6 +3,7 @@ import { getUsersCollection } from "../lib/mongo";
 import { z } from "zod";
 import jwt from "jsonwebtoken";
 import bcrypt from "bcrypt";
+import { env } from "../lib/env";
 
 const UserSchema = z.object({
   userName: z.string().min(1, "Name is Required!"),
@@ -66,7 +67,7 @@ registerRouter.post("/create-user", async (req: Request, res: Response) => {
     role: user.role,
   };
 
-  const jwtToken = jwt.sign(payload, process.env.JWT_SECRET || "NO SECRET", {
+  const jwtToken = jwt.sign(payload, env.JWT_SECRET, {
     expiresIn: "15m",
   });
 
