@@ -159,7 +159,7 @@ const UserSchema = z.object({
   emailId: z.string(),
   createdAt: z.string(),
   updatedAt: z.string(),
-  role: z.string().default("user"),
+  role: z.literal("user").optional().default("user"),
 });
 
 type UserData = z.infer<typeof UserSchema>;
@@ -172,7 +172,7 @@ authRouter.post("/register", async (req: Request, res: Response) => {
 
   userData.hashedPassword = hashedPassword;
 
-  const newData = { ...userData, createdAt: date, updatedAt: date };
+  const newData = { ...userData, role: "user", createdAt: date, updatedAt: date };
 
   const check = UserSchema.safeParse(newData);
 

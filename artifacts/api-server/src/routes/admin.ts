@@ -16,11 +16,13 @@ import {
   requireAdmin,
   verifyRefreshToken,
 } from "../lib/adminAuth";
+import { authRateLimiter } from "../middlewares/rateLimitMiddleware";
 import {
   upload,
   uploadShopImages,
   uploadServiceImages,
 } from "../lib/cloudinary";
+import { env } from "../lib/env";
 
 const adminRouter: Router = Router();
 
@@ -120,7 +122,7 @@ const OpeningTimingsSchema = z.object({
 const AdminRegisterSchema = z.object({
   email: z.string().email("Valid email is required"),
   password: z.string().min(6, "Password must be at least 6 characters"),
-  role: z.enum(["admin", "superadmin"]).default("admin"),
+  role: z.literal("user").optional().default("user"),
   shopName: z.string().min(1, "Shop name is required"),
   openingTimings: OpeningTimingsSchema,
   location: z.string().min(1, "Location is required"),
@@ -168,6 +170,7 @@ const ServiceCreateSchema = z.object({
 // =========================================================================
 adminRouter.post(
   "/admin/register",
+  authRateLimiter,
   upload.array("images", 10),
   async (req: Request, res: Response) => {
     try {
@@ -230,24 +233,13 @@ adminRouter.post(
       const insertedDoc = await adminsCol.insertOne(newAdmin as any);
 
       // Write the generated _id back so safeAdmin() includes it in the response.
-      // The frontend uses this as the shopId when creating services.
       (newAdmin as any)._id = insertedDoc.insertedId.toString();
-
-      const tokens = signAdminTokens({
-        id: insertedDoc.insertedId.toString(),
-        email: data.email,
-        role: data.role,
-        shopName: data.shopName,
-      });
-
-      setAuthCookies(res, tokens);
 
       return res.status(201).json({
         success: true,
-        message: "Admin registered successfully",
+        message:
+          "Registration submitted successfully. Admin privileges require manual approval.",
         admin: safeAdmin(newAdmin),
-        accessToken: tokens.accessToken,
-        refreshToken: tokens.refreshToken,
       });
     } catch (error) {
       console.error("Error in admin register:", error);
@@ -261,50 +253,62 @@ adminRouter.post(
 // =========================================================================
 // 2. POST /admin/login  (Public)
 // =========================================================================
-adminRouter.post("/admin/login", async (req: Request, res: Response) => {
-  const check = AdminLoginSchema.safeParse(req.body);
-  if (!check.success) {
-    return res.status(400).json({
-      success: false,
-      message: check.error.flatten().fieldErrors,
+adminRouter.post(
+  "/admin/login",
+  authRateLimiter,
+  async (req: Request, res: Response) => {
+    const check = AdminLoginSchema.safeParse(req.body);
+    if (!check.success) {
+      return res.status(400).json({
+        success: false,
+        message: check.error.flatten().fieldErrors,
+      });
+    }
+
+    const { email, password } = check.data;
+
+    const admin: any = await adminsCol.findOne({ email });
+    if (!admin) {
+      return res
+        .status(401)
+        .json({ success: false, message: "Invalid credentials" });
+    }
+
+    const isMatch = await bcrypt.compare(password, admin.password);
+    if (!isMatch) {
+      return res
+        .status(401)
+        .json({ success: false, message: "Invalid credentials" });
+    }
+
+    // Role check: Strictly check for role === 'admin'
+    if (admin.role !== "admin") {
+      return res.status(403).json({
+        success: false,
+        message: "Access denied: Admin privileges required.",
+      });
+    }
+
+    const tokens = signAdminTokens({
+      id: admin._id,
+      email: admin.email,
+      role: admin.role,
+      shopName: admin.shopName,
     });
-  }
 
-  const { email, password } = check.data;
+    setAuthCookies(res, tokens);
 
-  const admin: any = await adminsCol.findOne({ email });
-  if (!admin) {
-    return res
-      .status(401)
-      .json({ success: false, message: "Invalid credentials" });
-  }
+    return res.status(200).json({
+      success: true,
+      message: "Login successful",
+      admin: safeAdmin(admin),
+      accessToken: tokens.accessToken,
+      refreshToken: tokens.refreshToken,
+    });
+  },
+);
 
-  const isMatch = await bcrypt.compare(password, admin.password);
-  if (!isMatch) {
-    return res
-      .status(401)
-      .json({ success: false, message: "Invalid credentials" });
-  }
-
-  const tokens = signAdminTokens({
-    id: admin._id,
-    email: admin.email,
-    role: admin.role,
-    shopName: admin.shopName,
-  });
-
-  setAuthCookies(res, tokens);
-
-  return res.status(200).json({
-    success: true,
-    message: "Login successful",
-    admin: safeAdmin(admin),
-    accessToken: tokens.accessToken,
-    refreshToken: tokens.refreshToken,
-  });
-});
-
-const DEFAULT_SHOP_EMAIL = "some@gmail.com";
+const DEFAULT_SHOP_EMAIL = env.SHOP_EMAIL;
 
 // =========================================================================
 // 3. GET /admin/shop  (Public — Anyone can view the shop)
@@ -670,11 +674,11 @@ adminRouter.post(
       ],
     });
 
-    if (!admin) {
+    if (!admin || admin.role !== "admin") {
       clearAuthCookies(res);
-      return res.status(401).json({
+      return res.status(403).json({
         success: false,
-        message: "Admin account not found. Please log in again.",
+        message: "Forbidden: Admin privileges required.",
       });
     }
 

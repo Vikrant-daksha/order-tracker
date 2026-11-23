@@ -2,7 +2,7 @@ import { createRequire } from "node:module";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { build as esbuild } from "esbuild";
-import { rm } from "node:fs/promises";
+import { rm, cp } from "node:fs/promises";
 
 globalThis.require = createRequire(import.meta.url);
 
@@ -63,6 +63,18 @@ async function buildAll() {
     external: externalPackages,
     banner: bannerConfig,
   });
+
+  // Copy email templates to dist/template and api/template
+  await cp(
+    path.resolve(artifactDir, "src/template"),
+    path.resolve(distDir, "template"),
+    { recursive: true },
+  );
+  await cp(
+    path.resolve(artifactDir, "src/template"),
+    path.resolve(artifactDir, "api/template"),
+    { recursive: true },
+  );
 
   console.log("Build complete!");
 }

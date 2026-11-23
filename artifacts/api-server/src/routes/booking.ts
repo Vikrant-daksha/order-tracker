@@ -1,11 +1,98 @@
 import { Router, Request, Response } from "express";
 import { z } from "zod";
-import { getBookingsCollection } from "../lib/mongo";
+import { ObjectId } from "mongodb";
+import {
+  getBookingsCollection,
+  getAdminsCollection,
+  getCustomersCollection,
+} from "../lib/mongo";
 import { requireAdmin } from "../lib/adminAuth";
+import { env } from "../lib/env";
+import { sendBookingNotifications } from "../lib/mailer";
 
 const bookingRouter: Router = Router();
 
 const bookingsCol = await getBookingsCollection();
+const adminsCol = await getAdminsCollection();
+const customersCol = await getCustomersCollection();
+
+// =========================================================================
+// TIME HELPERS
+// =========================================================================
+
+/**
+ * Parses a timeSlot string (e.g. "10:00 AM", "02:30 PM", "14:00", "10:00 AM - 11:00 AM")
+ * into total minutes elapsed from midnight (0 - 1439).
+ */
+export function parseSlotMinutes(timeSlot: string): number | null {
+  const startPart = timeSlot.split(/[-–—]/)[0].trim();
+  const match = startPart.match(/^(\d{1,2}):(\d{2})(?:\s*(AM|PM))?$/i);
+  if (!match) return null;
+
+  let hours = parseInt(match[1], 10);
+  const minutes = parseInt(match[2], 10);
+  const modifier = match[3]?.toUpperCase();
+
+  if (modifier === "PM" && hours < 12) {
+    hours += 12;
+  } else if (modifier === "AM" && hours === 12) {
+    hours = 0;
+  }
+
+  return hours * 60 + minutes;
+}
+
+/**
+ * Checks whether the requested date and time slot has already passed in the local timezone.
+ */
+export function isSlotInPast(
+  dateStr: string,
+  timeSlot: string,
+  timeZone: string = env.TIMEZONE,
+): boolean {
+  const now = new Date();
+
+  // Get current YYYY-MM-DD in the local timezone ("en-CA" standard produces YYYY-MM-DD)
+  const currentDateStr = new Intl.DateTimeFormat("en-CA", {
+    timeZone,
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(now);
+
+  if (dateStr < currentDateStr) {
+    return true;
+  }
+
+  if (dateStr > currentDateStr) {
+    return false;
+  }
+
+  // Booking is for today — compare the slot start time against the current time
+  const slotMinutes = parseSlotMinutes(timeSlot);
+  if (slotMinutes !== null) {
+    const parts = new Intl.DateTimeFormat("en-US", {
+      timeZone,
+      hourCycle: "h23",
+      hour: "numeric",
+      minute: "numeric",
+    }).formatToParts(now);
+
+    const currentHour = parseInt(
+      parts.find((p) => p.type === "hour")?.value ?? "0",
+      10,
+    );
+    const currentMinute = parseInt(
+      parts.find((p) => p.type === "minute")?.value ?? "0",
+      10,
+    );
+    const currentMinutes = currentHour * 60 + currentMinute;
+
+    return slotMinutes <= currentMinutes;
+  }
+
+  return false;
+}
 
 // =========================================================================
 // INTERFACES
@@ -30,6 +117,7 @@ export interface CartItem {
 
 export interface Booking {
   customerName: string;
+  customerEmail?: string;
   customerPhone: string;
   shopId: string; // Admin._id — which shop this booking belongs to
   date: string; // "YYYY-MM-DD"
@@ -39,7 +127,6 @@ export interface Booking {
   status: keyof typeof bookingStatusEnum;
   createdAt?: string;
   deleted?: boolean;
-  // No "status" field — only confirmed bookings are ever stored
 }
 
 // =========================================================================
@@ -63,6 +150,10 @@ const CartItemSchema = z.object({
 
 const BookingCreateSchema = z.object({
   customerName: z.string().min(1, "Customer name is required"),
+  customerEmail: z
+    .string()
+    .email("Valid customer email is required")
+    .optional(),
   customerPhone: z.string().min(1, "Customer phone is required"),
   shopId: z.string().min(1, "shopId is required"),
   date: z
@@ -75,7 +166,8 @@ const BookingCreateSchema = z.object({
 
 // =========================================================================
 // 1. POST /bookings/create  (Public)
-// Validates input, checks for a conflicting slot, then inserts.
+// Validates input, checks for past time and conflicting slots, then inserts.
+// Returns 400 if the slot is in the past.
 // Returns 409 if the slot is already taken for that shop + date + time.
 // =========================================================================
 bookingRouter.post("/bookings/create", async (req: Request, res: Response) => {
@@ -88,6 +180,15 @@ bookingRouter.post("/bookings/create", async (req: Request, res: Response) => {
   }
 
   const data = check.data;
+
+  // --- Slot validation: prevent booking slots in the past ---
+  if (isSlotInPast(data.date, data.timeSlot)) {
+    return res.status(400).json({
+      success: false,
+      message:
+        "Cannot book a time slot in the past. Please choose an upcoming date and time.",
+    });
+  }
 
   // --- Conflict check: same shop + date + timeSlot already booked? ---
   const conflict = await bookingsCol.findOne({
@@ -108,6 +209,7 @@ bookingRouter.post("/bookings/create", async (req: Request, res: Response) => {
 
   const newBooking: Booking = {
     customerName: data.customerName,
+    customerEmail: data.customerEmail,
     customerPhone: data.customerPhone,
     shopId: data.shopId,
     date: data.date,
@@ -119,7 +221,57 @@ bookingRouter.post("/bookings/create", async (req: Request, res: Response) => {
     status: "CONFIRMED",
   };
 
-  await bookingsCol.insertOne(newBooking as any);
+  const insertedDoc = await bookingsCol.insertOne(newBooking as any);
+
+  // --- Asynchronous Email Notifications (Fire-and-forget) ---
+  (async () => {
+    try {
+      const adminFilter: any[] = [{ email: data.shopId }];
+      if (ObjectId.isValid(data.shopId)) {
+        adminFilter.push({ _id: new ObjectId(data.shopId) });
+      }
+      const admin = await adminsCol.findOne({ $or: adminFilter });
+
+      const adminEmail = admin?.email || env.MAIL_USER;
+      const shopName = admin?.shopName || "CherryBrush Salon";
+      const shopPhone = admin?.phone;
+      const shopLocation = admin?.location;
+
+      // Determine customer email: use booking email if provided, or lookup customer profile by phone
+      let targetCustomerEmail = newBooking.customerEmail?.trim();
+      if (!targetCustomerEmail && data.customerPhone) {
+        try {
+          const existingCustomer = await customersCol.findOne({
+            $or: [
+              { phone: data.customerPhone },
+              { "customerData.phone": data.customerPhone },
+            ],
+          });
+          const foundEmail =
+            existingCustomer?.email || existingCustomer?.customerData?.email;
+          if (foundEmail && typeof foundEmail === "string") {
+            targetCustomerEmail = foundEmail.trim();
+          }
+        } catch {
+          // Ignore lookup errors
+        }
+      }
+
+      await sendBookingNotifications({
+        booking: {
+          ...newBooking,
+          customerEmail: targetCustomerEmail,
+        },
+        shopName,
+        adminEmail,
+        shopPhone,
+        shopLocation,
+        bookingId: insertedDoc.insertedId.toString(),
+      });
+    } catch (err) {
+      console.error("[bookings/create] Email notification error:", err);
+    }
+  })();
 
   return res.status(201).json({
     success: true,

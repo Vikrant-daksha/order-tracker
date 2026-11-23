@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Appointment Received - Cherrybrush Admin</title>
+    <!--[if mso]>
+      <noscript>
+        <xml>
+          <o:OfficeDocumentSettings>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+          </o:OfficeDocumentSettings>
+        </xml>
+      </noscript>
+    <![endif]-->
+    <style>
+      /* Reset & Base Styles */
+      body,
+      table,
+      td,
+      p,
+      a,
+      li,
+      blockquote {
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+      }
+      body {
+        margin: 0 !important;
+        padding: 0 !important;
+        background-color: #f4f4f5;
+        width: 100% !important;
+        height: 100% !important;
+      }
+      img {
+        border: 0;
+        height: auto;
+        line-height: 100%;
+        outline: none;
+        text-decoration: none;
+        -ms-interpolation-mode: bicubic;
+      }
+      table {
+        border-collapse: collapse !important;
+      }
+      /* Mobile Responsive */
+      @media screen and (max-width: 600px) {
+        .email-container {
+          width: 100% !important;
+          margin: auto !important;
+        }
+        .stack-column {
+          display: block !important;
+          width: 100% !important;
+          max-width: 100% !important;
+          direction: ltr !important;
+        }
+        .stack-column-center {
+          display: block !important;
+          width: 100% !important;
+          max-width: 100% !important;
+          text-align: center !important;
+        }
+        .hero-pad {
+          padding: 24px 20px !important;
+        }
+        .content-pad {
+          padding: 20px !important;
+        }
+      }
+    </style>
+  </head>
+  <body style="margin: 0; padding: 0; background-color: #f4f4f5">
+    <!-- Preheader text (hidden preview in inbox) -->
+    <div
+      style="
+        display: none;
+        font-size: 1px;
+        line-height: 1px;
+        max-height: 0px;
+        max-width: 0px;
+        opacity: 0;
+        overflow: hidden;
+        mso-hide: all;
+      "
+    >
+      [New Booking] {{customerName}} has reserved {{date}} at {{timeSlot}}
+      (₹{{totalAmount}}). Details inside.
+    </div>
+
+    <!-- Email Canvas Table -->
+    <table
+      border="0"
+      cellpadding="0"
+      cellspacing="0"
+      width="100%"
+      style="background-color: #f4f4f5; table-layout: fixed"
+    >
+      <tr>
+        <td align="center" style="padding: 32px 16px 48px 16px">
+          <!-- Main Email Container (Max 600px) -->
+          <table
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            width="600"
+            class="email-container"
+            style="max-width: 600px; width: 100%; margin: 0 auto"
+          >
+            <!-- BRAND & BADGE HEADER -->
+            <tr>
+              <td align="center" style="padding-bottom: 24px">
+                <table border="0" cellpadding="0" cellspacing="0">
+                  <tr>
+                    <td align="center">
+                      <span
+                        style="
+                          display: inline-block;
+                          padding: 3px 12px;
+                          background-color: #18181b;
+                          color: #ffffff;
+                          font-size: 10px;
+                          font-weight: 700;
+                          letter-spacing: 1.5px;
+                          text-transform: uppercase;
+                          border-radius: 20px;
+                          margin-bottom: 6px;
+                        "
+                      >
+                        Internal Admin Notification
+                      </span>
+                      <span
+                        style="
+                          font-size: 20px;
+                          font-weight: 700;
+                          color: #18181b;
+                          letter-spacing: -0.5px;
+                          display: block;
+                        "
+                      >
+                        {{shopName}} &bull; Booking Engine
+                      </span>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- HERO BANNER CARD (Horizontal Alert Style) -->
+            <tr>
+              <td
+                style="
+                  background-color: #ffffff;
+                  border: 1px solid #e4e4e7;
+                  border-radius: 12px;
+                  padding: 28px;
+                  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+                "
+                class="hero-pad"
+              >
+                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                  <tr>
+                    <!-- Left Alert Icon (Dark Charcoal with Gold/Emerald Accent) -->
+                    <td
+                      width="56"
+                      valign="top"
+                      style="padding-right: 18px"
+                      class="stack-column-center"
+                    >
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="52"
+                        height="52"
+                        style="
+                          background-color: #18181b;
+                          border-radius: 50%;
+                          width: 52px;
+                          height: 52px;
+                          text-align: center;
+                        "
+                      >
+                        <tr>
+                          <td
+                            align="center"
+                            valign="middle"
+                            style="
+                              color: #22c55e;
+                              font-size: 24px;
+                              line-height: 52px;
+                              font-weight: bold;
+                            "
+                          >
+                            &#9733;
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+
+                    <!-- Right Headings (flex-col) -->
+                    <td valign="middle" class="stack-column">
+                      <h1
+                        style="
+                          margin: 0 0 6px 0;
+                          font-size: 22px;
+                          font-weight: 700;
+                          color: #18181b;
+                          letter-spacing: -0.5px;
+                          line-height: 1.2;
+                        "
+                      >
+                        New Appointment Received!
+                      </h1>
+                      <p
+                        style="
+                          margin: 0;
+                          font-size: 13px;
+                          color: #71717a;
+                          line-height: 1.5;
+                        "
+                      >
+                        A guest has submitted a new reservation through the
+                        online booking.
+                      </p>
+                    </td>
+                  </tr>
+
+                  <!-- Divider & Reference ID / Time Row -->
+                  <tr>
+                    <td colspan="2" style="padding-top: 20px">
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                        style="border-top: 1px solid #e4e4e7; padding-top: 14px"
+                      >
+                        <tr>
+                          <td
+                            align="left"
+                            style="font-size: 12px; color: #71717a"
+                          >
+                            Booking ID:
+                            <strong
+                              style="
+                                font-family: monospace;
+                                font-size: 13px;
+                                color: #18181b;
+                              "
+                              >{{bookingId}}</strong
+                            >
+                          </td>
+                          <td
+                            align="right"
+                            style="font-size: 12px; color: #71717a"
+                          >
+                            Status:
+                            <span
+                              style="
+                                display: inline-block;
+                                padding: 2px 10px;
+                                background-color: #dcfce7;
+                                color: #15803d;
+                                font-weight: 700;
+                                font-size: 11px;
+                                border-radius: 20px;
+                                border: 1px solid #bbf7d0;
+                                text-transform: uppercase;
+                              "
+                              >CONFIRMED</span
+                            >
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- SPACING -->
+            <tr>
+              <td height="16" style="font-size: 16px; line-height: 16px">
+                &nbsp;
+              </td>
+            </tr>
+
+            <!-- MAIN DETAILS CARD -->
+            <tr>
+              <td
+                style="
+                  background-color: #ffffff;
+                  border: 1px solid #e4e4e7;
+                  border-radius: 12px;
+                  padding: 28px;
+                "
+                class="content-pad"
+              >
+                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                  <!-- SECTION: GUEST CONTACT INFORMATION -->
+                  <tr>
+                    <td
+                      style="
+                        padding-bottom: 16px;
+                        border-bottom: 1px solid #e4e4e7;
+                      "
+                    >
+                      <span
+                        style="
+                          font-size: 10px;
+                          font-weight: 700;
+                          text-transform: uppercase;
+                          letter-spacing: 1.2px;
+                          color: #71717a;
+                          display: block;
+                          margin-bottom: 4px;
+                        "
+                      >
+                        Customer Profile
+                      </span>
+                      <h2
+                        style="
+                          margin: 0;
+                          font-size: 18px;
+                          font-weight: 700;
+                          color: #18181b;
+                        "
+                      >
+                        {{customerName}}
+                      </h2>
+                    </td>
+                  </tr>
+
+                  <!-- CONTACT CHIPS (Quick actions for staff) -->
+                  <tr>
+                    <td style="padding-top: 16px; padding-bottom: 20px">
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                      >
+                        <tr>
+                          <td
+                            width="48%"
+                            valign="top"
+                            style="
+                              background-color: #f4f4f5;
+                              border: 1px solid #e4e4e7;
+                              border-radius: 8px;
+                              padding: 12px 14px;
+                            "
+                            class="stack-column"
+                          >
+                            <span
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 0.5px;
+                                color: #71717a;
+                                display: block;
+                                margin-bottom: 2px;
+                              "
+                            >
+                              Mobile Phone
+                            </span>
+                            <a
+                              href="tel:{{customerPhone}}"
+                              style="
+                                font-size: 13px;
+                                font-weight: 600;
+                                color: #18181b;
+                                text-decoration: none;
+                                display: block;
+                              "
+                            >
+                              {{customerPhone}}
+                            </a>
+                          </td>
+
+                          <td width="4%" class="stack-column" height="12">
+                            &nbsp;
+                          </td>
+
+                          <td
+                            width="48%"
+                            valign="top"
+                            style="
+                              background-color: #f4f4f5;
+                              border: 1px solid #e4e4e7;
+                              border-radius: 8px;
+                              padding: 12px 14px;
+                            "
+                            class="stack-column"
+                          >
+                            <span
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 0.5px;
+                                color: #71717a;
+                                display: block;
+                                margin-bottom: 2px;
+                              "
+                            >
+                              Email Address
+                            </span>
+                            <a
+                              href="mailto:{{customerEmail}}"
+                              style="
+                                font-size: 13px;
+                                font-weight: 600;
+                                color: #18181b;
+                                text-decoration: none;
+                                display: block;
+                                word-break: break-all;
+                              "
+                            >
+                              {{customerEmail}}
+                            </a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+
+                  <!-- SCHEDULE TIME & SHOP DETAILS -->
+                  <tr>
+                    <td style="padding-bottom: 20px">
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                        style="
+                          background-color: #fafafa;
+                          border: 1px solid #e4e4e7;
+                          border-radius: 8px;
+                          padding: 16px;
+                        "
+                      >
+                        <tr>
+                          <td
+                            width="33%"
+                            valign="top"
+                            class="stack-column"
+                            style="padding-bottom: 8px"
+                          >
+                            <span
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 0.8px;
+                                color: #71717a;
+                                display: block;
+                              "
+                            >
+                              Reserved Date
+                            </span>
+                            <span
+                              style="
+                                font-size: 14px;
+                                font-weight: 700;
+                                color: #18181b;
+                                display: block;
+                                margin-top: 2px;
+                              "
+                            >
+                              {{date}}
+                            </span>
+                          </td>
+                          <td
+                            width="33%"
+                            valign="top"
+                            class="stack-column"
+                            style="padding-bottom: 8px"
+                          >
+                            <span
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 0.8px;
+                                color: #71717a;
+                                display: block;
+                              "
+                            >
+                              Arrival Slot
+                            </span>
+                            <span
+                              style="
+                                font-size: 14px;
+                                font-weight: 700;
+                                color: #16a34a;
+                                display: block;
+                                margin-top: 2px;
+                              "
+                            >
+                              {{timeSlot}}
+                            </span>
+                          </td>
+                          <td
+                            width="34%"
+                            valign="top"
+                            class="stack-column"
+                            style="padding-bottom: 8px"
+                          >
+                            <span
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 0.8px;
+                                color: #71717a;
+                                display: block;
+                              "
+                            >
+                              Total Duration
+                            </span>
+                            <span
+                              style="
+                                font-size: 14px;
+                                font-weight: 700;
+                                color: #18181b;
+                                display: block;
+                                margin-top: 2px;
+                              "
+                            >
+                              {{durationText}}
+                            </span>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+
+                  <!-- SERVICES & PRICING BREAKDOWN -->
+                  <tr>
+                    <td>
+                      <span
+                        style="
+                          font-size: 11px;
+                          font-weight: 600;
+                          text-transform: uppercase;
+                          letter-spacing: 1px;
+                          color: #71717a;
+                          display: block;
+                          margin-bottom: 8px;
+                        "
+                      >
+                        Reserved Services & Features
+                      </span>
+
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                        style="
+                          border: 1px solid #e4e4e7;
+                          border-radius: 8px;
+                          background-color: #ffffff;
+                        "
+                      >
+                        <!-- REPEATABLE ROW PER SERVICE -->
+                        {{#each cart}}
+                        <tr>
+                          <td
+                            style="
+                              padding: 12px 16px;
+                              border-bottom: 1px solid #e4e4e7;
+                            "
+                          >
+                            <span
+                              style="
+                                font-size: 13px;
+                                font-weight: 600;
+                                color: #18181b;
+                                display: block;
+                              "
+                            >
+                              {{this.serviceName}}
+                            </span>
+                            {{#if this.selectedOptions}}
+                            <span
+                              style="
+                                font-size: 11px;
+                                color: #71717a;
+                                display: block;
+                                margin-top: 2px;
+                              "
+                            >
+                              {{this.selectedOptionsText}}
+                            </span>
+                            {{/if}}
+                          </td>
+                          <td
+                            align="right"
+                            valign="top"
+                            style="
+                              padding: 12px 16px;
+                              border-bottom: 1px solid #e4e4e7;
+                              font-size: 13px;
+                              font-weight: 600;
+                              color: #18181b;
+                            "
+                          >
+                            ₹{{this.totalPrice}}
+                          </td>
+                        </tr>
+                        {{/each}}
+                        <!-- END REPEATABLE ROW -->
+
+                        <!-- TOTAL ROW -->
+                        <tr>
+                          <td
+                            style="
+                              padding: 14px 16px;
+                              font-size: 12px;
+                              font-weight: 700;
+                              text-transform: uppercase;
+                              letter-spacing: 0.5px;
+                              color: #18181b;
+                            "
+                          >
+                            Total Booking Revenue
+                          </td>
+                          <td
+                            align="right"
+                            style="
+                              padding: 14px 16px;
+                              font-size: 18px;
+                              font-weight: 700;
+                              color: #18181b;
+                            "
+                          >
+                            ₹{{totalAmount}}
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+
+                  <!-- SPECIAL REQUESTS BOX (Prominently styled for staff) -->
+                  {{#if notes}}
+                  <tr>
+                    <td style="padding-top: 18px">
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                        style="
+                          background-color: #fef3c7;
+                          border: 1px solid #fcd34d;
+                          border-radius: 8px;
+                          padding: 14px 16px;
+                        "
+                      >
+                        <tr>
+                          <td>
+                            <span
+                              style="
+                                font-size: 11px;
+                                font-weight: 700;
+                                color: #92400e;
+                                text-transform: uppercase;
+                                letter-spacing: 0.5px;
+                                display: block;
+                                margin-bottom: 4px;
+                              "
+                            >
+                              Guest Special Requests / Notes:
+                            </span>
+                            <span
+                              style="
+                                font-size: 13px;
+                                color: #78350f;
+                                line-height: 1.5;
+                                font-style: italic;
+                                display: block;
+                              "
+                            >
+                              "{{notes}}"
+                            </span>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  {{/if}}
+
+                  <!-- SPACING -->
+                  <tr>
+                    <td height="24" style="font-size: 24px; line-height: 24px">
+                      &nbsp;
+                    </td>
+                  </tr>
+
+                  <!-- ADMIN CTA BUTTON -->
+                  <tr>
+                    <td align="center">
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                      >
+                        <tr>
+                          <td align="center">
+                            <a
+                              href="{{googleCalendarUrl}}"
+                              target="_blank"
+                              style="
+                                display: inline-block;
+                                background-color: #e4e4e7;
+                                color: #18181b;
+                                border: 1px solid #d4d4d8;
+                                font-size: 12px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 1px;
+                                text-decoration: none;
+                                padding: 13px 26px;
+                                border-radius: 30px;
+                                margin: 4px;
+                                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+                              "
+                            >
+                              Add to Google Calendar
+                            </a>
+                            <a
+                              href="{{adminDashboardUrl}}/admin/edit-book"
+                              target="_blank"
+                              style="
+                                display: inline-block;
+                                background-color: #18181b;
+                                color: #ffffff;
+                                font-size: 12px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 1px;
+                                text-decoration: none;
+                                padding: 13px 26px;
+                                border-radius: 30px;
+                                margin: 4px;
+                                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+                              "
+                            >
+                              Open Admin Booking Manager &rarr;
+                            </a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- FOOTER -->
+            <tr>
+              <td
+                align="center"
+                style="
+                  padding: 24px 16px;
+                  font-size: 11px;
+                  color: #a1a1aa;
+                  line-height: 1.6;
+                "
+              >
+                <p style="margin: 0 0 4px 0">
+                  Automated Internal Dispatch &bull; {{shopName}} Management
+                  System
+                </p>
+                <p style="margin: 0">
+                  Booking was captured on {{createdAt}} via public website.
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

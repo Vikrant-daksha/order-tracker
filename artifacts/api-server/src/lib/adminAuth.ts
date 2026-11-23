@@ -1,6 +1,8 @@
 import { Request, Response, NextFunction } from "express";
 import jwt from "jsonwebtoken";
+import { ObjectId } from "mongodb";
 import { env, REFRESH_SECRET } from "./env";
+import { getAdminsCollection } from "./mongo";
 
 const JWT_SECRET = env.JWT_SECRET;
 const REFRESH_JWT_SECRET = REFRESH_SECRET;
@@ -86,7 +88,11 @@ export function clearAuthCookies(res: Response) {
 //   fresh token pair, overwrite the cookies, and continue the request —
 //   the frontend never sees a 401 for a simple expiry.
 // =========================================================================
-export function requireAdmin(req: Request, res: Response, next: NextFunction) {
+export async function requireAdmin(
+  req: Request,
+  res: Response,
+  next: NextFunction,
+) {
   // 1 — Header
   const authHeader = req.headers.authorization;
   let token: string | undefined;
@@ -110,7 +116,40 @@ export function requireAdmin(req: Request, res: Response, next: NextFunction) {
   try {
     // Happy path — access token is still valid
     const decoded = jwt.verify(token, JWT_SECRET) as any;
-    (req as any).admin = decoded;
+
+    // RBAC: Ensure token has admin role
+    if (decoded.role !== "admin") {
+      return res.status(403).json({
+        success: false,
+        message: "Forbidden: Admin privileges required.",
+      });
+    }
+
+    // Verify against DB to ensure role hasn't been changed/revoked in database
+    const adminsCol = await getAdminsCollection();
+    const adminOid = ObjectId.isValid(decoded.adminId)
+      ? new ObjectId(decoded.adminId)
+      : undefined;
+    const dbAdmin = await adminsCol.findOne({
+      $or: [
+        ...(adminOid ? [{ _id: adminOid }] : []),
+        { id: decoded.adminId },
+        { email: decoded.email },
+      ],
+    });
+
+    if (!dbAdmin || dbAdmin.role !== "admin") {
+      clearAuthCookies(res);
+      return res.status(403).json({
+        success: false,
+        message: "Forbidden: Admin privileges required.",
+      });
+    }
+
+    (req as any).admin = {
+      ...decoded,
+      role: dbAdmin.role,
+    };
     return next();
   } catch (err: any) {
     // Only attempt silent refresh for a cleanly expired token.
@@ -141,22 +180,43 @@ export function requireAdmin(req: Request, res: Response, next: NextFunction) {
       });
     }
 
+    // RBAC: Check DB for current role
+    const adminsCol = await getAdminsCollection();
+    const adminOid = ObjectId.isValid(decoded.adminId)
+      ? new ObjectId(decoded.adminId)
+      : undefined;
+    const dbAdmin = await adminsCol.findOne({
+      $or: [
+        ...(adminOid ? [{ _id: adminOid }] : []),
+        { id: decoded.adminId },
+        { email: decoded.email },
+      ],
+    });
+
+    if (!dbAdmin || dbAdmin.role !== "admin") {
+      clearAuthCookies(res);
+      return res.status(403).json({
+        success: false,
+        message: "Forbidden: Admin privileges required.",
+      });
+    }
+
     // Issue a fresh token pair and write it back to cookies
     const fresh = signAdminTokens({
-      id: decoded.adminId,
-      email: decoded.email,
-      role: decoded.role,
-      shopName: decoded.shopName,
+      id: (dbAdmin._id || dbAdmin.id).toString(),
+      email: dbAdmin.email,
+      role: dbAdmin.role,
+      shopName: dbAdmin.shopName,
     });
 
     setAuthCookies(res, fresh);
 
     // Attach the refreshed identity to the request and carry on
     (req as any).admin = {
-      adminId: decoded.adminId,
-      email: decoded.email,
-      role: decoded.role,
-      shopName: decoded.shopName,
+      adminId: (dbAdmin._id || dbAdmin.id).toString(),
+      email: dbAdmin.email,
+      role: dbAdmin.role,
+      shopName: dbAdmin.shopName,
     };
 
     return next();

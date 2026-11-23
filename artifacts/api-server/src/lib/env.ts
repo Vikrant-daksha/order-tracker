@@ -43,6 +43,16 @@ const EnvSchema = z.object({
   // CORS
   ALLOWED_ORIGINS: z.string().default("http://localhost:4321"),
 
+  // Timezone
+  TIMEZONE: z.string().default("Asia/Kolkata"),
+
+  // SMTP Email
+  MAIL_USER: z.string(),
+  MAIL_CODE: z.string().optional().default(""),
+  SMTP_HOST: z.string().default("smtp.gmail.com"),
+  SMTP_PORT: z.coerce.number().default(465),
+  SHOP_EMAIL: z.string(),
+
   // Logging
   LOG_LEVEL: z
     .enum(["trace", "debug", "info", "warn", "error", "fatal"])
@@ -64,4 +74,3 @@ export const env = parsed.data;
 
 // Convenience: the refresh secret falls back to JWT_SECRET if not set separately
 export const REFRESH_SECRET = env.REFRESH_JWT_SECRET ?? env.JWT_SECRET;
-
