@@ -1,4 +1,4 @@
-import { Router, Request, Response } from "express";
+import { Router, Request, Response, NextFunction } from "express";
 import { z } from "zod";
 import bcrypt from "bcrypt";
 import { ObjectId } from "mongodb";
@@ -711,6 +711,332 @@ adminRouter.post(
     return res
       .status(200)
       .json({ success: true, message: "Logged out successfully" });
+  },
+);
+
+/** Normalize a multipart field that may be undefined, a single string,
+ *  a JSON-encoded array string, or string[] into a clean string[]. */
+function normalizeStringArray(val: unknown): string[] {
+  if (Array.isArray(val)) {
+    return val.map((v) => String(v).trim()).filter(Boolean);
+  }
+  if (typeof val === "string") {
+    const trimmed = val.trim();
+    if (!trimmed) return [];
+    if (trimmed.startsWith("[")) {
+      const parsed = parseIfJson(trimmed);
+      if (Array.isArray(parsed)) {
+        return parsed.map((v) => String(v).trim()).filter(Boolean);
+      }
+    }
+    return [trimmed];
+  }
+  return [];
+}
+
+/** Look up a service by Mongo _id, id, or serviceId. */
+async function findServiceById(svcId: string) {
+  const svcOid = toObjectId(svcId);
+  return servicesCol.findOne({
+    $or: [
+      ...(svcOid ? [{ _id: svcOid }] : []),
+      { id: svcId },
+      { serviceId: svcId },
+    ],
+  });
+}
+
+/** Wrap multer upload so file-count/size/type errors return JSON instead of HTML. */
+function handleServiceImageUpload(
+  req: Request,
+  res: Response,
+  next: NextFunction,
+) {
+  upload.array("images", 10)(req, res, (err: any) => {
+    if (err) {
+      return res.status(400).json({
+        success: false,
+        message: err.message || "Invalid image upload",
+      });
+    }
+    next();
+  });
+}
+
+const ServiceEditSchema = z.object({
+  shopId: z.string().trim().optional(),
+  serviceName: z.string().trim().min(1, "Service name is required"),
+  serviceType: z.string().trim().min(1, "Service type is required"),
+  serviceDuration: z.string().trim().min(1, "Service duration is required"),
+  basePrice: z
+    .union([z.string(), z.number()])
+    .optional()
+    .transform((val) => (val === undefined ? "" : String(val).trim())),
+  serviceDown: z.boolean(),
+  serviceOptions: z.record(z.array(ServiceFeatureSchema)).default({}),
+});
+
+// =========================================================================
+// 10. POST /admin/services/edit/:svcId  (Protected — admin only)
+// Edits an existing service (multipart/form-data with optional "images" files).
+// =========================================================================
+adminRouter.post(
+  "/admin/services/edit/:svcId",
+  requireAdmin,
+  handleServiceImageUpload,
+  async (req: Request, res: Response) => {
+    try {
+      // Step 1: Verify requester is an authenticated admin
+      const adminUser = (req as any).admin;
+      if (!adminUser || adminUser.role !== "admin") {
+        return res.status(403).json({
+          success: false,
+          message: "Forbidden: Admin privileges required.",
+        });
+      }
+
+      // Step 2: Validate :svcId param and optional body ID aliases
+      const rawSvcId = Array.isArray(req.params.svcId)
+        ? req.params.svcId[0]
+        : req.params.svcId;
+      const svcId = rawSvcId?.trim();
+
+      if (!svcId) {
+        return res.status(400).json({
+          success: false,
+          message: "Service ID is required",
+        });
+      }
+
+      for (const alias of ["serviceId", "id", "_id"] as const) {
+        const bodyAlias = req.body?.[alias];
+        if (
+          typeof bodyAlias === "string" &&
+          bodyAlias.trim() &&
+          bodyAlias.trim() !== svcId
+        ) {
+          return res.status(400).json({
+            success: false,
+            message: `Mismatched ${alias}: expected ${svcId}`,
+          });
+        }
+      }
+
+      // Step 3: Check that the service exists before validating/uploading
+      const existingService = await findServiceById(svcId);
+      if (!existingService) {
+        return res.status(404).json({
+          success: false,
+          message: "Service not found",
+        });
+      }
+
+      // Step 4: Parse and normalize multipart/form-data fields
+      const body: Record<string, any> = { ...req.body };
+
+      // Parse serviceDown ("true" | "false" string or native boolean)
+      if (typeof body.serviceDown === "string") {
+        const normalizedDown = body.serviceDown.trim().toLowerCase();
+        if (normalizedDown === "true") {
+          body.serviceDown = true;
+        } else if (normalizedDown === "false") {
+          body.serviceDown = false;
+        } else {
+          return res.status(400).json({
+            success: false,
+            message: "serviceDown must be 'true' or 'false'",
+          });
+        }
+      } else if (typeof body.serviceDown !== "boolean") {
+        return res.status(400).json({
+          success: false,
+          message: "serviceDown is required ('true' or 'false')",
+        });
+      }
+
+      // Parse serviceOptions; missing/empty clears existing options to {}
+      if (
+        body.serviceOptions === undefined ||
+        body.serviceOptions === "" ||
+        body.serviceOptions === "null"
+      ) {
+        body.serviceOptions = {};
+      } else if (typeof body.serviceOptions === "string") {
+        try {
+          const parsedOptions = JSON.parse(body.serviceOptions);
+          body.serviceOptions = parsedOptions === null ? {} : parsedOptions;
+        } catch {
+          return res.status(400).json({
+            success: false,
+            message: "Invalid serviceOptions JSON format",
+          });
+        }
+      }
+
+      const check = ServiceEditSchema.safeParse(body);
+      if (!check.success) {
+        const errorMessage = check.error.issues
+          .map((issue) =>
+            issue.path.length > 0
+              ? `${issue.path.join(".")}: ${issue.message}`
+              : issue.message,
+          )
+          .join("; ");
+        return res.status(400).json({
+          success: false,
+          message: errorMessage || "Invalid service update payload",
+        });
+      }
+
+      const data = check.data;
+
+      // Step 5: Verify shopId if provided, otherwise retain existing shopId
+      let resolvedShopId: string =
+        existingService.shopId || adminUser.adminId || "";
+      if (data.shopId) {
+        const shopOid = toObjectId(data.shopId);
+        const shop = await adminsCol.findOne({
+          $or: [
+            { id: data.shopId },
+            ...(shopOid ? [{ _id: shopOid }] : []),
+            { email: data.shopId },
+          ],
+        });
+        if (!shop) {
+          return res.status(404).json({
+            success: false,
+            message: "Shop not found for provided shopId",
+          });
+        }
+        resolvedShopId = (shop.id || shop._id || data.shopId).toString();
+      }
+
+      // Step 6: Normalize kept existing URLs and upload any new image files
+      const rawKeptImages =
+        req.body.existingImages !== undefined
+          ? req.body.existingImages
+          : req.body.serviceImages;
+      const keptExistingUrls = normalizeStringArray(rawKeptImages);
+
+      const files = (req.files as Express.Multer.File[]) || [];
+      let newlyUploadedUrls: string[] = [];
+      if (files.length > 0) {
+        const uploadResults = await uploadServiceImages(
+          data.serviceName,
+          files,
+        );
+        newlyUploadedUrls = uploadResults.map((r) => r.secure_url);
+      }
+
+      const finalServiceImages = [...keptExistingUrls, ...newlyUploadedUrls];
+
+      // Step 7: Persist updates in MongoDB (including cleared basePrice/options)
+      const updatedFields = {
+        serviceName: data.serviceName,
+        serviceType: data.serviceType,
+        serviceDuration: data.serviceDuration,
+        basePrice: data.basePrice,
+        serviceDown: data.serviceDown,
+        serviceImages: finalServiceImages,
+        serviceOptions: data.serviceOptions,
+        shopId: resolvedShopId,
+        updatedAt: new Date().toISOString(),
+      };
+
+      const updateResult = await servicesCol.updateOne(
+        { _id: existingService._id },
+        { $set: updatedFields },
+      );
+
+      if (updateResult.matchedCount === 0) {
+        return res.status(404).json({
+          success: false,
+          message: "Service not found",
+        });
+      }
+
+      const updatedService = await servicesCol.findOne({
+        _id: existingService._id,
+      });
+
+      return res.status(200).json({
+        success: true,
+        message: "Service updated successfully",
+        service: updatedService,
+      });
+    } catch (error) {
+      console.error("Error editing service:", error);
+      return res.status(500).json({
+        success: false,
+        message: "Failed to edit service",
+      });
+    }
+  },
+);
+
+// =========================================================================
+// 11. DELETE /admin/services/:svcId  (Protected — admin only)
+// Deletes a service and always returns JSON (200 OK) so res.json() succeeds.
+// =========================================================================
+adminRouter.delete(
+  "/admin/services/:svcId",
+  requireAdmin,
+  async (req: Request, res: Response) => {
+    try {
+      // Step 1: Verify requester is an authenticated admin
+      const adminUser = (req as any).admin;
+      if (!adminUser || adminUser.role !== "admin") {
+        return res.status(403).json({
+          success: false,
+          message: "Forbidden: Admin privileges required.",
+        });
+      }
+
+      // Step 2: Validate :svcId param
+      const rawSvcId = Array.isArray(req.params.svcId)
+        ? req.params.svcId[0]
+        : req.params.svcId;
+      const svcId = rawSvcId?.trim();
+
+      if (!svcId) {
+        return res.status(400).json({
+          success: false,
+          message: "Service ID is required",
+        });
+      }
+
+      // Step 3: Check that the service exists
+      const existingService = await findServiceById(svcId);
+      if (!existingService) {
+        return res.status(404).json({
+          success: false,
+          message: "Service not found",
+        });
+      }
+
+      // Step 4: Delete the service
+      const deleteResult = await servicesCol.deleteOne({
+        _id: existingService._id,
+      });
+
+      if (deleteResult.deletedCount === 0) {
+        return res.status(404).json({
+          success: false,
+          message: "Service not found",
+        });
+      }
+
+      return res.status(200).json({
+        success: true,
+        message: "Service deleted successfully",
+      });
+    } catch (error) {
+      console.error("Error deleting service:", error);
+      return res.status(500).json({
+        success: false,
+        message: "Failed to delete service",
+      });
+    }
   },
 );
 
