@@ -4,11 +4,8 @@ import { fileURLToPath } from "node:url";
 import nodemailer, { type Transporter } from "nodemailer";
 import { env } from "./env";
 import { isCloudflareWorker } from "./mongo";
+import { BUNDLED_EMAIL_TEMPLATES } from "./emailTemplates";
 import type { Booking } from "../routes/booking";
-
-declare const __BUNDLED_EMAIL_TEMPLATES__:
-  | Record<string, string>
-  | undefined;
 
 function getCurrentDir(): string {
   if (typeof __dirname !== "undefined") return __dirname;
@@ -72,12 +69,9 @@ function loadTemplate(filename: string): string {
     return cachedCustomerTemplate;
   }
 
-  // Prefer build-time bundled templates (works in Cloudflare Workers without filesystem)
-  if (
-    typeof __BUNDLED_EMAIL_TEMPLATES__ !== "undefined" &&
-    __BUNDLED_EMAIL_TEMPLATES__[filename]
-  ) {
-    const content = __BUNDLED_EMAIL_TEMPLATES__[filename];
+  // In Cloudflare Workers (no local filesystem), use bundled TS templates
+  if (isCloudflareWorker() && BUNDLED_EMAIL_TEMPLATES[filename]) {
+    const content = BUNDLED_EMAIL_TEMPLATES[filename];
     if (filename.includes("admin")) cachedAdminTemplate = content;
     if (filename.includes("customer")) cachedCustomerTemplate = content;
     return content;
@@ -105,6 +99,14 @@ function loadTemplate(filename: string): string {
     } catch {
       // Continue to next path
     }
+  }
+
+  // Fallback to bundled templates if fs lookup fails in any serverless env
+  if (BUNDLED_EMAIL_TEMPLATES[filename]) {
+    const content = BUNDLED_EMAIL_TEMPLATES[filename];
+    if (filename.includes("admin")) cachedAdminTemplate = content;
+    if (filename.includes("customer")) cachedCustomerTemplate = content;
+    return content;
   }
 
   throw new Error(`[Mailer] Could not locate email template: ${filename}`);

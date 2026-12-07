@@ -1,12 +1,9 @@
 {
   "name": "order-tracker",
-  "main": "dist/worker.mjs",
+  "main": "src/worker.ts",
   "compatibility_date": "2026-08-04",
   "compatibility_flags": [
     "nodejs_compat",
     "nodejs_compat_populate_process_env"
-  ],
-  "build": {
-    "command": "pnpm run build"
-  }
+  ]
 }

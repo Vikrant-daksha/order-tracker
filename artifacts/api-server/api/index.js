@@ -18,9 +18,6 @@ var __require = /* @__PURE__ */ ((x) => typeof require !== "undefined" ? require
   if (typeof require !== "undefined") return require.apply(this, arguments);
   throw Error('Dynamic require of "' + x + '" is not supported');
 });
-var __esm = (fn, res) => function __init() {
-  return fn && (res = (0, fn[__getOwnPropNames(fn)[0]])(fn = 0)), res;
-};
 var __commonJS = (cb, mod) => function __require2() {
   return mod || (0, cb[__getOwnPropNames(cb)[0]])((mod = { exports: {} }).exports, mod), mod.exports;
 };
@@ -45,898 +42,9 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
   mod
 ));
 
-// <define:__BUNDLED_EMAIL_TEMPLATES__>
-var define_BUNDLED_EMAIL_TEMPLATES_default;
-var init_define_BUNDLED_EMAIL_TEMPLATES = __esm({
-  "<define:__BUNDLED_EMAIL_TEMPLATES__>"() {
-    define_BUNDLED_EMAIL_TEMPLATES_default = { "admin-appointment-received.html": '<!doctype html>\n<html lang="en">\n  <head>\n    <meta charset="utf-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <title>New Appointment Received - Cherrybrush Admin</title>\n    <!--[if mso]>\n      <noscript>\n        <xml>\n          <o:OfficeDocumentSettings>\n            <o:PixelsPerInch>96</o:PixelsPerInch>\n          </o:OfficeDocumentSettings>\n        </xml>\n      </noscript>\n    <![endif]-->\n    <style>\n      /* Reset & Base Styles */\n      body,\n      table,\n      td,\n      p,\n      a,\n      li,\n      blockquote {\n        -webkit-text-size-adjust: 100%;\n        -ms-text-size-adjust: 100%;\n        font-family:\n          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,\n          Arial, sans-serif;\n      }\n      body {\n        margin: 0 !important;\n        padding: 0 !important;\n        background-color: #f4f4f5;\n        width: 100% !important;\n        height: 100% !important;\n      }\n      img {\n        border: 0;\n        height: auto;\n        line-height: 100%;\n        outline: none;\n        text-decoration: none;\n        -ms-interpolation-mode: bicubic;\n      }\n      table {\n        border-collapse: collapse !important;\n      }\n      /* Mobile Responsive */\n      @media screen and (max-width: 600px) {\n        .email-container {\n          width: 100% !important;\n          margin: auto !important;\n        }\n        .stack-column {\n          display: block !important;\n          width: 100% !important;\n          max-width: 100% !important;\n          direction: ltr !important;\n        }\n        .stack-column-center {\n          display: block !important;\n          width: 100% !important;\n          max-width: 100% !important;\n          text-align: center !important;\n        }\n        .hero-pad {\n          padding: 24px 20px !important;\n        }\n        .content-pad {\n          padding: 20px !important;\n        }\n      }\n    </style>\n  </head>\n  <body style="margin: 0; padding: 0; background-color: #f4f4f5">\n    <!-- Preheader text (hidden preview in inbox) -->\n    <div\n      style="\n        display: none;\n        font-size: 1px;\n        line-height: 1px;\n        max-height: 0px;\n        max-width: 0px;\n        opacity: 0;\n        overflow: hidden;\n        mso-hide: all;\n      "\n    >\n      [New Booking] {{customerName}} has reserved {{date}} at {{timeSlot}}\n      (\u20B9{{totalAmount}}). Details inside.\n    </div>\n\n    <!-- Email Canvas Table -->\n    <table\n      border="0"\n      cellpadding="0"\n      cellspacing="0"\n      width="100%"\n      style="background-color: #f4f4f5; table-layout: fixed"\n    >\n      <tr>\n        <td align="center" style="padding: 32px 16px 48px 16px">\n          <!-- Main Email Container (Max 600px) -->\n          <table\n            border="0"\n            cellpadding="0"\n            cellspacing="0"\n            width="600"\n            class="email-container"\n            style="max-width: 600px; width: 100%; margin: 0 auto"\n          >\n            <!-- BRAND & BADGE HEADER -->\n            <tr>\n              <td align="center" style="padding-bottom: 24px">\n                <table border="0" cellpadding="0" cellspacing="0">\n                  <tr>\n                    <td align="center">\n                      <span\n                        style="\n                          display: inline-block;\n                          padding: 3px 12px;\n                          background-color: #18181b;\n                          color: #ffffff;\n                          font-size: 10px;\n                          font-weight: 700;\n                          letter-spacing: 1.5px;\n                          text-transform: uppercase;\n                          border-radius: 20px;\n                          margin-bottom: 6px;\n                        "\n                      >\n                        Internal Admin Notification\n                      </span>\n                      <span\n                        style="\n                          font-size: 20px;\n                          font-weight: 700;\n                          color: #18181b;\n                          letter-spacing: -0.5px;\n                          display: block;\n                        "\n                      >\n                        {{shopName}} &bull; Booking Engine\n                      </span>\n                    </td>\n                  </tr>\n                </table>\n              </td>\n            </tr>\n\n            <!-- HERO BANNER CARD (Horizontal Alert Style) -->\n            <tr>\n              <td\n                style="\n                  background-color: #ffffff;\n                  border: 1px solid #e4e4e7;\n                  border-radius: 12px;\n                  padding: 28px;\n                  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);\n                "\n                class="hero-pad"\n              >\n                <table border="0" cellpadding="0" cellspacing="0" width="100%">\n                  <tr>\n                    <!-- Left Alert Icon (Dark Charcoal with Gold/Emerald Accent) -->\n                    <td\n                      width="56"\n                      valign="top"\n                      style="padding-right: 18px"\n                      class="stack-column-center"\n                    >\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="52"\n                        height="52"\n                        style="\n                          background-color: #18181b;\n                          border-radius: 50%;\n                          width: 52px;\n                          height: 52px;\n                          text-align: center;\n                        "\n                      >\n                        <tr>\n                          <td\n                            align="center"\n                            valign="middle"\n                            style="\n                              color: #22c55e;\n                              font-size: 24px;\n                              line-height: 52px;\n                              font-weight: bold;\n                            "\n                          >\n                            &#9733;\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n\n                    <!-- Right Headings (flex-col) -->\n                    <td valign="middle" class="stack-column">\n                      <h1\n                        style="\n                          margin: 0 0 6px 0;\n                          font-size: 22px;\n                          font-weight: 700;\n                          color: #18181b;\n                          letter-spacing: -0.5px;\n                          line-height: 1.2;\n                        "\n                      >\n                        New Appointment Received!\n                      </h1>\n                      <p\n                        style="\n                          margin: 0;\n                          font-size: 13px;\n                          color: #71717a;\n                          line-height: 1.5;\n                        "\n                      >\n                        A guest has submitted a new reservation through the\n                        online booking.\n                      </p>\n                    </td>\n                  </tr>\n\n                  <!-- Divider & Reference ID / Time Row -->\n                  <tr>\n                    <td colspan="2" style="padding-top: 20px">\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                        style="border-top: 1px solid #e4e4e7; padding-top: 14px"\n                      >\n                        <tr>\n                          <td\n                            align="left"\n                            style="font-size: 12px; color: #71717a"\n                          >\n                            Booking ID:\n                            <strong\n                              style="\n                                font-family: monospace;\n                                font-size: 13px;\n                                color: #18181b;\n                              "\n                              >{{bookingId}}</strong\n                            >\n                          </td>\n                          <td\n                            align="right"\n                            style="font-size: 12px; color: #71717a"\n                          >\n                            Status:\n                            <span\n                              style="\n                                display: inline-block;\n                                padding: 2px 10px;\n                                background-color: #dcfce7;\n                                color: #15803d;\n                                font-weight: 700;\n                                font-size: 11px;\n                                border-radius: 20px;\n                                border: 1px solid #bbf7d0;\n                                text-transform: uppercase;\n                              "\n                              >CONFIRMED</span\n                            >\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n                </table>\n              </td>\n            </tr>\n\n            <!-- SPACING -->\n            <tr>\n              <td height="16" style="font-size: 16px; line-height: 16px">\n                &nbsp;\n              </td>\n            </tr>\n\n            <!-- MAIN DETAILS CARD -->\n            <tr>\n              <td\n                style="\n                  background-color: #ffffff;\n                  border: 1px solid #e4e4e7;\n                  border-radius: 12px;\n                  padding: 28px;\n                "\n                class="content-pad"\n              >\n                <table border="0" cellpadding="0" cellspacing="0" width="100%">\n                  <!-- SECTION: GUEST CONTACT INFORMATION -->\n                  <tr>\n                    <td\n                      style="\n                        padding-bottom: 16px;\n                        border-bottom: 1px solid #e4e4e7;\n                      "\n                    >\n                      <span\n                        style="\n                          font-size: 10px;\n                          font-weight: 700;\n                          text-transform: uppercase;\n                          letter-spacing: 1.2px;\n                          color: #71717a;\n                          display: block;\n                          margin-bottom: 4px;\n                        "\n                      >\n                        Customer Profile\n                      </span>\n                      <h2\n                        style="\n                          margin: 0;\n                          font-size: 18px;\n                          font-weight: 700;\n                          color: #18181b;\n                        "\n                      >\n                        {{customerName}}\n                      </h2>\n                    </td>\n                  </tr>\n\n                  <!-- CONTACT CHIPS (Quick actions for staff) -->\n                  <tr>\n                    <td style="padding-top: 16px; padding-bottom: 20px">\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                      >\n                        <tr>\n                          <td\n                            width="48%"\n                            valign="top"\n                            style="\n                              background-color: #f4f4f5;\n                              border: 1px solid #e4e4e7;\n                              border-radius: 8px;\n                              padding: 12px 14px;\n                            "\n                            class="stack-column"\n                          >\n                            <span\n                              style="\n                                font-size: 10px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 0.5px;\n                                color: #71717a;\n                                display: block;\n                                margin-bottom: 2px;\n                              "\n                            >\n                              Mobile Phone\n                            </span>\n                            <a\n                              href="tel:{{customerPhone}}"\n                              style="\n                                font-size: 13px;\n                                font-weight: 600;\n                                color: #18181b;\n                                text-decoration: none;\n                                display: block;\n                              "\n                            >\n                              {{customerPhone}}\n                            </a>\n                          </td>\n\n                          <td width="4%" class="stack-column" height="12">\n                            &nbsp;\n                          </td>\n\n                          <td\n                            width="48%"\n                            valign="top"\n                            style="\n                              background-color: #f4f4f5;\n                              border: 1px solid #e4e4e7;\n                              border-radius: 8px;\n                              padding: 12px 14px;\n                            "\n                            class="stack-column"\n                          >\n                            <span\n                              style="\n                                font-size: 10px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 0.5px;\n                                color: #71717a;\n                                display: block;\n                                margin-bottom: 2px;\n                              "\n                            >\n                              Email Address\n                            </span>\n                            <a\n                              href="mailto:{{customerEmail}}"\n                              style="\n                                font-size: 13px;\n                                font-weight: 600;\n                                color: #18181b;\n                                text-decoration: none;\n                                display: block;\n                                word-break: break-all;\n                              "\n                            >\n                              {{customerEmail}}\n                            </a>\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n\n                  <!-- SCHEDULE TIME & SHOP DETAILS -->\n                  <tr>\n                    <td style="padding-bottom: 20px">\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                        style="\n                          background-color: #fafafa;\n                          border: 1px solid #e4e4e7;\n                          border-radius: 8px;\n                          padding: 16px;\n                        "\n                      >\n                        <tr>\n                          <td\n                            width="33%"\n                            valign="top"\n                            class="stack-column"\n                            style="padding-bottom: 8px"\n                          >\n                            <span\n                              style="\n                                font-size: 10px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 0.8px;\n                                color: #71717a;\n                                display: block;\n                              "\n                            >\n                              Reserved Date\n                            </span>\n                            <span\n                              style="\n                                font-size: 14px;\n                                font-weight: 700;\n                                color: #18181b;\n                                display: block;\n                                margin-top: 2px;\n                              "\n                            >\n                              {{date}}\n                            </span>\n                          </td>\n                          <td\n                            width="33%"\n                            valign="top"\n                            class="stack-column"\n                            style="padding-bottom: 8px"\n                          >\n                            <span\n                              style="\n                                font-size: 10px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 0.8px;\n                                color: #71717a;\n                                display: block;\n                              "\n                            >\n                              Arrival Slot\n                            </span>\n                            <span\n                              style="\n                                font-size: 14px;\n                                font-weight: 700;\n                                color: #16a34a;\n                                display: block;\n                                margin-top: 2px;\n                              "\n                            >\n                              {{timeSlot}}\n                            </span>\n                          </td>\n                          <td\n                            width="34%"\n                            valign="top"\n                            class="stack-column"\n                            style="padding-bottom: 8px"\n                          >\n                            <span\n                              style="\n                                font-size: 10px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 0.8px;\n                                color: #71717a;\n                                display: block;\n                              "\n                            >\n                              Total Duration\n                            </span>\n                            <span\n                              style="\n                                font-size: 14px;\n                                font-weight: 700;\n                                color: #18181b;\n                                display: block;\n                                margin-top: 2px;\n                              "\n                            >\n                              {{durationText}}\n                            </span>\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n\n                  <!-- SERVICES & PRICING BREAKDOWN -->\n                  <tr>\n                    <td>\n                      <span\n                        style="\n                          font-size: 11px;\n                          font-weight: 600;\n                          text-transform: uppercase;\n                          letter-spacing: 1px;\n                          color: #71717a;\n                          display: block;\n                          margin-bottom: 8px;\n                        "\n                      >\n                        Reserved Services & Features\n                      </span>\n\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                        style="\n                          border: 1px solid #e4e4e7;\n                          border-radius: 8px;\n                          background-color: #ffffff;\n                        "\n                      >\n                        <!-- REPEATABLE ROW PER SERVICE -->\n                        {{#each cart}}\n                        <tr>\n                          <td\n                            style="\n                              padding: 12px 16px;\n                              border-bottom: 1px solid #e4e4e7;\n                            "\n                          >\n                            <span\n                              style="\n                                font-size: 13px;\n                                font-weight: 600;\n                                color: #18181b;\n                                display: block;\n                              "\n                            >\n                              {{this.serviceName}}\n                            </span>\n                            {{#if this.selectedOptions}}\n                            <span\n                              style="\n                                font-size: 11px;\n                                color: #71717a;\n                                display: block;\n                                margin-top: 2px;\n                              "\n                            >\n                              {{this.selectedOptionsText}}\n                            </span>\n                            {{/if}}\n                          </td>\n                          <td\n                            align="right"\n                            valign="top"\n                            style="\n                              padding: 12px 16px;\n                              border-bottom: 1px solid #e4e4e7;\n                              font-size: 13px;\n                              font-weight: 600;\n                              color: #18181b;\n                            "\n                          >\n                            \u20B9{{this.totalPrice}}\n                          </td>\n                        </tr>\n                        {{/each}}\n                        <!-- END REPEATABLE ROW -->\n\n                        <!-- TOTAL ROW -->\n                        <tr>\n                          <td\n                            style="\n                              padding: 14px 16px;\n                              font-size: 12px;\n                              font-weight: 700;\n                              text-transform: uppercase;\n                              letter-spacing: 0.5px;\n                              color: #18181b;\n                            "\n                          >\n                            Total Booking Revenue\n                          </td>\n                          <td\n                            align="right"\n                            style="\n                              padding: 14px 16px;\n                              font-size: 18px;\n                              font-weight: 700;\n                              color: #18181b;\n                            "\n                          >\n                            \u20B9{{totalAmount}}\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n\n                  <!-- SPECIAL REQUESTS BOX (Prominently styled for staff) -->\n                  {{#if notes}}\n                  <tr>\n                    <td style="padding-top: 18px">\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                        style="\n                          background-color: #fef3c7;\n                          border: 1px solid #fcd34d;\n                          border-radius: 8px;\n                          padding: 14px 16px;\n                        "\n                      >\n                        <tr>\n                          <td>\n                            <span\n                              style="\n                                font-size: 11px;\n                                font-weight: 700;\n                                color: #92400e;\n                                text-transform: uppercase;\n                                letter-spacing: 0.5px;\n                                display: block;\n                                margin-bottom: 4px;\n                              "\n                            >\n                              Guest Special Requests / Notes:\n                            </span>\n                            <span\n                              style="\n                                font-size: 13px;\n                                color: #78350f;\n                                line-height: 1.5;\n                                font-style: italic;\n                                display: block;\n                              "\n                            >\n                              "{{notes}}"\n                            </span>\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n                  {{/if}}\n\n                  <!-- SPACING -->\n                  <tr>\n                    <td height="24" style="font-size: 24px; line-height: 24px">\n                      &nbsp;\n                    </td>\n                  </tr>\n\n                  <!-- ADMIN CTA BUTTON -->\n                  <tr>\n                    <td align="center">\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                      >\n                        <tr>\n                          <td align="center">\n                            <a\n                              href="{{googleCalendarUrl}}"\n                              target="_blank"\n                              style="\n                                display: inline-block;\n                                background-color: #e4e4e7;\n                                color: #18181b;\n                                border: 1px solid #d4d4d8;\n                                font-size: 12px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 1px;\n                                text-decoration: none;\n                                padding: 13px 26px;\n                                border-radius: 30px;\n                                margin: 4px;\n                                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);\n                              "\n                            >\n                              Add to Google Calendar\n                            </a>\n                            <a\n                              href="{{adminDashboardUrl}}/admin/edit-book"\n                              target="_blank"\n                              style="\n                                display: inline-block;\n                                background-color: #18181b;\n                                color: #ffffff;\n                                font-size: 12px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 1px;\n                                text-decoration: none;\n                                padding: 13px 26px;\n                                border-radius: 30px;\n                                margin: 4px;\n                                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);\n                              "\n                            >\n                              Open Admin Booking Manager &rarr;\n                            </a>\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n                </table>\n              </td>\n            </tr>\n\n            <!-- FOOTER -->\n            <tr>\n              <td\n                align="center"\n                style="\n                  padding: 24px 16px;\n                  font-size: 11px;\n                  color: #a1a1aa;\n                  line-height: 1.6;\n                "\n              >\n                <p style="margin: 0 0 4px 0">\n                  Automated Internal Dispatch &bull; {{shopName}} Management\n                  System\n                </p>\n                <p style="margin: 0">\n                  Booking was captured on {{createdAt}} via public website.\n                </p>\n              </td>\n            </tr>\n          </table>\n        </td>\n      </tr>\n    </table>\n  </body>\n</html>\n', "customer-appointment-booked.html": `<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Appointment Confirmed - Cherrybrush Studio</title>
-    <!--[if mso]>
-      <noscript>
-        <xml>
-          <o:OfficeDocumentSettings>
-            <o:PixelsPerInch>96</o:PixelsPerInch>
-          </o:OfficeDocumentSettings>
-        </xml>
-      </noscript>
-    <![endif]-->
-    <style>
-      /* Reset & Base Styles */
-      body,
-      table,
-      td,
-      p,
-      a,
-      li,
-      blockquote {
-        -webkit-text-size-adjust: 100%;
-        -ms-text-size-adjust: 100%;
-        font-family:
-          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
-          Arial, sans-serif;
-      }
-      body {
-        margin: 0 !important;
-        padding: 0 !important;
-        background-color: #f4f4f5;
-        width: 100% !important;
-        height: 100% !important;
-      }
-      img {
-        border: 0;
-        height: auto;
-        line-height: 100%;
-        outline: none;
-        text-decoration: none;
-        -ms-interpolation-mode: bicubic;
-      }
-      table {
-        border-collapse: collapse !important;
-      }
-      /* Mobile Responsive */
-      @media screen and (max-width: 600px) {
-        .email-container {
-          width: 100% !important;
-          margin: auto !important;
-        }
-        .stack-column {
-          display: block !important;
-          width: 100% !important;
-          max-width: 100% !important;
-          direction: ltr !important;
-        }
-        .stack-column-center {
-          display: block !important;
-          width: 100% !important;
-          max-width: 100% !important;
-          text-align: center !important;
-        }
-        .hero-pad {
-          padding: 24px 20px !important;
-        }
-        .content-pad {
-          padding: 20px !important;
-        }
-      }
-    </style>
-  </head>
-  <body style="margin: 0; padding: 0; background-color: #f4f4f5">
-    <!-- Preheader preview text (hidden from layout) -->
-    <div
-      style="
-        display: none;
-        font-size: 1px;
-        line-height: 1px;
-        max-height: 0px;
-        max-width: 0px;
-        opacity: 0;
-        overflow: hidden;
-        mso-hide: all;
-      "
-    >
-      Your appointment at {{shopName}} is confirmed for {{date}} at
-      {{timeSlot}}. Reference ID: {{bookingId}}.
-    </div>
-
-    <!-- Email Canvas Table -->
-    <table
-      border="0"
-      cellpadding="0"
-      cellspacing="0"
-      width="100%"
-      style="background-color: #f4f4f5; table-layout: fixed"
-    >
-      <tr>
-        <td align="center" style="padding: 32px 16px 48px 16px">
-          <!-- Main Email Container (Max 600px) -->
-          <table
-            border="0"
-            cellpadding="0"
-            cellspacing="0"
-            width="600"
-            class="email-container"
-            style="max-width: 600px; width: 100%; margin: 0 auto"
-          >
-            <!-- BRAND HEADER -->
-            <tr>
-              <td align="center" style="padding-bottom: 24px">
-                <table border="0" cellpadding="0" cellspacing="0">
-                  <tr>
-                    <td align="center">
-                      <span
-                        style="
-                          font-size: 11px;
-                          font-weight: 700;
-                          letter-spacing: 2px;
-                          text-transform: uppercase;
-                          color: #71717a;
-                          display: block;
-                        "
-                      >
-                        Appointment Confirmation
-                      </span>
-                      <span
-                        style="
-                          font-size: 20px;
-                          font-weight: 700;
-                          color: #18181b;
-                          letter-spacing: -0.5px;
-                          margin-top: 4px;
-                          display: block;
-                        "
-                      >
-                        {{shopName}}
-                      </span>
-                    </td>
-                  </tr>
-                </table>
-              </td>
-            </tr>
-
-            <!-- HERO BANNER CARD (Matching BookingConfirmed.tsx Horizontal Layout) -->
-            <tr>
-              <td
-                style="
-                  background-color: #ffffff;
-                  border: 1px solid #e4e4e7;
-                  border-radius: 12px;
-                  padding: 28px;
-                  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
-                "
-                class="hero-pad"
-              >
-                <table border="0" cellpadding="0" cellspacing="0" width="100%">
-                  <tr>
-                    <!-- Left Checkmark Badge (Filled Green with White Checkmark) -->
-                    <td
-                      width="56"
-                      valign="top"
-                      style="padding-right: 18px"
-                      class="stack-column-center"
-                    >
-                      <table
-                        border="0"
-                        cellpadding="0"
-                        cellspacing="0"
-                        width="52"
-                        height="52"
-                        style="
-                          background-color: #16a34a;
-                          border-radius: 50%;
-                          width: 52px;
-                          height: 52px;
-                          text-align: center;
-                        "
-                      >
-                        <tr>
-                          <td
-                            align="center"
-                            valign="middle"
-                            style="
-                              color: #ffffff;
-                              font-size: 26px;
-                              line-height: 52px;
-                              font-weight: bold;
-                            "
-                          >
-                            <!-- Crisp Unicode Checkmark -->
-                            &#10003;
-                          </td>
-                        </tr>
-                      </table>
-                    </td>
-
-                    <!-- Right Headings (flex-col) -->
-                    <td valign="middle" class="stack-column">
-                      <h1
-                        style="
-                          margin: 0 0 6px 0;
-                          font-size: 22px;
-                          font-weight: 700;
-                          color: #18181b;
-                          letter-spacing: -0.5px;
-                          line-height: 1.2;
-                        "
-                      >
-                        You're All Set!
-                      </h1>
-                      <p
-                        style="
-                          margin: 0;
-                          font-size: 13px;
-                          color: #71717a;
-                          line-height: 1.5;
-                        "
-                      >
-                        Your appointment has been successfully recorded and
-                        reserved.
-                      </p>
-                    </td>
-                  </tr>
-
-                  <!-- Divider & Reference ID / Status Row -->
-                  <tr>
-                    <td colspan="2" style="padding-top: 40px">
-                      <table
-                        border="0"
-                        cellpadding="0"
-                        cellspacing="0"
-                        width="100%"
-                        style="border-top: 1px solid #e4e4e7; padding-top: 14px"
-                      >
-                        <tr>
-                          <td
-                            align="left"
-                            style="font-size: 12px; color: #71717a"
-                          >
-                            Reference ID:
-                            <strong
-                              style="
-                                font-family: monospace;
-                                font-size: 13px;
-                                color: #18181b;
-                              "
-                              >{{bookingId}}</strong
-                            >
-                          </td>
-                          <td
-                            align="right"
-                            style="font-size: 12px; color: #71717a"
-                          >
-                            Status:
-                            <span
-                              style="
-                                display: inline-block;
-                                padding: 2px 10px;
-                                background-color: #dcfce7;
-                                color: #15803d;
-                                font-weight: 700;
-                                font-size: 11px;
-                                border-radius: 20px;
-                                border: 1px solid #bbf7d0;
-                                text-transform: uppercase;
-                                letter-spacing: 0.5px;
-                              "
-                              >CONFIRMED</span
-                            >
-                          </td>
-                        </tr>
-                      </table>
-                    </td>
-                  </tr>
-                </table>
-              </td>
-            </tr>
-
-            <!-- SPACING -->
-            <tr>
-              <td height="16" style="font-size: 16px; line-height: 16px">
-                &nbsp;
-              </td>
-            </tr>
-
-            <!-- MAIN DETAILS CARD -->
-            <tr>
-              <td
-                style="
-                  background-color: #ffffff;
-                  border: 1px solid #e4e4e7;
-                  border-radius: 12px;
-                  padding: 28px;
-                "
-                class="content-pad"
-              >
-                <table border="0" cellpadding="0" cellspacing="0" width="100%">
-                  <!-- Section Header -->
-                  <tr>
-                    <td
-                      style="
-                        padding-bottom: 18px;
-                        border-bottom: 1px solid #e4e4e7;
-                      "
-                    >
-                      <h2
-                        style="
-                          margin: 0 0 4px 0;
-                          font-size: 16px;
-                          font-weight: 600;
-                          color: #18181b;
-                        "
-                      >
-                        Appointment Summary
-                      </h2>
-                      <p style="margin: 0; font-size: 12px; color: #71717a">
-                        Review your reserved schedule and service details
-                      </p>
-                    </td>
-                  </tr>
-
-                  <!-- SCHEDULE & STUDIO HIGHLIGHTS (2-Column Grid) -->
-                  <tr>
-                    <td style="padding-top: 20px; padding-bottom: 20px">
-                      <table
-                        border="0"
-                        cellpadding="0"
-                        cellspacing="0"
-                        width="100%"
-                      >
-                        <tr>
-                          <!-- Reserved Date & Time -->
-                          <td
-                            width="48%"
-                            valign="top"
-                            style="
-                              background-color: #f4f4f5;
-                              border: 1px solid #e4e4e7;
-                              border-radius: 8px;
-                              padding: 14px;
-                            "
-                            class="stack-column"
-                          >
-                            <span
-                              style="
-                                font-size: 10px;
-                                font-weight: 600;
-                                text-transform: uppercase;
-                                letter-spacing: 0.8px;
-                                color: #71717a;
-                                display: block;
-                                margin-bottom: 4px;
-                              "
-                            >
-                              Reserved Date & Time
-                            </span>
-                            <span
-                              style="
-                                font-size: 14px;
-                                font-weight: 600;
-                                color: #18181b;
-                                display: block;
-                                margin-bottom: 2px;
-                              "
-                            >
-                              {{date}}
-                            </span>
-                            <span
-                              style="
-                                font-size: 13px;
-                                font-weight: 600;
-                                color: #16a34a;
-                                display: block;
-                                margin-bottom: 4px;
-                              "
-                            >
-                              {{timeSlot}}
-                            </span>
-                            <span
-                              style="
-                                font-size: 11px;
-                                color: #71717a;
-                                display: block;
-                              "
-                            >
-                              Estimated Duration:
-                              <strong>{{durationText}}</strong>
-                            </span>
-                          </td>
-
-                          <td width="4%" class="stack-column" height="12">
-                            &nbsp;
-                          </td>
-
-                          <!-- Studio Location & Contact -->
-                          <td
-                            width="48%"
-                            valign="top"
-                            style="
-                              background-color: #f4f4f5;
-                              border: 1px solid #e4e4e7;
-                              border-radius: 8px;
-                              padding: 14px;
-                            "
-                            class="stack-column"
-                          >
-                            <span
-                              style="
-                                font-size: 10px;
-                                font-weight: 600;
-                                text-transform: uppercase;
-                                letter-spacing: 0.8px;
-                                color: #71717a;
-                                display: block;
-                                margin-bottom: 4px;
-                              "
-                            >
-                              Studio Location
-                            </span>
-                            <span
-                              style="
-                                font-size: 14px;
-                                font-weight: 600;
-                                color: #18181b;
-                                display: block;
-                                margin-bottom: 2px;
-                              "
-                            >
-                              {{shopName}}
-                            </span>
-                            <span
-                              style="
-                                font-size: 12px;
-                                color: #71717a;
-                                display: block;
-                                margin-bottom: 4px;
-                                line-height: 1.4;
-                              "
-                            >
-                              {{location}}
-                            </span>
-                            <span
-                              style="
-                                font-size: 11px;
-                                color: #71717a;
-                                display: block;
-                              "
-                            >
-                              Phone:
-                              <a
-                                href="tel:{{phone}}"
-                                style="
-                                  color: #18181b;
-                                  text-decoration: none;
-                                  font-weight: 500;
-                                "
-                                >{{phone}}</a
-                              >
-                            </span>
-                          </td>
-                        </tr>
-                      </table>
-                    </td>
-                  </tr>
-
-                  <!-- CLIENT INFORMATION STRIP -->
-                  <tr>
-                    <td
-                      style="
-                        background-color: #f4f4f5;
-                        border: 1px solid #e4e4e7;
-                        border-radius: 8px;
-                        padding: 14px;
-                        margin-bottom: 20px;
-                      "
-                    >
-                      <table
-                        border="0"
-                        cellpadding="0"
-                        cellspacing="0"
-                        width="100%"
-                      >
-                        <tr>
-                          <td
-                            width="33%"
-                            valign="top"
-                            class="stack-column"
-                            style="padding-bottom: 6px"
-                          >
-                            <span
-                              style="
-                                font-size: 10px;
-                                font-weight: 600;
-                                text-transform: uppercase;
-                                letter-spacing: 0.5px;
-                                color: #71717a;
-                                display: block;
-                              "
-                            >
-                              Guest Name
-                            </span>
-                            <span
-                              style="
-                                font-size: 13px;
-                                font-weight: 600;
-                                color: #18181b;
-                                display: block;
-                                margin-top: 2px;
-                              "
-                            >
-                              {{customerName}}
-                            </span>
-                          </td>
-                          <td
-                            width="33%"
-                            valign="top"
-                            class="stack-column"
-                            style="padding-bottom: 6px"
-                          >
-                            <span
-                              style="
-                                font-size: 10px;
-                                font-weight: 600;
-                                text-transform: uppercase;
-                                letter-spacing: 0.5px;
-                                color: #71717a;
-                                display: block;
-                              "
-                            >
-                              Contact Phone
-                            </span>
-                            <span
-                              style="
-                                font-size: 13px;
-                                font-weight: 600;
-                                color: #18181b;
-                                display: block;
-                                margin-top: 2px;
-                              "
-                            >
-                              {{customerPhone}}
-                            </span>
-                          </td>
-                          <td
-                            width="34%"
-                            valign="top"
-                            class="stack-column"
-                            style="padding-bottom: 6px"
-                          >
-                            <span
-                              style="
-                                font-size: 10px;
-                                font-weight: 600;
-                                text-transform: uppercase;
-                                letter-spacing: 0.5px;
-                                color: #71717a;
-                                display: block;
-                              "
-                            >
-                              Email Address
-                            </span>
-                            <span
-                              style="
-                                font-size: 13px;
-                                font-weight: 600;
-                                color: #18181b;
-                                display: block;
-                                margin-top: 2px;
-                                word-break: break-all;
-                              "
-                            >
-                              {{customerEmail}}
-                            </span>
-                          </td>
-                        </tr>
-                      </table>
-                    </td>
-                  </tr>
-
-                  <!-- SPACING -->
-                  <tr>
-                    <td height="20" style="font-size: 20px; line-height: 20px">
-                      &nbsp;
-                    </td>
-                  </tr>
-
-                  <!-- ITEMIZED SERVICES BREAKDOWN -->
-                  <tr>
-                    <td>
-                      <span
-                        style="
-                          font-size: 11px;
-                          font-weight: 600;
-                          text-transform: uppercase;
-                          letter-spacing: 1px;
-                          color: #71717a;
-                          display: block;
-                          margin-bottom: 8px;
-                        "
-                      >
-                        Booked Services
-                      </span>
-
-                      <table
-                        border="0"
-                        cellpadding="0"
-                        cellspacing="0"
-                        width="100%"
-                        style="
-                          border: 1px solid #e4e4e7;
-                          border-radius: 8px;
-                          background-color: #ffffff;
-                        "
-                      >
-                        <!-- REPEATABLE ROW PER SERVICE (Backend template loop or replacement) -->
-                        {{#each cart}}
-                        <tr>
-                          <td
-                            style="
-                              padding: 12px 16px;
-                              border-bottom: 1px solid #e4e4e7;
-                            "
-                          >
-                            <span
-                              style="
-                                font-size: 13px;
-                                font-weight: 600;
-                                color: #18181b;
-                                display: block;
-                              "
-                            >
-                              {{this.serviceName}}
-                            </span>
-                            {{#if this.selectedOptions}}
-                            <span
-                              style="
-                                font-size: 11px;
-                                color: #71717a;
-                                display: block;
-                                margin-top: 2px;
-                              "
-                            >
-                              {{this.selectedOptionsText}}
-                            </span>
-                            {{/if}}
-                          </td>
-                          <td
-                            align="right"
-                            valign="top"
-                            style="
-                              padding: 12px 16px;
-                              border-bottom: 1px solid #e4e4e7;
-                              font-size: 13px;
-                              font-weight: 600;
-                              color: #18181b;
-                            "
-                          >
-                            \u20B9{{this.totalPrice}}
-                          </td>
-                        </tr>
-                        {{/each}}
-                        <!-- END REPEATABLE ROW -->
-
-                        <!-- FALLBACK / STATIC SAMPLE IN CASE RAW HTML WITHOUT ENGINE -->
-                        <!-- {{servicesHtml}} -->
-
-                        <!-- TOTAL ROW -->
-                        <tr>
-                          <td
-                            style="
-                              padding: 14px 16px;
-                              font-size: 12px;
-                              font-weight: 700;
-                              text-transform: uppercase;
-                              letter-spacing: 0.5px;
-                              color: #18181b;
-                            "
-                          >
-                            Total Investment
-                          </td>
-                          <td
-                            align="right"
-                            style="
-                              padding: 14px 16px;
-                              font-size: 18px;
-                              font-weight: 700;
-                              color: #18181b;
-                            "
-                          >
-                            \u20B9{{totalAmount}}
-                          </td>
-                        </tr>
-                      </table>
-                    </td>
-                  </tr>
-
-                  <!-- CONDITIONAL SPECIAL REQUESTS (Only rendered if notes exist) -->
-                  {{#if notes}}
-                  <tr>
-                    <td style="padding-top: 16px">
-                      <table
-                        border="0"
-                        cellpadding="0"
-                        cellspacing="0"
-                        width="100%"
-                        style="
-                          background-color: #f4f4f5;
-                          border: 1px solid #e4e4e7;
-                          border-radius: 8px;
-                          padding: 12px 14px;
-                        "
-                      >
-                        <tr>
-                          <td>
-                            <span
-                              style="
-                                font-size: 11px;
-                                font-weight: 600;
-                                color: #18181b;
-                                text-transform: uppercase;
-                                letter-spacing: 0.5px;
-                                display: block;
-                                margin-bottom: 2px;
-                              "
-                            >
-                              Special Requests / Notes:
-                            </span>
-                            <span
-                              style="
-                                font-size: 12px;
-                                color: #71717a;
-                                line-height: 1.4;
-                                display: block;
-                              "
-                            >
-                              {{notes}}
-                            </span>
-                          </td>
-                        </tr>
-                      </table>
-                    </td>
-                  </tr>
-                  {{/if}}
-
-                  <!-- SPACING -->
-                  <tr>
-                    <td height="20" style="font-size: 20px; line-height: 20px">
-                      &nbsp;
-                    </td>
-                  </tr>
-
-                  <!-- ARRIVAL GUIDELINES (Amber Alert Box) -->
-                  <tr>
-                    <td
-                      style="
-                        background-color: #fffbeb;
-                        border: 1px solid #fde68a;
-                        border-radius: 8px;
-                        padding: 14px 16px;
-                      "
-                    >
-                      <span
-                        style="
-                          font-size: 12px;
-                          font-weight: 700;
-                          color: #78350f;
-                          display: block;
-                          margin-bottom: 4px;
-                        "
-                      >
-                        Appointment Arrival Guidelines
-                      </span>
-                      <span
-                        style="
-                          font-size: 12px;
-                          color: #92400e;
-                          line-height: 1.5;
-                          display: block;
-                        "
-                      >
-                        Please arrive <strong>5 to 10 minutes prior</strong> to
-                        your scheduled appointment so our artisans can prepare
-                        your ritual smoothly. If you need to reschedule or
-                        cancel, kindly contact the studio directly.
-                      </span>
-                    </td>
-                  </tr>
-
-                  <!-- ACTION BUTTONS -->
-                  <tr>
-                    <td align="center" style="padding-top: 24px">
-                      <table
-                        border="0"
-                        cellpadding="0"
-                        cellspacing="0"
-                        width="100%"
-                      >
-                        <tr>
-                          <td align="center">
-                            <a
-                              href="{{googleCalendarUrl}}"
-                              target="_blank"
-                              style="
-                                display: inline-block;
-                                background-color: #e4e4e7;
-                                color: #18181b;
-                                border: 1px solid #d4d4d8;
-                                font-size: 12px;
-                                font-weight: 600;
-                                text-transform: uppercase;
-                                letter-spacing: 1px;
-                                text-decoration: none;
-                                padding: 12px 24px;
-                                border-radius: 30px;
-                                margin: 4px;
-                                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-                              "
-                            >
-                              Add to Google Calendar
-                            </a>
-                            <a
-                              href="{{websiteUrl}}/book"
-                              target="_blank"
-                              style="
-                                display: inline-block;
-                                background-color: #18181b;
-                                color: #ffffff;
-                                font-size: 12px;
-                                font-weight: 600;
-                                text-transform: uppercase;
-                                letter-spacing: 1px;
-                                text-decoration: none;
-                                padding: 12px 24px;
-                                border-radius: 30px;
-                                margin: 4px;
-                                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-                              "
-                            >
-                              Book Another Appointment &rarr;
-                            </a>
-                          </td>
-                        </tr>
-                      </table>
-                    </td>
-                  </tr>
-                </table>
-              </td>
-            </tr>
-
-            <!-- FOOTER -->
-            <tr>
-              <td
-                align="center"
-                style="
-                  padding: 24px 16px;
-                  font-size: 11px;
-                  color: #a1a1aa;
-                  line-height: 1.6;
-                "
-              >
-                <p style="margin: 0 0 6px 0">
-                  {{shopName}} &bull; {{location}} &bull; Tel: {{phone}}
-                </p>
-                <p style="margin: 0">
-                  You are receiving this automated email because an appointment
-                  was confirmed under {{customerEmail}}.
-                </p>
-              </td>
-            </tr>
-          </table>
-        </td>
-      </tr>
-    </table>
-  </body>
-</html>
-` };
-  }
-});
-
 // artifacts/api-server/node_modules/ms/index.js
 var require_ms = __commonJS({
   "artifacts/api-server/node_modules/ms/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var s = 1e3;
     var m = s * 60;
     var h = m * 60;
@@ -1053,7 +161,6 @@ var require_ms = __commonJS({
 // artifacts/api-server/node_modules/debug/src/common.js
 var require_common = __commonJS({
   "artifacts/api-server/node_modules/debug/src/common.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function setup(env2) {
       createDebug.debug = createDebug;
       createDebug.default = createDebug;
@@ -1231,7 +338,6 @@ var require_common = __commonJS({
 // artifacts/api-server/node_modules/debug/src/browser.js
 var require_browser = __commonJS({
   "artifacts/api-server/node_modules/debug/src/browser.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     exports.formatArgs = formatArgs;
     exports.save = save;
     exports.load = load;
@@ -1403,7 +509,6 @@ var require_browser = __commonJS({
 var require_has_flag = __commonJS({
   "node_modules/has-flag/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = (flag, argv = process.argv) => {
       const prefix = flag.startsWith("-") ? "" : flag.length === 1 ? "-" : "--";
       const position = argv.indexOf(prefix + flag);
@@ -1417,7 +522,6 @@ var require_has_flag = __commonJS({
 var require_supports_color = __commonJS({
   "node_modules/supports-color/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var os3 = __require("os");
     var tty = __require("tty");
     var hasFlag = require_has_flag();
@@ -1519,7 +623,6 @@ var require_supports_color = __commonJS({
 // artifacts/api-server/node_modules/debug/src/node.js
 var require_node = __commonJS({
   "artifacts/api-server/node_modules/debug/src/node.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var tty = __require("tty");
     var util4 = __require("util");
     exports.init = init;
@@ -1694,7 +797,6 @@ var require_node = __commonJS({
 // artifacts/api-server/node_modules/debug/src/index.js
 var require_src = __commonJS({
   "artifacts/api-server/node_modules/debug/src/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     if (typeof process === "undefined" || process.type === "renderer" || process.browser === true || process.__nwjs) {
       module.exports = require_browser();
     } else {
@@ -1706,7 +808,6 @@ var require_src = __commonJS({
 // artifacts/api-server/node_modules/depd/index.js
 var require_depd = __commonJS({
   "artifacts/api-server/node_modules/depd/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var relative = __require("path").relative;
     module.exports = depd;
     var basePath = process.cwd();
@@ -2014,7 +1115,6 @@ var require_depd = __commonJS({
 var require_setprototypeof = __commonJS({
   "artifacts/api-server/node_modules/setprototypeof/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Object.setPrototypeOf || ({ __proto__: [] } instanceof Array ? setProtoOf : mixinProperties);
     function setProtoOf(obj, proto) {
       obj.__proto__ = proto;
@@ -2106,7 +1206,6 @@ var require_codes = __commonJS({
 var require_statuses = __commonJS({
   "artifacts/api-server/node_modules/statuses/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var codes = require_codes();
     module.exports = status;
     status.message = codes;
@@ -2177,7 +1276,6 @@ var require_statuses = __commonJS({
 // artifacts/api-server/node_modules/inherits/inherits_browser.js
 var require_inherits_browser = __commonJS({
   "artifacts/api-server/node_modules/inherits/inherits_browser.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     if (typeof Object.create === "function") {
       module.exports = function inherits(ctor, superCtor) {
         if (superCtor) {
@@ -2210,7 +1308,6 @@ var require_inherits_browser = __commonJS({
 // artifacts/api-server/node_modules/inherits/inherits.js
 var require_inherits = __commonJS({
   "artifacts/api-server/node_modules/inherits/inherits.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     try {
       util4 = __require("util");
       if (typeof util4.inherits !== "function") throw "";
@@ -2226,7 +1323,6 @@ var require_inherits = __commonJS({
 var require_toidentifier = __commonJS({
   "artifacts/api-server/node_modules/toidentifier/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = toIdentifier;
     function toIdentifier(str) {
       return str.split(" ").map(function(token) {
@@ -2240,7 +1336,6 @@ var require_toidentifier = __commonJS({
 var require_http_errors = __commonJS({
   "artifacts/api-server/node_modules/http-errors/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var deprecate = require_depd()("http-errors");
     var setPrototypeOf = require_setprototypeof();
     var statuses = require_statuses();
@@ -2405,7 +1500,6 @@ var require_http_errors = __commonJS({
 var require_bytes = __commonJS({
   "artifacts/api-server/node_modules/bytes/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = bytes;
     module.exports.format = format;
     module.exports.parse = parse2;
@@ -2495,7 +1589,6 @@ var require_bytes = __commonJS({
 var require_safer = __commonJS({
   "artifacts/api-server/node_modules/safer-buffer/safer.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var buffer = __require("buffer");
     var Buffer2 = buffer.Buffer;
     var safer = {};
@@ -2564,7 +1657,6 @@ var require_safer = __commonJS({
 var require_bom_handling = __commonJS({
   "artifacts/api-server/node_modules/iconv-lite/lib/bom-handling.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var BOMChar = "\uFEFF";
     exports.PrependBOM = PrependBOMWrapper;
     function PrependBOMWrapper(encoder, options) {
@@ -2611,7 +1703,6 @@ var require_bom_handling = __commonJS({
 var require_merge_exports = __commonJS({
   "artifacts/api-server/node_modules/iconv-lite/lib/helpers/merge-exports.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var hasOwn2 = typeof Object.hasOwn === "undefined" ? Function.call.bind(Object.prototype.hasOwnProperty) : Object.hasOwn;
     function mergeModules(target, module2) {
       for (var key in module2) {
@@ -2628,7 +1719,6 @@ var require_merge_exports = __commonJS({
 var require_internal = __commonJS({
   "artifacts/api-server/node_modules/iconv-lite/encodings/internal.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     module.exports = {
       // Encodings
@@ -2810,7 +1900,6 @@ var require_internal = __commonJS({
 var require_utf32 = __commonJS({
   "artifacts/api-server/node_modules/iconv-lite/encodings/utf32.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     exports._utf32 = Utf32Codec;
     function Utf32Codec(codecOptions, iconv) {
@@ -3046,7 +2135,6 @@ var require_utf32 = __commonJS({
 var require_utf16 = __commonJS({
   "artifacts/api-server/node_modules/iconv-lite/encodings/utf16.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     exports.utf16be = Utf16BECodec;
     function Utf16BECodec() {
@@ -3190,7 +2278,6 @@ var require_utf16 = __commonJS({
 var require_utf7 = __commonJS({
   "artifacts/api-server/node_modules/iconv-lite/encodings/utf7.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     exports.utf7 = Utf7Codec;
     exports.unicode11utf7 = "utf7";
@@ -3409,7 +2496,6 @@ var require_utf7 = __commonJS({
 var require_sbcs_codec = __commonJS({
   "artifacts/api-server/node_modules/iconv-lite/encodings/sbcs-codec.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     exports._sbcs = SBCSCodec;
     function SBCSCodec(codecOptions, iconv) {
@@ -3472,7 +2558,6 @@ var require_sbcs_codec = __commonJS({
 var require_sbcs_data = __commonJS({
   "artifacts/api-server/node_modules/iconv-lite/encodings/sbcs-data.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = {
       // Not supported by iconv, not sure why.
       10029: "maccenteuro",
@@ -3628,7 +2713,6 @@ var require_sbcs_data = __commonJS({
 var require_sbcs_data_generated = __commonJS({
   "artifacts/api-server/node_modules/iconv-lite/encodings/sbcs-data-generated.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = {
       "437": "cp437",
       "737": "cp737",
@@ -4084,7 +3168,6 @@ var require_sbcs_data_generated = __commonJS({
 var require_dbcs_codec = __commonJS({
   "artifacts/api-server/node_modules/iconv-lite/encodings/dbcs-codec.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     exports._dbcs = DBCSCodec;
     var UNASSIGNED = -1;
@@ -5793,7 +4876,6 @@ var require_big5_added = __commonJS({
 var require_dbcs_data = __commonJS({
   "artifacts/api-server/node_modules/iconv-lite/encodings/dbcs-data.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = {
       // == Japanese/ShiftJIS ====================================================
       // All japanese encodings are based on JIS X set of standards:
@@ -6041,7 +5123,6 @@ var require_dbcs_data = __commonJS({
 var require_encodings = __commonJS({
   "artifacts/api-server/node_modules/iconv-lite/encodings/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var mergeModules = require_merge_exports();
     var modules = [
       require_internal(),
@@ -6067,7 +5148,6 @@ var require_encodings = __commonJS({
 var require_streams = __commonJS({
   "artifacts/api-server/node_modules/iconv-lite/lib/streams.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     module.exports = function(streamModule) {
       var Transform9 = streamModule.Transform;
@@ -6165,7 +5245,6 @@ var require_streams = __commonJS({
 var require_lib = __commonJS({
   "artifacts/api-server/node_modules/iconv-lite/lib/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     var bomHandling = require_bom_handling();
     var mergeModules = require_merge_exports();
@@ -6298,7 +5377,6 @@ var require_lib = __commonJS({
 var require_unpipe = __commonJS({
   "artifacts/api-server/node_modules/unpipe/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = unpipe;
     function hasPipeDataListeners(stream) {
       var listeners = stream.listeners("data");
@@ -6337,7 +5415,6 @@ var require_unpipe = __commonJS({
 var require_raw_body = __commonJS({
   "artifacts/api-server/node_modules/raw-body/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var asyncHooks = tryRequireAsyncHooks();
     var bytes = require_bytes();
     var createError = require_http_errors();
@@ -6527,7 +5604,6 @@ var require_raw_body = __commonJS({
 var require_ee_first = __commonJS({
   "artifacts/api-server/node_modules/ee-first/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = first;
     function first(stuff, done) {
       if (!Array.isArray(stuff))
@@ -6584,7 +5660,6 @@ var require_ee_first = __commonJS({
 var require_on_finished = __commonJS({
   "artifacts/api-server/node_modules/on-finished/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = onFinished;
     module.exports.isFinished = isFinished;
     var asyncHooks = tryRequireAsyncHooks();
@@ -6693,7 +5768,6 @@ var require_on_finished = __commonJS({
 var require_dist = __commonJS({
   "artifacts/api-server/node_modules/content-type/dist/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.format = format;
     exports.parse = parse2;
@@ -16180,7 +15254,6 @@ var require_db = __commonJS({
 // artifacts/api-server/node_modules/type-is/node_modules/mime-db/index.js
 var require_mime_db = __commonJS({
   "artifacts/api-server/node_modules/type-is/node_modules/mime-db/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_db();
   }
 });
@@ -16188,7 +15261,6 @@ var require_mime_db = __commonJS({
 // artifacts/api-server/node_modules/type-is/node_modules/mime-types/mimeScore.js
 var require_mimeScore = __commonJS({
   "artifacts/api-server/node_modules/type-is/node_modules/mime-types/mimeScore.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var FACET_SCORES = {
       "prs.": 100,
       "x-": 200,
@@ -16234,7 +15306,6 @@ var require_mimeScore = __commonJS({
 var require_mime_types = __commonJS({
   "artifacts/api-server/node_modules/type-is/node_modules/mime-types/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var db = require_mime_db();
     var extname = __require("path").extname;
     var mimeScore = require_mimeScore();
@@ -16341,7 +15412,6 @@ var require_mime_types = __commonJS({
 var require_media_typer = __commonJS({
   "artifacts/api-server/node_modules/media-typer/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SUBTYPE_NAME_REGEXP = /^[A-Za-z0-9][A-Za-z0-9!#$&^_.-]{0,126}$/;
     var TYPE_NAME_REGEXP = /^[A-Za-z0-9][A-Za-z0-9!#$&^_-]{0,126}$/;
     var TYPE_REGEXP = /^ *([A-Za-z0-9][A-Za-z0-9!#$&^_-]{0,126})\/([A-Za-z0-9][A-Za-z0-9!#$&^_.+-]{0,126}) *$/;
@@ -16406,7 +15476,6 @@ var require_media_typer = __commonJS({
 var require_type_is = __commonJS({
   "artifacts/api-server/node_modules/type-is/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var contentType = require_dist();
     var mime = require_mime_types();
     var typer = require_media_typer();
@@ -16498,7 +15567,6 @@ var require_type_is = __commonJS({
 var require_read = __commonJS({
   "artifacts/api-server/node_modules/body-parser/lib/read.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var createError = require_http_errors();
     var getBody = require_raw_body();
     var iconv = require_lib();
@@ -16670,7 +15738,6 @@ var require_read = __commonJS({
 var require_utils = __commonJS({
   "artifacts/api-server/node_modules/body-parser/lib/utils.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var bytes = require_bytes();
     var typeis = require_type_is();
     module.exports = {
@@ -16716,7 +15783,6 @@ var require_utils = __commonJS({
 var require_json = __commonJS({
   "artifacts/api-server/node_modules/body-parser/lib/types/json.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = require_src()("body-parser:json");
     var read = require_read();
     var { normalizeOptions } = require_utils();
@@ -16818,7 +15884,6 @@ var require_json = __commonJS({
 var require_raw = __commonJS({
   "artifacts/api-server/node_modules/body-parser/lib/types/raw.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = require_src()("body-parser:raw");
     var read = require_read();
     var { normalizeOptions, passthrough } = require_utils();
@@ -16841,7 +15906,6 @@ var require_raw = __commonJS({
 var require_text = __commonJS({
   "artifacts/api-server/node_modules/body-parser/lib/types/text.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = require_src()("body-parser:text");
     var read = require_read();
     var { normalizeOptions, passthrough } = require_utils();
@@ -16859,7 +15923,6 @@ var require_text = __commonJS({
 var require_type = __commonJS({
   "artifacts/api-server/node_modules/es-errors/type.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = TypeError;
   }
 });
@@ -16867,7 +15930,6 @@ var require_type = __commonJS({
 // artifacts/api-server/node_modules/object-inspect/util.inspect.js
 var require_util_inspect = __commonJS({
   "artifacts/api-server/node_modules/object-inspect/util.inspect.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = __require("util").inspect;
   }
 });
@@ -16875,7 +15937,6 @@ var require_util_inspect = __commonJS({
 // artifacts/api-server/node_modules/object-inspect/index.js
 var require_object_inspect = __commonJS({
   "artifacts/api-server/node_modules/object-inspect/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var hasMap = typeof Map === "function" && Map.prototype;
     var mapSizeDescriptor = Object.getOwnPropertyDescriptor && hasMap ? Object.getOwnPropertyDescriptor(Map.prototype, "size") : null;
     var mapSize = hasMap && mapSizeDescriptor && typeof mapSizeDescriptor.get === "function" ? mapSizeDescriptor.get : null;
@@ -17408,7 +16469,6 @@ var require_object_inspect = __commonJS({
 var require_side_channel_list = __commonJS({
   "artifacts/api-server/node_modules/side-channel-list/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var inspect = require_object_inspect();
     var $TypeError = require_type();
     var listGetNode = function(list, key, isDelete) {
@@ -17502,7 +16562,6 @@ var require_side_channel_list = __commonJS({
 var require_es_object_atoms = __commonJS({
   "artifacts/api-server/node_modules/es-object-atoms/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Object;
   }
 });
@@ -17511,7 +16570,6 @@ var require_es_object_atoms = __commonJS({
 var require_es_errors = __commonJS({
   "artifacts/api-server/node_modules/es-errors/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Error;
   }
 });
@@ -17520,7 +16578,6 @@ var require_es_errors = __commonJS({
 var require_eval = __commonJS({
   "artifacts/api-server/node_modules/es-errors/eval.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = EvalError;
   }
 });
@@ -17529,7 +16586,6 @@ var require_eval = __commonJS({
 var require_range = __commonJS({
   "artifacts/api-server/node_modules/es-errors/range.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = RangeError;
   }
 });
@@ -17538,7 +16594,6 @@ var require_range = __commonJS({
 var require_ref = __commonJS({
   "artifacts/api-server/node_modules/es-errors/ref.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = ReferenceError;
   }
 });
@@ -17547,7 +16602,6 @@ var require_ref = __commonJS({
 var require_syntax = __commonJS({
   "artifacts/api-server/node_modules/es-errors/syntax.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = SyntaxError;
   }
 });
@@ -17556,7 +16610,6 @@ var require_syntax = __commonJS({
 var require_uri = __commonJS({
   "artifacts/api-server/node_modules/es-errors/uri.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = URIError;
   }
 });
@@ -17565,7 +16618,6 @@ var require_uri = __commonJS({
 var require_abs = __commonJS({
   "artifacts/api-server/node_modules/math-intrinsics/abs.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Math.abs;
   }
 });
@@ -17574,7 +16626,6 @@ var require_abs = __commonJS({
 var require_floor = __commonJS({
   "artifacts/api-server/node_modules/math-intrinsics/floor.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Math.floor;
   }
 });
@@ -17583,7 +16634,6 @@ var require_floor = __commonJS({
 var require_max = __commonJS({
   "artifacts/api-server/node_modules/math-intrinsics/max.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Math.max;
   }
 });
@@ -17592,7 +16642,6 @@ var require_max = __commonJS({
 var require_min = __commonJS({
   "artifacts/api-server/node_modules/math-intrinsics/min.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Math.min;
   }
 });
@@ -17601,7 +16650,6 @@ var require_min = __commonJS({
 var require_pow = __commonJS({
   "artifacts/api-server/node_modules/math-intrinsics/pow.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Math.pow;
   }
 });
@@ -17610,7 +16658,6 @@ var require_pow = __commonJS({
 var require_round = __commonJS({
   "artifacts/api-server/node_modules/math-intrinsics/round.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Math.round;
   }
 });
@@ -17619,7 +16666,6 @@ var require_round = __commonJS({
 var require_isNaN = __commonJS({
   "artifacts/api-server/node_modules/math-intrinsics/isNaN.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Number.isNaN || function isNaN2(a) {
       return a !== a;
     };
@@ -17630,7 +16676,6 @@ var require_isNaN = __commonJS({
 var require_sign = __commonJS({
   "artifacts/api-server/node_modules/math-intrinsics/sign.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var $isNaN = require_isNaN();
     module.exports = function sign2(number) {
       if ($isNaN(number) || number === 0) {
@@ -17645,7 +16690,6 @@ var require_sign = __commonJS({
 var require_gOPD = __commonJS({
   "artifacts/api-server/node_modules/gopd/gOPD.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Object.getOwnPropertyDescriptor;
   }
 });
@@ -17654,7 +16698,6 @@ var require_gOPD = __commonJS({
 var require_gopd = __commonJS({
   "artifacts/api-server/node_modules/gopd/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var $gOPD = require_gOPD();
     if ($gOPD) {
       try {
@@ -17671,7 +16714,6 @@ var require_gopd = __commonJS({
 var require_es_define_property = __commonJS({
   "artifacts/api-server/node_modules/es-define-property/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var $defineProperty = Object.defineProperty || false;
     if ($defineProperty) {
       try {
@@ -17688,7 +16730,6 @@ var require_es_define_property = __commonJS({
 var require_shams = __commonJS({
   "artifacts/api-server/node_modules/has-symbols/shams.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = function hasSymbols() {
       if (typeof Symbol !== "function" || typeof Object.getOwnPropertySymbols !== "function") {
         return false;
@@ -17744,7 +16785,6 @@ var require_shams = __commonJS({
 var require_has_symbols = __commonJS({
   "artifacts/api-server/node_modules/has-symbols/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var origSymbol = typeof Symbol !== "undefined" && Symbol;
     var hasSymbolSham = require_shams();
     module.exports = function hasNativeSymbols() {
@@ -17769,7 +16809,6 @@ var require_has_symbols = __commonJS({
 var require_Reflect_getPrototypeOf = __commonJS({
   "artifacts/api-server/node_modules/get-proto/Reflect.getPrototypeOf.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = typeof Reflect !== "undefined" && Reflect.getPrototypeOf || null;
   }
 });
@@ -17778,7 +16817,6 @@ var require_Reflect_getPrototypeOf = __commonJS({
 var require_Object_getPrototypeOf = __commonJS({
   "artifacts/api-server/node_modules/get-proto/Object.getPrototypeOf.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var $Object = require_es_object_atoms();
     module.exports = $Object.getPrototypeOf || null;
   }
@@ -17788,7 +16826,6 @@ var require_Object_getPrototypeOf = __commonJS({
 var require_implementation = __commonJS({
   "artifacts/api-server/node_modules/function-bind/implementation.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var ERROR_MESSAGE = "Function.prototype.bind called on incompatible ";
     var toStr = Object.prototype.toString;
     var max = Math.max;
@@ -17865,7 +16902,6 @@ var require_implementation = __commonJS({
 var require_function_bind = __commonJS({
   "artifacts/api-server/node_modules/function-bind/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var implementation = require_implementation();
     module.exports = Function.prototype.bind || implementation;
   }
@@ -17875,7 +16911,6 @@ var require_function_bind = __commonJS({
 var require_functionCall = __commonJS({
   "artifacts/api-server/node_modules/call-bind-apply-helpers/functionCall.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Function.prototype.call;
   }
 });
@@ -17884,7 +16919,6 @@ var require_functionCall = __commonJS({
 var require_functionApply = __commonJS({
   "artifacts/api-server/node_modules/call-bind-apply-helpers/functionApply.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Function.prototype.apply;
   }
 });
@@ -17893,7 +16927,6 @@ var require_functionApply = __commonJS({
 var require_reflectApply = __commonJS({
   "artifacts/api-server/node_modules/call-bind-apply-helpers/reflectApply.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = typeof Reflect !== "undefined" && Reflect && Reflect.apply;
   }
 });
@@ -17902,7 +16935,6 @@ var require_reflectApply = __commonJS({
 var require_actualApply = __commonJS({
   "artifacts/api-server/node_modules/call-bind-apply-helpers/actualApply.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var bind = require_function_bind();
     var $apply = require_functionApply();
     var $call = require_functionCall();
@@ -17915,7 +16947,6 @@ var require_actualApply = __commonJS({
 var require_call_bind_apply_helpers = __commonJS({
   "artifacts/api-server/node_modules/call-bind-apply-helpers/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var bind = require_function_bind();
     var $TypeError = require_type();
     var $call = require_functionCall();
@@ -17933,7 +16964,6 @@ var require_call_bind_apply_helpers = __commonJS({
 var require_get = __commonJS({
   "artifacts/api-server/node_modules/dunder-proto/get.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var callBind = require_call_bind_apply_helpers();
     var gOPD = require_gopd();
     var hasProtoAccessor;
@@ -17965,7 +16995,6 @@ var require_get = __commonJS({
 var require_get_proto = __commonJS({
   "artifacts/api-server/node_modules/get-proto/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var reflectGetProto = require_Reflect_getPrototypeOf();
     var originalGetProto = require_Object_getPrototypeOf();
     var getDunderProto = require_get();
@@ -17986,7 +17015,6 @@ var require_get_proto = __commonJS({
 var require_hasown = __commonJS({
   "artifacts/api-server/node_modules/hasown/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var call = Function.prototype.call;
     var $hasOwn = Object.prototype.hasOwnProperty;
     var bind = require_function_bind();
@@ -17998,7 +17026,6 @@ var require_hasown = __commonJS({
 var require_get_intrinsic = __commonJS({
   "artifacts/api-server/node_modules/get-intrinsic/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var undefined2;
     var $Object = require_es_object_atoms();
     var $Error = require_es_errors();
@@ -18330,7 +17357,6 @@ var require_get_intrinsic = __commonJS({
 var require_call_bound = __commonJS({
   "artifacts/api-server/node_modules/call-bound/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var GetIntrinsic = require_get_intrinsic();
     var callBindBasic = require_call_bind_apply_helpers();
     var $indexOf = callBindBasic([GetIntrinsic("%String.prototype.indexOf%")]);
@@ -18354,7 +17380,6 @@ var require_call_bound = __commonJS({
 var require_side_channel_map = __commonJS({
   "artifacts/api-server/node_modules/side-channel-map/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var GetIntrinsic = require_get_intrinsic();
     var callBound = require_call_bound();
     var inspect = require_object_inspect();
@@ -18411,7 +17436,6 @@ var require_side_channel_map = __commonJS({
 var require_side_channel_weakmap = __commonJS({
   "artifacts/api-server/node_modules/side-channel-weakmap/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var GetIntrinsic = require_get_intrinsic();
     var callBound = require_call_bound();
     var inspect = require_object_inspect();
@@ -18485,7 +17509,6 @@ var require_side_channel_weakmap = __commonJS({
 var require_side_channel = __commonJS({
   "artifacts/api-server/node_modules/side-channel/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var $TypeError = require_type();
     var inspect = require_object_inspect();
     var getSideChannelList = require_side_channel_list();
@@ -18526,7 +17549,6 @@ var require_side_channel = __commonJS({
 var require_formats = __commonJS({
   "artifacts/api-server/node_modules/qs/lib/formats.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var replace = String.prototype.replace;
     var percentTwenties = /%20/g;
     var Format = {
@@ -18558,7 +17580,6 @@ var require_formats = __commonJS({
 var require_utils2 = __commonJS({
   "artifacts/api-server/node_modules/qs/lib/utils.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var formats = require_formats();
     var getSideChannel = require_side_channel();
     var defineProperty = require_es_define_property();
@@ -18979,7 +18000,6 @@ var require_utils2 = __commonJS({
 var require_stringify = __commonJS({
   "artifacts/api-server/node_modules/qs/lib/stringify.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getSideChannel = require_side_channel();
     var utils = require_utils2();
     var formats = require_formats();
@@ -19277,7 +18297,6 @@ var require_stringify = __commonJS({
 var require_parse = __commonJS({
   "artifacts/api-server/node_modules/qs/lib/parse.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getSideChannel = require_side_channel();
     var utils = require_utils2();
     var has = Object.prototype.hasOwnProperty;
@@ -19689,7 +18708,6 @@ var require_parse = __commonJS({
 var require_lib2 = __commonJS({
   "artifacts/api-server/node_modules/qs/lib/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var stringify = require_stringify();
     var parse2 = require_parse();
     var formats = require_formats();
@@ -19705,7 +18723,6 @@ var require_lib2 = __commonJS({
 var require_urlencoded = __commonJS({
   "artifacts/api-server/node_modules/body-parser/lib/types/urlencoded.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var createError = require_http_errors();
     var debug = require_src()("body-parser:urlencoded");
     var read = require_read();
@@ -19792,7 +18809,6 @@ var require_urlencoded = __commonJS({
 var require_body_parser = __commonJS({
   "artifacts/api-server/node_modules/body-parser/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     exports = module.exports = bodyParser;
     exports.json = require_json();
     exports.raw = require_raw();
@@ -19808,7 +18824,6 @@ var require_body_parser = __commonJS({
 var require_merge_descriptors = __commonJS({
   "artifacts/api-server/node_modules/merge-descriptors/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function mergeDescriptors(destination, source, overwrite = true) {
       if (!destination) {
         throw new TypeError("The `destination` argument is required.");
@@ -19833,7 +18848,6 @@ var require_merge_descriptors = __commonJS({
 var require_encodeurl = __commonJS({
   "artifacts/api-server/node_modules/encodeurl/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = encodeUrl;
     var ENCODE_CHARS_REGEXP = /(?:[^\x21\x23-\x3B\x3D\x3F-\x5F\x61-\x7A\x7C\x7E]+|%+(?![0-9A-Fa-f]{2})){1,1024}/g;
     var SURROGATE_REGEXP = /([\uD800-\uDBFF][\uDC00-\uDFFF])|[\uD800-\uDFFF]/g;
@@ -19849,7 +18863,6 @@ var require_encodeurl = __commonJS({
 var require_escape_html = __commonJS({
   "artifacts/api-server/node_modules/escape-html/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var matchHtmlRegExp = /["'&<>]/;
     module.exports = escapeHtml;
     function escapeHtml(string) {
@@ -19897,7 +18910,6 @@ var require_escape_html = __commonJS({
 var require_parseurl = __commonJS({
   "artifacts/api-server/node_modules/parseurl/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var url = __require("url");
     var parse2 = url.parse;
     var Url = url.Url;
@@ -19982,7 +18994,6 @@ var require_parseurl = __commonJS({
 var require_finalhandler = __commonJS({
   "artifacts/api-server/node_modules/finalhandler/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = require_src()("finalhandler");
     var encodeUrl = require_encodeurl();
     var escapeHtml = require_escape_html();
@@ -20110,7 +19121,6 @@ var require_finalhandler = __commonJS({
 var require_view = __commonJS({
   "artifacts/api-server/node_modules/express/lib/view.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = require_src()("express:view");
     var path4 = __require("node:path");
     var fs5 = __require("node:fs");
@@ -20205,7 +19215,6 @@ var require_view = __commonJS({
 var require_etag = __commonJS({
   "artifacts/api-server/node_modules/etag/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = etag;
     var crypto9 = __require("crypto");
     var Stats = __require("fs").Stats;
@@ -29595,7 +28604,6 @@ var require_db2 = __commonJS({
 // artifacts/api-server/node_modules/express/node_modules/mime-db/index.js
 var require_mime_db2 = __commonJS({
   "artifacts/api-server/node_modules/express/node_modules/mime-db/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_db2();
   }
 });
@@ -29603,7 +28611,6 @@ var require_mime_db2 = __commonJS({
 // artifacts/api-server/node_modules/express/node_modules/mime-types/mimeScore.js
 var require_mimeScore2 = __commonJS({
   "artifacts/api-server/node_modules/express/node_modules/mime-types/mimeScore.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var FACET_SCORES = {
       "prs.": 100,
       "x-": 200,
@@ -29649,7 +28656,6 @@ var require_mimeScore2 = __commonJS({
 var require_mime_types2 = __commonJS({
   "artifacts/api-server/node_modules/express/node_modules/mime-types/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var db = require_mime_db2();
     var extname = __require("path").extname;
     var mimeScore = require_mimeScore2();
@@ -29756,7 +28762,6 @@ var require_mime_types2 = __commonJS({
 var require_forwarded = __commonJS({
   "artifacts/api-server/node_modules/forwarded/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = forwarded;
     function forwarded(req) {
       if (!req) {
@@ -29803,7 +28808,6 @@ var require_forwarded = __commonJS({
 // artifacts/api-server/node_modules/ipaddr.js/lib/ipaddr.js
 var require_ipaddr = __commonJS({
   "artifacts/api-server/node_modules/ipaddr.js/lib/ipaddr.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     (function() {
       var expandIPv6, ipaddr, ipv4Part, ipv4Regexes, ipv6Part, ipv6Regexes, matchCIDR, root, zoneIndex;
       ipaddr = {};
@@ -30427,7 +29431,6 @@ var require_ipaddr = __commonJS({
 var require_proxy_addr = __commonJS({
   "artifacts/api-server/node_modules/proxy-addr/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = proxyaddr;
     module.exports.all = alladdrs;
     module.exports.compile = compile;
@@ -30603,7 +29606,6 @@ var require_proxy_addr = __commonJS({
 var require_utils3 = __commonJS({
   "artifacts/api-server/node_modules/express/lib/utils.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { METHODS } = __require("node:http");
     var contentType = require_dist();
     var etag = require_etag();
@@ -30730,7 +29732,6 @@ var require_utils3 = __commonJS({
 // artifacts/api-server/node_modules/wrappy/wrappy.js
 var require_wrappy = __commonJS({
   "artifacts/api-server/node_modules/wrappy/wrappy.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = wrappy;
     function wrappy(fn, cb) {
       if (fn && cb) return wrappy(fn)(cb);
@@ -30761,7 +29762,6 @@ var require_wrappy = __commonJS({
 // artifacts/api-server/node_modules/once/once.js
 var require_once = __commonJS({
   "artifacts/api-server/node_modules/once/once.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var wrappy = require_wrappy();
     module.exports = wrappy(once);
     module.exports.strict = wrappy(onceStrict);
@@ -30806,7 +29806,6 @@ var require_once = __commonJS({
 // artifacts/api-server/node_modules/is-promise/index.js
 var require_is_promise = __commonJS({
   "artifacts/api-server/node_modules/is-promise/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = isPromise;
     module.exports.default = isPromise;
     function isPromise(obj) {
@@ -30819,7 +29818,6 @@ var require_is_promise = __commonJS({
 var require_dist2 = __commonJS({
   "artifacts/api-server/node_modules/router/node_modules/path-to-regexp/dist/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.PathError = exports.TokenData = void 0;
     exports.parse = parse2;
@@ -31189,7 +30187,6 @@ var require_dist2 = __commonJS({
 var require_layer = __commonJS({
   "artifacts/api-server/node_modules/router/lib/layer.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isPromise = require_is_promise();
     var pathRegexp = require_dist2();
     var debug = require_src()("router:layer");
@@ -31340,7 +30337,6 @@ var require_layer = __commonJS({
 var require_route = __commonJS({
   "artifacts/api-server/node_modules/router/lib/route.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = require_src()("router:route");
     var Layer = require_layer();
     var { METHODS } = __require("node:http");
@@ -31461,7 +30457,6 @@ var require_route = __commonJS({
 var require_router = __commonJS({
   "artifacts/api-server/node_modules/router/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isPromise = require_is_promise();
     var Layer = require_layer();
     var { METHODS } = __require("node:http");
@@ -31860,7 +30855,6 @@ var require_router = __commonJS({
 var require_application = __commonJS({
   "artifacts/api-server/node_modules/express/lib/application.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var finalhandler = require_finalhandler();
     var debug = require_src()("express:application");
     var View = require_view();
@@ -32122,7 +31116,6 @@ var require_application = __commonJS({
 var require_accept = __commonJS({
   "artifacts/api-server/node_modules/negotiator/lib/accept.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var contentType = require_dist();
     module.exports = parseAccept;
     function parseAccept(header) {
@@ -32151,7 +31144,6 @@ var require_accept = __commonJS({
 var require_charset = __commonJS({
   "artifacts/api-server/node_modules/negotiator/lib/charset.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parseAccept = require_accept();
     module.exports = preferredCharsets;
     module.exports.preferredCharsets = preferredCharsets;
@@ -32224,7 +31216,6 @@ var require_charset = __commonJS({
 var require_encoding = __commonJS({
   "artifacts/api-server/node_modules/negotiator/lib/encoding.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parseAccept = require_accept();
     module.exports = preferredEncodings;
     module.exports.preferredEncodings = preferredEncodings;
@@ -32325,7 +31316,6 @@ var require_encoding = __commonJS({
 var require_language = __commonJS({
   "artifacts/api-server/node_modules/negotiator/lib/language.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var contentType = require_dist();
     var parseAccept = require_accept();
     module.exports = preferredLanguages;
@@ -32410,7 +31400,6 @@ var require_language = __commonJS({
 var require_mediaType = __commonJS({
   "artifacts/api-server/node_modules/negotiator/lib/mediaType.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var contentType = require_dist();
     var parseAcceptHeader = require_accept();
     module.exports = preferredMediaTypes;
@@ -32508,7 +31497,6 @@ var require_mediaType = __commonJS({
 var require_negotiator = __commonJS({
   "artifacts/api-server/node_modules/negotiator/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var preferredCharsets = require_charset();
     var preferredEncodings = require_encoding();
     var preferredLanguages = require_language();
@@ -41912,7 +40900,6 @@ var require_db3 = __commonJS({
 // artifacts/api-server/node_modules/accepts/node_modules/mime-db/index.js
 var require_mime_db3 = __commonJS({
   "artifacts/api-server/node_modules/accepts/node_modules/mime-db/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_db3();
   }
 });
@@ -41920,7 +40907,6 @@ var require_mime_db3 = __commonJS({
 // artifacts/api-server/node_modules/accepts/node_modules/mime-types/mimeScore.js
 var require_mimeScore3 = __commonJS({
   "artifacts/api-server/node_modules/accepts/node_modules/mime-types/mimeScore.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var FACET_SCORES = {
       "prs.": 100,
       "x-": 200,
@@ -41966,7 +40952,6 @@ var require_mimeScore3 = __commonJS({
 var require_mime_types3 = __commonJS({
   "artifacts/api-server/node_modules/accepts/node_modules/mime-types/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var db = require_mime_db3();
     var extname = __require("path").extname;
     var mimeScore = require_mimeScore3();
@@ -42073,7 +41058,6 @@ var require_mime_types3 = __commonJS({
 var require_accepts = __commonJS({
   "artifacts/api-server/node_modules/accepts/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Negotiator = require_negotiator();
     var mime = require_mime_types3();
     module.exports = Accepts;
@@ -42155,7 +41139,6 @@ var require_accepts = __commonJS({
 var require_fresh = __commonJS({
   "artifacts/api-server/node_modules/fresh/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var CACHE_CONTROL_NO_CACHE_REGEXP = /(?:^|,)\s*?no-cache\s*?(?:,|$)/;
     module.exports = fresh;
     function fresh(reqHeaders, resHeaders) {
@@ -42228,7 +41211,6 @@ var require_fresh = __commonJS({
 var require_range_parser = __commonJS({
   "artifacts/api-server/node_modules/range-parser/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = rangeParser;
     function rangeParser(size, str, options) {
       if (typeof str !== "string") {
@@ -42322,7 +41304,6 @@ var require_range_parser = __commonJS({
 var require_request = __commonJS({
   "artifacts/api-server/node_modules/express/lib/request.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var accepts = require_accepts();
     var isIP = __require("node:net").isIP;
     var typeis = require_type_is();
@@ -42471,7 +41452,6 @@ var require_request = __commonJS({
 var require_dist3 = __commonJS({
   "artifacts/api-server/node_modules/content-disposition/dist/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.create = create;
     exports.parse = parse2;
@@ -42760,7 +41740,6 @@ var require_dist3 = __commonJS({
 // artifacts/api-server/node_modules/express/node_modules/cookie-signature/index.js
 var require_cookie_signature = __commonJS({
   "artifacts/api-server/node_modules/express/node_modules/cookie-signature/index.js"(exports) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var crypto9 = __require("crypto");
     exports.sign = function(val, secret) {
       if ("string" != typeof val) throw new TypeError("Cookie value must be provided as a string.");
@@ -42780,7 +41759,6 @@ var require_cookie_signature = __commonJS({
 var require_cookie = __commonJS({
   "artifacts/api-server/node_modules/cookie/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     exports.parse = parse2;
     exports.serialize = serialize;
     var __toString = Object.prototype.toString;
@@ -52294,7 +51272,6 @@ var require_db4 = __commonJS({
 // artifacts/api-server/node_modules/send/node_modules/mime-db/index.js
 var require_mime_db4 = __commonJS({
   "artifacts/api-server/node_modules/send/node_modules/mime-db/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_db4();
   }
 });
@@ -52302,7 +51279,6 @@ var require_mime_db4 = __commonJS({
 // artifacts/api-server/node_modules/send/node_modules/mime-types/mimeScore.js
 var require_mimeScore4 = __commonJS({
   "artifacts/api-server/node_modules/send/node_modules/mime-types/mimeScore.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var FACET_SCORES = {
       "prs.": 100,
       "x-": 200,
@@ -52348,7 +51324,6 @@ var require_mimeScore4 = __commonJS({
 var require_mime_types4 = __commonJS({
   "artifacts/api-server/node_modules/send/node_modules/mime-types/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var db = require_mime_db4();
     var extname = __require("path").extname;
     var mimeScore = require_mimeScore4();
@@ -52455,7 +51430,6 @@ var require_mime_types4 = __commonJS({
 var require_send = __commonJS({
   "artifacts/api-server/node_modules/send/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var createError = require_http_errors();
     var debug = require_src()("send");
     var encodeUrl = require_encodeurl();
@@ -52939,7 +51913,6 @@ var require_send = __commonJS({
 var require_vary = __commonJS({
   "artifacts/api-server/node_modules/vary/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = vary;
     module.exports.append = append;
     var FIELD_NAME_REGEXP = /^[!#$%&'*+\-.^_`|~0-9A-Za-z]+$/;
@@ -53013,7 +51986,6 @@ var require_vary = __commonJS({
 var require_response = __commonJS({
   "artifacts/api-server/node_modules/express/lib/response.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var contentDisposition = require_dist3();
     var createError = require_http_errors();
     var deprecate = require_depd()("express");
@@ -53484,7 +52456,6 @@ var require_response = __commonJS({
 var require_serve_static = __commonJS({
   "artifacts/api-server/node_modules/serve-static/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var encodeUrl = require_encodeurl();
     var escapeHtml = require_escape_html();
     var parseUrl = require_parseurl();
@@ -53589,7 +52560,6 @@ var require_serve_static = __commonJS({
 var require_express = __commonJS({
   "artifacts/api-server/node_modules/express/lib/express.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var bodyParser = require_body_parser();
     var EventEmitter7 = __require("node:events").EventEmitter;
     var mixin = require_merge_descriptors();
@@ -53630,7 +52600,6 @@ var require_express = __commonJS({
 var require_express2 = __commonJS({
   "artifacts/api-server/node_modules/express/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_express();
   }
 });
@@ -53639,7 +52608,6 @@ var require_express2 = __commonJS({
 var require_object_assign = __commonJS({
   "artifacts/api-server/node_modules/object-assign/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getOwnPropertySymbols = Object.getOwnPropertySymbols;
     var hasOwnProperty = Object.prototype.hasOwnProperty;
     var propIsEnumerable = Object.prototype.propertyIsEnumerable;
@@ -53709,7 +52677,6 @@ var require_object_assign = __commonJS({
 // artifacts/api-server/node_modules/cors/lib/index.js
 var require_lib3 = __commonJS({
   "artifacts/api-server/node_modules/cors/lib/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     (function() {
       "use strict";
       var assign2 = require_object_assign();
@@ -53918,7 +52885,6 @@ var require_lib3 = __commonJS({
 // artifacts/api-server/node_modules/cookie-signature/index.js
 var require_cookie_signature2 = __commonJS({
   "artifacts/api-server/node_modules/cookie-signature/index.js"(exports) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var crypto9 = __require("crypto");
     exports.sign = function(val, secret) {
       if ("string" != typeof val) throw new TypeError("Cookie value must be provided as a string.");
@@ -53941,7 +52907,6 @@ var require_cookie_signature2 = __commonJS({
 var require_cookie_parser = __commonJS({
   "artifacts/api-server/node_modules/cookie-parser/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var cookie = require_cookie();
     var signature = require_cookie_signature2();
     module.exports = cookieParser2;
@@ -54033,7 +52998,6 @@ var require_cookie_parser = __commonJS({
 // artifacts/api-server/node_modules/dotenv/dist/index.cjs
 var require_dist4 = __commonJS({
   "artifacts/api-server/node_modules/dotenv/dist/index.cjs"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var j = (e, n) => () => {
       try {
         return n || e((n = { exports: {} }).exports, n), n.exports;
@@ -54236,7 +53200,6 @@ var require_dist4 = __commonJS({
 var require_bson = __commonJS({
   "artifacts/api-server/node_modules/bson/lib/bson.cjs"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var TypedArrayPrototypeGetSymbolToStringTag = (() => {
       const g = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), Symbol.toStringTag).get;
       return (value) => g.call(value);
@@ -58715,7 +57678,6 @@ var require_bson = __commonJS({
 var require_bson2 = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/bson.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.setUint32LE = exports.readUint8 = exports.readInt32LE = exports.UUID = exports.Timestamp = exports.serialize = exports.ObjectId = exports.NumberUtils = exports.MinKey = exports.MaxKey = exports.Long = exports.Int32 = exports.EJSON = exports.Double = exports.deserialize = exports.Decimal128 = exports.DBRef = exports.Code = exports.calculateObjectSize = exports.ByteUtils = exports.BSONType = exports.BSONSymbol = exports.BSONRegExp = exports.BSONError = exports.BSON = exports.Binary = void 0;
     exports.parseToElementsToArray = parseToElementsToArray;
@@ -58867,7 +57829,6 @@ var require_bson2 = __commonJS({
 var require_constants = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/constants.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.OP_MSG = exports.OP_COMPRESSED = exports.OP_DELETE = exports.OP_QUERY = exports.OP_INSERT = exports.OP_UPDATE = exports.OP_REPLY = exports.MIN_SUPPORTED_RAW_DATA_SERVER_VERSION = exports.MIN_SUPPORTED_RAW_DATA_WIRE_VERSION = exports.MIN_SUPPORTED_QE_SERVER_VERSION = exports.MIN_SUPPORTED_QE_WIRE_VERSION = exports.MAX_SUPPORTED_WIRE_VERSION = exports.MIN_SUPPORTED_WIRE_VERSION = exports.MIN_SUPPORTED_SNAPSHOT_READS_SERVER_VERSION = exports.MIN_SUPPORTED_SNAPSHOT_READS_WIRE_VERSION = exports.MAX_SUPPORTED_SERVER_VERSION = exports.MIN_SUPPORTED_SERVER_VERSION = void 0;
     exports.MIN_SUPPORTED_SERVER_VERSION = "4.4";
@@ -58894,7 +57855,6 @@ var require_constants = __commonJS({
 var require_error = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/error.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoWriteConcernError = exports.MongoServerSelectionError = exports.MongoSystemError = exports.MongoMissingDependencyError = exports.MongoMissingCredentialsError = exports.MongoCompatibilityError = exports.MongoInvalidArgumentError = exports.MongoParseError = exports.MongoNetworkTimeoutError = exports.MongoNetworkError = exports.MongoClientClosedError = exports.MongoTopologyClosedError = exports.MongoCursorExhaustedError = exports.MongoServerClosedError = exports.MongoCursorInUseError = exports.MongoOperationTimeoutError = exports.MongoUnexpectedServerResponseError = exports.MongoGridFSChunkError = exports.MongoGridFSStreamError = exports.MongoTailableCursorError = exports.MongoChangeStreamError = exports.MongoClientBulkWriteExecutionError = exports.MongoClientBulkWriteCursorError = exports.MongoClientBulkWriteError = exports.MongoGCPError = exports.MongoAzureError = exports.MongoOIDCError = exports.MongoAWSError = exports.MongoKerberosError = exports.MongoExpiredSessionError = exports.MongoTransactionError = exports.MongoNotConnectedError = exports.MongoDecompressionError = exports.MongoBatchReExecutionError = exports.MongoStalePrimaryError = exports.MongoRuntimeError = exports.MongoAPIError = exports.MongoDriverError = exports.MongoServerError = exports.MongoError = exports.MongoErrorLabel = exports.GET_MORE_RESUMABLE_CODES = exports.MONGODB_ERROR_CODES = exports.NODE_IS_RECOVERING_ERROR_MESSAGE = exports.LEGACY_NOT_PRIMARY_OR_SECONDARY_ERROR_MESSAGE = exports.LEGACY_NOT_WRITABLE_PRIMARY_ERROR_MESSAGE = void 0;
     exports.isNamespaceNotFoundError = isNamespaceNotFoundError;
@@ -59944,7 +58904,6 @@ var require_error = __commonJS({
 var require_read_preference = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/read_preference.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ReadPreference = exports.ReadPreferenceMode = void 0;
     var error_1 = require_error();
@@ -60149,7 +59108,6 @@ var require_read_preference = __commonJS({
 var require_common2 = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/sdam/common.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ServerType = exports.TopologyType = exports.STATE_CONNECTED = exports.STATE_CONNECTING = exports.STATE_CLOSED = exports.STATE_CLOSING = void 0;
     exports._advanceClusterTime = _advanceClusterTime;
@@ -60193,7 +59151,6 @@ var require_common2 = __commonJS({
 var require_server_selection = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/sdam/server_selection.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.DeprioritizedServers = exports.MIN_SECONDARY_WRITE_WIRE_VERSION = void 0;
     exports.writableServerSelector = writableServerSelector;
@@ -60399,7 +59356,6 @@ var require_server_selection = __commonJS({
 var require_constants2 = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/constants.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.END = exports.CHANGE = exports.INIT = exports.MORE = exports.RESPONSE = exports.SERVER_HEARTBEAT_FAILED = exports.SERVER_HEARTBEAT_SUCCEEDED = exports.SERVER_HEARTBEAT_STARTED = exports.COMMAND_FAILED = exports.COMMAND_SUCCEEDED = exports.COMMAND_STARTED = exports.CLUSTER_TIME_RECEIVED = exports.CONNECTION_CHECKED_IN = exports.CONNECTION_CHECKED_OUT = exports.CONNECTION_CHECK_OUT_FAILED = exports.CONNECTION_CHECK_OUT_STARTED = exports.CONNECTION_CLOSED = exports.CONNECTION_READY = exports.CONNECTION_CREATED = exports.CONNECTION_POOL_READY = exports.CONNECTION_POOL_CLEARED = exports.CONNECTION_POOL_CLOSED = exports.CONNECTION_POOL_CREATED = exports.WAITING_FOR_SUITABLE_SERVER = exports.SERVER_SELECTION_SUCCEEDED = exports.SERVER_SELECTION_FAILED = exports.SERVER_SELECTION_STARTED = exports.TOPOLOGY_DESCRIPTION_CHANGED = exports.TOPOLOGY_CLOSED = exports.TOPOLOGY_OPENING = exports.SERVER_DESCRIPTION_CHANGED = exports.SERVER_CLOSED = exports.SERVER_OPENING = exports.DESCRIPTION_RECEIVED = exports.UNPINNED = exports.PINNED = exports.MESSAGE = exports.ENDED = exports.CLOSED = exports.CONNECT = exports.OPEN = exports.CLOSE = exports.TIMEOUT = exports.ERROR = exports.SYSTEM_JS_COLLECTION = exports.SYSTEM_COMMAND_COLLECTION = exports.SYSTEM_USER_COLLECTION = exports.SYSTEM_PROFILE_COLLECTION = exports.SYSTEM_INDEX_COLLECTION = exports.SYSTEM_NAMESPACE_COLLECTION = void 0;
     exports.kDecoratedKeys = exports.kDecorateResult = exports.LEGACY_HELLO_COMMAND_CAMEL_CASE = exports.LEGACY_HELLO_COMMAND = exports.MONGO_CLIENT_EVENTS = exports.LOCAL_SERVER_EVENTS = exports.SERVER_RELAY_EVENTS = exports.APM_EVENTS = exports.TOPOLOGY_EVENTS = exports.CMAP_EVENTS = exports.HEARTBEAT_EVENTS = exports.RESUME_TOKEN_CHANGED = void 0;
@@ -60520,7 +59476,6 @@ var require_constants2 = __commonJS({
 var require_read_concern = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/read_concern.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ReadConcern = exports.ReadConcernLevel = void 0;
     exports.ReadConcernLevel = Object.freeze({
@@ -60583,7 +59538,6 @@ var require_read_concern = __commonJS({
 var require_document = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/on_demand/document.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.OnDemandDocument = void 0;
     var bson_1 = require_bson2();
@@ -60793,7 +59747,6 @@ var require_document = __commonJS({
 var require_responses = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/responses.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ClientBulkWriteCursorResponse = exports.ExplainedCursorResponse = exports.CursorResponse = exports.MongoDBResponse = void 0;
     exports.isErrorResponse = isErrorResponse;
@@ -61077,7 +60030,6 @@ var require_responses = __commonJS({
 var require_write_concern = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/write_concern.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.WriteConcern = exports.WRITE_CONCERN_KEYS = void 0;
     exports.throwIfWriteConcernError = throwIfWriteConcernError;
@@ -61162,7 +60114,6 @@ var require_write_concern = __commonJS({
 var require_utils4 = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/utils.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.kDispose = exports.randomBytes = exports.COSMOS_DB_MSG = exports.DOCUMENT_DB_MSG = exports.COSMOS_DB_CHECK = exports.DOCUMENT_DB_CHECK = exports.MONGODB_WARNING_CODE = exports.DEFAULT_PK_FACTORY = exports.HostAddress = exports.BufferPool = exports.List = exports.MongoDBCollectionNamespace = exports.MongoDBNamespace = void 0;
     exports.isUint8Array = isUint8Array;
@@ -62050,7 +61001,6 @@ var require_utils4 = __commonJS({
 var require_timeout = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/timeout.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.LegacyTimeoutContext = exports.CSOTTimeoutContext = exports.TimeoutContext = exports.Timeout = exports.TimeoutError = void 0;
     var timers_1 = __require("timers");
@@ -62314,7 +61264,6 @@ var require_timeout = __commonJS({
 var require_explain = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/explain.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Explain = exports.ExplainVerbosity = void 0;
     exports.decorateWithExplain = decorateWithExplain;
@@ -62359,7 +61308,6 @@ var require_explain = __commonJS({
 var require_operation = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/operation.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AbstractOperation = exports.Aspect = void 0;
     exports.defineAspects = defineAspects;
@@ -62458,7 +61406,6 @@ var require_operation = __commonJS({
 var require_command = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/command.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CommandOperation = void 0;
     var constants_1 = require_constants();
@@ -62533,7 +61480,6 @@ var require_command = __commonJS({
 var require_aggregate = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/aggregate.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AggregateOperation = exports.DB_AGGREGATE_COLLECTION = void 0;
     var responses_1 = require_responses();
@@ -62622,7 +61568,6 @@ var require_aggregate = __commonJS({
 var require_run_command = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/run_command.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.RunCursorCommandOperation = exports.RunCommandOperation = void 0;
     var responses_1 = require_responses();
@@ -62669,7 +61614,6 @@ var require_run_command = __commonJS({
 var require_execute_operation = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/execute_operation.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.BASE_BACKOFF_MS = void 0;
     exports.executeOperation = executeOperation;
@@ -62891,7 +61835,6 @@ var require_execute_operation = __commonJS({
 var require_list_databases = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/list_databases.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ListDatabasesOperation = void 0;
     var responses_1 = require_responses();
@@ -62934,7 +61877,6 @@ var require_list_databases = __commonJS({
 var require_remove_user = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/remove_user.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.RemoveUserOperation = void 0;
     var responses_1 = require_responses();
@@ -62966,7 +61908,6 @@ var require_remove_user = __commonJS({
 var require_validate_collection = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/validate_collection.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ValidateCollectionOperation = void 0;
     var responses_1 = require_responses();
@@ -63007,7 +61948,6 @@ var require_validate_collection = __commonJS({
 var require_admin = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/admin.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Admin = void 0;
     var bson_1 = require_bson2();
@@ -63130,7 +62070,6 @@ var require_admin = __commonJS({
 var require_deps = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/deps.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.getKerberos = getKerberos;
     exports.getZstdLibrary = getZstdLibrary;
@@ -63254,7 +62193,6 @@ var require_deps = __commonJS({
 var require_compression = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/compression.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.uncompressibleCommands = exports.Compressor = void 0;
     exports.compress = compress;
@@ -63416,7 +62354,6 @@ var require_compression = __commonJS({
 var require_commands = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/commands.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.OpCompressedRequest = exports.OpMsgResponse = exports.OpMsgRequest = exports.DocumentSequence = exports.OpReply = exports.OpQueryRequest = void 0;
     exports.makeDocumentSequence = makeDocumentSequence;
@@ -63869,7 +62806,6 @@ var require_commands = __commonJS({
 var require_delete = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/delete.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.DeleteManyOperation = exports.DeleteOneOperation = exports.DeleteOperation = void 0;
     exports.makeDeleteStatement = makeDeleteStatement;
@@ -63990,7 +62926,6 @@ var require_delete = __commonJS({
 var require_insert = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/insert.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.InsertOneOperation = exports.InsertOperation = void 0;
     var commands_1 = require_commands();
@@ -64064,7 +62999,6 @@ var require_insert = __commonJS({
 var require_sort = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/sort.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.formatSort = formatSort;
     var error_1 = require_error();
@@ -64163,7 +63097,6 @@ var require_sort = __commonJS({
 var require_update = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/update.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ReplaceOneOperation = exports.UpdateManyOperation = exports.UpdateOneOperation = exports.UpdateOperation = void 0;
     exports.makeUpdateStatement = makeUpdateStatement;
@@ -64347,7 +63280,6 @@ var require_update = __commonJS({
 var require_common3 = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/bulk/common.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.BulkOperationBase = exports.FindOperators = exports.MongoBulkWriteError = exports.WriteError = exports.WriteConcernError = exports.BulkWriteResult = exports.Batch = exports.BatchType = void 0;
     exports.mergeBatchResults = mergeBatchResults;
@@ -65103,7 +64035,6 @@ var require_common3 = __commonJS({
 var require_ordered = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/bulk/ordered.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.OrderedBulkOperation = void 0;
     var BSON = require_bson2();
@@ -65176,7 +64107,6 @@ var require_ordered = __commonJS({
 var require_unordered = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/bulk/unordered.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.UnorderedBulkOperation = void 0;
     var BSON = require_bson2();
@@ -65267,7 +64197,6 @@ var require_unordered = __commonJS({
 var require_mongo_logger = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/mongo_logger.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoLogger = exports.MongoLoggableComponent = exports.SEVERITY_LEVEL_MAP = exports.DEFAULT_MAX_DOCUMENT_LENGTH = exports.SeverityLevel = void 0;
     exports.parseSeverityFromString = parseSeverityFromString;
@@ -65833,7 +64762,6 @@ var require_mongo_logger = __commonJS({
 var require_mongo_types = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/mongo_types.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CancellationToken = exports.TypedEventEmitter = void 0;
     var events_1 = __require("events");
@@ -65887,7 +64815,6 @@ var require_mongo_types = __commonJS({
 var require_get_more = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/get_more.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.GetMoreOperation = void 0;
     var responses_1 = require_responses();
@@ -65949,7 +64876,6 @@ var require_get_more = __commonJS({
 var require_kill_cursors = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/kill_cursors.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.KillCursorsOperation = void 0;
     var responses_1 = require_responses();
@@ -65995,7 +64921,6 @@ var require_kill_cursors = __commonJS({
 var require_metrics = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/metrics.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ConnectionPoolMetrics = void 0;
     var ConnectionPoolMetrics = class _ConnectionPoolMetrics {
@@ -66060,7 +64985,6 @@ var require_metrics = __commonJS({
 var require_transactions = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/transactions.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Transaction = exports.TxnState = void 0;
     exports.isTransactionCommand = isTransactionCommand;
@@ -66194,7 +65118,6 @@ var require_transactions = __commonJS({
 var require_sessions = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/sessions.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ServerSessionPool = exports.ServerSession = exports.ClientSession = void 0;
     exports.maybeClearPinnedConnection = maybeClearPinnedConnection;
@@ -66922,7 +65845,6 @@ var require_sessions = __commonJS({
 var require_abstract_cursor = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cursor/abstract_cursor.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CursorTimeoutContext = exports.AbstractCursor = exports.CursorTimeoutMode = exports.CURSOR_FLAGS = void 0;
     var stream_1 = __require("stream");
@@ -67702,7 +66624,6 @@ var require_abstract_cursor = __commonJS({
 var require_explainable_cursor = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cursor/explainable_cursor.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ExplainableCursor = void 0;
     var abstract_cursor_1 = require_abstract_cursor();
@@ -67731,7 +66652,6 @@ var require_explainable_cursor = __commonJS({
 var require_aggregation_cursor = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cursor/aggregation_cursor.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AggregationCursor = void 0;
     var error_1 = require_error();
@@ -67882,7 +66802,6 @@ var require_aggregation_cursor = __commonJS({
 var require_count = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/count.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CountOperation = void 0;
     var responses_1 = require_responses();
@@ -67932,7 +66851,6 @@ var require_count = __commonJS({
 var require_find = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/find.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.FindOperation = void 0;
     var responses_1 = require_responses();
@@ -68074,7 +66992,6 @@ var require_find = __commonJS({
 var require_find_cursor = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cursor/find_cursor.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.FindCursor = exports.FLAGS = void 0;
     var responses_1 = require_responses();
@@ -68453,7 +67370,6 @@ var require_find_cursor = __commonJS({
 var require_indexes = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/indexes.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ListIndexesOperation = exports.DropIndexOperation = exports.CreateIndexesOperation = void 0;
     var responses_1 = require_responses();
@@ -68638,7 +67554,6 @@ var require_indexes = __commonJS({
 var require_list_indexes_cursor = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cursor/list_indexes_cursor.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ListIndexesCursor = void 0;
     var execute_operation_1 = require_execute_operation();
@@ -68675,7 +67590,6 @@ var require_list_indexes_cursor = __commonJS({
 var require_list_search_indexes_cursor = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cursor/list_search_indexes_cursor.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ListSearchIndexesCursor = void 0;
     var aggregation_cursor_1 = require_aggregation_cursor();
@@ -68694,7 +67608,6 @@ var require_list_search_indexes_cursor = __commonJS({
 var require_distinct = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/distinct.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.DistinctOperation = void 0;
     var responses_1 = require_responses();
@@ -68755,7 +67668,6 @@ var require_distinct = __commonJS({
 var require_estimated_document_count = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/estimated_document_count.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.EstimatedDocumentCountOperation = void 0;
     var responses_1 = require_responses();
@@ -68799,7 +67711,6 @@ var require_estimated_document_count = __commonJS({
 var require_find_and_modify = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/find_and_modify.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.FindOneAndUpdateOperation = exports.FindOneAndReplaceOperation = exports.FindOneAndDeleteOperation = exports.FindAndModifyOperation = exports.ReturnDocument = void 0;
     var responses_1 = require_responses();
@@ -68949,7 +67860,6 @@ var require_find_and_modify = __commonJS({
 var require_rename = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/rename.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.RenameOperation = void 0;
     var responses_1 = require_responses();
@@ -68992,7 +67902,6 @@ var require_rename = __commonJS({
 var require_create = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/search_indexes/create.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CreateSearchIndexesOperation = void 0;
     var responses_1 = require_responses();
@@ -69030,7 +67939,6 @@ var require_create = __commonJS({
 var require_drop = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/search_indexes/drop.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.DropSearchIndexOperation = void 0;
     var responses_1 = require_responses();
@@ -69076,7 +67984,6 @@ var require_drop = __commonJS({
 var require_update2 = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/search_indexes/update.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.UpdateSearchIndexOperation = void 0;
     var responses_1 = require_responses();
@@ -69115,7 +68022,6 @@ var require_update2 = __commonJS({
 var require_collection = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/collection.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Collection = void 0;
     var bson_1 = require_bson2();
@@ -69725,7 +68631,6 @@ var require_collection = __commonJS({
 var require_change_stream_cursor = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cursor/change_stream_cursor.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ChangeStreamCursor = void 0;
     var change_stream_1 = require_change_stream();
@@ -69828,7 +68733,6 @@ var require_change_stream_cursor = __commonJS({
 var require_list_collections = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/list_collections.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ListCollectionsOperation = void 0;
     var responses_1 = require_responses();
@@ -69883,7 +68787,6 @@ var require_list_collections = __commonJS({
 var require_list_collections_cursor = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cursor/list_collections_cursor.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ListCollectionsCursor = void 0;
     var execute_operation_1 = require_execute_operation();
@@ -69922,7 +68825,6 @@ var require_list_collections_cursor = __commonJS({
 var require_run_command_cursor = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cursor/run_command_cursor.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.RunCommandCursor = void 0;
     var error_1 = require_error();
@@ -70020,7 +68922,6 @@ var require_run_command_cursor = __commonJS({
 var require_create_collection = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/create_collection.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CreateCollectionOperation = void 0;
     exports.createCollections = createCollections;
@@ -70129,7 +69030,6 @@ var require_create_collection = __commonJS({
 var require_drop2 = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/drop.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.DropDatabaseOperation = exports.DropCollectionOperation = void 0;
     exports.dropCollections = dropCollections;
@@ -70217,7 +69117,6 @@ var require_drop2 = __commonJS({
 var require_profiling_level = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/profiling_level.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ProfilingLevelOperation = void 0;
     var bson_1 = require_bson2();
@@ -70264,7 +69163,6 @@ var require_profiling_level = __commonJS({
 var require_set_profiling_level = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/set_profiling_level.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.SetProfilingLevelOperation = exports.ProfilingLevel = void 0;
     var responses_1 = require_responses();
@@ -70320,7 +69218,6 @@ var require_set_profiling_level = __commonJS({
 var require_stats = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/stats.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.DbStatsOperation = void 0;
     var responses_1 = require_responses();
@@ -70352,7 +69249,6 @@ var require_stats = __commonJS({
 var require_db5 = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/db.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Db = void 0;
     var admin_1 = require_admin();
@@ -70706,7 +69602,6 @@ var require_db5 = __commonJS({
 var require_auth_provider = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/auth_provider.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AuthProvider = exports.AuthContext = void 0;
     var error_1 = require_error();
@@ -70753,7 +69648,6 @@ var require_auth_provider = __commonJS({
 var require_gssapi = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/gssapi.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.GSSAPI = exports.GSSAPICanonicalizationValue = void 0;
     exports.performGSSAPICanonicalizeHostName = performGSSAPICanonicalizeHostName;
@@ -70888,7 +69782,6 @@ var require_gssapi = __commonJS({
 var require_providers = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/providers.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AUTH_MECHS_AUTH_SRC_EXTERNAL = exports.AuthMechanism = void 0;
     exports.AuthMechanism = Object.freeze({
@@ -70914,7 +69807,6 @@ var require_providers = __commonJS({
 var require_mongo_credentials = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongo_credentials.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoCredentials = exports.DEFAULT_ALLOWED_HOSTS = void 0;
     var error_1 = require_error();
@@ -71250,7 +70142,6 @@ var require_package = __commonJS({
 var require_client_metadata = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/handshake/client_metadata.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.LimitedSizeDocument = void 0;
     exports.isDriverInfoEqual = isDriverInfoEqual;
@@ -71448,7 +70339,6 @@ var require_client_metadata = __commonJS({
 var require_lib4 = __commonJS({
   "artifacts/api-server/node_modules/webidl-conversions/lib/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function makeException(ErrorType, message, options) {
       if (options.globals) {
         ErrorType = options.globals[ErrorType.name];
@@ -71795,7 +70685,6 @@ var require_lib4 = __commonJS({
 var require_utils5 = __commonJS({
   "artifacts/api-server/node_modules/whatwg-url/lib/utils.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function isObject(value) {
       return typeof value === "object" && value !== null || typeof value === "function";
     }
@@ -71961,7 +70850,6 @@ var require_utils5 = __commonJS({
 var require_punycode = __commonJS({
   "artifacts/api-server/node_modules/punycode/punycode.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var maxInt2 = 2147483647;
     var base2 = 36;
     var tMin2 = 1;
@@ -72201,7 +71089,6 @@ var require_punycode = __commonJS({
 var require_regexes = __commonJS({
   "artifacts/api-server/node_modules/tr46/lib/regexes.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var combiningMarks = /[\u0300-\u036F\u0483-\u0489\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED\u0711\u0730-\u074A\u07A6-\u07B0\u07EB-\u07F3\u07FD\u0816-\u0819\u081B-\u0823\u0825-\u0827\u0829-\u082D\u0859-\u085B\u0897-\u089F\u08CA-\u08E1\u08E3-\u0903\u093A-\u093C\u093E-\u094F\u0951-\u0957\u0962\u0963\u0981-\u0983\u09BC\u09BE-\u09C4\u09C7\u09C8\u09CB-\u09CD\u09D7\u09E2\u09E3\u09FE\u0A01-\u0A03\u0A3C\u0A3E-\u0A42\u0A47\u0A48\u0A4B-\u0A4D\u0A51\u0A70\u0A71\u0A75\u0A81-\u0A83\u0ABC\u0ABE-\u0AC5\u0AC7-\u0AC9\u0ACB-\u0ACD\u0AE2\u0AE3\u0AFA-\u0AFF\u0B01-\u0B03\u0B3C\u0B3E-\u0B44\u0B47\u0B48\u0B4B-\u0B4D\u0B55-\u0B57\u0B62\u0B63\u0B82\u0BBE-\u0BC2\u0BC6-\u0BC8\u0BCA-\u0BCD\u0BD7\u0C00-\u0C04\u0C3C\u0C3E-\u0C44\u0C46-\u0C48\u0C4A-\u0C4D\u0C55\u0C56\u0C62\u0C63\u0C81-\u0C83\u0CBC\u0CBE-\u0CC4\u0CC6-\u0CC8\u0CCA-\u0CCD\u0CD5\u0CD6\u0CE2\u0CE3\u0CF3\u0D00-\u0D03\u0D3B\u0D3C\u0D3E-\u0D44\u0D46-\u0D48\u0D4A-\u0D4D\u0D57\u0D62\u0D63\u0D81-\u0D83\u0DCA\u0DCF-\u0DD4\u0DD6\u0DD8-\u0DDF\u0DF2\u0DF3\u0E31\u0E34-\u0E3A\u0E47-\u0E4E\u0EB1\u0EB4-\u0EBC\u0EC8-\u0ECE\u0F18\u0F19\u0F35\u0F37\u0F39\u0F3E\u0F3F\u0F71-\u0F84\u0F86\u0F87\u0F8D-\u0F97\u0F99-\u0FBC\u0FC6\u102B-\u103E\u1056-\u1059\u105E-\u1060\u1062-\u1064\u1067-\u106D\u1071-\u1074\u1082-\u108D\u108F\u109A-\u109D\u135D-\u135F\u1712-\u1715\u1732-\u1734\u1752\u1753\u1772\u1773\u17B4-\u17D3\u17DD\u180B-\u180D\u180F\u1885\u1886\u18A9\u1920-\u192B\u1930-\u193B\u1A17-\u1A1B\u1A55-\u1A5E\u1A60-\u1A7C\u1A7F\u1AB0-\u1ACE\u1B00-\u1B04\u1B34-\u1B44\u1B6B-\u1B73\u1B80-\u1B82\u1BA1-\u1BAD\u1BE6-\u1BF3\u1C24-\u1C37\u1CD0-\u1CD2\u1CD4-\u1CE8\u1CED\u1CF4\u1CF7-\u1CF9\u1DC0-\u1DFF\u20D0-\u20F0\u2CEF-\u2CF1\u2D7F\u2DE0-\u2DFF\u302A-\u302F\u3099\u309A\uA66F-\uA672\uA674-\uA67D\uA69E\uA69F\uA6F0\uA6F1\uA802\uA806\uA80B\uA823-\uA827\uA82C\uA880\uA881\uA8B4-\uA8C5\uA8E0-\uA8F1\uA8FF\uA926-\uA92D\uA947-\uA953\uA980-\uA983\uA9B3-\uA9C0\uA9E5\uAA29-\uAA36\uAA43\uAA4C\uAA4D\uAA7B-\uAA7D\uAAB0\uAAB2-\uAAB4\uAAB7\uAAB8\uAABE\uAABF\uAAC1\uAAEB-\uAAEF\uAAF5\uAAF6\uABE3-\uABEA\uABEC\uABED\uFB1E\uFE00-\uFE0F\uFE20-\uFE2F\u{101FD}\u{102E0}\u{10376}-\u{1037A}\u{10A01}-\u{10A03}\u{10A05}\u{10A06}\u{10A0C}-\u{10A0F}\u{10A38}-\u{10A3A}\u{10A3F}\u{10AE5}\u{10AE6}\u{10D24}-\u{10D27}\u{10D69}-\u{10D6D}\u{10EAB}\u{10EAC}\u{10EFC}-\u{10EFF}\u{10F46}-\u{10F50}\u{10F82}-\u{10F85}\u{11000}-\u{11002}\u{11038}-\u{11046}\u{11070}\u{11073}\u{11074}\u{1107F}-\u{11082}\u{110B0}-\u{110BA}\u{110C2}\u{11100}-\u{11102}\u{11127}-\u{11134}\u{11145}\u{11146}\u{11173}\u{11180}-\u{11182}\u{111B3}-\u{111C0}\u{111C9}-\u{111CC}\u{111CE}\u{111CF}\u{1122C}-\u{11237}\u{1123E}\u{11241}\u{112DF}-\u{112EA}\u{11300}-\u{11303}\u{1133B}\u{1133C}\u{1133E}-\u{11344}\u{11347}\u{11348}\u{1134B}-\u{1134D}\u{11357}\u{11362}\u{11363}\u{11366}-\u{1136C}\u{11370}-\u{11374}\u{113B8}-\u{113C0}\u{113C2}\u{113C5}\u{113C7}-\u{113CA}\u{113CC}-\u{113D0}\u{113D2}\u{113E1}\u{113E2}\u{11435}-\u{11446}\u{1145E}\u{114B0}-\u{114C3}\u{115AF}-\u{115B5}\u{115B8}-\u{115C0}\u{115DC}\u{115DD}\u{11630}-\u{11640}\u{116AB}-\u{116B7}\u{1171D}-\u{1172B}\u{1182C}-\u{1183A}\u{11930}-\u{11935}\u{11937}\u{11938}\u{1193B}-\u{1193E}\u{11940}\u{11942}\u{11943}\u{119D1}-\u{119D7}\u{119DA}-\u{119E0}\u{119E4}\u{11A01}-\u{11A0A}\u{11A33}-\u{11A39}\u{11A3B}-\u{11A3E}\u{11A47}\u{11A51}-\u{11A5B}\u{11A8A}-\u{11A99}\u{11C2F}-\u{11C36}\u{11C38}-\u{11C3F}\u{11C92}-\u{11CA7}\u{11CA9}-\u{11CB6}\u{11D31}-\u{11D36}\u{11D3A}\u{11D3C}\u{11D3D}\u{11D3F}-\u{11D45}\u{11D47}\u{11D8A}-\u{11D8E}\u{11D90}\u{11D91}\u{11D93}-\u{11D97}\u{11EF3}-\u{11EF6}\u{11F00}\u{11F01}\u{11F03}\u{11F34}-\u{11F3A}\u{11F3E}-\u{11F42}\u{11F5A}\u{13440}\u{13447}-\u{13455}\u{1611E}-\u{1612F}\u{16AF0}-\u{16AF4}\u{16B30}-\u{16B36}\u{16F4F}\u{16F51}-\u{16F87}\u{16F8F}-\u{16F92}\u{16FE4}\u{16FF0}\u{16FF1}\u{1BC9D}\u{1BC9E}\u{1CF00}-\u{1CF2D}\u{1CF30}-\u{1CF46}\u{1D165}-\u{1D169}\u{1D16D}-\u{1D172}\u{1D17B}-\u{1D182}\u{1D185}-\u{1D18B}\u{1D1AA}-\u{1D1AD}\u{1D242}-\u{1D244}\u{1DA00}-\u{1DA36}\u{1DA3B}-\u{1DA6C}\u{1DA75}\u{1DA84}\u{1DA9B}-\u{1DA9F}\u{1DAA1}-\u{1DAAF}\u{1E000}-\u{1E006}\u{1E008}-\u{1E018}\u{1E01B}-\u{1E021}\u{1E023}\u{1E024}\u{1E026}-\u{1E02A}\u{1E08F}\u{1E130}-\u{1E136}\u{1E2AE}\u{1E2EC}-\u{1E2EF}\u{1E4EC}-\u{1E4EF}\u{1E5EE}\u{1E5EF}\u{1E8D0}-\u{1E8D6}\u{1E944}-\u{1E94A}\u{E0100}-\u{E01EF}]/u;
     var combiningClassVirama = /[\u094D\u09CD\u0A4D\u0ACD\u0B4D\u0BCD\u0C4D\u0CCD\u0D3B\u0D3C\u0D4D\u0DCA\u0E3A\u0EBA\u0F84\u1039\u103A\u1714\u1715\u1734\u17D2\u1A60\u1B44\u1BAA\u1BAB\u1BF2\u1BF3\u2D7F\uA806\uA82C\uA8C4\uA953\uA9C0\uAAF6\uABED\u{10A3F}\u{11046}\u{11070}\u{1107F}\u{110B9}\u{11133}\u{11134}\u{111C0}\u{11235}\u{112EA}\u{1134D}\u{113CE}-\u{113D0}\u{11442}\u{114C2}\u{115BF}\u{1163F}\u{116B6}\u{1172B}\u{11839}\u{1193D}\u{1193E}\u{119E0}\u{11A34}\u{11A47}\u{11A99}\u{11C3F}\u{11D44}\u{11D45}\u{11D97}\u{11F41}\u{11F42}\u{1612F}]/u;
     var validZWNJ = /[\u0620\u0626\u0628\u062A-\u062E\u0633-\u063F\u0641-\u0647\u0649\u064A\u066E\u066F\u0678-\u0687\u069A-\u06BF\u06C1\u06C2\u06CC\u06CE\u06D0\u06D1\u06FA-\u06FC\u06FF\u0712-\u0714\u071A-\u071D\u071F-\u0727\u0729\u072B\u072D\u072E\u074E-\u0758\u075C-\u076A\u076D-\u0770\u0772\u0775-\u0777\u077A-\u077F\u07CA-\u07EA\u0841-\u0845\u0848\u084A-\u0853\u0855\u0860\u0862-\u0865\u0868\u0886\u0889-\u088D\u08A0-\u08A9\u08AF\u08B0\u08B3-\u08B8\u08BA-\u08C8\u1807\u1820-\u1878\u1887-\u18A8\u18AA\uA840-\uA872\u{10AC0}-\u{10AC4}\u{10ACD}\u{10AD3}-\u{10ADC}\u{10ADE}-\u{10AE0}\u{10AEB}-\u{10AEE}\u{10B80}\u{10B82}\u{10B86}-\u{10B88}\u{10B8A}\u{10B8B}\u{10B8D}\u{10B90}\u{10BAD}\u{10BAE}\u{10D00}-\u{10D21}\u{10D23}\u{10EC3}\u{10EC4}\u{10F30}-\u{10F32}\u{10F34}-\u{10F44}\u{10F51}-\u{10F53}\u{10F70}-\u{10F73}\u{10F76}-\u{10F81}\u{10FB0}\u{10FB2}\u{10FB3}\u{10FB8}\u{10FBB}\u{10FBC}\u{10FBE}\u{10FBF}\u{10FC1}\u{10FC4}\u{10FCA}\u{10FCB}\u{1E900}-\u{1E943}][\xAD\u0300-\u036F\u0483-\u0489\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7\u0610-\u061A\u061C\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED\u070F\u0711\u0730-\u074A\u07A6-\u07B0\u07EB-\u07F3\u07FD\u0816-\u0819\u081B-\u0823\u0825-\u0827\u0829-\u082D\u0859-\u085B\u0897-\u089F\u08CA-\u08E1\u08E3-\u0902\u093A\u093C\u0941-\u0948\u094D\u0951-\u0957\u0962\u0963\u0981\u09BC\u09C1-\u09C4\u09CD\u09E2\u09E3\u09FE\u0A01\u0A02\u0A3C\u0A41\u0A42\u0A47\u0A48\u0A4B-\u0A4D\u0A51\u0A70\u0A71\u0A75\u0A81\u0A82\u0ABC\u0AC1-\u0AC5\u0AC7\u0AC8\u0ACD\u0AE2\u0AE3\u0AFA-\u0AFF\u0B01\u0B3C\u0B3F\u0B41-\u0B44\u0B4D\u0B55\u0B56\u0B62\u0B63\u0B82\u0BC0\u0BCD\u0C00\u0C04\u0C3C\u0C3E-\u0C40\u0C46-\u0C48\u0C4A-\u0C4D\u0C55\u0C56\u0C62\u0C63\u0C81\u0CBC\u0CBF\u0CC6\u0CCC\u0CCD\u0CE2\u0CE3\u0D00\u0D01\u0D3B\u0D3C\u0D41-\u0D44\u0D4D\u0D62\u0D63\u0D81\u0DCA\u0DD2-\u0DD4\u0DD6\u0E31\u0E34-\u0E3A\u0E47-\u0E4E\u0EB1\u0EB4-\u0EBC\u0EC8-\u0ECE\u0F18\u0F19\u0F35\u0F37\u0F39\u0F71-\u0F7E\u0F80-\u0F84\u0F86\u0F87\u0F8D-\u0F97\u0F99-\u0FBC\u0FC6\u102D-\u1030\u1032-\u1037\u1039\u103A\u103D\u103E\u1058\u1059\u105E-\u1060\u1071-\u1074\u1082\u1085\u1086\u108D\u109D\u135D-\u135F\u1712-\u1714\u1732\u1733\u1752\u1753\u1772\u1773\u17B4\u17B5\u17B7-\u17BD\u17C6\u17C9-\u17D3\u17DD\u180B-\u180D\u180F\u1885\u1886\u18A9\u1920-\u1922\u1927\u1928\u1932\u1939-\u193B\u1A17\u1A18\u1A1B\u1A56\u1A58-\u1A5E\u1A60\u1A62\u1A65-\u1A6C\u1A73-\u1A7C\u1A7F\u1AB0-\u1ACE\u1B00-\u1B03\u1B34\u1B36-\u1B3A\u1B3C\u1B42\u1B6B-\u1B73\u1B80\u1B81\u1BA2-\u1BA5\u1BA8\u1BA9\u1BAB-\u1BAD\u1BE6\u1BE8\u1BE9\u1BED\u1BEF-\u1BF1\u1C2C-\u1C33\u1C36\u1C37\u1CD0-\u1CD2\u1CD4-\u1CE0\u1CE2-\u1CE8\u1CED\u1CF4\u1CF8\u1CF9\u1DC0-\u1DFF\u200B\u200E\u200F\u202A-\u202E\u2060-\u2064\u206A-\u206F\u20D0-\u20F0\u2CEF-\u2CF1\u2D7F\u2DE0-\u2DFF\u302A-\u302D\u3099\u309A\uA66F-\uA672\uA674-\uA67D\uA69E\uA69F\uA6F0\uA6F1\uA802\uA806\uA80B\uA825\uA826\uA82C\uA8C4\uA8C5\uA8E0-\uA8F1\uA8FF\uA926-\uA92D\uA947-\uA951\uA980-\uA982\uA9B3\uA9B6-\uA9B9\uA9BC\uA9BD\uA9E5\uAA29-\uAA2E\uAA31\uAA32\uAA35\uAA36\uAA43\uAA4C\uAA7C\uAAB0\uAAB2-\uAAB4\uAAB7\uAAB8\uAABE\uAABF\uAAC1\uAAEC\uAAED\uAAF6\uABE5\uABE8\uABED\uFB1E\uFE00-\uFE0F\uFE20-\uFE2F\uFEFF\uFFF9-\uFFFB\u{101FD}\u{102E0}\u{10376}-\u{1037A}\u{10A01}-\u{10A03}\u{10A05}\u{10A06}\u{10A0C}-\u{10A0F}\u{10A38}-\u{10A3A}\u{10A3F}\u{10AE5}\u{10AE6}\u{10D24}-\u{10D27}\u{10D69}-\u{10D6D}\u{10EAB}\u{10EAC}\u{10EFC}-\u{10EFF}\u{10F46}-\u{10F50}\u{10F82}-\u{10F85}\u{11001}\u{11038}-\u{11046}\u{11070}\u{11073}\u{11074}\u{1107F}-\u{11081}\u{110B3}-\u{110B6}\u{110B9}\u{110BA}\u{110C2}\u{11100}-\u{11102}\u{11127}-\u{1112B}\u{1112D}-\u{11134}\u{11173}\u{11180}\u{11181}\u{111B6}-\u{111BE}\u{111C9}-\u{111CC}\u{111CF}\u{1122F}-\u{11231}\u{11234}\u{11236}\u{11237}\u{1123E}\u{11241}\u{112DF}\u{112E3}-\u{112EA}\u{11300}\u{11301}\u{1133B}\u{1133C}\u{11340}\u{11366}-\u{1136C}\u{11370}-\u{11374}\u{113BB}-\u{113C0}\u{113CE}\u{113D0}\u{113D2}\u{113E1}\u{113E2}\u{11438}-\u{1143F}\u{11442}-\u{11444}\u{11446}\u{1145E}\u{114B3}-\u{114B8}\u{114BA}\u{114BF}\u{114C0}\u{114C2}\u{114C3}\u{115B2}-\u{115B5}\u{115BC}\u{115BD}\u{115BF}\u{115C0}\u{115DC}\u{115DD}\u{11633}-\u{1163A}\u{1163D}\u{1163F}\u{11640}\u{116AB}\u{116AD}\u{116B0}-\u{116B5}\u{116B7}\u{1171D}\u{1171F}\u{11722}-\u{11725}\u{11727}-\u{1172B}\u{1182F}-\u{11837}\u{11839}\u{1183A}\u{1193B}\u{1193C}\u{1193E}\u{11943}\u{119D4}-\u{119D7}\u{119DA}\u{119DB}\u{119E0}\u{11A01}-\u{11A0A}\u{11A33}-\u{11A38}\u{11A3B}-\u{11A3E}\u{11A47}\u{11A51}-\u{11A56}\u{11A59}-\u{11A5B}\u{11A8A}-\u{11A96}\u{11A98}\u{11A99}\u{11C30}-\u{11C36}\u{11C38}-\u{11C3D}\u{11C3F}\u{11C92}-\u{11CA7}\u{11CAA}-\u{11CB0}\u{11CB2}\u{11CB3}\u{11CB5}\u{11CB6}\u{11D31}-\u{11D36}\u{11D3A}\u{11D3C}\u{11D3D}\u{11D3F}-\u{11D45}\u{11D47}\u{11D90}\u{11D91}\u{11D95}\u{11D97}\u{11EF3}\u{11EF4}\u{11F00}\u{11F01}\u{11F36}-\u{11F3A}\u{11F40}\u{11F42}\u{11F5A}\u{13430}-\u{13440}\u{13447}-\u{13455}\u{1611E}-\u{16129}\u{1612D}-\u{1612F}\u{16AF0}-\u{16AF4}\u{16B30}-\u{16B36}\u{16F4F}\u{16F8F}-\u{16F92}\u{16FE4}\u{1BC9D}\u{1BC9E}\u{1BCA0}-\u{1BCA3}\u{1CF00}-\u{1CF2D}\u{1CF30}-\u{1CF46}\u{1D167}-\u{1D169}\u{1D173}-\u{1D182}\u{1D185}-\u{1D18B}\u{1D1AA}-\u{1D1AD}\u{1D242}-\u{1D244}\u{1DA00}-\u{1DA36}\u{1DA3B}-\u{1DA6C}\u{1DA75}\u{1DA84}\u{1DA9B}-\u{1DA9F}\u{1DAA1}-\u{1DAAF}\u{1E000}-\u{1E006}\u{1E008}-\u{1E018}\u{1E01B}-\u{1E021}\u{1E023}\u{1E024}\u{1E026}-\u{1E02A}\u{1E08F}\u{1E130}-\u{1E136}\u{1E2AE}\u{1E2EC}-\u{1E2EF}\u{1E4EC}-\u{1E4EF}\u{1E5EE}\u{1E5EF}\u{1E8D0}-\u{1E8D6}\u{1E944}-\u{1E94B}\u{E0001}\u{E0020}-\u{E007F}\u{E0100}-\u{E01EF}]*\u200C[\xAD\u0300-\u036F\u0483-\u0489\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7\u0610-\u061A\u061C\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED\u070F\u0711\u0730-\u074A\u07A6-\u07B0\u07EB-\u07F3\u07FD\u0816-\u0819\u081B-\u0823\u0825-\u0827\u0829-\u082D\u0859-\u085B\u0897-\u089F\u08CA-\u08E1\u08E3-\u0902\u093A\u093C\u0941-\u0948\u094D\u0951-\u0957\u0962\u0963\u0981\u09BC\u09C1-\u09C4\u09CD\u09E2\u09E3\u09FE\u0A01\u0A02\u0A3C\u0A41\u0A42\u0A47\u0A48\u0A4B-\u0A4D\u0A51\u0A70\u0A71\u0A75\u0A81\u0A82\u0ABC\u0AC1-\u0AC5\u0AC7\u0AC8\u0ACD\u0AE2\u0AE3\u0AFA-\u0AFF\u0B01\u0B3C\u0B3F\u0B41-\u0B44\u0B4D\u0B55\u0B56\u0B62\u0B63\u0B82\u0BC0\u0BCD\u0C00\u0C04\u0C3C\u0C3E-\u0C40\u0C46-\u0C48\u0C4A-\u0C4D\u0C55\u0C56\u0C62\u0C63\u0C81\u0CBC\u0CBF\u0CC6\u0CCC\u0CCD\u0CE2\u0CE3\u0D00\u0D01\u0D3B\u0D3C\u0D41-\u0D44\u0D4D\u0D62\u0D63\u0D81\u0DCA\u0DD2-\u0DD4\u0DD6\u0E31\u0E34-\u0E3A\u0E47-\u0E4E\u0EB1\u0EB4-\u0EBC\u0EC8-\u0ECE\u0F18\u0F19\u0F35\u0F37\u0F39\u0F71-\u0F7E\u0F80-\u0F84\u0F86\u0F87\u0F8D-\u0F97\u0F99-\u0FBC\u0FC6\u102D-\u1030\u1032-\u1037\u1039\u103A\u103D\u103E\u1058\u1059\u105E-\u1060\u1071-\u1074\u1082\u1085\u1086\u108D\u109D\u135D-\u135F\u1712-\u1714\u1732\u1733\u1752\u1753\u1772\u1773\u17B4\u17B5\u17B7-\u17BD\u17C6\u17C9-\u17D3\u17DD\u180B-\u180D\u180F\u1885\u1886\u18A9\u1920-\u1922\u1927\u1928\u1932\u1939-\u193B\u1A17\u1A18\u1A1B\u1A56\u1A58-\u1A5E\u1A60\u1A62\u1A65-\u1A6C\u1A73-\u1A7C\u1A7F\u1AB0-\u1ACE\u1B00-\u1B03\u1B34\u1B36-\u1B3A\u1B3C\u1B42\u1B6B-\u1B73\u1B80\u1B81\u1BA2-\u1BA5\u1BA8\u1BA9\u1BAB-\u1BAD\u1BE6\u1BE8\u1BE9\u1BED\u1BEF-\u1BF1\u1C2C-\u1C33\u1C36\u1C37\u1CD0-\u1CD2\u1CD4-\u1CE0\u1CE2-\u1CE8\u1CED\u1CF4\u1CF8\u1CF9\u1DC0-\u1DFF\u200B\u200E\u200F\u202A-\u202E\u2060-\u2064\u206A-\u206F\u20D0-\u20F0\u2CEF-\u2CF1\u2D7F\u2DE0-\u2DFF\u302A-\u302D\u3099\u309A\uA66F-\uA672\uA674-\uA67D\uA69E\uA69F\uA6F0\uA6F1\uA802\uA806\uA80B\uA825\uA826\uA82C\uA8C4\uA8C5\uA8E0-\uA8F1\uA8FF\uA926-\uA92D\uA947-\uA951\uA980-\uA982\uA9B3\uA9B6-\uA9B9\uA9BC\uA9BD\uA9E5\uAA29-\uAA2E\uAA31\uAA32\uAA35\uAA36\uAA43\uAA4C\uAA7C\uAAB0\uAAB2-\uAAB4\uAAB7\uAAB8\uAABE\uAABF\uAAC1\uAAEC\uAAED\uAAF6\uABE5\uABE8\uABED\uFB1E\uFE00-\uFE0F\uFE20-\uFE2F\uFEFF\uFFF9-\uFFFB\u{101FD}\u{102E0}\u{10376}-\u{1037A}\u{10A01}-\u{10A03}\u{10A05}\u{10A06}\u{10A0C}-\u{10A0F}\u{10A38}-\u{10A3A}\u{10A3F}\u{10AE5}\u{10AE6}\u{10D24}-\u{10D27}\u{10D69}-\u{10D6D}\u{10EAB}\u{10EAC}\u{10EFC}-\u{10EFF}\u{10F46}-\u{10F50}\u{10F82}-\u{10F85}\u{11001}\u{11038}-\u{11046}\u{11070}\u{11073}\u{11074}\u{1107F}-\u{11081}\u{110B3}-\u{110B6}\u{110B9}\u{110BA}\u{110C2}\u{11100}-\u{11102}\u{11127}-\u{1112B}\u{1112D}-\u{11134}\u{11173}\u{11180}\u{11181}\u{111B6}-\u{111BE}\u{111C9}-\u{111CC}\u{111CF}\u{1122F}-\u{11231}\u{11234}\u{11236}\u{11237}\u{1123E}\u{11241}\u{112DF}\u{112E3}-\u{112EA}\u{11300}\u{11301}\u{1133B}\u{1133C}\u{11340}\u{11366}-\u{1136C}\u{11370}-\u{11374}\u{113BB}-\u{113C0}\u{113CE}\u{113D0}\u{113D2}\u{113E1}\u{113E2}\u{11438}-\u{1143F}\u{11442}-\u{11444}\u{11446}\u{1145E}\u{114B3}-\u{114B8}\u{114BA}\u{114BF}\u{114C0}\u{114C2}\u{114C3}\u{115B2}-\u{115B5}\u{115BC}\u{115BD}\u{115BF}\u{115C0}\u{115DC}\u{115DD}\u{11633}-\u{1163A}\u{1163D}\u{1163F}\u{11640}\u{116AB}\u{116AD}\u{116B0}-\u{116B5}\u{116B7}\u{1171D}\u{1171F}\u{11722}-\u{11725}\u{11727}-\u{1172B}\u{1182F}-\u{11837}\u{11839}\u{1183A}\u{1193B}\u{1193C}\u{1193E}\u{11943}\u{119D4}-\u{119D7}\u{119DA}\u{119DB}\u{119E0}\u{11A01}-\u{11A0A}\u{11A33}-\u{11A38}\u{11A3B}-\u{11A3E}\u{11A47}\u{11A51}-\u{11A56}\u{11A59}-\u{11A5B}\u{11A8A}-\u{11A96}\u{11A98}\u{11A99}\u{11C30}-\u{11C36}\u{11C38}-\u{11C3D}\u{11C3F}\u{11C92}-\u{11CA7}\u{11CAA}-\u{11CB0}\u{11CB2}\u{11CB3}\u{11CB5}\u{11CB6}\u{11D31}-\u{11D36}\u{11D3A}\u{11D3C}\u{11D3D}\u{11D3F}-\u{11D45}\u{11D47}\u{11D90}\u{11D91}\u{11D95}\u{11D97}\u{11EF3}\u{11EF4}\u{11F00}\u{11F01}\u{11F36}-\u{11F3A}\u{11F40}\u{11F42}\u{11F5A}\u{13430}-\u{13440}\u{13447}-\u{13455}\u{1611E}-\u{16129}\u{1612D}-\u{1612F}\u{16AF0}-\u{16AF4}\u{16B30}-\u{16B36}\u{16F4F}\u{16F8F}-\u{16F92}\u{16FE4}\u{1BC9D}\u{1BC9E}\u{1BCA0}-\u{1BCA3}\u{1CF00}-\u{1CF2D}\u{1CF30}-\u{1CF46}\u{1D167}-\u{1D169}\u{1D173}-\u{1D182}\u{1D185}-\u{1D18B}\u{1D1AA}-\u{1D1AD}\u{1D242}-\u{1D244}\u{1DA00}-\u{1DA36}\u{1DA3B}-\u{1DA6C}\u{1DA75}\u{1DA84}\u{1DA9B}-\u{1DA9F}\u{1DAA1}-\u{1DAAF}\u{1E000}-\u{1E006}\u{1E008}-\u{1E018}\u{1E01B}-\u{1E021}\u{1E023}\u{1E024}\u{1E026}-\u{1E02A}\u{1E08F}\u{1E130}-\u{1E136}\u{1E2AE}\u{1E2EC}-\u{1E2EF}\u{1E4EC}-\u{1E4EF}\u{1E5EE}\u{1E5EF}\u{1E8D0}-\u{1E8D6}\u{1E944}-\u{1E94B}\u{E0001}\u{E0020}-\u{E007F}\u{E0100}-\u{E01EF}]*[\u0620\u0622-\u063F\u0641-\u064A\u066E\u066F\u0671-\u0673\u0675-\u06D3\u06D5\u06EE\u06EF\u06FA-\u06FC\u06FF\u0710\u0712-\u072F\u074D-\u077F\u07CA-\u07EA\u0840-\u0858\u0860\u0862-\u0865\u0867-\u086A\u0870-\u0882\u0886\u0889-\u088E\u08A0-\u08AC\u08AE-\u08C8\u1807\u1820-\u1878\u1887-\u18A8\u18AA\uA840-\uA871\u{10AC0}-\u{10AC5}\u{10AC7}\u{10AC9}\u{10ACA}\u{10ACE}-\u{10AD6}\u{10AD8}-\u{10AE1}\u{10AE4}\u{10AEB}-\u{10AEF}\u{10B80}-\u{10B91}\u{10BA9}-\u{10BAE}\u{10D01}-\u{10D23}\u{10EC2}-\u{10EC4}\u{10F30}-\u{10F44}\u{10F51}-\u{10F54}\u{10F70}-\u{10F81}\u{10FB0}\u{10FB2}-\u{10FB6}\u{10FB8}-\u{10FBF}\u{10FC1}-\u{10FC4}\u{10FC9}\u{10FCA}\u{1E900}-\u{1E943}]/u;
@@ -72242,7 +71129,6 @@ var require_mappingTable = __commonJS({
 var require_statusMapping = __commonJS({
   "artifacts/api-server/node_modules/tr46/lib/statusMapping.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports.STATUS_MAPPING = {
       mapped: 1,
       valid: 2,
@@ -72257,7 +71143,6 @@ var require_statusMapping = __commonJS({
 var require_tr46 = __commonJS({
   "artifacts/api-server/node_modules/tr46/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var punycode = require_punycode();
     var regexes = require_regexes();
     var mappingTable = require_mappingTable();
@@ -72536,7 +71421,6 @@ var require_tr46 = __commonJS({
 var require_infra = __commonJS({
   "artifacts/api-server/node_modules/whatwg-url/lib/infra.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function isASCIIDigit(c) {
       return c >= 48 && c <= 57;
     }
@@ -72562,7 +71446,6 @@ var require_infra = __commonJS({
 var require_encoding2 = __commonJS({
   "artifacts/api-server/node_modules/whatwg-url/lib/encoding.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var utf8Encoder = new TextEncoder();
     var utf8Decoder = new TextDecoder("utf-8", { ignoreBOM: true });
     function utf8Encode(string) {
@@ -72582,7 +71465,6 @@ var require_encoding2 = __commonJS({
 var require_percent_encoding = __commonJS({
   "artifacts/api-server/node_modules/whatwg-url/lib/percent-encoding.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { isASCIIHex } = require_infra();
     var { utf8Encode } = require_encoding2();
     function p(char) {
@@ -72692,7 +71574,6 @@ var require_percent_encoding = __commonJS({
 var require_url_state_machine = __commonJS({
   "artifacts/api-server/node_modules/whatwg-url/lib/url-state-machine.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var tr46 = require_tr46();
     var infra = require_infra();
     var { utf8DecodeWithoutBOM } = require_encoding2();
@@ -73744,7 +72625,6 @@ var require_url_state_machine = __commonJS({
 var require_urlencoded2 = __commonJS({
   "artifacts/api-server/node_modules/whatwg-url/lib/urlencoded.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { utf8Encode, utf8DecodeWithoutBOM } = require_encoding2();
     var { percentDecodeBytes, utf8PercentEncodeString, isURLEncodedPercentEncode } = require_percent_encoding();
     function p(char) {
@@ -73822,7 +72702,6 @@ var require_urlencoded2 = __commonJS({
 var require_Function = __commonJS({
   "artifacts/api-server/node_modules/whatwg-url/lib/Function.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var conversions = require_lib4();
     var utils = require_utils5();
     exports.convert = (globalObject, value, { context = "The provided value" } = {}) => {
@@ -73858,7 +72737,6 @@ var require_Function = __commonJS({
 var require_URLSearchParams_impl = __commonJS({
   "artifacts/api-server/node_modules/whatwg-url/lib/URLSearchParams-impl.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var urlencoded = require_urlencoded2();
     exports.implementation = class URLSearchParamsImpl {
       constructor(globalObject, constructorArgs, { doNotStripQMark = false }) {
@@ -73983,7 +72861,6 @@ var require_URLSearchParams_impl = __commonJS({
 var require_URLSearchParams = __commonJS({
   "artifacts/api-server/node_modules/whatwg-url/lib/URLSearchParams.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var conversions = require_lib4();
     var utils = require_utils5();
     var Function2 = require_Function();
@@ -74435,7 +73312,6 @@ var require_URLSearchParams = __commonJS({
 var require_URL_impl = __commonJS({
   "artifacts/api-server/node_modules/whatwg-url/lib/URL-impl.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var usm = require_url_state_machine();
     var urlencoded = require_urlencoded2();
     var URLSearchParams2 = require_URLSearchParams();
@@ -74623,7 +73499,6 @@ var require_URL_impl = __commonJS({
 var require_URL = __commonJS({
   "artifacts/api-server/node_modules/whatwg-url/lib/URL.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var conversions = require_lib4();
     var utils = require_utils5();
     var implSymbol = utils.implSymbol;
@@ -75026,7 +73901,6 @@ var require_URL = __commonJS({
 var require_webidl2js_wrapper = __commonJS({
   "artifacts/api-server/node_modules/whatwg-url/webidl2js-wrapper.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var URL2 = require_URL();
     var URLSearchParams2 = require_URLSearchParams();
     exports.URL = URL2;
@@ -75038,7 +73912,6 @@ var require_webidl2js_wrapper = __commonJS({
 var require_whatwg_url = __commonJS({
   "artifacts/api-server/node_modules/whatwg-url/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { URL: URL2, URLSearchParams: URLSearchParams2 } = require_webidl2js_wrapper();
     var urlStateMachine = require_url_state_machine();
     var percentEncoding = require_percent_encoding();
@@ -75067,7 +73940,6 @@ var require_whatwg_url = __commonJS({
 var require_redact = __commonJS({
   "artifacts/api-server/node_modules/mongodb-connection-string-url/lib/redact.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var __createBinding = exports && exports.__createBinding || (Object.create ? (function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m, k);
@@ -75169,7 +74041,6 @@ var require_redact = __commonJS({
 var require_lib5 = __commonJS({
   "artifacts/api-server/node_modules/mongodb-connection-string-url/lib/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CommaAndColonSeparatedRecord = exports.ConnectionString = exports.redactConnectionString = void 0;
     var whatwg_url_1 = require_whatwg_url();
@@ -75415,7 +74286,6 @@ var require_lib5 = __commonJS({
 var require_errors = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/errors.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoCryptKMSRequestNetworkTimeoutError = exports.MongoCryptAzureKMSRequestError = exports.MongoCryptCreateEncryptedCollectionError = exports.MongoCryptCreateDataKeyError = exports.MongoCryptInvalidArgumentError = exports.defaultErrorWrapper = exports.MongoCryptError = void 0;
     var error_1 = require_error();
@@ -75537,7 +74407,6 @@ var require_errors = __commonJS({
 var require_aws_temporary_credentials = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/aws_temporary_credentials.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AWSSDKCredentialProvider = void 0;
     var process2 = __require("process");
@@ -75618,7 +74487,6 @@ var require_aws_temporary_credentials = __commonJS({
 var require_aws = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/providers/aws.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.loadAWSCredentials = loadAWSCredentials;
     var aws_temporary_credentials_1 = require_aws_temporary_credentials();
@@ -75639,7 +74507,6 @@ var require_aws = __commonJS({
 var require_azure = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/providers/azure.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.tokenCache = exports.AzureCredentialCache = exports.AZURE_BASE_URL = void 0;
     exports.addAzureParams = addAzureParams;
@@ -75744,7 +74611,6 @@ var require_azure = __commonJS({
 var require_gcp = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/providers/gcp.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.loadGCPCredentials = loadGCPCredentials;
     var deps_1 = require_deps();
@@ -75765,7 +74631,6 @@ var require_gcp = __commonJS({
 var require_providers2 = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/providers/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.isEmptyCredentials = isEmptyCredentials;
     exports.refreshKMSCredentials = refreshKMSCredentials;
@@ -75799,7 +74664,6 @@ var require_providers2 = __commonJS({
 var require_state_machine = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/state_machine.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.StateMachine = void 0;
     var fs5 = __require("fs/promises");
@@ -76215,7 +75079,6 @@ var require_state_machine = __commonJS({
 var require_client_encryption = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/client_encryption.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ClientEncryption = void 0;
     exports.autoSelectSocketOptions = autoSelectSocketOptions;
@@ -76790,7 +75653,6 @@ var require_client_encryption = __commonJS({
 var require_mongocryptd_manager = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/mongocryptd_manager.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongocryptdManager = void 0;
     var error_1 = require_error();
@@ -76854,7 +75716,6 @@ var require_mongocryptd_manager = __commonJS({
 var require_auto_encrypter = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/auto_encrypter.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var _a;
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AutoEncrypter = exports.AutoEncryptionLoggerLevel = void 0;
@@ -77118,7 +75979,6 @@ var require_auto_encrypter = __commonJS({
 var require_encrypter = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/encrypter.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Encrypter = void 0;
     var auto_encrypter_1 = require_auto_encrypter();
@@ -77223,7 +76083,6 @@ var require_encrypter = __commonJS({
 var require_runtime_adapters = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/runtime_adapters.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ALLOWED_DRIVER_REQUIRE_PROPERTY_NAME = void 0;
     exports.resolveRuntimeAdapters = resolveRuntimeAdapters;
@@ -77240,7 +76099,6 @@ var require_runtime_adapters = __commonJS({
 var require_command_monitoring_events = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/command_monitoring_events.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.SENSITIVE_COMMANDS = exports.CommandFailedEvent = exports.CommandSucceededEvent = exports.CommandStartedEvent = void 0;
     var constants_1 = require_constants2();
@@ -77435,7 +76293,6 @@ var require_command_monitoring_events = __commonJS({
 var require_server_description = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/sdam/server_description.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ServerDescription = void 0;
     exports.parseServerType = parseServerType;
@@ -77584,7 +76441,6 @@ var require_server_description = __commonJS({
 var require_stream_description = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/stream_description.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.StreamDescription = void 0;
     var bson_1 = require_bson2();
@@ -77652,7 +76508,6 @@ var require_stream_description = __commonJS({
 var require_on_data = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/on_data.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.onData = onData;
     var utils_1 = require_utils4();
@@ -77737,7 +76592,6 @@ var require_on_data = __commonJS({
 var require_topology_description = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/sdam/topology_description.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.TopologyDescription = void 0;
     var bson_1 = require_bson2();
@@ -78064,7 +76918,6 @@ var require_topology_description = __commonJS({
 var require_shared = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/shared.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.getReadPreference = getReadPreference;
     exports.isSharded = isSharded;
@@ -78102,7 +76955,6 @@ var require_shared = __commonJS({
 var require_connection = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/connection.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CryptoConnection = exports.SizedMessageTransform = exports.Connection = void 0;
     exports.hasSessionSupport = hasSessionSupport;
@@ -78607,7 +77459,6 @@ var require_connection = __commonJS({
 var require_connect = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/connect.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.LEGAL_TCP_SOCKET_OPTIONS = exports.LEGAL_TLS_SOCKET_OPTIONS = exports.DEFAULT_KEEP_ALIVE_INITIAL_DELAY_MS = void 0;
     exports.connect = connect;
@@ -78950,7 +77801,6 @@ var require_connect = __commonJS({
 var require_events = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/sdam/events.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ServerHeartbeatFailedEvent = exports.ServerHeartbeatSucceededEvent = exports.ServerHeartbeatStartedEvent = exports.TopologyClosedEvent = exports.TopologyOpeningEvent = exports.TopologyDescriptionChangedEvent = exports.ServerClosedEvent = exports.ServerOpeningEvent = exports.ServerDescriptionChangedEvent = void 0;
     var constants_1 = require_constants2();
@@ -79047,7 +77897,6 @@ var require_events = __commonJS({
 var require_connection_pool_events = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/connection_pool_events.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ConnectionPoolClearedEvent = exports.ConnectionCheckedInEvent = exports.ConnectionCheckedOutEvent = exports.ConnectionCheckOutFailedEvent = exports.ConnectionCheckOutStartedEvent = exports.ConnectionClosedEvent = exports.ConnectionReadyEvent = exports.ConnectionCreatedEvent = exports.ConnectionPoolClosedEvent = exports.ConnectionPoolReadyEvent = exports.ConnectionPoolCreatedEvent = exports.ConnectionPoolMonitoringEvent = void 0;
     var constants_1 = require_constants2();
@@ -79172,7 +78021,6 @@ var require_connection_pool_events = __commonJS({
 var require_errors2 = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/errors.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.WaitQueueTimeoutError = exports.PoolClearedOnNetworkError = exports.PoolClearedError = exports.PoolClosedError = void 0;
     var error_1 = require_error();
@@ -79268,7 +78116,6 @@ var require_errors2 = __commonJS({
 var require_connection_pool = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/connection_pool.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ConnectionPool = exports.PoolState = void 0;
     var timers_1 = __require("timers");
@@ -79782,7 +78629,6 @@ var require_connection_pool = __commonJS({
 var require_server = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/sdam/server.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Server = void 0;
     var connection_1 = require_connection();
@@ -80148,7 +78994,6 @@ var require_server = __commonJS({
 var require_monitor = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/sdam/monitor.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.RTTSampler = exports.MonitorInterval = exports.RTTPinger = exports.Monitor = exports.ServerMonitoringMode = void 0;
     var timers_1 = __require("timers");
@@ -80644,7 +79489,6 @@ var require_monitor = __commonJS({
 var require_connection_string = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/connection_string.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.DEFAULT_OPTIONS = exports.OPTIONS = void 0;
     exports.resolveSRVRecord = resolveSRVRecord;
@@ -81741,7 +80585,6 @@ var require_connection_string = __commonJS({
 var require_aws4 = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/aws4.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.aws4Sign = aws4Sign;
     var bson_1 = require_bson2();
@@ -81829,7 +80672,6 @@ var require_aws4 = __commonJS({
 var require_mongodb_aws = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_aws.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoDBAWS = void 0;
     var bson_1 = require_bson2();
@@ -81949,7 +80791,6 @@ var require_mongodb_aws = __commonJS({
 var require_command_builders = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/command_builders.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.finishCommandDocument = finishCommandDocument;
     exports.startCommandDocument = startCommandDocument;
@@ -81988,7 +80829,6 @@ var require_command_builders = __commonJS({
 var require_callback_workflow = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/callback_workflow.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CallbackWorkflow = exports.AUTOMATED_TIMEOUT_MS = exports.HUMAN_TIMEOUT_MS = void 0;
     var promises_1 = __require("timers/promises");
@@ -82104,7 +80944,6 @@ var require_callback_workflow = __commonJS({
 var require_automated_callback_workflow = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/automated_callback_workflow.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AutomatedCallbackWorkflow = void 0;
     var error_1 = require_error();
@@ -82180,7 +81019,6 @@ var require_automated_callback_workflow = __commonJS({
 var require_azure_machine_workflow = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/azure_machine_workflow.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.azureCallback = void 0;
     var azure_1 = require_azure();
@@ -82229,7 +81067,6 @@ var require_azure_machine_workflow = __commonJS({
 var require_gcp_machine_workflow = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/gcp_machine_workflow.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.gcpCallback = void 0;
     var error_1 = require_error();
@@ -82263,7 +81100,6 @@ var require_gcp_machine_workflow = __commonJS({
 var require_k8s_machine_workflow = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/k8s_machine_workflow.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.k8sCallback = void 0;
     var promises_1 = __require("fs/promises");
@@ -82291,7 +81127,6 @@ var require_k8s_machine_workflow = __commonJS({
 var require_token_cache = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/token_cache.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.TokenCache = void 0;
     var error_1 = require_error();
@@ -82348,7 +81183,6 @@ var require_token_cache = __commonJS({
 var require_token_machine_workflow = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/token_machine_workflow.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.tokenMachineCallback = void 0;
     var fs5 = __require("fs");
@@ -82371,7 +81205,6 @@ var require_token_machine_workflow = __commonJS({
 var require_mongodb_oidc = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoDBOIDC = exports.OIDC_WORKFLOWS = exports.OIDC_VERSION = void 0;
     var error_1 = require_error();
@@ -82440,7 +81273,6 @@ var require_mongodb_oidc = __commonJS({
 var require_human_callback_workflow = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/human_callback_workflow.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.HumanCallbackWorkflow = void 0;
     var bson_1 = require_bson2();
@@ -82537,7 +81369,6 @@ var require_human_callback_workflow = __commonJS({
 var require_plain = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/plain.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Plain = void 0;
     var bson_1 = require_bson2();
@@ -82569,7 +81400,6 @@ var require_plain = __commonJS({
 var require_dist5 = __commonJS({
   "artifacts/api-server/node_modules/@mongodb-js/saslprep/dist/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getCodePoint = (character) => character.codePointAt(0);
     var first = (x) => x[0];
     var last = (x) => x[x.length - 1];
@@ -82633,7 +81463,6 @@ var require_dist5 = __commonJS({
 // artifacts/api-server/node_modules/memory-pager/index.js
 var require_memory_pager = __commonJS({
   "artifacts/api-server/node_modules/memory-pager/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Pager;
     function Pager(pageSize, opts) {
       if (!(this instanceof Pager)) return new Pager(pageSize, opts);
@@ -82770,7 +81599,6 @@ var require_memory_pager = __commonJS({
 // artifacts/api-server/node_modules/sparse-bitfield/index.js
 var require_sparse_bitfield = __commonJS({
   "artifacts/api-server/node_modules/sparse-bitfield/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var pager = require_memory_pager();
     module.exports = Bitfield;
     function Bitfield(opts) {
@@ -82849,7 +81677,6 @@ var require_sparse_bitfield = __commonJS({
 var require_memory_code_points = __commonJS({
   "artifacts/api-server/node_modules/@mongodb-js/saslprep/dist/memory-code-points.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var __importDefault = exports && exports.__importDefault || function(mod) {
       return mod && mod.__esModule ? mod : { "default": mod };
     };
@@ -82887,7 +81714,6 @@ var require_memory_code_points = __commonJS({
 var require_code_points_data = __commonJS({
   "artifacts/api-server/node_modules/@mongodb-js/saslprep/dist/code-points-data.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     var zlib_1 = __require("zlib");
     exports.default = (0, zlib_1.gunzipSync)(Buffer.from("H4sIAAAAAAACA+3dTYgcaRkA4LemO9Mhxm0FITnE9Cwr4jHgwgZ22B6YywqCJ0HQg5CL4sGTuOjCtGSF4CkHEW856MlTQHD3EJnWkU0Owh5VxE3LHlYQdNxd2U6mU59UV/d09fw4M2EySSXPAzNdP1/9fX/99bzVNZEN4jisRDulVFnQmLxm1aXF9Id/2/xMxNJ4XZlg576yuYlGt9gupV6xoFf8jhu9YvulVrFlp5XSx+lfvYhORGPXvqIRWSxERKtIm8bKFd10WNfKDS5Fo9jJWrq2+M2IlW+8uHgl/+BsROfPF4v5L7148Ur68Sha6dqZpYiVVy8tvLCWXo80Sf/lS89dGX2wHGvpzoXVn75/YWH5wmqe8uika82ViJXTy83Ve2k5Urozm38wm4/ls6t5uT6yfsTSJ7J3T0VKt8c5ExEXI8aFkH729c3eT+7EC6ca8cVULZUiYacX0R5PNWNxlh9L1y90q5kyzrpyy+9WcvOV6URntqw7La9sNVstXyczWVaWYbaaTYqzOHpr7pyiNT3/YzKuT63Z/FqKZlFTiuXtFM2vVOtIq7jiyKJbWZaOWD0euz0yoV2Z7kY0xq2x0YhfzVpmM5px9nTEH7JZ0ot5u39p0ma75Z472/s/H+2yr2inYyuq7fMvJivH2rM72N/Z3lyL31F2b1ya1P0zn816k2KP6JU9UzseucdQH5YqVeH/lFajSN2udg+TLJ9rksNxlvV2lki19rXKI43TPLejFu4ov7k3nMbhyhfY3Xb37f8BAGCf0eMTOH5szf154KmnNgKcnLb+Fzi2AfXktbN7fJelwTAiO/W5uQ2KINXRYu+znqo/WTAdLadURHmy3qciazd3bra4T3w16/f7t7Ms9U5gfJu10955sx1r3vmhBAAAAAAAgId20J1iZbDowNvIjuH427Gr5l/eiC+8OplZON8sVjx/qr9y+Pj+YRItT+NqAM+kkZs3AAAAAID6yfx1FwCAI97/dCh1/ub6SA0AAAAAAAAAgNoT/wcAAAAAAACA+hP/BwAAAAAAAID6E/8HAAAAAAAAgPoT/wcAAAAAAACA+hP/BwAAAAAAAID6E/8HAAAAAAAAgPoT/wcAAAAAAACA+hP/BwAAAAAAAID6E/8HAAAAAAAAgPoT/wcAAAAAAACA+hutp5SiQpYAAAAAAAAAQO2MIpZiT804flnAE2fhwjOeAZXr76kOAAAAAAAA8FjNf4N/l0NE3U/vuVQskLpSd4/Yh2xu9xTu0tFeeNYsLI2f/VMdNxTzj6Je9E/+6pp6Nn3awW3A54goe4Bss6v+PGsjQGMAAAAAAOBp5XEgwH6e7J7rwEQHRb/XvAMAAAAAAAA8yzoDeQDwVGjIAgAAAAAAAACoPfF/AAAAAAAAAKg/8X8AAAAAAAAAqD/xfwAAAAAAAACoP/F/AAAAAAAAAKg/8X8AAAAAAAAAqD/xfwAAAAAAAACoP/F/AAAAAAAAAKg/8X8AAAAAAAAAqD/xfwAAAAAAAACoP/F/AAAAAAAAAKg/8X8AAAAAAAAAqL/GSkSkClkCAAAAAAAAALXTSAAAAAAAAABA3Y1kAQAAAAAAAADUX8RSXZ9dsHC9+M8Fg2Ex/em1lAZpEBGttcrVjZqLEa+k0XpKw9mG4zWx4ukPUMhkAQAAAAAAABzBqbSe3//rXOS9HxGdo4TqR2XkutCdBu+LaPZw/lBbO7cbHnh2C7N7AIo4evEznllqLqWUp/LnYOtpM2bnOH66wI1+9GO4sOuISwv/TOlumu56FDv3NZhc4mR9v7zYIrafr40j/Cccvj9Xns3t3mu99E7qxUv3bqS0/ouNH/08++RGemfQ+nsx/5uNXsQPGulynPvv3ZTW37zd+1ovrqaYpP/122X6Xpx779Z3zr/3YOPKW1lkaRDf31pPaf3j/msRsVGkL+d/f+/m4sJsPm1cfSsr16e8m9Ldj/KsnyIuR3nXw83Is3EhxLd/2V773ks3m/cj/THKUummdP9qKhIOImuOU0Xjwb3y+oqt735rpTetVbF9n8R4x9crRfO77TKqVOZpDclv5bfK18lMnk+q0K18UpxF/RrGXE0Zxtqx3tWSj+vxbL4XaasfKb0dRbtLW73JsfPGg177H+OmGKlfvS1msllt7JEJm9XOJqXR+Fkfo1H66uy5H1v3Xx5+uJmGLw9jro2u7Loj4PnuR6+f+e3d261+eazNhzrL7X83MohoHpS4PddV8ki1it61//pw1g7z6p1U/26Nm2llST57B5rUvuG0XqSU/rPd7jYrqWcbd+beJQ77BgPMDwn37/8BAGCf0eMTOH4cPlufv9VGgJOzqf8Fjm1APXkd7B7f5dF57GPMaWy/MTvjvNvtXj6h8W2+GXvnzXaseeeHEgAAAAAAAB7aQXeKlcGiadBoEOeLb2dtpGOL2MyOtf391a3P/zD96c3JzIP3t4oV797vrh8+vn+YRL5bBuj/AQAAAABqJvfHXQAAHkX82zfXAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACeAgkAAAAAAAAAqLuRLAAAAAAAAACA2hv9D1iu/VAYaAYA", "base64"));
@@ -82898,7 +81724,6 @@ var require_code_points_data = __commonJS({
 var require_node2 = __commonJS({
   "artifacts/api-server/node_modules/@mongodb-js/saslprep/dist/node.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var __importDefault = exports && exports.__importDefault || function(mod) {
       return mod && mod.__esModule ? mod : { "default": mod };
     };
@@ -82919,7 +81744,6 @@ var require_node2 = __commonJS({
 var require_scram = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/scram.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ScramSHA256 = exports.ScramSHA1 = void 0;
     var saslprep_1 = require_node2();
@@ -83171,7 +81995,6 @@ var require_scram = __commonJS({
 var require_x509 = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/x509.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.X509 = void 0;
     var error_1 = require_error();
@@ -83213,7 +82036,6 @@ var require_x509 = __commonJS({
 var require_mongo_client_auth_providers = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/mongo_client_auth_providers.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoClientAuthProviders = void 0;
     var gssapi_1 = require_gssapi();
@@ -83288,7 +82110,6 @@ var require_mongo_client_auth_providers = __commonJS({
 var require_client_bulk_write = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/client_bulk_write/client_bulk_write.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ClientBulkWriteOperation = void 0;
     var responses_1 = require_responses();
@@ -83339,7 +82160,6 @@ var require_client_bulk_write = __commonJS({
 var require_client_bulk_write_cursor = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/cursor/client_bulk_write_cursor.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ClientBulkWriteCursor = void 0;
     var client_bulk_write_1 = require_client_bulk_write();
@@ -83392,7 +82212,6 @@ var require_client_bulk_write_cursor = __commonJS({
 var require_command_builder = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/client_bulk_write/command_builder.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.buildReplaceOneOperation = exports.buildUpdateManyOperation = exports.buildUpdateOneOperation = exports.buildDeleteManyOperation = exports.buildDeleteOneOperation = exports.buildInsertOneOperation = exports.ClientBulkWriteCommandBuilder = void 0;
     exports.buildOperation = buildOperation;
@@ -83645,7 +82464,6 @@ var require_command_builder = __commonJS({
 var require_results_merger = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/client_bulk_write/results_merger.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ClientBulkWriteResultsMerger = void 0;
     var __1 = require_lib6();
@@ -83832,7 +82650,6 @@ var require_results_merger = __commonJS({
 var require_executor = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/client_bulk_write/executor.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ClientBulkWriteExecutor = void 0;
     var abstract_cursor_1 = require_abstract_cursor();
@@ -83938,7 +82755,6 @@ var require_executor = __commonJS({
 var require_end_sessions = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/operations/end_sessions.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.EndSessionsOperation = void 0;
     var responses_1 = require_responses();
@@ -83978,7 +82794,6 @@ var require_end_sessions = __commonJS({
 var require_server_selection_events = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/sdam/server_selection_events.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.WaitingForSuitableServerEvent = exports.ServerSelectionSucceededEvent = exports.ServerSelectionFailedEvent = exports.ServerSelectionStartedEvent = exports.ServerSelectionEvent = void 0;
     var utils_1 = require_utils4();
@@ -84040,7 +82855,6 @@ var require_server_selection_events = __commonJS({
 var require_srv_polling = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/sdam/srv_polling.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.SrvPoller = exports.SrvPollingEvent = void 0;
     var dns3 = __require("dns");
@@ -84151,7 +82965,6 @@ var require_srv_polling = __commonJS({
 var require_topology = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/sdam/topology.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Topology = void 0;
     var connection_string_1 = require_connection_string();
@@ -84749,7 +83562,6 @@ var require_topology = __commonJS({
 var require_mongo_client = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/mongo_client.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoClient = exports.ServerApiVersion = void 0;
     var fs_1 = __require("fs");
@@ -85189,7 +84001,6 @@ var require_mongo_client = __commonJS({
 var require_change_stream = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/change_stream.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ChangeStream = void 0;
     exports.filterOutOptions = filterOutOptions;
@@ -85626,7 +84437,6 @@ var require_change_stream = __commonJS({
 var require_download = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/gridfs/download.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.GridFSBucketReadStream = void 0;
     var stream_1 = __require("stream");
@@ -85906,7 +84716,6 @@ var require_download = __commonJS({
 var require_upload = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/gridfs/upload.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.GridFSBucketWriteStream = void 0;
     exports.checkChunksIndex = checkChunksIndex;
@@ -86210,7 +85019,6 @@ var require_upload = __commonJS({
 var require_gridfs = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/gridfs/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.GridFSBucket = void 0;
     var error_1 = require_error();
@@ -86365,7 +85173,6 @@ var require_gridfs = __commonJS({
 var require_lib6 = __commonJS({
   "artifacts/api-server/node_modules/mongodb/lib/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoRuntimeError = exports.MongoParseError = exports.MongoOperationTimeoutError = exports.MongoOIDCError = exports.MongoNotConnectedError = exports.MongoNetworkTimeoutError = exports.MongoNetworkError = exports.MongoMissingDependencyError = exports.MongoMissingCredentialsError = exports.MongoKerberosError = exports.MongoInvalidArgumentError = exports.MongoGridFSStreamError = exports.MongoGridFSChunkError = exports.MongoGCPError = exports.MongoExpiredSessionError = exports.MongoError = exports.MongoDriverError = exports.MongoDecompressionError = exports.MongoCursorInUseError = exports.MongoCursorExhaustedError = exports.MongoCompatibilityError = exports.MongoClientClosedError = exports.MongoClientBulkWriteExecutionError = exports.MongoClientBulkWriteError = exports.MongoClientBulkWriteCursorError = exports.MongoChangeStreamError = exports.MongoBatchReExecutionError = exports.MongoAzureError = exports.MongoAWSError = exports.MongoAPIError = exports.ExplainableCursor = exports.ChangeStreamCursor = exports.ClientEncryption = exports.MongoBulkWriteError = exports.UUID = exports.Timestamp = exports.ObjectId = exports.MinKey = exports.MaxKey = exports.Long = exports.Int32 = exports.Double = exports.Decimal128 = exports.DBRef = exports.Code = exports.BSONType = exports.BSONSymbol = exports.BSONRegExp = exports.Binary = exports.BSON = void 0;
     exports.CommandStartedEvent = exports.CommandFailedEvent = exports.WriteConcern = exports.ReadPreference = exports.ReadConcern = exports.TopologyType = exports.ServerType = exports.ReadPreferenceMode = exports.ReadConcernLevel = exports.ProfilingLevel = exports.ReturnDocument = exports.SeverityLevel = exports.MongoLoggableComponent = exports.ServerApiVersion = exports.ExplainVerbosity = exports.MongoErrorLabel = exports.CursorTimeoutMode = exports.CURSOR_FLAGS = exports.Compressor = exports.AuthMechanism = exports.GSSAPICanonicalizationValue = exports.AutoEncryptionLoggerLevel = exports.BatchType = exports.UnorderedBulkOperation = exports.OrderedBulkOperation = exports.MongoClient = exports.ListIndexesCursor = exports.ListCollectionsCursor = exports.GridFSBucketWriteStream = exports.GridFSBucketReadStream = exports.GridFSBucket = exports.FindCursor = exports.Db = exports.Collection = exports.ClientSession = exports.ChangeStream = exports.CancellationToken = exports.AggregationCursor = exports.Admin = exports.AbstractCursor = exports.MongoWriteConcernError = exports.MongoUnexpectedServerResponseError = exports.MongoTransactionError = exports.MongoTopologyClosedError = exports.MongoTailableCursorError = exports.MongoSystemError = exports.MongoStalePrimaryError = exports.MongoServerSelectionError = exports.MongoServerError = exports.MongoServerClosedError = void 0;
@@ -86830,7 +85637,6 @@ var require_lib6 = __commonJS({
 // artifacts/api-server/node_modules/lodash/lodash.js
 var require_lodash = __commonJS({
   "artifacts/api-server/node_modules/lodash/lodash.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     (function() {
       var undefined2;
       var VERSION = "4.18.1";
@@ -92329,7 +91135,6 @@ var require_lodash = __commonJS({
 // artifacts/api-server/node_modules/lodash/_freeGlobal.js
 var require_freeGlobal = __commonJS({
   "artifacts/api-server/node_modules/lodash/_freeGlobal.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var freeGlobal = typeof global == "object" && global && global.Object === Object && global;
     module.exports = freeGlobal;
   }
@@ -92338,7 +91143,6 @@ var require_freeGlobal = __commonJS({
 // artifacts/api-server/node_modules/lodash/_root.js
 var require_root = __commonJS({
   "artifacts/api-server/node_modules/lodash/_root.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var freeGlobal = require_freeGlobal();
     var freeSelf = typeof self == "object" && self && self.Object === Object && self;
     var root = freeGlobal || freeSelf || Function("return this")();
@@ -92349,7 +91153,6 @@ var require_root = __commonJS({
 // artifacts/api-server/node_modules/lodash/_Symbol.js
 var require_Symbol = __commonJS({
   "artifacts/api-server/node_modules/lodash/_Symbol.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var root = require_root();
     var Symbol2 = root.Symbol;
     module.exports = Symbol2;
@@ -92359,7 +91162,6 @@ var require_Symbol = __commonJS({
 // artifacts/api-server/node_modules/lodash/_getRawTag.js
 var require_getRawTag = __commonJS({
   "artifacts/api-server/node_modules/lodash/_getRawTag.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Symbol2 = require_Symbol();
     var objectProto = Object.prototype;
     var hasOwnProperty = objectProto.hasOwnProperty;
@@ -92389,7 +91191,6 @@ var require_getRawTag = __commonJS({
 // artifacts/api-server/node_modules/lodash/_objectToString.js
 var require_objectToString = __commonJS({
   "artifacts/api-server/node_modules/lodash/_objectToString.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var objectProto = Object.prototype;
     var nativeObjectToString = objectProto.toString;
     function objectToString(value) {
@@ -92402,7 +91203,6 @@ var require_objectToString = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseGetTag.js
 var require_baseGetTag = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseGetTag.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Symbol2 = require_Symbol();
     var getRawTag = require_getRawTag();
     var objectToString = require_objectToString();
@@ -92422,7 +91222,6 @@ var require_baseGetTag = __commonJS({
 // artifacts/api-server/node_modules/lodash/isObject.js
 var require_isObject = __commonJS({
   "artifacts/api-server/node_modules/lodash/isObject.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function isObject(value) {
       var type = typeof value;
       return value != null && (type == "object" || type == "function");
@@ -92434,7 +91233,6 @@ var require_isObject = __commonJS({
 // artifacts/api-server/node_modules/lodash/isFunction.js
 var require_isFunction = __commonJS({
   "artifacts/api-server/node_modules/lodash/isFunction.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetTag = require_baseGetTag();
     var isObject = require_isObject();
     var asyncTag = "[object AsyncFunction]";
@@ -92455,7 +91253,6 @@ var require_isFunction = __commonJS({
 // artifacts/api-server/node_modules/lodash/_coreJsData.js
 var require_coreJsData = __commonJS({
   "artifacts/api-server/node_modules/lodash/_coreJsData.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var root = require_root();
     var coreJsData = root["__core-js_shared__"];
     module.exports = coreJsData;
@@ -92465,7 +91262,6 @@ var require_coreJsData = __commonJS({
 // artifacts/api-server/node_modules/lodash/_isMasked.js
 var require_isMasked = __commonJS({
   "artifacts/api-server/node_modules/lodash/_isMasked.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var coreJsData = require_coreJsData();
     var maskSrcKey = (function() {
       var uid = /[^.]+$/.exec(coreJsData && coreJsData.keys && coreJsData.keys.IE_PROTO || "");
@@ -92481,7 +91277,6 @@ var require_isMasked = __commonJS({
 // artifacts/api-server/node_modules/lodash/_toSource.js
 var require_toSource = __commonJS({
   "artifacts/api-server/node_modules/lodash/_toSource.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var funcProto = Function.prototype;
     var funcToString = funcProto.toString;
     function toSource(func) {
@@ -92504,7 +91299,6 @@ var require_toSource = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseIsNative.js
 var require_baseIsNative = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseIsNative.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isFunction = require_isFunction();
     var isMasked = require_isMasked();
     var isObject = require_isObject();
@@ -92532,7 +91326,6 @@ var require_baseIsNative = __commonJS({
 // artifacts/api-server/node_modules/lodash/_getValue.js
 var require_getValue = __commonJS({
   "artifacts/api-server/node_modules/lodash/_getValue.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function getValue(object, key) {
       return object == null ? void 0 : object[key];
     }
@@ -92543,7 +91336,6 @@ var require_getValue = __commonJS({
 // artifacts/api-server/node_modules/lodash/_getNative.js
 var require_getNative = __commonJS({
   "artifacts/api-server/node_modules/lodash/_getNative.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsNative = require_baseIsNative();
     var getValue = require_getValue();
     function getNative(object, key) {
@@ -92557,7 +91349,6 @@ var require_getNative = __commonJS({
 // artifacts/api-server/node_modules/lodash/_defineProperty.js
 var require_defineProperty = __commonJS({
   "artifacts/api-server/node_modules/lodash/_defineProperty.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getNative = require_getNative();
     var defineProperty = (function() {
       try {
@@ -92574,7 +91365,6 @@ var require_defineProperty = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseAssignValue.js
 var require_baseAssignValue = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseAssignValue.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var defineProperty = require_defineProperty();
     function baseAssignValue(object, key, value) {
       if (key == "__proto__" && defineProperty) {
@@ -92595,7 +91385,6 @@ var require_baseAssignValue = __commonJS({
 // artifacts/api-server/node_modules/lodash/eq.js
 var require_eq = __commonJS({
   "artifacts/api-server/node_modules/lodash/eq.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function eq(value, other) {
       return value === other || value !== value && other !== other;
     }
@@ -92606,7 +91395,6 @@ var require_eq = __commonJS({
 // artifacts/api-server/node_modules/lodash/_assignValue.js
 var require_assignValue = __commonJS({
   "artifacts/api-server/node_modules/lodash/_assignValue.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseAssignValue = require_baseAssignValue();
     var eq = require_eq();
     var objectProto = Object.prototype;
@@ -92624,7 +91412,6 @@ var require_assignValue = __commonJS({
 // artifacts/api-server/node_modules/lodash/_copyObject.js
 var require_copyObject = __commonJS({
   "artifacts/api-server/node_modules/lodash/_copyObject.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var assignValue = require_assignValue();
     var baseAssignValue = require_baseAssignValue();
     function copyObject(source, props, object, customizer) {
@@ -92652,7 +91439,6 @@ var require_copyObject = __commonJS({
 // artifacts/api-server/node_modules/lodash/identity.js
 var require_identity = __commonJS({
   "artifacts/api-server/node_modules/lodash/identity.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function identity(value) {
       return value;
     }
@@ -92663,7 +91449,6 @@ var require_identity = __commonJS({
 // artifacts/api-server/node_modules/lodash/_apply.js
 var require_apply = __commonJS({
   "artifacts/api-server/node_modules/lodash/_apply.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function apply(func, thisArg, args) {
       switch (args.length) {
         case 0:
@@ -92684,7 +91469,6 @@ var require_apply = __commonJS({
 // artifacts/api-server/node_modules/lodash/_overRest.js
 var require_overRest = __commonJS({
   "artifacts/api-server/node_modules/lodash/_overRest.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var apply = require_apply();
     var nativeMax = Math.max;
     function overRest(func, start, transform) {
@@ -92710,7 +91494,6 @@ var require_overRest = __commonJS({
 // artifacts/api-server/node_modules/lodash/constant.js
 var require_constant = __commonJS({
   "artifacts/api-server/node_modules/lodash/constant.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function constant(value) {
       return function() {
         return value;
@@ -92723,7 +91506,6 @@ var require_constant = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseSetToString.js
 var require_baseSetToString = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseSetToString.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var constant = require_constant();
     var defineProperty = require_defineProperty();
     var identity = require_identity();
@@ -92742,7 +91524,6 @@ var require_baseSetToString = __commonJS({
 // artifacts/api-server/node_modules/lodash/_shortOut.js
 var require_shortOut = __commonJS({
   "artifacts/api-server/node_modules/lodash/_shortOut.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var HOT_COUNT = 800;
     var HOT_SPAN = 16;
     var nativeNow = Date.now;
@@ -92768,7 +91549,6 @@ var require_shortOut = __commonJS({
 // artifacts/api-server/node_modules/lodash/_setToString.js
 var require_setToString = __commonJS({
   "artifacts/api-server/node_modules/lodash/_setToString.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseSetToString = require_baseSetToString();
     var shortOut = require_shortOut();
     var setToString = shortOut(baseSetToString);
@@ -92779,7 +91559,6 @@ var require_setToString = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseRest.js
 var require_baseRest = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseRest.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var identity = require_identity();
     var overRest = require_overRest();
     var setToString = require_setToString();
@@ -92793,7 +91572,6 @@ var require_baseRest = __commonJS({
 // artifacts/api-server/node_modules/lodash/isLength.js
 var require_isLength = __commonJS({
   "artifacts/api-server/node_modules/lodash/isLength.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var MAX_SAFE_INTEGER = 9007199254740991;
     function isLength(value) {
       return typeof value == "number" && value > -1 && value % 1 == 0 && value <= MAX_SAFE_INTEGER;
@@ -92805,7 +91583,6 @@ var require_isLength = __commonJS({
 // artifacts/api-server/node_modules/lodash/isArrayLike.js
 var require_isArrayLike = __commonJS({
   "artifacts/api-server/node_modules/lodash/isArrayLike.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isFunction = require_isFunction();
     var isLength = require_isLength();
     function isArrayLike(value) {
@@ -92818,7 +91595,6 @@ var require_isArrayLike = __commonJS({
 // artifacts/api-server/node_modules/lodash/_isIndex.js
 var require_isIndex = __commonJS({
   "artifacts/api-server/node_modules/lodash/_isIndex.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var MAX_SAFE_INTEGER = 9007199254740991;
     var reIsUint = /^(?:0|[1-9]\d*)$/;
     function isIndex(value, length) {
@@ -92833,7 +91609,6 @@ var require_isIndex = __commonJS({
 // artifacts/api-server/node_modules/lodash/_isIterateeCall.js
 var require_isIterateeCall = __commonJS({
   "artifacts/api-server/node_modules/lodash/_isIterateeCall.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var eq = require_eq();
     var isArrayLike = require_isArrayLike();
     var isIndex = require_isIndex();
@@ -92855,7 +91630,6 @@ var require_isIterateeCall = __commonJS({
 // artifacts/api-server/node_modules/lodash/_createAssigner.js
 var require_createAssigner = __commonJS({
   "artifacts/api-server/node_modules/lodash/_createAssigner.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseRest = require_baseRest();
     var isIterateeCall = require_isIterateeCall();
     function createAssigner(assigner) {
@@ -92883,7 +91657,6 @@ var require_createAssigner = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseTimes.js
 var require_baseTimes = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseTimes.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function baseTimes(n, iteratee) {
       var index = -1, result = Array(n);
       while (++index < n) {
@@ -92898,7 +91671,6 @@ var require_baseTimes = __commonJS({
 // artifacts/api-server/node_modules/lodash/isObjectLike.js
 var require_isObjectLike = __commonJS({
   "artifacts/api-server/node_modules/lodash/isObjectLike.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function isObjectLike(value) {
       return value != null && typeof value == "object";
     }
@@ -92909,7 +91681,6 @@ var require_isObjectLike = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseIsArguments.js
 var require_baseIsArguments = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseIsArguments.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetTag = require_baseGetTag();
     var isObjectLike = require_isObjectLike();
     var argsTag = "[object Arguments]";
@@ -92923,7 +91694,6 @@ var require_baseIsArguments = __commonJS({
 // artifacts/api-server/node_modules/lodash/isArguments.js
 var require_isArguments = __commonJS({
   "artifacts/api-server/node_modules/lodash/isArguments.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsArguments = require_baseIsArguments();
     var isObjectLike = require_isObjectLike();
     var objectProto = Object.prototype;
@@ -92941,7 +91711,6 @@ var require_isArguments = __commonJS({
 // artifacts/api-server/node_modules/lodash/isArray.js
 var require_isArray = __commonJS({
   "artifacts/api-server/node_modules/lodash/isArray.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isArray = Array.isArray;
     module.exports = isArray;
   }
@@ -92950,7 +91719,6 @@ var require_isArray = __commonJS({
 // artifacts/api-server/node_modules/lodash/stubFalse.js
 var require_stubFalse = __commonJS({
   "artifacts/api-server/node_modules/lodash/stubFalse.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function stubFalse() {
       return false;
     }
@@ -92961,7 +91729,6 @@ var require_stubFalse = __commonJS({
 // artifacts/api-server/node_modules/lodash/isBuffer.js
 var require_isBuffer = __commonJS({
   "artifacts/api-server/node_modules/lodash/isBuffer.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var root = require_root();
     var stubFalse = require_stubFalse();
     var freeExports = typeof exports == "object" && exports && !exports.nodeType && exports;
@@ -92977,7 +91744,6 @@ var require_isBuffer = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseIsTypedArray.js
 var require_baseIsTypedArray = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseIsTypedArray.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetTag = require_baseGetTag();
     var isLength = require_isLength();
     var isObjectLike = require_isObjectLike();
@@ -93018,7 +91784,6 @@ var require_baseIsTypedArray = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseUnary.js
 var require_baseUnary = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseUnary.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function baseUnary(func) {
       return function(value) {
         return func(value);
@@ -93031,7 +91796,6 @@ var require_baseUnary = __commonJS({
 // artifacts/api-server/node_modules/lodash/_nodeUtil.js
 var require_nodeUtil = __commonJS({
   "artifacts/api-server/node_modules/lodash/_nodeUtil.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var freeGlobal = require_freeGlobal();
     var freeExports = typeof exports == "object" && exports && !exports.nodeType && exports;
     var freeModule = freeExports && typeof module == "object" && module && !module.nodeType && module;
@@ -93054,7 +91818,6 @@ var require_nodeUtil = __commonJS({
 // artifacts/api-server/node_modules/lodash/isTypedArray.js
 var require_isTypedArray = __commonJS({
   "artifacts/api-server/node_modules/lodash/isTypedArray.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsTypedArray = require_baseIsTypedArray();
     var baseUnary = require_baseUnary();
     var nodeUtil = require_nodeUtil();
@@ -93067,7 +91830,6 @@ var require_isTypedArray = __commonJS({
 // artifacts/api-server/node_modules/lodash/_arrayLikeKeys.js
 var require_arrayLikeKeys = __commonJS({
   "artifacts/api-server/node_modules/lodash/_arrayLikeKeys.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseTimes = require_baseTimes();
     var isArguments = require_isArguments();
     var isArray = require_isArray();
@@ -93096,7 +91858,6 @@ var require_arrayLikeKeys = __commonJS({
 // artifacts/api-server/node_modules/lodash/_isPrototype.js
 var require_isPrototype = __commonJS({
   "artifacts/api-server/node_modules/lodash/_isPrototype.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var objectProto = Object.prototype;
     function isPrototype(value) {
       var Ctor = value && value.constructor, proto = typeof Ctor == "function" && Ctor.prototype || objectProto;
@@ -93109,7 +91870,6 @@ var require_isPrototype = __commonJS({
 // artifacts/api-server/node_modules/lodash/_nativeKeysIn.js
 var require_nativeKeysIn = __commonJS({
   "artifacts/api-server/node_modules/lodash/_nativeKeysIn.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function nativeKeysIn(object) {
       var result = [];
       if (object != null) {
@@ -93126,7 +91886,6 @@ var require_nativeKeysIn = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseKeysIn.js
 var require_baseKeysIn = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseKeysIn.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isObject = require_isObject();
     var isPrototype = require_isPrototype();
     var nativeKeysIn = require_nativeKeysIn();
@@ -93151,7 +91910,6 @@ var require_baseKeysIn = __commonJS({
 // artifacts/api-server/node_modules/lodash/keysIn.js
 var require_keysIn = __commonJS({
   "artifacts/api-server/node_modules/lodash/keysIn.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayLikeKeys = require_arrayLikeKeys();
     var baseKeysIn = require_baseKeysIn();
     var isArrayLike = require_isArrayLike();
@@ -93165,7 +91923,6 @@ var require_keysIn = __commonJS({
 // artifacts/api-server/node_modules/lodash/assignIn.js
 var require_assignIn = __commonJS({
   "artifacts/api-server/node_modules/lodash/assignIn.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var copyObject = require_copyObject();
     var createAssigner = require_createAssigner();
     var keysIn = require_keysIn();
@@ -93179,7 +91936,6 @@ var require_assignIn = __commonJS({
 // artifacts/api-server/node_modules/lodash/extend.js
 var require_extend = __commonJS({
   "artifacts/api-server/node_modules/lodash/extend.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_assignIn();
   }
 });
@@ -93187,7 +91943,6 @@ var require_extend = __commonJS({
 // artifacts/api-server/node_modules/lodash/isString.js
 var require_isString = __commonJS({
   "artifacts/api-server/node_modules/lodash/isString.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetTag = require_baseGetTag();
     var isArray = require_isArray();
     var isObjectLike = require_isObjectLike();
@@ -93202,7 +91957,6 @@ var require_isString = __commonJS({
 // artifacts/api-server/node_modules/lodash/isUndefined.js
 var require_isUndefined = __commonJS({
   "artifacts/api-server/node_modules/lodash/isUndefined.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function isUndefined(value) {
       return value === void 0;
     }
@@ -93213,7 +91967,6 @@ var require_isUndefined = __commonJS({
 // artifacts/api-server/node_modules/lodash/_overArg.js
 var require_overArg = __commonJS({
   "artifacts/api-server/node_modules/lodash/_overArg.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function overArg(func, transform) {
       return function(arg) {
         return func(transform(arg));
@@ -93226,7 +91979,6 @@ var require_overArg = __commonJS({
 // artifacts/api-server/node_modules/lodash/_nativeKeys.js
 var require_nativeKeys = __commonJS({
   "artifacts/api-server/node_modules/lodash/_nativeKeys.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var overArg = require_overArg();
     var nativeKeys = overArg(Object.keys, Object);
     module.exports = nativeKeys;
@@ -93236,7 +91988,6 @@ var require_nativeKeys = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseKeys.js
 var require_baseKeys = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseKeys.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isPrototype = require_isPrototype();
     var nativeKeys = require_nativeKeys();
     var objectProto = Object.prototype;
@@ -93260,7 +92011,6 @@ var require_baseKeys = __commonJS({
 // artifacts/api-server/node_modules/lodash/_DataView.js
 var require_DataView = __commonJS({
   "artifacts/api-server/node_modules/lodash/_DataView.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getNative = require_getNative();
     var root = require_root();
     var DataView2 = getNative(root, "DataView");
@@ -93271,7 +92021,6 @@ var require_DataView = __commonJS({
 // artifacts/api-server/node_modules/lodash/_Map.js
 var require_Map = __commonJS({
   "artifacts/api-server/node_modules/lodash/_Map.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getNative = require_getNative();
     var root = require_root();
     var Map2 = getNative(root, "Map");
@@ -93282,7 +92031,6 @@ var require_Map = __commonJS({
 // artifacts/api-server/node_modules/lodash/_Promise.js
 var require_Promise = __commonJS({
   "artifacts/api-server/node_modules/lodash/_Promise.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getNative = require_getNative();
     var root = require_root();
     var Promise2 = getNative(root, "Promise");
@@ -93293,7 +92041,6 @@ var require_Promise = __commonJS({
 // artifacts/api-server/node_modules/lodash/_Set.js
 var require_Set = __commonJS({
   "artifacts/api-server/node_modules/lodash/_Set.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getNative = require_getNative();
     var root = require_root();
     var Set2 = getNative(root, "Set");
@@ -93304,7 +92051,6 @@ var require_Set = __commonJS({
 // artifacts/api-server/node_modules/lodash/_WeakMap.js
 var require_WeakMap = __commonJS({
   "artifacts/api-server/node_modules/lodash/_WeakMap.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getNative = require_getNative();
     var root = require_root();
     var WeakMap2 = getNative(root, "WeakMap");
@@ -93315,7 +92061,6 @@ var require_WeakMap = __commonJS({
 // artifacts/api-server/node_modules/lodash/_getTag.js
 var require_getTag = __commonJS({
   "artifacts/api-server/node_modules/lodash/_getTag.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var DataView2 = require_DataView();
     var Map2 = require_Map();
     var Promise2 = require_Promise();
@@ -93362,7 +92107,6 @@ var require_getTag = __commonJS({
 // artifacts/api-server/node_modules/lodash/isEmpty.js
 var require_isEmpty = __commonJS({
   "artifacts/api-server/node_modules/lodash/isEmpty.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseKeys = require_baseKeys();
     var getTag = require_getTag();
     var isArguments = require_isArguments();
@@ -93403,7 +92147,6 @@ var require_isEmpty = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/entries.js
 var require_entries = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/entries.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Object.entries ? Object.entries : function(obj) {
       let ownProps = Object.keys(obj), i = ownProps.length, resArray = new Array(i);
       while (i--) {
@@ -93417,7 +92160,6 @@ var require_entries = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/config.js
 var require_config = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/config.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var extend = require_extend();
     var isObject = require_isObject();
     var isString = require_isString();
@@ -93523,7 +92265,6 @@ var require_config = __commonJS({
 // artifacts/api-server/node_modules/lodash/compact.js
 var require_compact = __commonJS({
   "artifacts/api-server/node_modules/lodash/compact.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function compact(array) {
       var index = -1, length = array == null ? 0 : array.length, resIndex = 0, result = [];
       while (++index < length) {
@@ -93541,7 +92282,6 @@ var require_compact = __commonJS({
 // artifacts/api-server/node_modules/lodash/head.js
 var require_head = __commonJS({
   "artifacts/api-server/node_modules/lodash/head.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function head(array) {
       return array && array.length ? array[0] : void 0;
     }
@@ -93552,7 +92292,6 @@ var require_head = __commonJS({
 // artifacts/api-server/node_modules/lodash/first.js
 var require_first = __commonJS({
   "artifacts/api-server/node_modules/lodash/first.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_head();
   }
 });
@@ -93560,7 +92299,6 @@ var require_first = __commonJS({
 // artifacts/api-server/node_modules/lodash/_getPrototype.js
 var require_getPrototype = __commonJS({
   "artifacts/api-server/node_modules/lodash/_getPrototype.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var overArg = require_overArg();
     var getPrototype = overArg(Object.getPrototypeOf, Object);
     module.exports = getPrototype;
@@ -93570,7 +92308,6 @@ var require_getPrototype = __commonJS({
 // artifacts/api-server/node_modules/lodash/isPlainObject.js
 var require_isPlainObject = __commonJS({
   "artifacts/api-server/node_modules/lodash/isPlainObject.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetTag = require_baseGetTag();
     var getPrototype = require_getPrototype();
     var isObjectLike = require_isObjectLike();
@@ -93598,7 +92335,6 @@ var require_isPlainObject = __commonJS({
 // artifacts/api-server/node_modules/lodash/last.js
 var require_last = __commonJS({
   "artifacts/api-server/node_modules/lodash/last.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function last(array) {
       var length = array == null ? 0 : array.length;
       return length ? array[length - 1] : void 0;
@@ -93610,7 +92346,6 @@ var require_last = __commonJS({
 // artifacts/api-server/node_modules/lodash/_arrayMap.js
 var require_arrayMap = __commonJS({
   "artifacts/api-server/node_modules/lodash/_arrayMap.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function arrayMap(array, iteratee) {
       var index = -1, length = array == null ? 0 : array.length, result = Array(length);
       while (++index < length) {
@@ -93625,7 +92360,6 @@ var require_arrayMap = __commonJS({
 // artifacts/api-server/node_modules/lodash/_listCacheClear.js
 var require_listCacheClear = __commonJS({
   "artifacts/api-server/node_modules/lodash/_listCacheClear.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function listCacheClear() {
       this.__data__ = [];
       this.size = 0;
@@ -93637,7 +92371,6 @@ var require_listCacheClear = __commonJS({
 // artifacts/api-server/node_modules/lodash/_assocIndexOf.js
 var require_assocIndexOf = __commonJS({
   "artifacts/api-server/node_modules/lodash/_assocIndexOf.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var eq = require_eq();
     function assocIndexOf(array, key) {
       var length = array.length;
@@ -93655,7 +92388,6 @@ var require_assocIndexOf = __commonJS({
 // artifacts/api-server/node_modules/lodash/_listCacheDelete.js
 var require_listCacheDelete = __commonJS({
   "artifacts/api-server/node_modules/lodash/_listCacheDelete.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var assocIndexOf = require_assocIndexOf();
     var arrayProto = Array.prototype;
     var splice = arrayProto.splice;
@@ -93680,7 +92412,6 @@ var require_listCacheDelete = __commonJS({
 // artifacts/api-server/node_modules/lodash/_listCacheGet.js
 var require_listCacheGet = __commonJS({
   "artifacts/api-server/node_modules/lodash/_listCacheGet.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var assocIndexOf = require_assocIndexOf();
     function listCacheGet(key) {
       var data = this.__data__, index = assocIndexOf(data, key);
@@ -93693,7 +92424,6 @@ var require_listCacheGet = __commonJS({
 // artifacts/api-server/node_modules/lodash/_listCacheHas.js
 var require_listCacheHas = __commonJS({
   "artifacts/api-server/node_modules/lodash/_listCacheHas.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var assocIndexOf = require_assocIndexOf();
     function listCacheHas(key) {
       return assocIndexOf(this.__data__, key) > -1;
@@ -93705,7 +92435,6 @@ var require_listCacheHas = __commonJS({
 // artifacts/api-server/node_modules/lodash/_listCacheSet.js
 var require_listCacheSet = __commonJS({
   "artifacts/api-server/node_modules/lodash/_listCacheSet.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var assocIndexOf = require_assocIndexOf();
     function listCacheSet(key, value) {
       var data = this.__data__, index = assocIndexOf(data, key);
@@ -93724,7 +92453,6 @@ var require_listCacheSet = __commonJS({
 // artifacts/api-server/node_modules/lodash/_ListCache.js
 var require_ListCache = __commonJS({
   "artifacts/api-server/node_modules/lodash/_ListCache.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var listCacheClear = require_listCacheClear();
     var listCacheDelete = require_listCacheDelete();
     var listCacheGet = require_listCacheGet();
@@ -93750,7 +92478,6 @@ var require_ListCache = __commonJS({
 // artifacts/api-server/node_modules/lodash/_stackClear.js
 var require_stackClear = __commonJS({
   "artifacts/api-server/node_modules/lodash/_stackClear.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var ListCache = require_ListCache();
     function stackClear() {
       this.__data__ = new ListCache();
@@ -93763,7 +92490,6 @@ var require_stackClear = __commonJS({
 // artifacts/api-server/node_modules/lodash/_stackDelete.js
 var require_stackDelete = __commonJS({
   "artifacts/api-server/node_modules/lodash/_stackDelete.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function stackDelete(key) {
       var data = this.__data__, result = data["delete"](key);
       this.size = data.size;
@@ -93776,7 +92502,6 @@ var require_stackDelete = __commonJS({
 // artifacts/api-server/node_modules/lodash/_stackGet.js
 var require_stackGet = __commonJS({
   "artifacts/api-server/node_modules/lodash/_stackGet.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function stackGet(key) {
       return this.__data__.get(key);
     }
@@ -93787,7 +92512,6 @@ var require_stackGet = __commonJS({
 // artifacts/api-server/node_modules/lodash/_stackHas.js
 var require_stackHas = __commonJS({
   "artifacts/api-server/node_modules/lodash/_stackHas.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function stackHas(key) {
       return this.__data__.has(key);
     }
@@ -93798,7 +92522,6 @@ var require_stackHas = __commonJS({
 // artifacts/api-server/node_modules/lodash/_nativeCreate.js
 var require_nativeCreate = __commonJS({
   "artifacts/api-server/node_modules/lodash/_nativeCreate.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getNative = require_getNative();
     var nativeCreate = getNative(Object, "create");
     module.exports = nativeCreate;
@@ -93808,7 +92531,6 @@ var require_nativeCreate = __commonJS({
 // artifacts/api-server/node_modules/lodash/_hashClear.js
 var require_hashClear = __commonJS({
   "artifacts/api-server/node_modules/lodash/_hashClear.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var nativeCreate = require_nativeCreate();
     function hashClear() {
       this.__data__ = nativeCreate ? nativeCreate(null) : {};
@@ -93821,7 +92543,6 @@ var require_hashClear = __commonJS({
 // artifacts/api-server/node_modules/lodash/_hashDelete.js
 var require_hashDelete = __commonJS({
   "artifacts/api-server/node_modules/lodash/_hashDelete.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function hashDelete(key) {
       var result = this.has(key) && delete this.__data__[key];
       this.size -= result ? 1 : 0;
@@ -93834,7 +92555,6 @@ var require_hashDelete = __commonJS({
 // artifacts/api-server/node_modules/lodash/_hashGet.js
 var require_hashGet = __commonJS({
   "artifacts/api-server/node_modules/lodash/_hashGet.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var nativeCreate = require_nativeCreate();
     var HASH_UNDEFINED = "__lodash_hash_undefined__";
     var objectProto = Object.prototype;
@@ -93854,7 +92574,6 @@ var require_hashGet = __commonJS({
 // artifacts/api-server/node_modules/lodash/_hashHas.js
 var require_hashHas = __commonJS({
   "artifacts/api-server/node_modules/lodash/_hashHas.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var nativeCreate = require_nativeCreate();
     var objectProto = Object.prototype;
     var hasOwnProperty = objectProto.hasOwnProperty;
@@ -93869,7 +92588,6 @@ var require_hashHas = __commonJS({
 // artifacts/api-server/node_modules/lodash/_hashSet.js
 var require_hashSet = __commonJS({
   "artifacts/api-server/node_modules/lodash/_hashSet.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var nativeCreate = require_nativeCreate();
     var HASH_UNDEFINED = "__lodash_hash_undefined__";
     function hashSet(key, value) {
@@ -93885,7 +92603,6 @@ var require_hashSet = __commonJS({
 // artifacts/api-server/node_modules/lodash/_Hash.js
 var require_Hash = __commonJS({
   "artifacts/api-server/node_modules/lodash/_Hash.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var hashClear = require_hashClear();
     var hashDelete = require_hashDelete();
     var hashGet = require_hashGet();
@@ -93911,7 +92628,6 @@ var require_Hash = __commonJS({
 // artifacts/api-server/node_modules/lodash/_mapCacheClear.js
 var require_mapCacheClear = __commonJS({
   "artifacts/api-server/node_modules/lodash/_mapCacheClear.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Hash = require_Hash();
     var ListCache = require_ListCache();
     var Map2 = require_Map();
@@ -93930,7 +92646,6 @@ var require_mapCacheClear = __commonJS({
 // artifacts/api-server/node_modules/lodash/_isKeyable.js
 var require_isKeyable = __commonJS({
   "artifacts/api-server/node_modules/lodash/_isKeyable.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function isKeyable(value) {
       var type = typeof value;
       return type == "string" || type == "number" || type == "symbol" || type == "boolean" ? value !== "__proto__" : value === null;
@@ -93942,7 +92657,6 @@ var require_isKeyable = __commonJS({
 // artifacts/api-server/node_modules/lodash/_getMapData.js
 var require_getMapData = __commonJS({
   "artifacts/api-server/node_modules/lodash/_getMapData.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isKeyable = require_isKeyable();
     function getMapData(map2, key) {
       var data = map2.__data__;
@@ -93955,7 +92669,6 @@ var require_getMapData = __commonJS({
 // artifacts/api-server/node_modules/lodash/_mapCacheDelete.js
 var require_mapCacheDelete = __commonJS({
   "artifacts/api-server/node_modules/lodash/_mapCacheDelete.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getMapData = require_getMapData();
     function mapCacheDelete(key) {
       var result = getMapData(this, key)["delete"](key);
@@ -93969,7 +92682,6 @@ var require_mapCacheDelete = __commonJS({
 // artifacts/api-server/node_modules/lodash/_mapCacheGet.js
 var require_mapCacheGet = __commonJS({
   "artifacts/api-server/node_modules/lodash/_mapCacheGet.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getMapData = require_getMapData();
     function mapCacheGet(key) {
       return getMapData(this, key).get(key);
@@ -93981,7 +92693,6 @@ var require_mapCacheGet = __commonJS({
 // artifacts/api-server/node_modules/lodash/_mapCacheHas.js
 var require_mapCacheHas = __commonJS({
   "artifacts/api-server/node_modules/lodash/_mapCacheHas.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getMapData = require_getMapData();
     function mapCacheHas(key) {
       return getMapData(this, key).has(key);
@@ -93993,7 +92704,6 @@ var require_mapCacheHas = __commonJS({
 // artifacts/api-server/node_modules/lodash/_mapCacheSet.js
 var require_mapCacheSet = __commonJS({
   "artifacts/api-server/node_modules/lodash/_mapCacheSet.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getMapData = require_getMapData();
     function mapCacheSet(key, value) {
       var data = getMapData(this, key), size = data.size;
@@ -94008,7 +92718,6 @@ var require_mapCacheSet = __commonJS({
 // artifacts/api-server/node_modules/lodash/_MapCache.js
 var require_MapCache = __commonJS({
   "artifacts/api-server/node_modules/lodash/_MapCache.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var mapCacheClear = require_mapCacheClear();
     var mapCacheDelete = require_mapCacheDelete();
     var mapCacheGet = require_mapCacheGet();
@@ -94034,7 +92743,6 @@ var require_MapCache = __commonJS({
 // artifacts/api-server/node_modules/lodash/_stackSet.js
 var require_stackSet = __commonJS({
   "artifacts/api-server/node_modules/lodash/_stackSet.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var ListCache = require_ListCache();
     var Map2 = require_Map();
     var MapCache = require_MapCache();
@@ -94061,7 +92769,6 @@ var require_stackSet = __commonJS({
 // artifacts/api-server/node_modules/lodash/_Stack.js
 var require_Stack = __commonJS({
   "artifacts/api-server/node_modules/lodash/_Stack.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var ListCache = require_ListCache();
     var stackClear = require_stackClear();
     var stackDelete = require_stackDelete();
@@ -94084,7 +92791,6 @@ var require_Stack = __commonJS({
 // artifacts/api-server/node_modules/lodash/_setCacheAdd.js
 var require_setCacheAdd = __commonJS({
   "artifacts/api-server/node_modules/lodash/_setCacheAdd.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var HASH_UNDEFINED = "__lodash_hash_undefined__";
     function setCacheAdd(value) {
       this.__data__.set(value, HASH_UNDEFINED);
@@ -94097,7 +92803,6 @@ var require_setCacheAdd = __commonJS({
 // artifacts/api-server/node_modules/lodash/_setCacheHas.js
 var require_setCacheHas = __commonJS({
   "artifacts/api-server/node_modules/lodash/_setCacheHas.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function setCacheHas(value) {
       return this.__data__.has(value);
     }
@@ -94108,7 +92813,6 @@ var require_setCacheHas = __commonJS({
 // artifacts/api-server/node_modules/lodash/_SetCache.js
 var require_SetCache = __commonJS({
   "artifacts/api-server/node_modules/lodash/_SetCache.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var MapCache = require_MapCache();
     var setCacheAdd = require_setCacheAdd();
     var setCacheHas = require_setCacheHas();
@@ -94128,7 +92832,6 @@ var require_SetCache = __commonJS({
 // artifacts/api-server/node_modules/lodash/_arraySome.js
 var require_arraySome = __commonJS({
   "artifacts/api-server/node_modules/lodash/_arraySome.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function arraySome(array, predicate) {
       var index = -1, length = array == null ? 0 : array.length;
       while (++index < length) {
@@ -94145,7 +92848,6 @@ var require_arraySome = __commonJS({
 // artifacts/api-server/node_modules/lodash/_cacheHas.js
 var require_cacheHas = __commonJS({
   "artifacts/api-server/node_modules/lodash/_cacheHas.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function cacheHas(cache, key) {
       return cache.has(key);
     }
@@ -94156,7 +92858,6 @@ var require_cacheHas = __commonJS({
 // artifacts/api-server/node_modules/lodash/_equalArrays.js
 var require_equalArrays = __commonJS({
   "artifacts/api-server/node_modules/lodash/_equalArrays.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SetCache = require_SetCache();
     var arraySome = require_arraySome();
     var cacheHas = require_cacheHas();
@@ -94212,7 +92913,6 @@ var require_equalArrays = __commonJS({
 // artifacts/api-server/node_modules/lodash/_Uint8Array.js
 var require_Uint8Array = __commonJS({
   "artifacts/api-server/node_modules/lodash/_Uint8Array.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var root = require_root();
     var Uint8Array2 = root.Uint8Array;
     module.exports = Uint8Array2;
@@ -94222,7 +92922,6 @@ var require_Uint8Array = __commonJS({
 // artifacts/api-server/node_modules/lodash/_mapToArray.js
 var require_mapToArray = __commonJS({
   "artifacts/api-server/node_modules/lodash/_mapToArray.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function mapToArray(map2) {
       var index = -1, result = Array(map2.size);
       map2.forEach(function(value, key) {
@@ -94237,7 +92936,6 @@ var require_mapToArray = __commonJS({
 // artifacts/api-server/node_modules/lodash/_setToArray.js
 var require_setToArray = __commonJS({
   "artifacts/api-server/node_modules/lodash/_setToArray.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function setToArray(set) {
       var index = -1, result = Array(set.size);
       set.forEach(function(value) {
@@ -94252,7 +92950,6 @@ var require_setToArray = __commonJS({
 // artifacts/api-server/node_modules/lodash/_equalByTag.js
 var require_equalByTag = __commonJS({
   "artifacts/api-server/node_modules/lodash/_equalByTag.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Symbol2 = require_Symbol();
     var Uint8Array2 = require_Uint8Array();
     var eq = require_eq();
@@ -94327,7 +93024,6 @@ var require_equalByTag = __commonJS({
 // artifacts/api-server/node_modules/lodash/_arrayPush.js
 var require_arrayPush = __commonJS({
   "artifacts/api-server/node_modules/lodash/_arrayPush.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function arrayPush(array, values) {
       var index = -1, length = values.length, offset = array.length;
       while (++index < length) {
@@ -94342,7 +93038,6 @@ var require_arrayPush = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseGetAllKeys.js
 var require_baseGetAllKeys = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseGetAllKeys.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayPush = require_arrayPush();
     var isArray = require_isArray();
     function baseGetAllKeys(object, keysFunc, symbolsFunc) {
@@ -94356,7 +93051,6 @@ var require_baseGetAllKeys = __commonJS({
 // artifacts/api-server/node_modules/lodash/_arrayFilter.js
 var require_arrayFilter = __commonJS({
   "artifacts/api-server/node_modules/lodash/_arrayFilter.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function arrayFilter(array, predicate) {
       var index = -1, length = array == null ? 0 : array.length, resIndex = 0, result = [];
       while (++index < length) {
@@ -94374,7 +93068,6 @@ var require_arrayFilter = __commonJS({
 // artifacts/api-server/node_modules/lodash/stubArray.js
 var require_stubArray = __commonJS({
   "artifacts/api-server/node_modules/lodash/stubArray.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function stubArray() {
       return [];
     }
@@ -94385,7 +93078,6 @@ var require_stubArray = __commonJS({
 // artifacts/api-server/node_modules/lodash/_getSymbols.js
 var require_getSymbols = __commonJS({
   "artifacts/api-server/node_modules/lodash/_getSymbols.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayFilter = require_arrayFilter();
     var stubArray = require_stubArray();
     var objectProto = Object.prototype;
@@ -94407,7 +93099,6 @@ var require_getSymbols = __commonJS({
 // artifacts/api-server/node_modules/lodash/keys.js
 var require_keys = __commonJS({
   "artifacts/api-server/node_modules/lodash/keys.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayLikeKeys = require_arrayLikeKeys();
     var baseKeys = require_baseKeys();
     var isArrayLike = require_isArrayLike();
@@ -94421,7 +93112,6 @@ var require_keys = __commonJS({
 // artifacts/api-server/node_modules/lodash/_getAllKeys.js
 var require_getAllKeys = __commonJS({
   "artifacts/api-server/node_modules/lodash/_getAllKeys.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetAllKeys = require_baseGetAllKeys();
     var getSymbols = require_getSymbols();
     var keys = require_keys();
@@ -94435,7 +93125,6 @@ var require_getAllKeys = __commonJS({
 // artifacts/api-server/node_modules/lodash/_equalObjects.js
 var require_equalObjects = __commonJS({
   "artifacts/api-server/node_modules/lodash/_equalObjects.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getAllKeys = require_getAllKeys();
     var COMPARE_PARTIAL_FLAG = 1;
     var objectProto = Object.prototype;
@@ -94490,7 +93179,6 @@ var require_equalObjects = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseIsEqualDeep.js
 var require_baseIsEqualDeep = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseIsEqualDeep.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Stack = require_Stack();
     var equalArrays = require_equalArrays();
     var equalByTag = require_equalByTag();
@@ -94542,7 +93230,6 @@ var require_baseIsEqualDeep = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseIsEqual.js
 var require_baseIsEqual = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseIsEqual.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsEqualDeep = require_baseIsEqualDeep();
     var isObjectLike = require_isObjectLike();
     function baseIsEqual(value, other, bitmask, customizer, stack) {
@@ -94561,7 +93248,6 @@ var require_baseIsEqual = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseIsMatch.js
 var require_baseIsMatch = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseIsMatch.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Stack = require_Stack();
     var baseIsEqual = require_baseIsEqual();
     var COMPARE_PARTIAL_FLAG = 1;
@@ -94604,7 +93290,6 @@ var require_baseIsMatch = __commonJS({
 // artifacts/api-server/node_modules/lodash/_isStrictComparable.js
 var require_isStrictComparable = __commonJS({
   "artifacts/api-server/node_modules/lodash/_isStrictComparable.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isObject = require_isObject();
     function isStrictComparable(value) {
       return value === value && !isObject(value);
@@ -94616,7 +93301,6 @@ var require_isStrictComparable = __commonJS({
 // artifacts/api-server/node_modules/lodash/_getMatchData.js
 var require_getMatchData = __commonJS({
   "artifacts/api-server/node_modules/lodash/_getMatchData.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isStrictComparable = require_isStrictComparable();
     var keys = require_keys();
     function getMatchData(object) {
@@ -94634,7 +93318,6 @@ var require_getMatchData = __commonJS({
 // artifacts/api-server/node_modules/lodash/_matchesStrictComparable.js
 var require_matchesStrictComparable = __commonJS({
   "artifacts/api-server/node_modules/lodash/_matchesStrictComparable.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function matchesStrictComparable(key, srcValue) {
       return function(object) {
         if (object == null) {
@@ -94650,7 +93333,6 @@ var require_matchesStrictComparable = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseMatches.js
 var require_baseMatches = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseMatches.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsMatch = require_baseIsMatch();
     var getMatchData = require_getMatchData();
     var matchesStrictComparable = require_matchesStrictComparable();
@@ -94670,7 +93352,6 @@ var require_baseMatches = __commonJS({
 // artifacts/api-server/node_modules/lodash/isSymbol.js
 var require_isSymbol = __commonJS({
   "artifacts/api-server/node_modules/lodash/isSymbol.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetTag = require_baseGetTag();
     var isObjectLike = require_isObjectLike();
     var symbolTag = "[object Symbol]";
@@ -94684,7 +93365,6 @@ var require_isSymbol = __commonJS({
 // artifacts/api-server/node_modules/lodash/_isKey.js
 var require_isKey = __commonJS({
   "artifacts/api-server/node_modules/lodash/_isKey.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isArray = require_isArray();
     var isSymbol = require_isSymbol();
     var reIsDeepProp = /\.|\[(?:[^[\]]*|(["'])(?:(?!\1)[^\\]|\\.)*?\1)\]/;
@@ -94706,7 +93386,6 @@ var require_isKey = __commonJS({
 // artifacts/api-server/node_modules/lodash/memoize.js
 var require_memoize = __commonJS({
   "artifacts/api-server/node_modules/lodash/memoize.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var MapCache = require_MapCache();
     var FUNC_ERROR_TEXT = "Expected a function";
     function memoize(func, resolver) {
@@ -94733,7 +93412,6 @@ var require_memoize = __commonJS({
 // artifacts/api-server/node_modules/lodash/_memoizeCapped.js
 var require_memoizeCapped = __commonJS({
   "artifacts/api-server/node_modules/lodash/_memoizeCapped.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var memoize = require_memoize();
     var MAX_MEMOIZE_SIZE = 500;
     function memoizeCapped(func) {
@@ -94753,7 +93431,6 @@ var require_memoizeCapped = __commonJS({
 // artifacts/api-server/node_modules/lodash/_stringToPath.js
 var require_stringToPath = __commonJS({
   "artifacts/api-server/node_modules/lodash/_stringToPath.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var memoizeCapped = require_memoizeCapped();
     var rePropName = /[^.[\]]+|\[(?:(-?\d+(?:\.\d+)?)|(["'])((?:(?!\2)[^\\]|\\.)*?)\2)\]|(?=(?:\.|\[\])(?:\.|\[\]|$))/g;
     var reEscapeChar = /\\(\\)?/g;
@@ -94774,7 +93451,6 @@ var require_stringToPath = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseToString.js
 var require_baseToString = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseToString.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Symbol2 = require_Symbol();
     var arrayMap = require_arrayMap();
     var isArray = require_isArray();
@@ -94802,7 +93478,6 @@ var require_baseToString = __commonJS({
 // artifacts/api-server/node_modules/lodash/toString.js
 var require_toString = __commonJS({
   "artifacts/api-server/node_modules/lodash/toString.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseToString = require_baseToString();
     function toString(value) {
       return value == null ? "" : baseToString(value);
@@ -94814,7 +93489,6 @@ var require_toString = __commonJS({
 // artifacts/api-server/node_modules/lodash/_castPath.js
 var require_castPath = __commonJS({
   "artifacts/api-server/node_modules/lodash/_castPath.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isArray = require_isArray();
     var isKey = require_isKey();
     var stringToPath = require_stringToPath();
@@ -94832,7 +93506,6 @@ var require_castPath = __commonJS({
 // artifacts/api-server/node_modules/lodash/_toKey.js
 var require_toKey = __commonJS({
   "artifacts/api-server/node_modules/lodash/_toKey.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isSymbol = require_isSymbol();
     var INFINITY = 1 / 0;
     function toKey(value) {
@@ -94849,7 +93522,6 @@ var require_toKey = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseGet.js
 var require_baseGet = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseGet.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var castPath = require_castPath();
     var toKey = require_toKey();
     function baseGet(object, path4) {
@@ -94867,7 +93539,6 @@ var require_baseGet = __commonJS({
 // artifacts/api-server/node_modules/lodash/get.js
 var require_get2 = __commonJS({
   "artifacts/api-server/node_modules/lodash/get.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGet = require_baseGet();
     function get(object, path4, defaultValue) {
       var result = object == null ? void 0 : baseGet(object, path4);
@@ -94880,7 +93551,6 @@ var require_get2 = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseHasIn.js
 var require_baseHasIn = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseHasIn.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function baseHasIn(object, key) {
       return object != null && key in Object(object);
     }
@@ -94891,7 +93561,6 @@ var require_baseHasIn = __commonJS({
 // artifacts/api-server/node_modules/lodash/_hasPath.js
 var require_hasPath = __commonJS({
   "artifacts/api-server/node_modules/lodash/_hasPath.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var castPath = require_castPath();
     var isArguments = require_isArguments();
     var isArray = require_isArray();
@@ -94921,7 +93590,6 @@ var require_hasPath = __commonJS({
 // artifacts/api-server/node_modules/lodash/hasIn.js
 var require_hasIn = __commonJS({
   "artifacts/api-server/node_modules/lodash/hasIn.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseHasIn = require_baseHasIn();
     var hasPath = require_hasPath();
     function hasIn(object, path4) {
@@ -94934,7 +93602,6 @@ var require_hasIn = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseMatchesProperty.js
 var require_baseMatchesProperty = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseMatchesProperty.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsEqual = require_baseIsEqual();
     var get = require_get2();
     var hasIn = require_hasIn();
@@ -94960,7 +93627,6 @@ var require_baseMatchesProperty = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseProperty.js
 var require_baseProperty = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseProperty.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function baseProperty(key) {
       return function(object) {
         return object == null ? void 0 : object[key];
@@ -94973,7 +93639,6 @@ var require_baseProperty = __commonJS({
 // artifacts/api-server/node_modules/lodash/_basePropertyDeep.js
 var require_basePropertyDeep = __commonJS({
   "artifacts/api-server/node_modules/lodash/_basePropertyDeep.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGet = require_baseGet();
     function basePropertyDeep(path4) {
       return function(object) {
@@ -94987,7 +93652,6 @@ var require_basePropertyDeep = __commonJS({
 // artifacts/api-server/node_modules/lodash/property.js
 var require_property = __commonJS({
   "artifacts/api-server/node_modules/lodash/property.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseProperty = require_baseProperty();
     var basePropertyDeep = require_basePropertyDeep();
     var isKey = require_isKey();
@@ -95002,7 +93666,6 @@ var require_property = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseIteratee.js
 var require_baseIteratee = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseIteratee.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseMatches = require_baseMatches();
     var baseMatchesProperty = require_baseMatchesProperty();
     var identity = require_identity();
@@ -95027,7 +93690,6 @@ var require_baseIteratee = __commonJS({
 // artifacts/api-server/node_modules/lodash/_createBaseFor.js
 var require_createBaseFor = __commonJS({
   "artifacts/api-server/node_modules/lodash/_createBaseFor.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function createBaseFor(fromRight) {
       return function(object, iteratee, keysFunc) {
         var index = -1, iterable = Object(object), props = keysFunc(object), length = props.length;
@@ -95047,7 +93709,6 @@ var require_createBaseFor = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseFor.js
 var require_baseFor = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseFor.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var createBaseFor = require_createBaseFor();
     var baseFor = createBaseFor();
     module.exports = baseFor;
@@ -95057,7 +93718,6 @@ var require_baseFor = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseForOwn.js
 var require_baseForOwn = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseForOwn.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseFor = require_baseFor();
     var keys = require_keys();
     function baseForOwn(object, iteratee) {
@@ -95070,7 +93730,6 @@ var require_baseForOwn = __commonJS({
 // artifacts/api-server/node_modules/lodash/_createBaseEach.js
 var require_createBaseEach = __commonJS({
   "artifacts/api-server/node_modules/lodash/_createBaseEach.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isArrayLike = require_isArrayLike();
     function createBaseEach(eachFunc, fromRight) {
       return function(collection, iteratee) {
@@ -95096,7 +93755,6 @@ var require_createBaseEach = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseEach.js
 var require_baseEach = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseEach.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseForOwn = require_baseForOwn();
     var createBaseEach = require_createBaseEach();
     var baseEach = createBaseEach(baseForOwn);
@@ -95107,7 +93765,6 @@ var require_baseEach = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseMap.js
 var require_baseMap = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseMap.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseEach = require_baseEach();
     var isArrayLike = require_isArrayLike();
     function baseMap(collection, iteratee) {
@@ -95124,7 +93781,6 @@ var require_baseMap = __commonJS({
 // artifacts/api-server/node_modules/lodash/map.js
 var require_map = __commonJS({
   "artifacts/api-server/node_modules/lodash/map.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayMap = require_arrayMap();
     var baseIteratee = require_baseIteratee();
     var baseMap = require_baseMap();
@@ -95140,7 +93796,6 @@ var require_map = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseSlice.js
 var require_baseSlice = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseSlice.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function baseSlice(array, start, end) {
       var index = -1, length = array.length;
       if (start < 0) {
@@ -95165,7 +93820,6 @@ var require_baseSlice = __commonJS({
 // artifacts/api-server/node_modules/lodash/_trimmedEndIndex.js
 var require_trimmedEndIndex = __commonJS({
   "artifacts/api-server/node_modules/lodash/_trimmedEndIndex.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var reWhitespace = /\s/;
     function trimmedEndIndex(string) {
       var index = string.length;
@@ -95180,7 +93834,6 @@ var require_trimmedEndIndex = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseTrim.js
 var require_baseTrim = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseTrim.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var trimmedEndIndex = require_trimmedEndIndex();
     var reTrimStart = /^\s+/;
     function baseTrim(string) {
@@ -95193,7 +93846,6 @@ var require_baseTrim = __commonJS({
 // artifacts/api-server/node_modules/lodash/toNumber.js
 var require_toNumber = __commonJS({
   "artifacts/api-server/node_modules/lodash/toNumber.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseTrim = require_baseTrim();
     var isObject = require_isObject();
     var isSymbol = require_isSymbol();
@@ -95227,7 +93879,6 @@ var require_toNumber = __commonJS({
 // artifacts/api-server/node_modules/lodash/toFinite.js
 var require_toFinite = __commonJS({
   "artifacts/api-server/node_modules/lodash/toFinite.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var toNumber = require_toNumber();
     var INFINITY = 1 / 0;
     var MAX_INTEGER = 17976931348623157e292;
@@ -95249,7 +93900,6 @@ var require_toFinite = __commonJS({
 // artifacts/api-server/node_modules/lodash/toInteger.js
 var require_toInteger = __commonJS({
   "artifacts/api-server/node_modules/lodash/toInteger.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var toFinite = require_toFinite();
     function toInteger(value) {
       var result = toFinite(value), remainder = result % 1;
@@ -95262,7 +93912,6 @@ var require_toInteger = __commonJS({
 // artifacts/api-server/node_modules/lodash/take.js
 var require_take = __commonJS({
   "artifacts/api-server/node_modules/lodash/take.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseSlice = require_baseSlice();
     var toInteger = require_toInteger();
     function take(array, n, guard) {
@@ -95279,7 +93928,6 @@ var require_take = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseAt.js
 var require_baseAt = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseAt.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var get = require_get2();
     function baseAt(object, paths) {
       var index = -1, length = paths.length, result = Array(length), skip = object == null;
@@ -95295,7 +93943,6 @@ var require_baseAt = __commonJS({
 // artifacts/api-server/node_modules/lodash/_isFlattenable.js
 var require_isFlattenable = __commonJS({
   "artifacts/api-server/node_modules/lodash/_isFlattenable.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Symbol2 = require_Symbol();
     var isArguments = require_isArguments();
     var isArray = require_isArray();
@@ -95310,7 +93957,6 @@ var require_isFlattenable = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseFlatten.js
 var require_baseFlatten = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseFlatten.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayPush = require_arrayPush();
     var isFlattenable = require_isFlattenable();
     function baseFlatten(array, depth, predicate, isStrict, result) {
@@ -95338,7 +93984,6 @@ var require_baseFlatten = __commonJS({
 // artifacts/api-server/node_modules/lodash/flatten.js
 var require_flatten = __commonJS({
   "artifacts/api-server/node_modules/lodash/flatten.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseFlatten = require_baseFlatten();
     function flatten(array) {
       var length = array == null ? 0 : array.length;
@@ -95351,7 +93996,6 @@ var require_flatten = __commonJS({
 // artifacts/api-server/node_modules/lodash/_flatRest.js
 var require_flatRest = __commonJS({
   "artifacts/api-server/node_modules/lodash/_flatRest.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var flatten = require_flatten();
     var overRest = require_overRest();
     var setToString = require_setToString();
@@ -95365,7 +94009,6 @@ var require_flatRest = __commonJS({
 // artifacts/api-server/node_modules/lodash/at.js
 var require_at = __commonJS({
   "artifacts/api-server/node_modules/lodash/at.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseAt = require_baseAt();
     var flatRest = require_flatRest();
     var at = flatRest(baseAt);
@@ -95376,7 +94019,6 @@ var require_at = __commonJS({
 // artifacts/api-server/node_modules/lodash/_arrayEach.js
 var require_arrayEach = __commonJS({
   "artifacts/api-server/node_modules/lodash/_arrayEach.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function arrayEach(array, iteratee) {
       var index = -1, length = array == null ? 0 : array.length;
       while (++index < length) {
@@ -95393,7 +94035,6 @@ var require_arrayEach = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseAssign.js
 var require_baseAssign = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseAssign.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var copyObject = require_copyObject();
     var keys = require_keys();
     function baseAssign(object, source) {
@@ -95406,7 +94047,6 @@ var require_baseAssign = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseAssignIn.js
 var require_baseAssignIn = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseAssignIn.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var copyObject = require_copyObject();
     var keysIn = require_keysIn();
     function baseAssignIn(object, source) {
@@ -95419,7 +94059,6 @@ var require_baseAssignIn = __commonJS({
 // artifacts/api-server/node_modules/lodash/_cloneBuffer.js
 var require_cloneBuffer = __commonJS({
   "artifacts/api-server/node_modules/lodash/_cloneBuffer.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var root = require_root();
     var freeExports = typeof exports == "object" && exports && !exports.nodeType && exports;
     var freeModule = freeExports && typeof module == "object" && module && !module.nodeType && module;
@@ -95441,7 +94080,6 @@ var require_cloneBuffer = __commonJS({
 // artifacts/api-server/node_modules/lodash/_copyArray.js
 var require_copyArray = __commonJS({
   "artifacts/api-server/node_modules/lodash/_copyArray.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function copyArray(source, array) {
       var index = -1, length = source.length;
       array || (array = Array(length));
@@ -95457,7 +94095,6 @@ var require_copyArray = __commonJS({
 // artifacts/api-server/node_modules/lodash/_copySymbols.js
 var require_copySymbols = __commonJS({
   "artifacts/api-server/node_modules/lodash/_copySymbols.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var copyObject = require_copyObject();
     var getSymbols = require_getSymbols();
     function copySymbols(source, object) {
@@ -95470,7 +94107,6 @@ var require_copySymbols = __commonJS({
 // artifacts/api-server/node_modules/lodash/_getSymbolsIn.js
 var require_getSymbolsIn = __commonJS({
   "artifacts/api-server/node_modules/lodash/_getSymbolsIn.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayPush = require_arrayPush();
     var getPrototype = require_getPrototype();
     var getSymbols = require_getSymbols();
@@ -95491,7 +94127,6 @@ var require_getSymbolsIn = __commonJS({
 // artifacts/api-server/node_modules/lodash/_copySymbolsIn.js
 var require_copySymbolsIn = __commonJS({
   "artifacts/api-server/node_modules/lodash/_copySymbolsIn.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var copyObject = require_copyObject();
     var getSymbolsIn = require_getSymbolsIn();
     function copySymbolsIn(source, object) {
@@ -95504,7 +94139,6 @@ var require_copySymbolsIn = __commonJS({
 // artifacts/api-server/node_modules/lodash/_getAllKeysIn.js
 var require_getAllKeysIn = __commonJS({
   "artifacts/api-server/node_modules/lodash/_getAllKeysIn.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetAllKeys = require_baseGetAllKeys();
     var getSymbolsIn = require_getSymbolsIn();
     var keysIn = require_keysIn();
@@ -95518,7 +94152,6 @@ var require_getAllKeysIn = __commonJS({
 // artifacts/api-server/node_modules/lodash/_initCloneArray.js
 var require_initCloneArray = __commonJS({
   "artifacts/api-server/node_modules/lodash/_initCloneArray.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var objectProto = Object.prototype;
     var hasOwnProperty = objectProto.hasOwnProperty;
     function initCloneArray(array) {
@@ -95536,7 +94169,6 @@ var require_initCloneArray = __commonJS({
 // artifacts/api-server/node_modules/lodash/_cloneArrayBuffer.js
 var require_cloneArrayBuffer = __commonJS({
   "artifacts/api-server/node_modules/lodash/_cloneArrayBuffer.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Uint8Array2 = require_Uint8Array();
     function cloneArrayBuffer(arrayBuffer) {
       var result = new arrayBuffer.constructor(arrayBuffer.byteLength);
@@ -95550,7 +94182,6 @@ var require_cloneArrayBuffer = __commonJS({
 // artifacts/api-server/node_modules/lodash/_cloneDataView.js
 var require_cloneDataView = __commonJS({
   "artifacts/api-server/node_modules/lodash/_cloneDataView.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var cloneArrayBuffer = require_cloneArrayBuffer();
     function cloneDataView(dataView, isDeep) {
       var buffer = isDeep ? cloneArrayBuffer(dataView.buffer) : dataView.buffer;
@@ -95563,7 +94194,6 @@ var require_cloneDataView = __commonJS({
 // artifacts/api-server/node_modules/lodash/_cloneRegExp.js
 var require_cloneRegExp = __commonJS({
   "artifacts/api-server/node_modules/lodash/_cloneRegExp.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var reFlags = /\w*$/;
     function cloneRegExp(regexp) {
       var result = new regexp.constructor(regexp.source, reFlags.exec(regexp));
@@ -95577,7 +94207,6 @@ var require_cloneRegExp = __commonJS({
 // artifacts/api-server/node_modules/lodash/_cloneSymbol.js
 var require_cloneSymbol = __commonJS({
   "artifacts/api-server/node_modules/lodash/_cloneSymbol.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Symbol2 = require_Symbol();
     var symbolProto = Symbol2 ? Symbol2.prototype : void 0;
     var symbolValueOf = symbolProto ? symbolProto.valueOf : void 0;
@@ -95591,7 +94220,6 @@ var require_cloneSymbol = __commonJS({
 // artifacts/api-server/node_modules/lodash/_cloneTypedArray.js
 var require_cloneTypedArray = __commonJS({
   "artifacts/api-server/node_modules/lodash/_cloneTypedArray.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var cloneArrayBuffer = require_cloneArrayBuffer();
     function cloneTypedArray(typedArray, isDeep) {
       var buffer = isDeep ? cloneArrayBuffer(typedArray.buffer) : typedArray.buffer;
@@ -95604,7 +94232,6 @@ var require_cloneTypedArray = __commonJS({
 // artifacts/api-server/node_modules/lodash/_initCloneByTag.js
 var require_initCloneByTag = __commonJS({
   "artifacts/api-server/node_modules/lodash/_initCloneByTag.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var cloneArrayBuffer = require_cloneArrayBuffer();
     var cloneDataView = require_cloneDataView();
     var cloneRegExp = require_cloneRegExp();
@@ -95669,7 +94296,6 @@ var require_initCloneByTag = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseCreate.js
 var require_baseCreate = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseCreate.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isObject = require_isObject();
     var objectCreate = Object.create;
     var baseCreate = /* @__PURE__ */ (function() {
@@ -95695,7 +94321,6 @@ var require_baseCreate = __commonJS({
 // artifacts/api-server/node_modules/lodash/_initCloneObject.js
 var require_initCloneObject = __commonJS({
   "artifacts/api-server/node_modules/lodash/_initCloneObject.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseCreate = require_baseCreate();
     var getPrototype = require_getPrototype();
     var isPrototype = require_isPrototype();
@@ -95709,7 +94334,6 @@ var require_initCloneObject = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseIsMap.js
 var require_baseIsMap = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseIsMap.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getTag = require_getTag();
     var isObjectLike = require_isObjectLike();
     var mapTag = "[object Map]";
@@ -95723,7 +94347,6 @@ var require_baseIsMap = __commonJS({
 // artifacts/api-server/node_modules/lodash/isMap.js
 var require_isMap = __commonJS({
   "artifacts/api-server/node_modules/lodash/isMap.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsMap = require_baseIsMap();
     var baseUnary = require_baseUnary();
     var nodeUtil = require_nodeUtil();
@@ -95736,7 +94359,6 @@ var require_isMap = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseIsSet.js
 var require_baseIsSet = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseIsSet.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getTag = require_getTag();
     var isObjectLike = require_isObjectLike();
     var setTag = "[object Set]";
@@ -95750,7 +94372,6 @@ var require_baseIsSet = __commonJS({
 // artifacts/api-server/node_modules/lodash/isSet.js
 var require_isSet = __commonJS({
   "artifacts/api-server/node_modules/lodash/isSet.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsSet = require_baseIsSet();
     var baseUnary = require_baseUnary();
     var nodeUtil = require_nodeUtil();
@@ -95763,7 +94384,6 @@ var require_isSet = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseClone.js
 var require_baseClone = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseClone.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Stack = require_Stack();
     var arrayEach = require_arrayEach();
     var assignValue = require_assignValue();
@@ -95885,7 +94505,6 @@ var require_baseClone = __commonJS({
 // artifacts/api-server/node_modules/lodash/clone.js
 var require_clone = __commonJS({
   "artifacts/api-server/node_modules/lodash/clone.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseClone = require_baseClone();
     var CLONE_SYMBOLS_FLAG = 4;
     function clone(value) {
@@ -95898,7 +94517,6 @@ var require_clone = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseFilter.js
 var require_baseFilter = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseFilter.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseEach = require_baseEach();
     function baseFilter(collection, predicate) {
       var result = [];
@@ -95916,7 +94534,6 @@ var require_baseFilter = __commonJS({
 // artifacts/api-server/node_modules/lodash/filter.js
 var require_filter = __commonJS({
   "artifacts/api-server/node_modules/lodash/filter.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayFilter = require_arrayFilter();
     var baseFilter = require_baseFilter();
     var baseIteratee = require_baseIteratee();
@@ -95932,7 +94549,6 @@ var require_filter = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseFindIndex.js
 var require_baseFindIndex = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseFindIndex.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function baseFindIndex(array, predicate, fromIndex, fromRight) {
       var length = array.length, index = fromIndex + (fromRight ? 1 : -1);
       while (fromRight ? index-- : ++index < length) {
@@ -95949,7 +94565,6 @@ var require_baseFindIndex = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseIsNaN.js
 var require_baseIsNaN = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseIsNaN.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function baseIsNaN(value) {
       return value !== value;
     }
@@ -95960,7 +94575,6 @@ var require_baseIsNaN = __commonJS({
 // artifacts/api-server/node_modules/lodash/_strictIndexOf.js
 var require_strictIndexOf = __commonJS({
   "artifacts/api-server/node_modules/lodash/_strictIndexOf.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function strictIndexOf(array, value, fromIndex) {
       var index = fromIndex - 1, length = array.length;
       while (++index < length) {
@@ -95977,7 +94591,6 @@ var require_strictIndexOf = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseIndexOf.js
 var require_baseIndexOf = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseIndexOf.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseFindIndex = require_baseFindIndex();
     var baseIsNaN = require_baseIsNaN();
     var strictIndexOf = require_strictIndexOf();
@@ -95991,7 +94604,6 @@ var require_baseIndexOf = __commonJS({
 // artifacts/api-server/node_modules/lodash/_baseValues.js
 var require_baseValues = __commonJS({
   "artifacts/api-server/node_modules/lodash/_baseValues.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayMap = require_arrayMap();
     function baseValues(object, props) {
       return arrayMap(props, function(key) {
@@ -96005,7 +94617,6 @@ var require_baseValues = __commonJS({
 // artifacts/api-server/node_modules/lodash/values.js
 var require_values = __commonJS({
   "artifacts/api-server/node_modules/lodash/values.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseValues = require_baseValues();
     var keys = require_keys();
     function values(object) {
@@ -96018,7 +94629,6 @@ var require_values = __commonJS({
 // artifacts/api-server/node_modules/lodash/includes.js
 var require_includes = __commonJS({
   "artifacts/api-server/node_modules/lodash/includes.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIndexOf = require_baseIndexOf();
     var isArrayLike = require_isArrayLike();
     var isString = require_isString();
@@ -96041,7 +94651,6 @@ var require_includes = __commonJS({
 // artifacts/api-server/node_modules/lodash/isNumber.js
 var require_isNumber = __commonJS({
   "artifacts/api-server/node_modules/lodash/isNumber.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetTag = require_baseGetTag();
     var isObjectLike = require_isObjectLike();
     var numberTag = "[object Number]";
@@ -96055,7 +94664,6 @@ var require_isNumber = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/smart_escape.js
 var require_smart_escape = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/smart_escape.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function smart_escape(string, unsafe = /([^a-zA-Z0-9_.\-\/:]+)/g) {
       return string.replace(unsafe, function(match) {
         return match.split("").map(function(c) {
@@ -96070,7 +94678,6 @@ var require_smart_escape = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/parsing/consumeOption.js
 var require_consumeOption = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/parsing/consumeOption.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function consumeOption(options, option_name, default_value) {
       let result = options[option_name];
       delete options[option_name];
@@ -96083,7 +94690,6 @@ var require_consumeOption = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/parsing/toArray.js
 var require_toArray = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/parsing/toArray.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isArray = require_isArray();
     function toArray(arg) {
       switch (true) {
@@ -96102,7 +94708,6 @@ var require_toArray = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/base64Encode.js
 var require_base64Encode = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/base64Encode.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function base64Encode(input) {
       if (!(input instanceof Buffer)) {
         input = Buffer.from(String(input), "binary");
@@ -96116,7 +94721,6 @@ var require_base64Encode = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/base64EncodeURL.js
 var require_base64EncodeURL = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/base64EncodeURL.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { base64Encode } = require_base64Encode();
     function base64EncodeURL(sourceUrl) {
       try {
@@ -96133,7 +94737,6 @@ var require_base64EncodeURL = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/encodeDoubleArray.js
 var require_encodeDoubleArray = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/encodeDoubleArray.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isArray = require_isArray();
     var toArray = require_toArray();
     function encodeDoubleArray(array) {
@@ -96150,7 +94753,6 @@ var require_encodeDoubleArray = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/auth_token.js
 var require_auth_token = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/auth_token.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var crypto9 = __require("crypto");
     var smart_escape = require_smart_escape();
     var unsafe = /([ "#%&'/:;<=>?@[\]^`{|}~]+)/g;
@@ -96206,7 +94808,6 @@ var require_auth_token = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/utf8_encode.js
 var require_utf8_encode = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/utf8_encode.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = function utf8_encode(argString) {
       let c1, enc, n;
       if (argString == null) {
@@ -96249,7 +94850,6 @@ var require_utf8_encode = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/crc32.js
 var require_crc32 = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/crc32.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var utf8_encode = require_utf8_encode();
     function crc32(str) {
       let crc, i, iTop, table, x, y;
@@ -96280,7 +94880,6 @@ var require_crc32 = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/ensurePresenceOf.js
 var require_ensurePresenceOf = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/ensurePresenceOf.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function ensurePresenceOf(parameters) {
       let missing = Object.keys(parameters).filter((key) => parameters[key] === void 0);
       if (missing.length) {
@@ -96294,7 +94893,6 @@ var require_ensurePresenceOf = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/ensureOption.js
 var require_ensureOption = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/ensureOption.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function defaults(defaultOptions) {
       return function ensureOption(options, name2, defaultValue) {
         let value;
@@ -96318,7 +94916,6 @@ var require_ensureOption = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/isRemoteUrl.js
 var require_isRemoteUrl = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/isRemoteUrl.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isString = require_isString();
     function isRemoteUrl(url) {
       const SUBSTRING_LENGTH = 120;
@@ -96332,7 +94929,6 @@ var require_isRemoteUrl = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/handleFileParameter.js
 var require_handleFileParameter = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/handleFileParameter.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var fs5 = __require("fs");
     var path4 = __require("path");
     var isRemoteUrl = require_isRemoteUrl();
@@ -96355,7 +94951,6 @@ var require_handleFileParameter = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/getSDKVersions.js
 var require_getSDKVersions = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/getSDKVersions.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var fs5 = __require("fs");
     var path4 = __require("path");
     var sdkCode = "M";
@@ -96390,7 +94985,6 @@ var require_getSDKVersions = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/removePatchFromSemver.js
 var require_removePatchFromSemver = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/removePatchFromSemver.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = (semVerStr) => {
       let parts = semVerStr.split(".");
       return `${parts[0]}.${parts[1]}`;
@@ -96401,7 +94995,6 @@ var require_removePatchFromSemver = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/stringPad.js
 var require_stringPad = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/stringPad.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function repeatStringNumTimes(string, times) {
       let repeatedString = "";
       while (times > 0) {
@@ -96429,7 +95022,6 @@ var require_stringPad = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/reverseVersion.js
 var require_reverseVersion = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/reverseVersion.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var stringPad = require_stringPad();
     module.exports = (semVer) => {
       if (semVer.split(".").length < 2) {
@@ -96445,7 +95037,6 @@ var require_reverseVersion = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/base64Map.js
 var require_base64Map = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/base64Map.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var stringPad = require_stringPad();
     var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
     var num = 0;
@@ -96463,7 +95054,6 @@ var require_base64Map = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/encodeVersion.js
 var require_encodeVersion = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/encodeVersion.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var reverseVersion = require_reverseVersion();
     var stringPad = require_stringPad();
     var base64Map = require_base64Map();
@@ -96489,7 +95079,6 @@ var require_encodeVersion = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/index.js
 var require_analytics = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var removePatchFromSemver = require_removePatchFromSemver();
     var encodeVersion = require_encodeVersion();
     function getSDKAnalyticsSignature(analyticsOptions = {}) {
@@ -96612,7 +95201,6 @@ var require_package2 = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/consts.js
 var require_consts = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/consts.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var DEFAULT_RESPONSIVE_WIDTH_TRANSFORMATION = {
       width: "auto",
       crop: "limit"
@@ -96759,7 +95347,6 @@ var require_consts = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/qPolyfill.js
 var require_qPolyfill = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/qPolyfill.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var scheduleCompatCallback = typeof setImmediate === "function" ? (fn) => setImmediate(fn) : (fn) => setTimeout(fn, 0);
     function qFinally(onFinally) {
       const handler = typeof onFinally === "function" ? onFinally : () => onFinally;
@@ -96869,7 +95456,6 @@ var require_qPolyfill = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/index.js
 var require_utils6 = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var crypto9 = __require("crypto");
     var querystring = __require("querystring");
     var { URL: URL2 } = __require("url");
@@ -98196,7 +96782,6 @@ $.cloudinary.config(${JSON.stringify(params)});
 // artifacts/api-server/node_modules/cloudinary/lib/cache.js
 var require_cache = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/cache.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var CACHE = /* @__PURE__ */ Symbol.for("com.cloudinary.cache");
     var CACHE_ADAPTER = /* @__PURE__ */ Symbol.for("com.cloudinary.cacheAdapter");
     var { ensurePresenceOf, generate_transformation_string } = require_utils6();
@@ -98338,7 +96923,6 @@ var require_cache = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/upload_stream.js
 var require_upload_stream = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/upload_stream.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Transform9 = __require("stream").Transform;
     var UploadStream = class extends Transform9 {
       constructor(options) {
@@ -98363,7 +96947,6 @@ var require_upload_stream = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/uploader.js
 var require_uploader = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/uploader.js"(exports) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var fs5 = __require("fs");
     var {
       extname,
@@ -98934,7 +97517,6 @@ var require_uploader = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/api_client/execute_request.js
 var require_execute_request = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/api_client/execute_request.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var config = require_config();
     var https2 = /^http:/.test(config().upload_prefix) ? __require("http") : __require("https");
     var querystring = __require("querystring");
@@ -99163,7 +97745,6 @@ var require_execute_request = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/api_client/call_api.js
 var require_call_api = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/api_client/call_api.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var config = require_config();
     var utils = require_utils6();
     var ensureOption = require_ensureOption().defaults(config());
@@ -99192,7 +97773,6 @@ var require_call_api = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/api.js
 var require_api = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/api.js"(exports) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var utils = require_utils6();
     var call_api = require_call_api();
     var {
@@ -99706,7 +98286,6 @@ var require_api = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/api_client/call_analysis_api.js
 var require_call_analysis_api = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/api_client/call_analysis_api.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var utils = require_utils6();
     var config = require_config();
     var ensureOption = require_ensureOption().defaults(config());
@@ -99741,7 +98320,6 @@ var require_call_analysis_api = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/analysis/index.js
 var require_analysis = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/analysis/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var utils = require_utils6();
     var { call_analysis_api } = require_call_analysis_api();
     function analyze_uri(uri, analysis_type, options = {}, callback) {
@@ -99772,7 +98350,6 @@ var require_analysis = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/api_client/call_account_api.js
 var require_call_account_api = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/api_client/call_account_api.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var config = require_config();
     var utils = require_utils6();
     var ensureOption = require_ensureOption().defaults(config());
@@ -99796,7 +98373,6 @@ var require_call_account_api = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/provisioning/account.js
 var require_account = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/provisioning/account.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var utils = require_utils6();
     var call_account_api = require_call_account_api();
     var { pickOnlyExistingValues } = utils;
@@ -100001,7 +98577,6 @@ var require_account = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/preloaded_file.js
 var require_preloaded_file = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/preloaded_file.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var PRELOADED_CLOUDINARY_PATH;
     var config;
     var utils;
@@ -100061,7 +98636,6 @@ var require_preloaded_file = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/generateBreakpoints.js
 var require_generateBreakpoints = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/generateBreakpoints.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function generateBreakpoints(srcset) {
       let breakpoints = srcset.breakpoints || [];
       if (breakpoints.length) {
@@ -100093,7 +98667,6 @@ var require_generateBreakpoints = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/utils/srcsetUtils.js
 var require_srcsetUtils = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/utils/srcsetUtils.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var utils = require_utils6();
     var generateBreakpoints = require_generateBreakpoints();
     var Cache = require_cache();
@@ -100172,7 +98745,6 @@ var require_srcsetUtils = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/v2/api.js
 var require_api2 = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/v2/api.js"(exports) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var api = require_api();
     var v1_adapters = require_utils6().v1_adapters;
     v1_adapters(exports, api, {
@@ -100260,7 +98832,6 @@ var require_api2 = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/v2/uploader.js
 var require_uploader2 = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/v2/uploader.js"(exports) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var uploader = require_uploader();
     var v1_adapters = require_utils6().v1_adapters;
     v1_adapters(exports, uploader, {
@@ -100302,7 +98873,6 @@ var require_uploader2 = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/v2/search.js
 var require_search = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/v2/search.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var api = require_api2();
     var config = require_config();
     var {
@@ -100453,7 +99023,6 @@ var require_search = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/v2/search_folders.js
 var require_search_folders = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/v2/search_folders.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Search = require_search();
     var api = require_api2();
     var SearchFolders = class SearchFolders2 extends Search {
@@ -100478,7 +99047,6 @@ var require_search_folders = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/v2/index.js
 var require_v2 = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/v2/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var v1 = require_cloudinary();
     var api = require_api2();
     var uploader = require_uploader2();
@@ -100498,7 +99066,6 @@ var require_v2 = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/lib/cloudinary.js
 var require_cloudinary = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/lib/cloudinary.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var _ = require_lodash();
     exports.config = require_config();
     exports.utils = require_utils6();
@@ -100647,7 +99214,6 @@ var require_cloudinary = __commonJS({
 // artifacts/api-server/node_modules/cloudinary/cloudinary.js
 var require_cloudinary2 = __commonJS({
   "artifacts/api-server/node_modules/cloudinary/cloudinary.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_cloudinary();
   }
 });
@@ -100655,7 +99221,6 @@ var require_cloudinary2 = __commonJS({
 // artifacts/api-server/node_modules/multer/node_modules/media-typer/index.js
 var require_media_typer2 = __commonJS({
   "artifacts/api-server/node_modules/multer/node_modules/media-typer/index.js"(exports) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var paramRegExp = /; *([!#$%&'\*\+\-\.0-9A-Z\^_`a-z\|~]+) *= *("(?:[ !\u0023-\u005b\u005d-\u007e\u0080-\u00ff]|\\[\u0020-\u007e])*"|[!#$%&'\*\+\-\.0-9A-Z\^_`a-z\|~]+) */g;
     var textRegExp = /^[\u0020-\u007e\u0080-\u00ff]+$/;
     var tokenRegExp = /^[!#$%&'\*\+\-\.0-9A-Z\^_`a-z\|~]+$/;
@@ -109305,7 +107870,6 @@ var require_db6 = __commonJS({
 // artifacts/api-server/node_modules/mime-db/index.js
 var require_mime_db5 = __commonJS({
   "artifacts/api-server/node_modules/mime-db/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_db6();
   }
 });
@@ -109314,7 +107878,6 @@ var require_mime_db5 = __commonJS({
 var require_mime_types5 = __commonJS({
   "artifacts/api-server/node_modules/mime-types/index.js"(exports) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var db = require_mime_db5();
     var extname = __require("path").extname;
     var EXTRACT_TYPE_REGEXP = /^\s*([^;\s]*)(?:;|\s|$)/;
@@ -109405,7 +107968,6 @@ var require_mime_types5 = __commonJS({
 var require_type_is2 = __commonJS({
   "artifacts/api-server/node_modules/multer/node_modules/type-is/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var typer = require_media_typer2();
     var mime = require_mime_types5();
     module.exports = typeofrequest;
@@ -109511,7 +108073,6 @@ var require_type_is2 = __commonJS({
 var require_utils7 = __commonJS({
   "artifacts/api-server/node_modules/busboy/lib/utils.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function parseContentType(str) {
       if (str.length === 0)
         return;
@@ -111199,7 +109760,6 @@ var require_utils7 = __commonJS({
 var require_sbmh = __commonJS({
   "artifacts/api-server/node_modules/streamsearch/lib/sbmh.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function memcmp(buf1, pos1, buf2, pos2, num) {
       for (let i = 0; i < num; ++i) {
         if (buf1[pos1 + i] !== buf2[pos2 + i])
@@ -111597,7 +110157,6 @@ var require_sbmh = __commonJS({
 var require_multipart = __commonJS({
   "artifacts/api-server/node_modules/busboy/lib/types/multipart.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { Readable, Writable } = __require("stream");
     var StreamSearch = require_sbmh();
     var {
@@ -112645,7 +111204,6 @@ var require_multipart = __commonJS({
 var require_urlencoded3 = __commonJS({
   "artifacts/api-server/node_modules/busboy/lib/types/urlencoded.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { Writable } = __require("stream");
     var { getDecoder } = require_utils7();
     var URLEncoded = class extends Writable {
@@ -113193,7 +111751,6 @@ var require_urlencoded3 = __commonJS({
 var require_lib7 = __commonJS({
   "artifacts/api-server/node_modules/busboy/lib/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { parseContentType } = require_utils7();
     function getInstance(cfg) {
       const headers = cfg.headers;
@@ -113245,7 +111802,6 @@ var require_lib7 = __commonJS({
 // artifacts/api-server/node_modules/append-field/lib/parse-path.js
 var require_parse_path = __commonJS({
   "artifacts/api-server/node_modules/append-field/lib/parse-path.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var reFirstKey = /^[^\[]*/;
     var reDigitPath = /^\[(\d+)\]/;
     var reNormalPath = /^\[([^\]]+)\]/;
@@ -113295,7 +111851,6 @@ var require_parse_path = __commonJS({
 // artifacts/api-server/node_modules/append-field/lib/set-value.js
 var require_set_value = __commonJS({
   "artifacts/api-server/node_modules/append-field/lib/set-value.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function valueType(value) {
       if (value === void 0) return "undefined";
       if (Array.isArray(value)) return "array";
@@ -113359,7 +111914,6 @@ var require_set_value = __commonJS({
 // artifacts/api-server/node_modules/append-field/index.js
 var require_append_field = __commonJS({
   "artifacts/api-server/node_modules/append-field/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parsePath = require_parse_path();
     var setValue = require_set_value();
     function appendField(store, key, value) {
@@ -113375,7 +111929,6 @@ var require_append_field = __commonJS({
 // artifacts/api-server/node_modules/multer/lib/counter.js
 var require_counter = __commonJS({
   "artifacts/api-server/node_modules/multer/lib/counter.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var EventEmitter7 = __require("events").EventEmitter;
     function Counter() {
       EventEmitter7.call(this);
@@ -113402,7 +111955,6 @@ var require_counter = __commonJS({
 // artifacts/api-server/node_modules/multer/lib/multer-error.js
 var require_multer_error = __commonJS({
   "artifacts/api-server/node_modules/multer/lib/multer-error.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var util4 = __require("util");
     var errorMessages = {
       LIMIT_PART_COUNT: "Too many parts",
@@ -113434,7 +111986,6 @@ var require_multer_error = __commonJS({
 // artifacts/api-server/node_modules/multer/lib/file-appender.js
 var require_file_appender = __commonJS({
   "artifacts/api-server/node_modules/multer/lib/file-appender.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function arrayRemove(arr, item) {
       var idx = arr.indexOf(item);
       if (~idx) arr.splice(idx, 1);
@@ -113512,7 +112063,6 @@ var require_file_appender = __commonJS({
 // artifacts/api-server/node_modules/multer/lib/remove-uploaded-files.js
 var require_remove_uploaded_files = __commonJS({
   "artifacts/api-server/node_modules/multer/lib/remove-uploaded-files.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function removeUploadedFiles(uploadedFiles, remove, cb) {
       var length = uploadedFiles.length;
       var errors2 = [];
@@ -113543,7 +112093,6 @@ var require_remove_uploaded_files = __commonJS({
 // artifacts/api-server/node_modules/multer/lib/validate-limits.js
 var require_validate_limits = __commonJS({
   "artifacts/api-server/node_modules/multer/lib/validate-limits.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function validateLimits(limits) {
       Object.keys(limits).forEach(function(key) {
         var value = limits[key];
@@ -113559,7 +112108,6 @@ var require_validate_limits = __commonJS({
 // artifacts/api-server/node_modules/multer/lib/make-middleware.js
 var require_make_middleware = __commonJS({
   "artifacts/api-server/node_modules/multer/lib/make-middleware.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var is = require_type_is2();
     var AsyncResource = __require("async_hooks").AsyncResource;
     var Busboy = require_lib7();
@@ -113889,7 +112437,6 @@ var require_make_middleware = __commonJS({
 // artifacts/api-server/node_modules/multer/storage/disk.js
 var require_disk = __commonJS({
   "artifacts/api-server/node_modules/multer/storage/disk.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var fs5 = __require("fs");
     var os3 = __require("os");
     var path4 = __require("path");
@@ -114004,7 +112551,6 @@ var require_disk = __commonJS({
 // artifacts/api-server/node_modules/multer/storage/memory.js
 var require_memory = __commonJS({
   "artifacts/api-server/node_modules/multer/storage/memory.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function MemoryStorage(opts) {
     }
     MemoryStorage.prototype._handleFile = function _handleFile(req, file, cb) {
@@ -114033,7 +112579,6 @@ var require_memory = __commonJS({
 // artifacts/api-server/node_modules/multer/index.js
 var require_multer = __commonJS({
   "artifacts/api-server/node_modules/multer/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var makeMiddleware = require_make_middleware();
     var diskStorage = require_disk();
     var memoryStorage = require_memory();
@@ -114151,7 +112696,6 @@ var require_multer = __commonJS({
 // artifacts/api-server/node_modules/safe-buffer/index.js
 var require_safe_buffer = __commonJS({
   "artifacts/api-server/node_modules/safe-buffer/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var buffer = __require("buffer");
     var Buffer2 = buffer.Buffer;
     function copyProps(src, dst) {
@@ -114210,7 +112754,6 @@ var require_safe_buffer = __commonJS({
 // artifacts/api-server/node_modules/jws/lib/data-stream.js
 var require_data_stream = __commonJS({
   "artifacts/api-server/node_modules/jws/lib/data-stream.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safe_buffer().Buffer;
     var Stream2 = __require("stream");
     var util4 = __require("util");
@@ -114260,7 +112803,6 @@ var require_data_stream = __commonJS({
 var require_param_bytes_for_alg = __commonJS({
   "artifacts/api-server/node_modules/ecdsa-sig-formatter/src/param-bytes-for-alg.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     function getParamSize(keySize) {
       var result = (keySize / 8 | 0) + (keySize % 8 === 0 ? 0 : 1);
       return result;
@@ -114285,7 +112827,6 @@ var require_param_bytes_for_alg = __commonJS({
 var require_ecdsa_sig_formatter = __commonJS({
   "artifacts/api-server/node_modules/ecdsa-sig-formatter/src/ecdsa-sig-formatter.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safe_buffer().Buffer;
     var getParamBytesForAlg = require_param_bytes_for_alg();
     var MAX_OCTET = 128;
@@ -114426,7 +112967,6 @@ var require_ecdsa_sig_formatter = __commonJS({
 var require_buffer_equal_constant_time = __commonJS({
   "artifacts/api-server/node_modules/buffer-equal-constant-time/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = __require("buffer").Buffer;
     var SlowBuffer = __require("buffer").SlowBuffer;
     module.exports = bufferEq;
@@ -114460,7 +113000,6 @@ var require_buffer_equal_constant_time = __commonJS({
 // artifacts/api-server/node_modules/jwa/index.js
 var require_jwa = __commonJS({
   "artifacts/api-server/node_modules/jwa/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safe_buffer().Buffer;
     var crypto9 = __require("crypto");
     var formatEcdsa = require_ecdsa_sig_formatter();
@@ -114685,7 +113224,6 @@ var require_jwa = __commonJS({
 // artifacts/api-server/node_modules/jws/lib/tostring.js
 var require_tostring = __commonJS({
   "artifacts/api-server/node_modules/jws/lib/tostring.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = __require("buffer").Buffer;
     module.exports = function toString(obj) {
       if (typeof obj === "string")
@@ -114700,7 +113238,6 @@ var require_tostring = __commonJS({
 // artifacts/api-server/node_modules/jws/lib/sign-stream.js
 var require_sign_stream = __commonJS({
   "artifacts/api-server/node_modules/jws/lib/sign-stream.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safe_buffer().Buffer;
     var DataStream2 = require_data_stream();
     var jwa = require_jwa();
@@ -114776,7 +113313,6 @@ var require_sign_stream = __commonJS({
 // artifacts/api-server/node_modules/jws/lib/verify-stream.js
 var require_verify_stream = __commonJS({
   "artifacts/api-server/node_modules/jws/lib/verify-stream.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safe_buffer().Buffer;
     var DataStream2 = require_data_stream();
     var jwa = require_jwa();
@@ -114892,7 +113428,6 @@ var require_verify_stream = __commonJS({
 // artifacts/api-server/node_modules/jws/index.js
 var require_jws = __commonJS({
   "artifacts/api-server/node_modules/jws/index.js"(exports) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SignStream = require_sign_stream();
     var VerifyStream = require_verify_stream();
     var ALGORITHMS = [
@@ -114926,7 +113461,6 @@ var require_jws = __commonJS({
 // artifacts/api-server/node_modules/jsonwebtoken/decode.js
 var require_decode = __commonJS({
   "artifacts/api-server/node_modules/jsonwebtoken/decode.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var jws = require_jws();
     module.exports = function(jwt5, options) {
       options = options || {};
@@ -114959,7 +113493,6 @@ var require_decode = __commonJS({
 // artifacts/api-server/node_modules/jsonwebtoken/lib/JsonWebTokenError.js
 var require_JsonWebTokenError = __commonJS({
   "artifacts/api-server/node_modules/jsonwebtoken/lib/JsonWebTokenError.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var JsonWebTokenError = function(message, error2) {
       Error.call(this, message);
       if (Error.captureStackTrace) {
@@ -114978,7 +113511,6 @@ var require_JsonWebTokenError = __commonJS({
 // artifacts/api-server/node_modules/jsonwebtoken/lib/NotBeforeError.js
 var require_NotBeforeError = __commonJS({
   "artifacts/api-server/node_modules/jsonwebtoken/lib/NotBeforeError.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var JsonWebTokenError = require_JsonWebTokenError();
     var NotBeforeError = function(message, date) {
       JsonWebTokenError.call(this, message);
@@ -114994,7 +113526,6 @@ var require_NotBeforeError = __commonJS({
 // artifacts/api-server/node_modules/jsonwebtoken/lib/TokenExpiredError.js
 var require_TokenExpiredError = __commonJS({
   "artifacts/api-server/node_modules/jsonwebtoken/lib/TokenExpiredError.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var JsonWebTokenError = require_JsonWebTokenError();
     var TokenExpiredError = function(message, expiredAt) {
       JsonWebTokenError.call(this, message);
@@ -115010,7 +113541,6 @@ var require_TokenExpiredError = __commonJS({
 // artifacts/api-server/node_modules/jsonwebtoken/lib/timespan.js
 var require_timespan = __commonJS({
   "artifacts/api-server/node_modules/jsonwebtoken/lib/timespan.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var ms = require_ms();
     module.exports = function(time, iat) {
       var timestamp = iat || Math.floor(Date.now() / 1e3);
@@ -115033,7 +113563,6 @@ var require_timespan = __commonJS({
 var require_constants3 = __commonJS({
   "artifacts/api-server/node_modules/semver/internal/constants.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SEMVER_SPEC_VERSION = "2.0.0";
     var MAX_LENGTH = 256;
     var MAX_SAFE_INTEGER = Number.MAX_SAFE_INTEGER || /* istanbul ignore next */
@@ -115094,7 +113623,6 @@ var require_constants3 = __commonJS({
 var require_debug = __commonJS({
   "artifacts/api-server/node_modules/semver/internal/debug.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = typeof process === "object" && process.env && process.env.NODE_DEBUG && /\bsemver\b/i.test(process.env.NODE_DEBUG) ? (...args) => console.error("SEMVER", ...args) : () => {
     };
     module.exports = debug;
@@ -115105,7 +113633,6 @@ var require_debug = __commonJS({
 var require_re = __commonJS({
   "artifacts/api-server/node_modules/semver/internal/re.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var {
       MAX_SAFE_COMPONENT_LENGTH,
       MAX_SAFE_BUILD_LENGTH,
@@ -115194,7 +113721,6 @@ var require_re = __commonJS({
 var require_parse_options = __commonJS({
   "artifacts/api-server/node_modules/semver/internal/parse-options.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var looseOption = Object.freeze({ loose: true });
     var emptyOpts = Object.freeze({});
     var parseOptions = (options) => {
@@ -115214,7 +113740,6 @@ var require_parse_options = __commonJS({
 var require_identifiers = __commonJS({
   "artifacts/api-server/node_modules/semver/internal/identifiers.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var numeric = /^[0-9]+$/;
     var compareIdentifiers = (a, b) => {
       if (typeof a === "number" && typeof b === "number") {
@@ -115240,7 +113765,6 @@ var require_identifiers = __commonJS({
 var require_semver = __commonJS({
   "artifacts/api-server/node_modules/semver/classes/semver.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = require_debug();
     var { MAX_LENGTH, MAX_SAFE_INTEGER } = require_constants3();
     var { safeRe: re, t } = require_re();
@@ -115533,7 +114057,6 @@ var require_semver = __commonJS({
 var require_parse2 = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/parse.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var parse2 = (version2, options, throwErrors = false) => {
       if (version2 instanceof SemVer) {
@@ -115556,7 +114079,6 @@ var require_parse2 = __commonJS({
 var require_valid = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/valid.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parse2 = require_parse2();
     var valid = (version2, options) => {
       const v = parse2(version2, options);
@@ -115570,7 +114092,6 @@ var require_valid = __commonJS({
 var require_clean = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/clean.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parse2 = require_parse2();
     var clean = (version2, options) => {
       const s = parse2(version2.trim().replace(/^[=v]+/, ""), options);
@@ -115584,7 +114105,6 @@ var require_clean = __commonJS({
 var require_inc = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/inc.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var inc = (version2, release, options, identifier, identifierBase) => {
       if (typeof options === "string") {
@@ -115609,7 +114129,6 @@ var require_inc = __commonJS({
 var require_diff = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/diff.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parse2 = require_parse2();
     var diff = (version1, version2) => {
       const v1 = parse2(version1, null, true);
@@ -115654,7 +114173,6 @@ var require_diff = __commonJS({
 var require_major = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/major.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var major = (a, loose) => new SemVer(a, loose).major;
     module.exports = major;
@@ -115665,7 +114183,6 @@ var require_major = __commonJS({
 var require_minor = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/minor.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var minor = (a, loose) => new SemVer(a, loose).minor;
     module.exports = minor;
@@ -115676,7 +114193,6 @@ var require_minor = __commonJS({
 var require_patch = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/patch.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var patch = (a, loose) => new SemVer(a, loose).patch;
     module.exports = patch;
@@ -115687,7 +114203,6 @@ var require_patch = __commonJS({
 var require_prerelease = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/prerelease.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parse2 = require_parse2();
     var prerelease = (version2, options) => {
       const parsed = parse2(version2, options);
@@ -115701,7 +114216,6 @@ var require_prerelease = __commonJS({
 var require_compare = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/compare.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var compare2 = (a, b, loose) => new SemVer(a, loose).compare(new SemVer(b, loose));
     module.exports = compare2;
@@ -115712,7 +114226,6 @@ var require_compare = __commonJS({
 var require_rcompare = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/rcompare.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var compare2 = require_compare();
     var rcompare = (a, b, loose) => compare2(b, a, loose);
     module.exports = rcompare;
@@ -115723,7 +114236,6 @@ var require_rcompare = __commonJS({
 var require_compare_loose = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/compare-loose.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var compare2 = require_compare();
     var compareLoose = (a, b) => compare2(a, b, true);
     module.exports = compareLoose;
@@ -115734,7 +114246,6 @@ var require_compare_loose = __commonJS({
 var require_compare_build = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/compare-build.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var compareBuild = (a, b, loose) => {
       const versionA = new SemVer(a, loose);
@@ -115749,7 +114260,6 @@ var require_compare_build = __commonJS({
 var require_sort2 = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/sort.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var compareBuild = require_compare_build();
     var sort = (list, loose) => list.sort((a, b) => compareBuild(a, b, loose));
     module.exports = sort;
@@ -115760,7 +114270,6 @@ var require_sort2 = __commonJS({
 var require_rsort = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/rsort.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var compareBuild = require_compare_build();
     var rsort = (list, loose) => list.sort((a, b) => compareBuild(b, a, loose));
     module.exports = rsort;
@@ -115771,7 +114280,6 @@ var require_rsort = __commonJS({
 var require_gt = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/gt.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var compare2 = require_compare();
     var gt = (a, b, loose) => compare2(a, b, loose) > 0;
     module.exports = gt;
@@ -115782,7 +114290,6 @@ var require_gt = __commonJS({
 var require_lt = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/lt.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var compare2 = require_compare();
     var lt = (a, b, loose) => compare2(a, b, loose) < 0;
     module.exports = lt;
@@ -115793,7 +114300,6 @@ var require_lt = __commonJS({
 var require_eq2 = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/eq.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var compare2 = require_compare();
     var eq = (a, b, loose) => compare2(a, b, loose) === 0;
     module.exports = eq;
@@ -115804,7 +114310,6 @@ var require_eq2 = __commonJS({
 var require_neq = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/neq.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var compare2 = require_compare();
     var neq = (a, b, loose) => compare2(a, b, loose) !== 0;
     module.exports = neq;
@@ -115815,7 +114320,6 @@ var require_neq = __commonJS({
 var require_gte = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/gte.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var compare2 = require_compare();
     var gte = (a, b, loose) => compare2(a, b, loose) >= 0;
     module.exports = gte;
@@ -115826,7 +114330,6 @@ var require_gte = __commonJS({
 var require_lte = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/lte.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var compare2 = require_compare();
     var lte = (a, b, loose) => compare2(a, b, loose) <= 0;
     module.exports = lte;
@@ -115837,7 +114340,6 @@ var require_lte = __commonJS({
 var require_cmp = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/cmp.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var eq = require_eq2();
     var neq = require_neq();
     var gt = require_gt();
@@ -115888,7 +114390,6 @@ var require_cmp = __commonJS({
 var require_coerce = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/coerce.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var parse2 = require_parse2();
     var { safeRe: re, t } = require_re();
@@ -115935,7 +114436,6 @@ var require_coerce = __commonJS({
 var require_truncate = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/truncate.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parse2 = require_parse2();
     var constants = require_constants3();
     var SemVer = require_semver();
@@ -115977,7 +114477,6 @@ var require_truncate = __commonJS({
 var require_lrucache = __commonJS({
   "artifacts/api-server/node_modules/semver/internal/lrucache.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var LRUCache = class {
       constructor() {
         this.max = 1e3;
@@ -116016,7 +114515,6 @@ var require_lrucache = __commonJS({
 var require_trim_comparator_whitespace = __commonJS({
   "artifacts/api-server/node_modules/semver/internal/trim-comparator-whitespace.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var {
       MAX_LENGTH,
       MAX_SAFE_BUILD_LENGTH,
@@ -116208,7 +114706,6 @@ var require_trim_comparator_whitespace = __commonJS({
 var require_range2 = __commonJS({
   "artifacts/api-server/node_modules/semver/classes/range.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SPACE_CHARACTERS = /\s+/g;
     var Range = class _Range {
       constructor(range, options) {
@@ -116594,7 +115091,6 @@ var require_range2 = __commonJS({
 var require_comparator = __commonJS({
   "artifacts/api-server/node_modules/semver/classes/comparator.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var ANY = /* @__PURE__ */ Symbol("SemVer ANY");
     var Comparator = class _Comparator {
       static get ANY() {
@@ -116708,7 +115204,6 @@ var require_comparator = __commonJS({
 var require_satisfies = __commonJS({
   "artifacts/api-server/node_modules/semver/functions/satisfies.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Range = require_range2();
     var satisfies = (version2, range, options) => {
       try {
@@ -116726,7 +115221,6 @@ var require_satisfies = __commonJS({
 var require_to_comparators = __commonJS({
   "artifacts/api-server/node_modules/semver/ranges/to-comparators.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Range = require_range2();
     var toComparators = (range, options) => new Range(range, options).set.map((comp) => comp.map((c) => c.value).join(" ").trim().split(" "));
     module.exports = toComparators;
@@ -116737,7 +115231,6 @@ var require_to_comparators = __commonJS({
 var require_max_satisfying = __commonJS({
   "artifacts/api-server/node_modules/semver/ranges/max-satisfying.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var Range = require_range2();
     var maxSatisfying = (versions, range, options) => {
@@ -116767,7 +115260,6 @@ var require_max_satisfying = __commonJS({
 var require_min_satisfying = __commonJS({
   "artifacts/api-server/node_modules/semver/ranges/min-satisfying.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var Range = require_range2();
     var minSatisfying = (versions, range, options) => {
@@ -116797,7 +115289,6 @@ var require_min_satisfying = __commonJS({
 var require_min_version = __commonJS({
   "artifacts/api-server/node_modules/semver/ranges/min-version.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var Range = require_range2();
     var gt = require_gt();
@@ -116857,7 +115348,6 @@ var require_min_version = __commonJS({
 var require_valid2 = __commonJS({
   "artifacts/api-server/node_modules/semver/ranges/valid.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Range = require_range2();
     var validRange = (range, options) => {
       try {
@@ -116874,7 +115364,6 @@ var require_valid2 = __commonJS({
 var require_outside = __commonJS({
   "artifacts/api-server/node_modules/semver/ranges/outside.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var Comparator = require_comparator();
     var { ANY } = Comparator;
@@ -116944,7 +115433,6 @@ var require_outside = __commonJS({
 var require_gtr = __commonJS({
   "artifacts/api-server/node_modules/semver/ranges/gtr.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var outside = require_outside();
     var gtr = (version2, range, options) => outside(version2, range, ">", options);
     module.exports = gtr;
@@ -116955,7 +115443,6 @@ var require_gtr = __commonJS({
 var require_ltr = __commonJS({
   "artifacts/api-server/node_modules/semver/ranges/ltr.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var outside = require_outside();
     var ltr = (version2, range, options) => outside(version2, range, "<", options);
     module.exports = ltr;
@@ -116966,7 +115453,6 @@ var require_ltr = __commonJS({
 var require_intersects = __commonJS({
   "artifacts/api-server/node_modules/semver/ranges/intersects.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Range = require_range2();
     var intersects = (r1, r2, options) => {
       r1 = new Range(r1, options);
@@ -116981,7 +115467,6 @@ var require_intersects = __commonJS({
 var require_simplify = __commonJS({
   "artifacts/api-server/node_modules/semver/ranges/simplify.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var satisfies = require_satisfies();
     var compare2 = require_compare();
     module.exports = (versions, range, options) => {
@@ -117032,7 +115517,6 @@ var require_simplify = __commonJS({
 var require_subset = __commonJS({
   "artifacts/api-server/node_modules/semver/ranges/subset.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Range = require_range2();
     var Comparator = require_comparator();
     var { ANY } = Comparator;
@@ -117195,7 +115679,6 @@ var require_subset = __commonJS({
 var require_semver2 = __commonJS({
   "artifacts/api-server/node_modules/semver/index.js"(exports, module) {
     "use strict";
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var internalRe = require_re();
     var constants = require_constants3();
     var SemVer = require_semver();
@@ -117292,7 +115775,6 @@ var require_semver2 = __commonJS({
 // artifacts/api-server/node_modules/jsonwebtoken/lib/asymmetricKeyDetailsSupported.js
 var require_asymmetricKeyDetailsSupported = __commonJS({
   "artifacts/api-server/node_modules/jsonwebtoken/lib/asymmetricKeyDetailsSupported.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var semver = require_semver2();
     module.exports = semver.satisfies(process.version, ">=15.7.0");
   }
@@ -117301,7 +115783,6 @@ var require_asymmetricKeyDetailsSupported = __commonJS({
 // artifacts/api-server/node_modules/jsonwebtoken/lib/rsaPssKeyDetailsSupported.js
 var require_rsaPssKeyDetailsSupported = __commonJS({
   "artifacts/api-server/node_modules/jsonwebtoken/lib/rsaPssKeyDetailsSupported.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var semver = require_semver2();
     module.exports = semver.satisfies(process.version, ">=16.9.0");
   }
@@ -117310,7 +115791,6 @@ var require_rsaPssKeyDetailsSupported = __commonJS({
 // artifacts/api-server/node_modules/jsonwebtoken/lib/validateAsymmetricKey.js
 var require_validateAsymmetricKey = __commonJS({
   "artifacts/api-server/node_modules/jsonwebtoken/lib/validateAsymmetricKey.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var ASYMMETRIC_KEY_DETAILS_SUPPORTED = require_asymmetricKeyDetailsSupported();
     var RSA_PSS_KEY_DETAILS_SUPPORTED = require_rsaPssKeyDetailsSupported();
     var allowedAlgorithmsForKeys = {
@@ -117364,7 +115844,6 @@ var require_validateAsymmetricKey = __commonJS({
 // artifacts/api-server/node_modules/jsonwebtoken/lib/psSupported.js
 var require_psSupported = __commonJS({
   "artifacts/api-server/node_modules/jsonwebtoken/lib/psSupported.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var semver = require_semver2();
     module.exports = semver.satisfies(process.version, "^6.12.0 || >=8.0.0");
   }
@@ -117373,7 +115852,6 @@ var require_psSupported = __commonJS({
 // artifacts/api-server/node_modules/jsonwebtoken/verify.js
 var require_verify = __commonJS({
   "artifacts/api-server/node_modules/jsonwebtoken/verify.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var JsonWebTokenError = require_JsonWebTokenError();
     var NotBeforeError = require_NotBeforeError();
     var TokenExpiredError = require_TokenExpiredError();
@@ -117589,7 +116067,6 @@ var require_verify = __commonJS({
 // artifacts/api-server/node_modules/lodash.includes/index.js
 var require_lodash2 = __commonJS({
   "artifacts/api-server/node_modules/lodash.includes/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var INFINITY = 1 / 0;
     var MAX_SAFE_INTEGER = 9007199254740991;
     var MAX_INTEGER = 17976931348623157e292;
@@ -117774,7 +116251,6 @@ var require_lodash2 = __commonJS({
 // artifacts/api-server/node_modules/lodash.isboolean/index.js
 var require_lodash3 = __commonJS({
   "artifacts/api-server/node_modules/lodash.isboolean/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var boolTag = "[object Boolean]";
     var objectProto = Object.prototype;
     var objectToString = objectProto.toString;
@@ -117791,7 +116267,6 @@ var require_lodash3 = __commonJS({
 // artifacts/api-server/node_modules/lodash.isinteger/index.js
 var require_lodash4 = __commonJS({
   "artifacts/api-server/node_modules/lodash.isinteger/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var INFINITY = 1 / 0;
     var MAX_INTEGER = 17976931348623157e292;
     var NAN = 0 / 0;
@@ -117856,7 +116331,6 @@ var require_lodash4 = __commonJS({
 // artifacts/api-server/node_modules/lodash.isnumber/index.js
 var require_lodash5 = __commonJS({
   "artifacts/api-server/node_modules/lodash.isnumber/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var numberTag = "[object Number]";
     var objectProto = Object.prototype;
     var objectToString = objectProto.toString;
@@ -117873,7 +116347,6 @@ var require_lodash5 = __commonJS({
 // artifacts/api-server/node_modules/lodash.isplainobject/index.js
 var require_lodash6 = __commonJS({
   "artifacts/api-server/node_modules/lodash.isplainobject/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var objectTag = "[object Object]";
     function isHostObject(value) {
       var result = false;
@@ -117918,7 +116391,6 @@ var require_lodash6 = __commonJS({
 // artifacts/api-server/node_modules/lodash.isstring/index.js
 var require_lodash7 = __commonJS({
   "artifacts/api-server/node_modules/lodash.isstring/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var stringTag = "[object String]";
     var objectProto = Object.prototype;
     var objectToString = objectProto.toString;
@@ -117936,7 +116408,6 @@ var require_lodash7 = __commonJS({
 // artifacts/api-server/node_modules/lodash.once/index.js
 var require_lodash8 = __commonJS({
   "artifacts/api-server/node_modules/lodash.once/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var FUNC_ERROR_TEXT = "Expected a function";
     var INFINITY = 1 / 0;
     var MAX_INTEGER = 17976931348623157e292;
@@ -118018,7 +116489,6 @@ var require_lodash8 = __commonJS({
 // artifacts/api-server/node_modules/jsonwebtoken/sign.js
 var require_sign2 = __commonJS({
   "artifacts/api-server/node_modules/jsonwebtoken/sign.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     var timespan = require_timespan();
     var PS_SUPPORTED = require_psSupported();
     var validateAsymmetricKey = require_validateAsymmetricKey();
@@ -118244,7 +116714,6 @@ var require_sign2 = __commonJS({
 // artifacts/api-server/node_modules/jsonwebtoken/index.js
 var require_jsonwebtoken = __commonJS({
   "artifacts/api-server/node_modules/jsonwebtoken/index.js"(exports, module) {
-    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = {
       decode: require_decode(),
       verify: require_verify(),
@@ -118257,17 +116726,12 @@ var require_jsonwebtoken = __commonJS({
 });
 
 // artifacts/api-server/src/app.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express10 = __toESM(require_express2(), 1);
 var import_cors = __toESM(require_lib3(), 1);
 var import_cookie_parser = __toESM(require_cookie_parser(), 1);
 
 // artifacts/api-server/src/lib/env.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_dotenv = __toESM(require_dist4(), 1);
-
-// artifacts/api-server/node_modules/zod/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 
 // artifacts/api-server/node_modules/zod/v3/external.js
 var external_exports = {};
@@ -118380,19 +116844,8 @@ __export(external_exports, {
   util: () => util,
   void: () => voidType
 });
-init_define_BUNDLED_EMAIL_TEMPLATES();
-
-// artifacts/api-server/node_modules/zod/v3/errors.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
-
-// artifacts/api-server/node_modules/zod/v3/locales/en.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
-
-// artifacts/api-server/node_modules/zod/v3/ZodError.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 
 // artifacts/api-server/node_modules/zod/v3/helpers/util.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var util;
 (function(util4) {
   util4.assertEqual = (_) => {
@@ -118757,7 +117210,6 @@ function getErrorMap() {
 }
 
 // artifacts/api-server/node_modules/zod/v3/helpers/parseUtil.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var makeIssue = (params) => {
   const { data, path: path4, errorMaps, issueData } = params;
   const fullPath = [...path4, ...issueData.path || []];
@@ -118867,11 +117319,7 @@ var isDirty = (x) => x.status === "dirty";
 var isValid = (x) => x.status === "valid";
 var isAsync = (x) => typeof Promise !== "undefined" && x instanceof Promise;
 
-// artifacts/api-server/node_modules/zod/v3/types.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
-
 // artifacts/api-server/node_modules/zod/v3/helpers/errorUtil.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var errorUtil;
 (function(errorUtil2) {
   errorUtil2.errToObj = (message) => typeof message === "string" ? { message } : message || {};
@@ -122390,7 +120838,6 @@ function getRefreshSecret() {
 }
 
 // artifacts/api-server/src/lib/mongo.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_mongodb = __toESM(require_lib6(), 1);
 import { AsyncLocalStorage } from "node:async_hooks";
 var requestDbStorage = new AsyncLocalStorage();
@@ -122507,27 +120954,15 @@ async function getServicesCollection() {
 }
 
 // artifacts/api-server/src/routes/index.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express9 = __toESM(require_express2(), 1);
 
 // artifacts/api-server/src/routes/health.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express = __toESM(require_express2(), 1);
 
-// artifacts/api-server/src/lib/api-zod/index.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
-
 // artifacts/api-server/src/lib/api-zod/generated/api.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var HealthCheckResponse = objectType({
   status: stringType()
 });
-
-// artifacts/api-server/src/lib/api-zod/generated/types/index.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
-
-// artifacts/api-server/src/lib/api-zod/generated/types/healthStatus.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 
 // artifacts/api-server/src/routes/health.ts
 var router = (0, import_express.Router)();
@@ -122538,11 +120973,9 @@ router.get("/healthz", (_req, res) => {
 var health_default = router;
 
 // artifacts/api-server/src/routes/orders.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express4 = __toESM(require_express2(), 1);
 
 // artifacts/api-server/src/lib/customers.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express2 = __toESM(require_express2(), 1);
 var import_mongodb2 = __toESM(require_lib6(), 1);
 var customerRouter = (0, import_express2.Router)();
@@ -122645,11 +121078,9 @@ customerRouter.put(
 var customers_default = customerRouter;
 
 // artifacts/api-server/src/routes/products.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express3 = __toESM(require_express2(), 1);
 
 // artifacts/api-server/src/lib/cloudinary.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_cloudinary = __toESM(require_cloudinary2(), 1);
 var import_multer = __toESM(require_multer(), 1);
 var cloudinaryConfigured = false;
@@ -122919,7 +121350,6 @@ productRouter.delete("/products/:id", async (req, res) => {
 var products_default = productRouter;
 
 // artifacts/api-server/src/middlewares/authMiddleware.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_jsonwebtoken = __toESM(require_jsonwebtoken(), 1);
 var authenticate = async (req, res, next) => {
   const authHeader = req.headers["authorization"];
@@ -123216,12 +121646,10 @@ ordersRouter.put(
 var orders_default = ordersRouter;
 
 // artifacts/api-server/src/routes/register.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express5 = __toESM(require_express2(), 1);
 var import_jsonwebtoken2 = __toESM(require_jsonwebtoken(), 1);
 
 // node_modules/bcryptjs/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import nodeCrypto from "crypto";
 var randomFallback = null;
 function randomBytes(len) {
@@ -124994,7 +123422,6 @@ registerRouter.post("/create-user", async (req, res) => {
 var register_default = registerRouter;
 
 // artifacts/api-server/src/routes/auth.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express6 = __toESM(require_express2(), 1);
 var import_jsonwebtoken3 = __toESM(require_jsonwebtoken(), 1);
 var authRouter = (0, import_express6.Router)();
@@ -125161,12 +123588,10 @@ authRouter.post("/register", async (req, res) => {
 var auth_default = authRouter;
 
 // artifacts/api-server/src/routes/booking.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express7 = __toESM(require_express2(), 1);
 var import_mongodb4 = __toESM(require_lib6(), 1);
 
 // artifacts/api-server/src/lib/adminAuth.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_jsonwebtoken4 = __toESM(require_jsonwebtoken(), 1);
 var import_mongodb3 = __toESM(require_lib6(), 1);
 function getCookieBase() {
@@ -125315,28 +123740,18 @@ function verifyRefreshToken(token) {
 }
 
 // artifacts/api-server/src/lib/mailer.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import fs4 from "node:fs";
 import path3 from "node:path";
 import { fileURLToPath } from "node:url";
 
-// node_modules/nodemailer/dist/esm/nodemailer.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
-
 // node_modules/nodemailer/dist/esm/mailer/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import { EventEmitter } from "node:events";
 
-// node_modules/nodemailer/dist/esm/shared/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
-
 // node_modules/nodemailer/dist/esm/shared/url.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import net from "node:net";
 import urllib from "node:url";
 
 // node_modules/nodemailer/dist/esm/punycode/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var maxInt = 2147483647;
 var base = 36;
 var tMin = 1;
@@ -125684,14 +124099,12 @@ import util2 from "node:util";
 import fs from "node:fs";
 
 // node_modules/nodemailer/dist/esm/fetch/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import http from "node:http";
 import https from "node:https";
 import zlib from "node:zlib";
 import { PassThrough } from "node:stream";
 
 // node_modules/nodemailer/dist/esm/fetch/cookies.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import net2 from "node:net";
 var SESSION_TIMEOUT = 1800;
 var Cookies = class {
@@ -125911,7 +124324,6 @@ var Cookies = class {
 var cookies_default = Cookies;
 
 // node_modules/nodemailer/dist/esm/package-info.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var name = "nodemailer";
 var version = "10.6.1";
 var homepage = "https://nodemailer.com/";
@@ -125920,7 +124332,6 @@ var homepage = "https://nodemailer.com/";
 import net3 from "node:net";
 
 // node_modules/nodemailer/dist/esm/errors.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var ECONNECTION = "ECONNECTION";
 var ETIMEDOUT = "ETIMEDOUT";
 var ESOCKET = "ESOCKET";
@@ -125951,7 +124362,6 @@ var isPermanentResponseCode = (responseCode) => responseCode >= 500 && responseC
 var ERR_ACCESS_DENIED = "ERR_ACCESS_DENIED";
 
 // node_modules/nodemailer/dist/esm/shared/objects.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var isProtoKey = (key) => key === "__proto__";
 var copyOwnKeys = (target, source, skip) => {
   Object.keys(source || {}).forEach((key) => {
@@ -126874,7 +125284,6 @@ function normalizeDomain(domain, toUnicode2) {
 }
 
 // node_modules/nodemailer/dist/esm/mime-funcs/mime-types.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import path from "node:path";
 var defaultMimeType = "application/octet-stream";
 var defaultExtension = "bin";
@@ -128962,20 +127371,12 @@ function detectExtension(mimeType) {
   }
 }
 
-// node_modules/nodemailer/dist/esm/mail-composer/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
-
 // node_modules/nodemailer/dist/esm/mime-node/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import crypto2 from "node:crypto";
 import fs2 from "node:fs";
 import { PassThrough as PassThrough2, finished as finished2, pipeline } from "node:stream";
 
-// node_modules/nodemailer/dist/esm/mime-funcs/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
-
 // node_modules/nodemailer/dist/esm/base64/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform } from "node:stream";
 function encode2(buffer) {
   if (typeof buffer === "string") {
@@ -129072,7 +127473,6 @@ var Encoder = class extends Transform {
 };
 
 // node_modules/nodemailer/dist/esm/qp/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform as Transform2 } from "node:stream";
 var MIN_LINE_LENGTH = 4;
 var QP_RANGES = [
@@ -129802,7 +128202,6 @@ function safeEncodeURIComponent(str) {
 }
 
 // node_modules/nodemailer/dist/esm/addressparser/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var TOKEN_OPERATOR = 1;
 var TOKEN_NO_BREAK = 2;
 var TOKEN_DIRTY = 4;
@@ -130694,7 +129093,6 @@ function addressparser(str, options) {
 var addressparser_default = addressparser;
 
 // node_modules/nodemailer/dist/esm/mime-node/last-newline.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform as Transform3 } from "node:stream";
 var LastNewline = class extends Transform3 {
   constructor() {
@@ -130724,7 +129122,6 @@ var LastNewline = class extends Transform3 {
 };
 
 // node_modules/nodemailer/dist/esm/mime-node/le-windows.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform as Transform4 } from "node:stream";
 var LeWindows = class extends Transform4 {
   constructor(options) {
@@ -130762,7 +129159,6 @@ var LeWindows = class extends Transform4 {
 };
 
 // node_modules/nodemailer/dist/esm/mime-node/le-unix.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform as Transform5 } from "node:stream";
 var LeUnix = class extends Transform5 {
   constructor(options) {
@@ -132555,11 +130951,7 @@ function otpError(message) {
 }
 var mail_composer_default = MailComposer;
 
-// node_modules/nodemailer/dist/esm/dkim/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
-
 // node_modules/nodemailer/dist/esm/dkim/message-parser.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform as Transform6 } from "node:stream";
 function _trimFieldName(str) {
   let start = 0;
@@ -132698,7 +131090,6 @@ var MessageParser = class extends Transform6 {
 var message_parser_default = MessageParser;
 
 // node_modules/nodemailer/dist/esm/dkim/relaxed-body.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform as Transform7 } from "node:stream";
 import crypto3 from "node:crypto";
 var CHAR_CR = 13;
@@ -132821,7 +131212,6 @@ var RelaxedBody = class extends Transform7 {
 var relaxed_body_default = RelaxedBody;
 
 // node_modules/nodemailer/dist/esm/dkim/sign.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import crypto4 from "node:crypto";
 function unsupportedHashAlgoError(hashAlgo) {
   const err = new Error('Unsupported DKIM hash algorithm "' + hashAlgo + '"');
@@ -133116,7 +131506,6 @@ var DKIM = class {
 var dkim_default = DKIM;
 
 // node_modules/nodemailer/dist/esm/smtp-connection/http-proxy-client.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import net5 from "node:net";
 import tls from "node:tls";
 var MAX_RESPONSE_HEADER_BYTES = 64 * 1024;
@@ -133252,7 +131641,6 @@ var http_proxy_client_default = httpProxyClient;
 import util3 from "node:util";
 
 // node_modules/nodemailer/dist/esm/mailer/mail-message.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var hasOwn = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key);
 var MailMessage = class {
   constructor(mailer, data) {
@@ -133917,14 +132305,9 @@ var Mail = class extends EventEmitter {
 var mailer_default = Mail;
 
 // node_modules/nodemailer/dist/esm/smtp-pool/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import { EventEmitter as EventEmitter4 } from "node:events";
 
-// node_modules/nodemailer/dist/esm/smtp-pool/pool-resource.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
-
 // node_modules/nodemailer/dist/esm/smtp-connection/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import { EventEmitter as EventEmitter2 } from "node:events";
 import net7 from "node:net";
 import tls2 from "node:tls";
@@ -133932,7 +132315,6 @@ import os2 from "node:os";
 import crypto7 from "node:crypto";
 
 // node_modules/nodemailer/dist/esm/smtp-connection/data-stream.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform as Transform8 } from "node:stream";
 var INSERT_LF = Buffer.from("\n");
 var INSERT_LF_DOT = Buffer.from("\n.");
@@ -134022,7 +132404,6 @@ var DataStream = class extends Transform8 {
 import { PassThrough as PassThrough4 } from "node:stream";
 
 // node_modules/nodemailer/dist/esm/smtp-connection/server-message-id.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var OUTLOOK_REPLY = /^250 2\.0\.0 OK (<[^<>\s]+\.prod\.outlook\.com>)/i;
 var SES_REPLY = /^250 Ok ([0-9a-f]+(?:-[0-9a-f]+)+)$/i;
 var AWS_REGION = /^[a-z]{2}(?:-[a-z]+)+-\d+$/;
@@ -135785,7 +134166,6 @@ var SMTPConnection = class extends EventEmitter2 {
 var smtp_connection_default = SMTPConnection;
 
 // node_modules/nodemailer/dist/esm/xoauth2/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Stream } from "node:stream";
 import crypto8 from "node:crypto";
 var XOAuth2 = class extends Stream {
@@ -136413,11 +134793,7 @@ var PoolResource = class extends EventEmitter3 {
   }
 };
 
-// node_modules/nodemailer/dist/esm/well-known/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
-
 // node_modules/nodemailer/dist/esm/well-known/services.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var services = {
   "126": {
     "description": "126 Mail (NetEase)",
@@ -137705,7 +136081,6 @@ var SMTPPool = class extends EventEmitter4 {
 var smtp_pool_default = SMTPPool;
 
 // node_modules/nodemailer/dist/esm/smtp-transport/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import { EventEmitter as EventEmitter5 } from "node:events";
 var MESSAGE_AUTH_KEYS = ["type", "user", "pass", "accessToken", "refreshToken", "expires"];
 var SMTPTransport = class extends EventEmitter5 {
@@ -138039,7 +136414,6 @@ var SMTPTransport = class extends EventEmitter5 {
 var smtp_transport_default = SMTPTransport;
 
 // node_modules/nodemailer/dist/esm/sendmail-transport/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import { spawn } from "node:child_process";
 import { pipeline as pipeline2 } from "node:stream";
 var STDIN_ERROR_EXIT_WAIT = 1e3;
@@ -138204,7 +136578,6 @@ var SendmailTransport = class {
 var sendmail_transport_default = SendmailTransport;
 
 // node_modules/nodemailer/dist/esm/stream-transport/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var StreamTransport = class {
   constructor(options) {
     options = options || {};
@@ -138293,7 +136666,6 @@ var StreamTransport = class {
 var stream_transport_default = StreamTransport;
 
 // node_modules/nodemailer/dist/esm/json-transport/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var JSONTransport = class {
   constructor(options) {
     options = options || {};
@@ -138347,7 +136719,6 @@ var JSONTransport = class {
 var json_transport_default = JSONTransport;
 
 // node_modules/nodemailer/dist/esm/ses-transport/index.js
-init_define_BUNDLED_EMAIL_TEMPLATES();
 import EventEmitter6 from "node:events";
 function tagSesError(err) {
   if (err && typeof err === "object" && !err.code) {
@@ -138662,6 +137033,892 @@ var nodemailer = {
 };
 var nodemailer_default = nodemailer;
 
+// artifacts/api-server/src/lib/emailTemplates.ts
+var BUNDLED_EMAIL_TEMPLATES = {
+  "admin-appointment-received.html": '<!doctype html>\n<html lang="en">\n  <head>\n    <meta charset="utf-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <title>New Appointment Received - Cherrybrush Admin</title>\n    <!--[if mso]>\n      <noscript>\n        <xml>\n          <o:OfficeDocumentSettings>\n            <o:PixelsPerInch>96</o:PixelsPerInch>\n          </o:OfficeDocumentSettings>\n        </xml>\n      </noscript>\n    <![endif]-->\n    <style>\n      /* Reset & Base Styles */\n      body,\n      table,\n      td,\n      p,\n      a,\n      li,\n      blockquote {\n        -webkit-text-size-adjust: 100%;\n        -ms-text-size-adjust: 100%;\n        font-family:\n          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,\n          Arial, sans-serif;\n      }\n      body {\n        margin: 0 !important;\n        padding: 0 !important;\n        background-color: #f4f4f5;\n        width: 100% !important;\n        height: 100% !important;\n      }\n      img {\n        border: 0;\n        height: auto;\n        line-height: 100%;\n        outline: none;\n        text-decoration: none;\n        -ms-interpolation-mode: bicubic;\n      }\n      table {\n        border-collapse: collapse !important;\n      }\n      /* Mobile Responsive */\n      @media screen and (max-width: 600px) {\n        .email-container {\n          width: 100% !important;\n          margin: auto !important;\n        }\n        .stack-column {\n          display: block !important;\n          width: 100% !important;\n          max-width: 100% !important;\n          direction: ltr !important;\n        }\n        .stack-column-center {\n          display: block !important;\n          width: 100% !important;\n          max-width: 100% !important;\n          text-align: center !important;\n        }\n        .hero-pad {\n          padding: 24px 20px !important;\n        }\n        .content-pad {\n          padding: 20px !important;\n        }\n      }\n    </style>\n  </head>\n  <body style="margin: 0; padding: 0; background-color: #f4f4f5">\n    <!-- Preheader text (hidden preview in inbox) -->\n    <div\n      style="\n        display: none;\n        font-size: 1px;\n        line-height: 1px;\n        max-height: 0px;\n        max-width: 0px;\n        opacity: 0;\n        overflow: hidden;\n        mso-hide: all;\n      "\n    >\n      [New Booking] {{customerName}} has reserved {{date}} at {{timeSlot}}\n      (\u20B9{{totalAmount}}). Details inside.\n    </div>\n\n    <!-- Email Canvas Table -->\n    <table\n      border="0"\n      cellpadding="0"\n      cellspacing="0"\n      width="100%"\n      style="background-color: #f4f4f5; table-layout: fixed"\n    >\n      <tr>\n        <td align="center" style="padding: 32px 16px 48px 16px">\n          <!-- Main Email Container (Max 600px) -->\n          <table\n            border="0"\n            cellpadding="0"\n            cellspacing="0"\n            width="600"\n            class="email-container"\n            style="max-width: 600px; width: 100%; margin: 0 auto"\n          >\n            <!-- BRAND & BADGE HEADER -->\n            <tr>\n              <td align="center" style="padding-bottom: 24px">\n                <table border="0" cellpadding="0" cellspacing="0">\n                  <tr>\n                    <td align="center">\n                      <span\n                        style="\n                          display: inline-block;\n                          padding: 3px 12px;\n                          background-color: #18181b;\n                          color: #ffffff;\n                          font-size: 10px;\n                          font-weight: 700;\n                          letter-spacing: 1.5px;\n                          text-transform: uppercase;\n                          border-radius: 20px;\n                          margin-bottom: 6px;\n                        "\n                      >\n                        Internal Admin Notification\n                      </span>\n                      <span\n                        style="\n                          font-size: 20px;\n                          font-weight: 700;\n                          color: #18181b;\n                          letter-spacing: -0.5px;\n                          display: block;\n                        "\n                      >\n                        {{shopName}} &bull; Booking Engine\n                      </span>\n                    </td>\n                  </tr>\n                </table>\n              </td>\n            </tr>\n\n            <!-- HERO BANNER CARD (Horizontal Alert Style) -->\n            <tr>\n              <td\n                style="\n                  background-color: #ffffff;\n                  border: 1px solid #e4e4e7;\n                  border-radius: 12px;\n                  padding: 28px;\n                  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);\n                "\n                class="hero-pad"\n              >\n                <table border="0" cellpadding="0" cellspacing="0" width="100%">\n                  <tr>\n                    <!-- Left Alert Icon (Dark Charcoal with Gold/Emerald Accent) -->\n                    <td\n                      width="56"\n                      valign="top"\n                      style="padding-right: 18px"\n                      class="stack-column-center"\n                    >\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="52"\n                        height="52"\n                        style="\n                          background-color: #18181b;\n                          border-radius: 50%;\n                          width: 52px;\n                          height: 52px;\n                          text-align: center;\n                        "\n                      >\n                        <tr>\n                          <td\n                            align="center"\n                            valign="middle"\n                            style="\n                              color: #22c55e;\n                              font-size: 24px;\n                              line-height: 52px;\n                              font-weight: bold;\n                            "\n                          >\n                            &#9733;\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n\n                    <!-- Right Headings (flex-col) -->\n                    <td valign="middle" class="stack-column">\n                      <h1\n                        style="\n                          margin: 0 0 6px 0;\n                          font-size: 22px;\n                          font-weight: 700;\n                          color: #18181b;\n                          letter-spacing: -0.5px;\n                          line-height: 1.2;\n                        "\n                      >\n                        New Appointment Received!\n                      </h1>\n                      <p\n                        style="\n                          margin: 0;\n                          font-size: 13px;\n                          color: #71717a;\n                          line-height: 1.5;\n                        "\n                      >\n                        A guest has submitted a new reservation through the\n                        online booking.\n                      </p>\n                    </td>\n                  </tr>\n\n                  <!-- Divider & Reference ID / Time Row -->\n                  <tr>\n                    <td colspan="2" style="padding-top: 20px">\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                        style="border-top: 1px solid #e4e4e7; padding-top: 14px"\n                      >\n                        <tr>\n                          <td\n                            align="left"\n                            style="font-size: 12px; color: #71717a"\n                          >\n                            Booking ID:\n                            <strong\n                              style="\n                                font-family: monospace;\n                                font-size: 13px;\n                                color: #18181b;\n                              "\n                              >{{bookingId}}</strong\n                            >\n                          </td>\n                          <td\n                            align="right"\n                            style="font-size: 12px; color: #71717a"\n                          >\n                            Status:\n                            <span\n                              style="\n                                display: inline-block;\n                                padding: 2px 10px;\n                                background-color: #dcfce7;\n                                color: #15803d;\n                                font-weight: 700;\n                                font-size: 11px;\n                                border-radius: 20px;\n                                border: 1px solid #bbf7d0;\n                                text-transform: uppercase;\n                              "\n                              >CONFIRMED</span\n                            >\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n                </table>\n              </td>\n            </tr>\n\n            <!-- SPACING -->\n            <tr>\n              <td height="16" style="font-size: 16px; line-height: 16px">\n                &nbsp;\n              </td>\n            </tr>\n\n            <!-- MAIN DETAILS CARD -->\n            <tr>\n              <td\n                style="\n                  background-color: #ffffff;\n                  border: 1px solid #e4e4e7;\n                  border-radius: 12px;\n                  padding: 28px;\n                "\n                class="content-pad"\n              >\n                <table border="0" cellpadding="0" cellspacing="0" width="100%">\n                  <!-- SECTION: GUEST CONTACT INFORMATION -->\n                  <tr>\n                    <td\n                      style="\n                        padding-bottom: 16px;\n                        border-bottom: 1px solid #e4e4e7;\n                      "\n                    >\n                      <span\n                        style="\n                          font-size: 10px;\n                          font-weight: 700;\n                          text-transform: uppercase;\n                          letter-spacing: 1.2px;\n                          color: #71717a;\n                          display: block;\n                          margin-bottom: 4px;\n                        "\n                      >\n                        Customer Profile\n                      </span>\n                      <h2\n                        style="\n                          margin: 0;\n                          font-size: 18px;\n                          font-weight: 700;\n                          color: #18181b;\n                        "\n                      >\n                        {{customerName}}\n                      </h2>\n                    </td>\n                  </tr>\n\n                  <!-- CONTACT CHIPS (Quick actions for staff) -->\n                  <tr>\n                    <td style="padding-top: 16px; padding-bottom: 20px">\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                      >\n                        <tr>\n                          <td\n                            width="48%"\n                            valign="top"\n                            style="\n                              background-color: #f4f4f5;\n                              border: 1px solid #e4e4e7;\n                              border-radius: 8px;\n                              padding: 12px 14px;\n                            "\n                            class="stack-column"\n                          >\n                            <span\n                              style="\n                                font-size: 10px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 0.5px;\n                                color: #71717a;\n                                display: block;\n                                margin-bottom: 2px;\n                              "\n                            >\n                              Mobile Phone\n                            </span>\n                            <a\n                              href="tel:{{customerPhone}}"\n                              style="\n                                font-size: 13px;\n                                font-weight: 600;\n                                color: #18181b;\n                                text-decoration: none;\n                                display: block;\n                              "\n                            >\n                              {{customerPhone}}\n                            </a>\n                          </td>\n\n                          <td width="4%" class="stack-column" height="12">\n                            &nbsp;\n                          </td>\n\n                          <td\n                            width="48%"\n                            valign="top"\n                            style="\n                              background-color: #f4f4f5;\n                              border: 1px solid #e4e4e7;\n                              border-radius: 8px;\n                              padding: 12px 14px;\n                            "\n                            class="stack-column"\n                          >\n                            <span\n                              style="\n                                font-size: 10px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 0.5px;\n                                color: #71717a;\n                                display: block;\n                                margin-bottom: 2px;\n                              "\n                            >\n                              Email Address\n                            </span>\n                            <a\n                              href="mailto:{{customerEmail}}"\n                              style="\n                                font-size: 13px;\n                                font-weight: 600;\n                                color: #18181b;\n                                text-decoration: none;\n                                display: block;\n                                word-break: break-all;\n                              "\n                            >\n                              {{customerEmail}}\n                            </a>\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n\n                  <!-- SCHEDULE TIME & SHOP DETAILS -->\n                  <tr>\n                    <td style="padding-bottom: 20px">\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                        style="\n                          background-color: #fafafa;\n                          border: 1px solid #e4e4e7;\n                          border-radius: 8px;\n                          padding: 16px;\n                        "\n                      >\n                        <tr>\n                          <td\n                            width="33%"\n                            valign="top"\n                            class="stack-column"\n                            style="padding-bottom: 8px"\n                          >\n                            <span\n                              style="\n                                font-size: 10px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 0.8px;\n                                color: #71717a;\n                                display: block;\n                              "\n                            >\n                              Reserved Date\n                            </span>\n                            <span\n                              style="\n                                font-size: 14px;\n                                font-weight: 700;\n                                color: #18181b;\n                                display: block;\n                                margin-top: 2px;\n                              "\n                            >\n                              {{date}}\n                            </span>\n                          </td>\n                          <td\n                            width="33%"\n                            valign="top"\n                            class="stack-column"\n                            style="padding-bottom: 8px"\n                          >\n                            <span\n                              style="\n                                font-size: 10px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 0.8px;\n                                color: #71717a;\n                                display: block;\n                              "\n                            >\n                              Arrival Slot\n                            </span>\n                            <span\n                              style="\n                                font-size: 14px;\n                                font-weight: 700;\n                                color: #16a34a;\n                                display: block;\n                                margin-top: 2px;\n                              "\n                            >\n                              {{timeSlot}}\n                            </span>\n                          </td>\n                          <td\n                            width="34%"\n                            valign="top"\n                            class="stack-column"\n                            style="padding-bottom: 8px"\n                          >\n                            <span\n                              style="\n                                font-size: 10px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 0.8px;\n                                color: #71717a;\n                                display: block;\n                              "\n                            >\n                              Total Duration\n                            </span>\n                            <span\n                              style="\n                                font-size: 14px;\n                                font-weight: 700;\n                                color: #18181b;\n                                display: block;\n                                margin-top: 2px;\n                              "\n                            >\n                              {{durationText}}\n                            </span>\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n\n                  <!-- SERVICES & PRICING BREAKDOWN -->\n                  <tr>\n                    <td>\n                      <span\n                        style="\n                          font-size: 11px;\n                          font-weight: 600;\n                          text-transform: uppercase;\n                          letter-spacing: 1px;\n                          color: #71717a;\n                          display: block;\n                          margin-bottom: 8px;\n                        "\n                      >\n                        Reserved Services & Features\n                      </span>\n\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                        style="\n                          border: 1px solid #e4e4e7;\n                          border-radius: 8px;\n                          background-color: #ffffff;\n                        "\n                      >\n                        <!-- REPEATABLE ROW PER SERVICE -->\n                        {{#each cart}}\n                        <tr>\n                          <td\n                            style="\n                              padding: 12px 16px;\n                              border-bottom: 1px solid #e4e4e7;\n                            "\n                          >\n                            <span\n                              style="\n                                font-size: 13px;\n                                font-weight: 600;\n                                color: #18181b;\n                                display: block;\n                              "\n                            >\n                              {{this.serviceName}}\n                            </span>\n                            {{#if this.selectedOptions}}\n                            <span\n                              style="\n                                font-size: 11px;\n                                color: #71717a;\n                                display: block;\n                                margin-top: 2px;\n                              "\n                            >\n                              {{this.selectedOptionsText}}\n                            </span>\n                            {{/if}}\n                          </td>\n                          <td\n                            align="right"\n                            valign="top"\n                            style="\n                              padding: 12px 16px;\n                              border-bottom: 1px solid #e4e4e7;\n                              font-size: 13px;\n                              font-weight: 600;\n                              color: #18181b;\n                            "\n                          >\n                            \u20B9{{this.totalPrice}}\n                          </td>\n                        </tr>\n                        {{/each}}\n                        <!-- END REPEATABLE ROW -->\n\n                        <!-- TOTAL ROW -->\n                        <tr>\n                          <td\n                            style="\n                              padding: 14px 16px;\n                              font-size: 12px;\n                              font-weight: 700;\n                              text-transform: uppercase;\n                              letter-spacing: 0.5px;\n                              color: #18181b;\n                            "\n                          >\n                            Total Booking Revenue\n                          </td>\n                          <td\n                            align="right"\n                            style="\n                              padding: 14px 16px;\n                              font-size: 18px;\n                              font-weight: 700;\n                              color: #18181b;\n                            "\n                          >\n                            \u20B9{{totalAmount}}\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n\n                  <!-- SPECIAL REQUESTS BOX (Prominently styled for staff) -->\n                  {{#if notes}}\n                  <tr>\n                    <td style="padding-top: 18px">\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                        style="\n                          background-color: #fef3c7;\n                          border: 1px solid #fcd34d;\n                          border-radius: 8px;\n                          padding: 14px 16px;\n                        "\n                      >\n                        <tr>\n                          <td>\n                            <span\n                              style="\n                                font-size: 11px;\n                                font-weight: 700;\n                                color: #92400e;\n                                text-transform: uppercase;\n                                letter-spacing: 0.5px;\n                                display: block;\n                                margin-bottom: 4px;\n                              "\n                            >\n                              Guest Special Requests / Notes:\n                            </span>\n                            <span\n                              style="\n                                font-size: 13px;\n                                color: #78350f;\n                                line-height: 1.5;\n                                font-style: italic;\n                                display: block;\n                              "\n                            >\n                              "{{notes}}"\n                            </span>\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n                  {{/if}}\n\n                  <!-- SPACING -->\n                  <tr>\n                    <td height="24" style="font-size: 24px; line-height: 24px">\n                      &nbsp;\n                    </td>\n                  </tr>\n\n                  <!-- ADMIN CTA BUTTON -->\n                  <tr>\n                    <td align="center">\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                      >\n                        <tr>\n                          <td align="center">\n                            <a\n                              href="{{googleCalendarUrl}}"\n                              target="_blank"\n                              style="\n                                display: inline-block;\n                                background-color: #e4e4e7;\n                                color: #18181b;\n                                border: 1px solid #d4d4d8;\n                                font-size: 12px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 1px;\n                                text-decoration: none;\n                                padding: 13px 26px;\n                                border-radius: 30px;\n                                margin: 4px;\n                                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);\n                              "\n                            >\n                              Add to Google Calendar\n                            </a>\n                            <a\n                              href="{{adminDashboardUrl}}/admin/edit-book"\n                              target="_blank"\n                              style="\n                                display: inline-block;\n                                background-color: #18181b;\n                                color: #ffffff;\n                                font-size: 12px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 1px;\n                                text-decoration: none;\n                                padding: 13px 26px;\n                                border-radius: 30px;\n                                margin: 4px;\n                                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);\n                              "\n                            >\n                              Open Admin Booking Manager &rarr;\n                            </a>\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n                </table>\n              </td>\n            </tr>\n\n            <!-- FOOTER -->\n            <tr>\n              <td\n                align="center"\n                style="\n                  padding: 24px 16px;\n                  font-size: 11px;\n                  color: #a1a1aa;\n                  line-height: 1.6;\n                "\n              >\n                <p style="margin: 0 0 4px 0">\n                  Automated Internal Dispatch &bull; {{shopName}} Management\n                  System\n                </p>\n                <p style="margin: 0">\n                  Booking was captured on {{createdAt}} via public website.\n                </p>\n              </td>\n            </tr>\n          </table>\n        </td>\n      </tr>\n    </table>\n  </body>\n</html>\n',
+  "customer-appointment-booked.html": `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Appointment Confirmed - Cherrybrush Studio</title>
+    <!--[if mso]>
+      <noscript>
+        <xml>
+          <o:OfficeDocumentSettings>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+          </o:OfficeDocumentSettings>
+        </xml>
+      </noscript>
+    <![endif]-->
+    <style>
+      /* Reset & Base Styles */
+      body,
+      table,
+      td,
+      p,
+      a,
+      li,
+      blockquote {
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+      }
+      body {
+        margin: 0 !important;
+        padding: 0 !important;
+        background-color: #f4f4f5;
+        width: 100% !important;
+        height: 100% !important;
+      }
+      img {
+        border: 0;
+        height: auto;
+        line-height: 100%;
+        outline: none;
+        text-decoration: none;
+        -ms-interpolation-mode: bicubic;
+      }
+      table {
+        border-collapse: collapse !important;
+      }
+      /* Mobile Responsive */
+      @media screen and (max-width: 600px) {
+        .email-container {
+          width: 100% !important;
+          margin: auto !important;
+        }
+        .stack-column {
+          display: block !important;
+          width: 100% !important;
+          max-width: 100% !important;
+          direction: ltr !important;
+        }
+        .stack-column-center {
+          display: block !important;
+          width: 100% !important;
+          max-width: 100% !important;
+          text-align: center !important;
+        }
+        .hero-pad {
+          padding: 24px 20px !important;
+        }
+        .content-pad {
+          padding: 20px !important;
+        }
+      }
+    </style>
+  </head>
+  <body style="margin: 0; padding: 0; background-color: #f4f4f5">
+    <!-- Preheader preview text (hidden from layout) -->
+    <div
+      style="
+        display: none;
+        font-size: 1px;
+        line-height: 1px;
+        max-height: 0px;
+        max-width: 0px;
+        opacity: 0;
+        overflow: hidden;
+        mso-hide: all;
+      "
+    >
+      Your appointment at {{shopName}} is confirmed for {{date}} at
+      {{timeSlot}}. Reference ID: {{bookingId}}.
+    </div>
+
+    <!-- Email Canvas Table -->
+    <table
+      border="0"
+      cellpadding="0"
+      cellspacing="0"
+      width="100%"
+      style="background-color: #f4f4f5; table-layout: fixed"
+    >
+      <tr>
+        <td align="center" style="padding: 32px 16px 48px 16px">
+          <!-- Main Email Container (Max 600px) -->
+          <table
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            width="600"
+            class="email-container"
+            style="max-width: 600px; width: 100%; margin: 0 auto"
+          >
+            <!-- BRAND HEADER -->
+            <tr>
+              <td align="center" style="padding-bottom: 24px">
+                <table border="0" cellpadding="0" cellspacing="0">
+                  <tr>
+                    <td align="center">
+                      <span
+                        style="
+                          font-size: 11px;
+                          font-weight: 700;
+                          letter-spacing: 2px;
+                          text-transform: uppercase;
+                          color: #71717a;
+                          display: block;
+                        "
+                      >
+                        Appointment Confirmation
+                      </span>
+                      <span
+                        style="
+                          font-size: 20px;
+                          font-weight: 700;
+                          color: #18181b;
+                          letter-spacing: -0.5px;
+                          margin-top: 4px;
+                          display: block;
+                        "
+                      >
+                        {{shopName}}
+                      </span>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- HERO BANNER CARD (Matching BookingConfirmed.tsx Horizontal Layout) -->
+            <tr>
+              <td
+                style="
+                  background-color: #ffffff;
+                  border: 1px solid #e4e4e7;
+                  border-radius: 12px;
+                  padding: 28px;
+                  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+                "
+                class="hero-pad"
+              >
+                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                  <tr>
+                    <!-- Left Checkmark Badge (Filled Green with White Checkmark) -->
+                    <td
+                      width="56"
+                      valign="top"
+                      style="padding-right: 18px"
+                      class="stack-column-center"
+                    >
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="52"
+                        height="52"
+                        style="
+                          background-color: #16a34a;
+                          border-radius: 50%;
+                          width: 52px;
+                          height: 52px;
+                          text-align: center;
+                        "
+                      >
+                        <tr>
+                          <td
+                            align="center"
+                            valign="middle"
+                            style="
+                              color: #ffffff;
+                              font-size: 26px;
+                              line-height: 52px;
+                              font-weight: bold;
+                            "
+                          >
+                            <!-- Crisp Unicode Checkmark -->
+                            &#10003;
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+
+                    <!-- Right Headings (flex-col) -->
+                    <td valign="middle" class="stack-column">
+                      <h1
+                        style="
+                          margin: 0 0 6px 0;
+                          font-size: 22px;
+                          font-weight: 700;
+                          color: #18181b;
+                          letter-spacing: -0.5px;
+                          line-height: 1.2;
+                        "
+                      >
+                        You're All Set!
+                      </h1>
+                      <p
+                        style="
+                          margin: 0;
+                          font-size: 13px;
+                          color: #71717a;
+                          line-height: 1.5;
+                        "
+                      >
+                        Your appointment has been successfully recorded and
+                        reserved.
+                      </p>
+                    </td>
+                  </tr>
+
+                  <!-- Divider & Reference ID / Status Row -->
+                  <tr>
+                    <td colspan="2" style="padding-top: 40px">
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                        style="border-top: 1px solid #e4e4e7; padding-top: 14px"
+                      >
+                        <tr>
+                          <td
+                            align="left"
+                            style="font-size: 12px; color: #71717a"
+                          >
+                            Reference ID:
+                            <strong
+                              style="
+                                font-family: monospace;
+                                font-size: 13px;
+                                color: #18181b;
+                              "
+                              >{{bookingId}}</strong
+                            >
+                          </td>
+                          <td
+                            align="right"
+                            style="font-size: 12px; color: #71717a"
+                          >
+                            Status:
+                            <span
+                              style="
+                                display: inline-block;
+                                padding: 2px 10px;
+                                background-color: #dcfce7;
+                                color: #15803d;
+                                font-weight: 700;
+                                font-size: 11px;
+                                border-radius: 20px;
+                                border: 1px solid #bbf7d0;
+                                text-transform: uppercase;
+                                letter-spacing: 0.5px;
+                              "
+                              >CONFIRMED</span
+                            >
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- SPACING -->
+            <tr>
+              <td height="16" style="font-size: 16px; line-height: 16px">
+                &nbsp;
+              </td>
+            </tr>
+
+            <!-- MAIN DETAILS CARD -->
+            <tr>
+              <td
+                style="
+                  background-color: #ffffff;
+                  border: 1px solid #e4e4e7;
+                  border-radius: 12px;
+                  padding: 28px;
+                "
+                class="content-pad"
+              >
+                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                  <!-- Section Header -->
+                  <tr>
+                    <td
+                      style="
+                        padding-bottom: 18px;
+                        border-bottom: 1px solid #e4e4e7;
+                      "
+                    >
+                      <h2
+                        style="
+                          margin: 0 0 4px 0;
+                          font-size: 16px;
+                          font-weight: 600;
+                          color: #18181b;
+                        "
+                      >
+                        Appointment Summary
+                      </h2>
+                      <p style="margin: 0; font-size: 12px; color: #71717a">
+                        Review your reserved schedule and service details
+                      </p>
+                    </td>
+                  </tr>
+
+                  <!-- SCHEDULE & STUDIO HIGHLIGHTS (2-Column Grid) -->
+                  <tr>
+                    <td style="padding-top: 20px; padding-bottom: 20px">
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                      >
+                        <tr>
+                          <!-- Reserved Date & Time -->
+                          <td
+                            width="48%"
+                            valign="top"
+                            style="
+                              background-color: #f4f4f5;
+                              border: 1px solid #e4e4e7;
+                              border-radius: 8px;
+                              padding: 14px;
+                            "
+                            class="stack-column"
+                          >
+                            <span
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 0.8px;
+                                color: #71717a;
+                                display: block;
+                                margin-bottom: 4px;
+                              "
+                            >
+                              Reserved Date & Time
+                            </span>
+                            <span
+                              style="
+                                font-size: 14px;
+                                font-weight: 600;
+                                color: #18181b;
+                                display: block;
+                                margin-bottom: 2px;
+                              "
+                            >
+                              {{date}}
+                            </span>
+                            <span
+                              style="
+                                font-size: 13px;
+                                font-weight: 600;
+                                color: #16a34a;
+                                display: block;
+                                margin-bottom: 4px;
+                              "
+                            >
+                              {{timeSlot}}
+                            </span>
+                            <span
+                              style="
+                                font-size: 11px;
+                                color: #71717a;
+                                display: block;
+                              "
+                            >
+                              Estimated Duration:
+                              <strong>{{durationText}}</strong>
+                            </span>
+                          </td>
+
+                          <td width="4%" class="stack-column" height="12">
+                            &nbsp;
+                          </td>
+
+                          <!-- Studio Location & Contact -->
+                          <td
+                            width="48%"
+                            valign="top"
+                            style="
+                              background-color: #f4f4f5;
+                              border: 1px solid #e4e4e7;
+                              border-radius: 8px;
+                              padding: 14px;
+                            "
+                            class="stack-column"
+                          >
+                            <span
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 0.8px;
+                                color: #71717a;
+                                display: block;
+                                margin-bottom: 4px;
+                              "
+                            >
+                              Studio Location
+                            </span>
+                            <span
+                              style="
+                                font-size: 14px;
+                                font-weight: 600;
+                                color: #18181b;
+                                display: block;
+                                margin-bottom: 2px;
+                              "
+                            >
+                              {{shopName}}
+                            </span>
+                            <span
+                              style="
+                                font-size: 12px;
+                                color: #71717a;
+                                display: block;
+                                margin-bottom: 4px;
+                                line-height: 1.4;
+                              "
+                            >
+                              {{location}}
+                            </span>
+                            <span
+                              style="
+                                font-size: 11px;
+                                color: #71717a;
+                                display: block;
+                              "
+                            >
+                              Phone:
+                              <a
+                                href="tel:{{phone}}"
+                                style="
+                                  color: #18181b;
+                                  text-decoration: none;
+                                  font-weight: 500;
+                                "
+                                >{{phone}}</a
+                              >
+                            </span>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+
+                  <!-- CLIENT INFORMATION STRIP -->
+                  <tr>
+                    <td
+                      style="
+                        background-color: #f4f4f5;
+                        border: 1px solid #e4e4e7;
+                        border-radius: 8px;
+                        padding: 14px;
+                        margin-bottom: 20px;
+                      "
+                    >
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                      >
+                        <tr>
+                          <td
+                            width="33%"
+                            valign="top"
+                            class="stack-column"
+                            style="padding-bottom: 6px"
+                          >
+                            <span
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 0.5px;
+                                color: #71717a;
+                                display: block;
+                              "
+                            >
+                              Guest Name
+                            </span>
+                            <span
+                              style="
+                                font-size: 13px;
+                                font-weight: 600;
+                                color: #18181b;
+                                display: block;
+                                margin-top: 2px;
+                              "
+                            >
+                              {{customerName}}
+                            </span>
+                          </td>
+                          <td
+                            width="33%"
+                            valign="top"
+                            class="stack-column"
+                            style="padding-bottom: 6px"
+                          >
+                            <span
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 0.5px;
+                                color: #71717a;
+                                display: block;
+                              "
+                            >
+                              Contact Phone
+                            </span>
+                            <span
+                              style="
+                                font-size: 13px;
+                                font-weight: 600;
+                                color: #18181b;
+                                display: block;
+                                margin-top: 2px;
+                              "
+                            >
+                              {{customerPhone}}
+                            </span>
+                          </td>
+                          <td
+                            width="34%"
+                            valign="top"
+                            class="stack-column"
+                            style="padding-bottom: 6px"
+                          >
+                            <span
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 0.5px;
+                                color: #71717a;
+                                display: block;
+                              "
+                            >
+                              Email Address
+                            </span>
+                            <span
+                              style="
+                                font-size: 13px;
+                                font-weight: 600;
+                                color: #18181b;
+                                display: block;
+                                margin-top: 2px;
+                                word-break: break-all;
+                              "
+                            >
+                              {{customerEmail}}
+                            </span>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+
+                  <!-- SPACING -->
+                  <tr>
+                    <td height="20" style="font-size: 20px; line-height: 20px">
+                      &nbsp;
+                    </td>
+                  </tr>
+
+                  <!-- ITEMIZED SERVICES BREAKDOWN -->
+                  <tr>
+                    <td>
+                      <span
+                        style="
+                          font-size: 11px;
+                          font-weight: 600;
+                          text-transform: uppercase;
+                          letter-spacing: 1px;
+                          color: #71717a;
+                          display: block;
+                          margin-bottom: 8px;
+                        "
+                      >
+                        Booked Services
+                      </span>
+
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                        style="
+                          border: 1px solid #e4e4e7;
+                          border-radius: 8px;
+                          background-color: #ffffff;
+                        "
+                      >
+                        <!-- REPEATABLE ROW PER SERVICE (Backend template loop or replacement) -->
+                        {{#each cart}}
+                        <tr>
+                          <td
+                            style="
+                              padding: 12px 16px;
+                              border-bottom: 1px solid #e4e4e7;
+                            "
+                          >
+                            <span
+                              style="
+                                font-size: 13px;
+                                font-weight: 600;
+                                color: #18181b;
+                                display: block;
+                              "
+                            >
+                              {{this.serviceName}}
+                            </span>
+                            {{#if this.selectedOptions}}
+                            <span
+                              style="
+                                font-size: 11px;
+                                color: #71717a;
+                                display: block;
+                                margin-top: 2px;
+                              "
+                            >
+                              {{this.selectedOptionsText}}
+                            </span>
+                            {{/if}}
+                          </td>
+                          <td
+                            align="right"
+                            valign="top"
+                            style="
+                              padding: 12px 16px;
+                              border-bottom: 1px solid #e4e4e7;
+                              font-size: 13px;
+                              font-weight: 600;
+                              color: #18181b;
+                            "
+                          >
+                            \u20B9{{this.totalPrice}}
+                          </td>
+                        </tr>
+                        {{/each}}
+                        <!-- END REPEATABLE ROW -->
+
+                        <!-- FALLBACK / STATIC SAMPLE IN CASE RAW HTML WITHOUT ENGINE -->
+                        <!-- {{servicesHtml}} -->
+
+                        <!-- TOTAL ROW -->
+                        <tr>
+                          <td
+                            style="
+                              padding: 14px 16px;
+                              font-size: 12px;
+                              font-weight: 700;
+                              text-transform: uppercase;
+                              letter-spacing: 0.5px;
+                              color: #18181b;
+                            "
+                          >
+                            Total Investment
+                          </td>
+                          <td
+                            align="right"
+                            style="
+                              padding: 14px 16px;
+                              font-size: 18px;
+                              font-weight: 700;
+                              color: #18181b;
+                            "
+                          >
+                            \u20B9{{totalAmount}}
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+
+                  <!-- CONDITIONAL SPECIAL REQUESTS (Only rendered if notes exist) -->
+                  {{#if notes}}
+                  <tr>
+                    <td style="padding-top: 16px">
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                        style="
+                          background-color: #f4f4f5;
+                          border: 1px solid #e4e4e7;
+                          border-radius: 8px;
+                          padding: 12px 14px;
+                        "
+                      >
+                        <tr>
+                          <td>
+                            <span
+                              style="
+                                font-size: 11px;
+                                font-weight: 600;
+                                color: #18181b;
+                                text-transform: uppercase;
+                                letter-spacing: 0.5px;
+                                display: block;
+                                margin-bottom: 2px;
+                              "
+                            >
+                              Special Requests / Notes:
+                            </span>
+                            <span
+                              style="
+                                font-size: 12px;
+                                color: #71717a;
+                                line-height: 1.4;
+                                display: block;
+                              "
+                            >
+                              {{notes}}
+                            </span>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  {{/if}}
+
+                  <!-- SPACING -->
+                  <tr>
+                    <td height="20" style="font-size: 20px; line-height: 20px">
+                      &nbsp;
+                    </td>
+                  </tr>
+
+                  <!-- ARRIVAL GUIDELINES (Amber Alert Box) -->
+                  <tr>
+                    <td
+                      style="
+                        background-color: #fffbeb;
+                        border: 1px solid #fde68a;
+                        border-radius: 8px;
+                        padding: 14px 16px;
+                      "
+                    >
+                      <span
+                        style="
+                          font-size: 12px;
+                          font-weight: 700;
+                          color: #78350f;
+                          display: block;
+                          margin-bottom: 4px;
+                        "
+                      >
+                        Appointment Arrival Guidelines
+                      </span>
+                      <span
+                        style="
+                          font-size: 12px;
+                          color: #92400e;
+                          line-height: 1.5;
+                          display: block;
+                        "
+                      >
+                        Please arrive <strong>5 to 10 minutes prior</strong> to
+                        your scheduled appointment so our artisans can prepare
+                        your ritual smoothly. If you need to reschedule or
+                        cancel, kindly contact the studio directly.
+                      </span>
+                    </td>
+                  </tr>
+
+                  <!-- ACTION BUTTONS -->
+                  <tr>
+                    <td align="center" style="padding-top: 24px">
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                      >
+                        <tr>
+                          <td align="center">
+                            <a
+                              href="{{googleCalendarUrl}}"
+                              target="_blank"
+                              style="
+                                display: inline-block;
+                                background-color: #e4e4e7;
+                                color: #18181b;
+                                border: 1px solid #d4d4d8;
+                                font-size: 12px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 1px;
+                                text-decoration: none;
+                                padding: 12px 24px;
+                                border-radius: 30px;
+                                margin: 4px;
+                                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+                              "
+                            >
+                              Add to Google Calendar
+                            </a>
+                            <a
+                              href="{{websiteUrl}}/book"
+                              target="_blank"
+                              style="
+                                display: inline-block;
+                                background-color: #18181b;
+                                color: #ffffff;
+                                font-size: 12px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 1px;
+                                text-decoration: none;
+                                padding: 12px 24px;
+                                border-radius: 30px;
+                                margin: 4px;
+                                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+                              "
+                            >
+                              Book Another Appointment &rarr;
+                            </a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- FOOTER -->
+            <tr>
+              <td
+                align="center"
+                style="
+                  padding: 24px 16px;
+                  font-size: 11px;
+                  color: #a1a1aa;
+                  line-height: 1.6;
+                "
+              >
+                <p style="margin: 0 0 6px 0">
+                  {{shopName}} &bull; {{location}} &bull; Tel: {{phone}}
+                </p>
+                <p style="margin: 0">
+                  You are receiving this automated email because an appointment
+                  was confirmed under {{customerEmail}}.
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
+`
+};
+
 // artifacts/api-server/src/lib/mailer.ts
 function getCurrentDir() {
   if (typeof __dirname !== "undefined") return __dirname;
@@ -138703,8 +137960,8 @@ function loadTemplate(filename) {
   if (filename.includes("customer") && cachedCustomerTemplate) {
     return cachedCustomerTemplate;
   }
-  if (typeof define_BUNDLED_EMAIL_TEMPLATES_default !== "undefined" && define_BUNDLED_EMAIL_TEMPLATES_default[filename]) {
-    const content = define_BUNDLED_EMAIL_TEMPLATES_default[filename];
+  if (isCloudflareWorker() && BUNDLED_EMAIL_TEMPLATES[filename]) {
+    const content = BUNDLED_EMAIL_TEMPLATES[filename];
     if (filename.includes("admin")) cachedAdminTemplate = content;
     if (filename.includes("customer")) cachedCustomerTemplate = content;
     return content;
@@ -138729,6 +137986,12 @@ function loadTemplate(filename) {
       }
     } catch {
     }
+  }
+  if (BUNDLED_EMAIL_TEMPLATES[filename]) {
+    const content = BUNDLED_EMAIL_TEMPLATES[filename];
+    if (filename.includes("admin")) cachedAdminTemplate = content;
+    if (filename.includes("customer")) cachedCustomerTemplate = content;
+    return content;
   }
   throw new Error(`[Mailer] Could not locate email template: ${filename}`);
 }
@@ -139225,12 +138488,10 @@ bookingRouter.get(
 var booking_default = bookingRouter;
 
 // artifacts/api-server/src/routes/admin.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express8 = __toESM(require_express2(), 1);
 var import_mongodb5 = __toESM(require_lib6(), 1);
 
 // artifacts/api-server/src/middlewares/rateLimitMiddleware.ts
-init_define_BUNDLED_EMAIL_TEMPLATES();
 function createRateLimiter(options) {
   const windowMs = options?.windowMs ?? 60 * 1e3;
   const max = options?.max ?? 20;
