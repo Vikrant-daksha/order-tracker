@@ -19,34 +19,37 @@ export function createRateLimiter(options?: RateLimitOptions) {
     options?.message ?? "Too many requests. Please try again in a minute.";
 
   const store = new Map<string, { count: number; resetTime: number }>();
+  let requestsSinceSweep = 0;
 
-  // Periodically clean up expired entries to keep memory bounded
-  const interval = setInterval(() => {
-    const now = Date.now();
+  // Sweep expired entries lazily inside requests (Cloudflare Workers forbids global setInterval)
+  const purgeExpired = (now: number) => {
     for (const [ip, entry] of store.entries()) {
       if (now > entry.resetTime) {
         store.delete(ip);
       }
     }
-  }, windowMs);
-
-  // Unref ensures this background interval does not block Node process exit
-  if (interval.unref) {
-    interval.unref();
-  }
+  };
 
   return (req: Request, res: Response, next: NextFunction) => {
-    // Resolve client IP (respecting proxies like Vercel / Nginx)
+    const now = Date.now();
+    requestsSinceSweep++;
+    if (requestsSinceSweep >= 100 || store.size > 1000) {
+      requestsSinceSweep = 0;
+      purgeExpired(now);
+    }
+
+    // Resolve client IP (respecting proxies like Cloudflare / Vercel / Nginx)
+    const cfIp = req.headers["cf-connecting-ip"];
     const forwarded = req.headers["x-forwarded-for"];
     const ip =
+      (typeof cfIp === "string" ? cfIp.trim() : undefined) ||
       (typeof forwarded === "string"
         ? forwarded.split(",")[0].trim()
         : undefined) ||
       req.ip ||
-      req.socket.remoteAddress ||
+      req.socket?.remoteAddress ||
       "unknown-ip";
 
-    const now = Date.now();
     let record = store.get(ip);
 
     if (!record || now > record.resetTime) {

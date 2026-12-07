@@ -2,16 +2,21 @@ import express, { type Express } from "express";
 import cors from "cors";
 import cookieParser from "cookie-parser";
 import { env } from "./lib/env";
+import { runWithRequestDbContext } from "./lib/mongo";
 import router from "./routes";
 
 const app: Express = express();
 
-const ALLOWED_ORIGINS = env.ALLOWED_ORIGINS.split(",").map((o) => o.trim());
+// Isolate MongoDB client per-request in Cloudflare Workers
+app.use((_req, res, next) => {
+  runWithRequestDbContext(res, next);
+});
 
 app.use(
   cors({
     origin: (origin, callback) => {
-      if (!origin || ALLOWED_ORIGINS.includes(origin)) {
+      const allowedOrigins = env.ALLOWED_ORIGINS.split(",").map((o) => o.trim());
+      if (!origin || allowedOrigins.includes(origin)) {
         callback(null, true);
       } else {
         callback(new Error(`CORS: origin '${origin}' not allowed`));

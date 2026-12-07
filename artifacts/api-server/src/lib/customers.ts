@@ -90,8 +90,6 @@ export function sanitizeCustomerData<T extends Partial<CustomerData>>(data: T): 
   return result as T;
 }
 
-const collection = await getCustomersCollection();
-
 function buildIdFilter(id: string) {
   if (ObjectId.isValid(id) && id.length === 24) {
     return { $or: [{ _id: id as any }, { _id: new ObjectId(id) as any }] };
@@ -100,10 +98,12 @@ function buildIdFilter(id: string) {
 }
 
 export const getCustomerById = async (id: string) => {
+  const collection = await getCustomersCollection();
   return collection.findOne(buildIdFilter(id));
 };
 
 export const createCustomer = async (customer: CustomerData) => {
+  const collection = await getCustomersCollection();
   const sanitized = sanitizeCustomerData(customer);
   const create = await collection.insertOne({
     ...sanitized,
@@ -116,6 +116,7 @@ export const updateCustomer = async (
   id: string,
   customer: Partial<CustomerData>,
 ) => {
+  const collection = await getCustomersCollection();
   const isCustomer = await getCustomerById(id);
   if (!isCustomer) return { success: false, error: "Customer not Found!" };
 

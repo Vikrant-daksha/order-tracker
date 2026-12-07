@@ -2,10 +2,8 @@ import { Router, Request, Response } from "express";
 import { getUsersCollection } from "../lib/mongo";
 import { z } from "zod";
 import jwt from "jsonwebtoken";
-import bcrypt from "bcrypt";
-import { env, REFRESH_SECRET } from "../lib/env";
-
-const collection = await getUsersCollection();
+import bcrypt from "bcryptjs";
+import { env, getRefreshSecret } from "../lib/env";
 
 const authRouter: Router = Router();
 
@@ -40,7 +38,7 @@ authRouter.post("/refresh", async (req: Request, res: Response) => {
   // Verify the refresh token
   let decoded: any;
   try {
-    decoded = jwt.verify(refreshToken, REFRESH_SECRET);
+    decoded = jwt.verify(refreshToken, getRefreshSecret());
   } catch {
     return res.status(401).json({
       success: false,
@@ -61,6 +59,7 @@ authRouter.post("/refresh", async (req: Request, res: Response) => {
     });
   }
 
+  const collection = await getUsersCollection();
   const user: any = await collection.findOne({
     $or: orConditions,
   });
@@ -107,6 +106,7 @@ authRouter.post("/login", async (req: Request, res: Response) => {
   console.log(password);
 
   // Fetch user from DB using the collection variable
+  const collection = await getUsersCollection();
   const user: any = await collection.findOne({
     $or: [...(emailId ? [{ emailId }] : [])],
   });
@@ -138,7 +138,7 @@ authRouter.post("/login", async (req: Request, res: Response) => {
     expiresIn: "15m",
   });
 
-  const refreshToken = jwt.sign(payload, REFRESH_SECRET, {
+  const refreshToken = jwt.sign(payload, getRefreshSecret(), {
     expiresIn: "7d",
   });
 
@@ -186,6 +186,7 @@ authRouter.post("/register", async (req: Request, res: Response) => {
 
   const user: UserData = check.data;
 
+  const collection = await getUsersCollection();
   const isExistingUser = await collection.findOne({
     userName: user.userName,
     emailId: user.emailId,
@@ -215,7 +216,7 @@ authRouter.post("/register", async (req: Request, res: Response) => {
     expiresIn: "15m",
   });
 
-  const refreshToken = jwt.sign(payload, REFRESH_SECRET, {
+  const refreshToken = jwt.sign(payload, getRefreshSecret(), {
     expiresIn: "7d",
   });
 

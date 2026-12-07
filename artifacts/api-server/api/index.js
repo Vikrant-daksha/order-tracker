@@ -18,6 +18,9 @@ var __require = /* @__PURE__ */ ((x) => typeof require !== "undefined" ? require
   if (typeof require !== "undefined") return require.apply(this, arguments);
   throw Error('Dynamic require of "' + x + '" is not supported');
 });
+var __esm = (fn, res) => function __init() {
+  return fn && (res = (0, fn[__getOwnPropNames(fn)[0]])(fn = 0)), res;
+};
 var __commonJS = (cb, mod) => function __require2() {
   return mod || (0, cb[__getOwnPropNames(cb)[0]])((mod = { exports: {} }).exports, mod), mod.exports;
 };
@@ -42,9 +45,898 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
   mod
 ));
 
-// node_modules/ms/index.js
+// <define:__BUNDLED_EMAIL_TEMPLATES__>
+var define_BUNDLED_EMAIL_TEMPLATES_default;
+var init_define_BUNDLED_EMAIL_TEMPLATES = __esm({
+  "<define:__BUNDLED_EMAIL_TEMPLATES__>"() {
+    define_BUNDLED_EMAIL_TEMPLATES_default = { "admin-appointment-received.html": '<!doctype html>\n<html lang="en">\n  <head>\n    <meta charset="utf-8" />\n    <meta name="viewport" content="width=device-width, initial-scale=1.0" />\n    <title>New Appointment Received - Cherrybrush Admin</title>\n    <!--[if mso]>\n      <noscript>\n        <xml>\n          <o:OfficeDocumentSettings>\n            <o:PixelsPerInch>96</o:PixelsPerInch>\n          </o:OfficeDocumentSettings>\n        </xml>\n      </noscript>\n    <![endif]-->\n    <style>\n      /* Reset & Base Styles */\n      body,\n      table,\n      td,\n      p,\n      a,\n      li,\n      blockquote {\n        -webkit-text-size-adjust: 100%;\n        -ms-text-size-adjust: 100%;\n        font-family:\n          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,\n          Arial, sans-serif;\n      }\n      body {\n        margin: 0 !important;\n        padding: 0 !important;\n        background-color: #f4f4f5;\n        width: 100% !important;\n        height: 100% !important;\n      }\n      img {\n        border: 0;\n        height: auto;\n        line-height: 100%;\n        outline: none;\n        text-decoration: none;\n        -ms-interpolation-mode: bicubic;\n      }\n      table {\n        border-collapse: collapse !important;\n      }\n      /* Mobile Responsive */\n      @media screen and (max-width: 600px) {\n        .email-container {\n          width: 100% !important;\n          margin: auto !important;\n        }\n        .stack-column {\n          display: block !important;\n          width: 100% !important;\n          max-width: 100% !important;\n          direction: ltr !important;\n        }\n        .stack-column-center {\n          display: block !important;\n          width: 100% !important;\n          max-width: 100% !important;\n          text-align: center !important;\n        }\n        .hero-pad {\n          padding: 24px 20px !important;\n        }\n        .content-pad {\n          padding: 20px !important;\n        }\n      }\n    </style>\n  </head>\n  <body style="margin: 0; padding: 0; background-color: #f4f4f5">\n    <!-- Preheader text (hidden preview in inbox) -->\n    <div\n      style="\n        display: none;\n        font-size: 1px;\n        line-height: 1px;\n        max-height: 0px;\n        max-width: 0px;\n        opacity: 0;\n        overflow: hidden;\n        mso-hide: all;\n      "\n    >\n      [New Booking] {{customerName}} has reserved {{date}} at {{timeSlot}}\n      (\u20B9{{totalAmount}}). Details inside.\n    </div>\n\n    <!-- Email Canvas Table -->\n    <table\n      border="0"\n      cellpadding="0"\n      cellspacing="0"\n      width="100%"\n      style="background-color: #f4f4f5; table-layout: fixed"\n    >\n      <tr>\n        <td align="center" style="padding: 32px 16px 48px 16px">\n          <!-- Main Email Container (Max 600px) -->\n          <table\n            border="0"\n            cellpadding="0"\n            cellspacing="0"\n            width="600"\n            class="email-container"\n            style="max-width: 600px; width: 100%; margin: 0 auto"\n          >\n            <!-- BRAND & BADGE HEADER -->\n            <tr>\n              <td align="center" style="padding-bottom: 24px">\n                <table border="0" cellpadding="0" cellspacing="0">\n                  <tr>\n                    <td align="center">\n                      <span\n                        style="\n                          display: inline-block;\n                          padding: 3px 12px;\n                          background-color: #18181b;\n                          color: #ffffff;\n                          font-size: 10px;\n                          font-weight: 700;\n                          letter-spacing: 1.5px;\n                          text-transform: uppercase;\n                          border-radius: 20px;\n                          margin-bottom: 6px;\n                        "\n                      >\n                        Internal Admin Notification\n                      </span>\n                      <span\n                        style="\n                          font-size: 20px;\n                          font-weight: 700;\n                          color: #18181b;\n                          letter-spacing: -0.5px;\n                          display: block;\n                        "\n                      >\n                        {{shopName}} &bull; Booking Engine\n                      </span>\n                    </td>\n                  </tr>\n                </table>\n              </td>\n            </tr>\n\n            <!-- HERO BANNER CARD (Horizontal Alert Style) -->\n            <tr>\n              <td\n                style="\n                  background-color: #ffffff;\n                  border: 1px solid #e4e4e7;\n                  border-radius: 12px;\n                  padding: 28px;\n                  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);\n                "\n                class="hero-pad"\n              >\n                <table border="0" cellpadding="0" cellspacing="0" width="100%">\n                  <tr>\n                    <!-- Left Alert Icon (Dark Charcoal with Gold/Emerald Accent) -->\n                    <td\n                      width="56"\n                      valign="top"\n                      style="padding-right: 18px"\n                      class="stack-column-center"\n                    >\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="52"\n                        height="52"\n                        style="\n                          background-color: #18181b;\n                          border-radius: 50%;\n                          width: 52px;\n                          height: 52px;\n                          text-align: center;\n                        "\n                      >\n                        <tr>\n                          <td\n                            align="center"\n                            valign="middle"\n                            style="\n                              color: #22c55e;\n                              font-size: 24px;\n                              line-height: 52px;\n                              font-weight: bold;\n                            "\n                          >\n                            &#9733;\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n\n                    <!-- Right Headings (flex-col) -->\n                    <td valign="middle" class="stack-column">\n                      <h1\n                        style="\n                          margin: 0 0 6px 0;\n                          font-size: 22px;\n                          font-weight: 700;\n                          color: #18181b;\n                          letter-spacing: -0.5px;\n                          line-height: 1.2;\n                        "\n                      >\n                        New Appointment Received!\n                      </h1>\n                      <p\n                        style="\n                          margin: 0;\n                          font-size: 13px;\n                          color: #71717a;\n                          line-height: 1.5;\n                        "\n                      >\n                        A guest has submitted a new reservation through the\n                        online booking.\n                      </p>\n                    </td>\n                  </tr>\n\n                  <!-- Divider & Reference ID / Time Row -->\n                  <tr>\n                    <td colspan="2" style="padding-top: 20px">\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                        style="border-top: 1px solid #e4e4e7; padding-top: 14px"\n                      >\n                        <tr>\n                          <td\n                            align="left"\n                            style="font-size: 12px; color: #71717a"\n                          >\n                            Booking ID:\n                            <strong\n                              style="\n                                font-family: monospace;\n                                font-size: 13px;\n                                color: #18181b;\n                              "\n                              >{{bookingId}}</strong\n                            >\n                          </td>\n                          <td\n                            align="right"\n                            style="font-size: 12px; color: #71717a"\n                          >\n                            Status:\n                            <span\n                              style="\n                                display: inline-block;\n                                padding: 2px 10px;\n                                background-color: #dcfce7;\n                                color: #15803d;\n                                font-weight: 700;\n                                font-size: 11px;\n                                border-radius: 20px;\n                                border: 1px solid #bbf7d0;\n                                text-transform: uppercase;\n                              "\n                              >CONFIRMED</span\n                            >\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n                </table>\n              </td>\n            </tr>\n\n            <!-- SPACING -->\n            <tr>\n              <td height="16" style="font-size: 16px; line-height: 16px">\n                &nbsp;\n              </td>\n            </tr>\n\n            <!-- MAIN DETAILS CARD -->\n            <tr>\n              <td\n                style="\n                  background-color: #ffffff;\n                  border: 1px solid #e4e4e7;\n                  border-radius: 12px;\n                  padding: 28px;\n                "\n                class="content-pad"\n              >\n                <table border="0" cellpadding="0" cellspacing="0" width="100%">\n                  <!-- SECTION: GUEST CONTACT INFORMATION -->\n                  <tr>\n                    <td\n                      style="\n                        padding-bottom: 16px;\n                        border-bottom: 1px solid #e4e4e7;\n                      "\n                    >\n                      <span\n                        style="\n                          font-size: 10px;\n                          font-weight: 700;\n                          text-transform: uppercase;\n                          letter-spacing: 1.2px;\n                          color: #71717a;\n                          display: block;\n                          margin-bottom: 4px;\n                        "\n                      >\n                        Customer Profile\n                      </span>\n                      <h2\n                        style="\n                          margin: 0;\n                          font-size: 18px;\n                          font-weight: 700;\n                          color: #18181b;\n                        "\n                      >\n                        {{customerName}}\n                      </h2>\n                    </td>\n                  </tr>\n\n                  <!-- CONTACT CHIPS (Quick actions for staff) -->\n                  <tr>\n                    <td style="padding-top: 16px; padding-bottom: 20px">\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                      >\n                        <tr>\n                          <td\n                            width="48%"\n                            valign="top"\n                            style="\n                              background-color: #f4f4f5;\n                              border: 1px solid #e4e4e7;\n                              border-radius: 8px;\n                              padding: 12px 14px;\n                            "\n                            class="stack-column"\n                          >\n                            <span\n                              style="\n                                font-size: 10px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 0.5px;\n                                color: #71717a;\n                                display: block;\n                                margin-bottom: 2px;\n                              "\n                            >\n                              Mobile Phone\n                            </span>\n                            <a\n                              href="tel:{{customerPhone}}"\n                              style="\n                                font-size: 13px;\n                                font-weight: 600;\n                                color: #18181b;\n                                text-decoration: none;\n                                display: block;\n                              "\n                            >\n                              {{customerPhone}}\n                            </a>\n                          </td>\n\n                          <td width="4%" class="stack-column" height="12">\n                            &nbsp;\n                          </td>\n\n                          <td\n                            width="48%"\n                            valign="top"\n                            style="\n                              background-color: #f4f4f5;\n                              border: 1px solid #e4e4e7;\n                              border-radius: 8px;\n                              padding: 12px 14px;\n                            "\n                            class="stack-column"\n                          >\n                            <span\n                              style="\n                                font-size: 10px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 0.5px;\n                                color: #71717a;\n                                display: block;\n                                margin-bottom: 2px;\n                              "\n                            >\n                              Email Address\n                            </span>\n                            <a\n                              href="mailto:{{customerEmail}}"\n                              style="\n                                font-size: 13px;\n                                font-weight: 600;\n                                color: #18181b;\n                                text-decoration: none;\n                                display: block;\n                                word-break: break-all;\n                              "\n                            >\n                              {{customerEmail}}\n                            </a>\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n\n                  <!-- SCHEDULE TIME & SHOP DETAILS -->\n                  <tr>\n                    <td style="padding-bottom: 20px">\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                        style="\n                          background-color: #fafafa;\n                          border: 1px solid #e4e4e7;\n                          border-radius: 8px;\n                          padding: 16px;\n                        "\n                      >\n                        <tr>\n                          <td\n                            width="33%"\n                            valign="top"\n                            class="stack-column"\n                            style="padding-bottom: 8px"\n                          >\n                            <span\n                              style="\n                                font-size: 10px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 0.8px;\n                                color: #71717a;\n                                display: block;\n                              "\n                            >\n                              Reserved Date\n                            </span>\n                            <span\n                              style="\n                                font-size: 14px;\n                                font-weight: 700;\n                                color: #18181b;\n                                display: block;\n                                margin-top: 2px;\n                              "\n                            >\n                              {{date}}\n                            </span>\n                          </td>\n                          <td\n                            width="33%"\n                            valign="top"\n                            class="stack-column"\n                            style="padding-bottom: 8px"\n                          >\n                            <span\n                              style="\n                                font-size: 10px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 0.8px;\n                                color: #71717a;\n                                display: block;\n                              "\n                            >\n                              Arrival Slot\n                            </span>\n                            <span\n                              style="\n                                font-size: 14px;\n                                font-weight: 700;\n                                color: #16a34a;\n                                display: block;\n                                margin-top: 2px;\n                              "\n                            >\n                              {{timeSlot}}\n                            </span>\n                          </td>\n                          <td\n                            width="34%"\n                            valign="top"\n                            class="stack-column"\n                            style="padding-bottom: 8px"\n                          >\n                            <span\n                              style="\n                                font-size: 10px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 0.8px;\n                                color: #71717a;\n                                display: block;\n                              "\n                            >\n                              Total Duration\n                            </span>\n                            <span\n                              style="\n                                font-size: 14px;\n                                font-weight: 700;\n                                color: #18181b;\n                                display: block;\n                                margin-top: 2px;\n                              "\n                            >\n                              {{durationText}}\n                            </span>\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n\n                  <!-- SERVICES & PRICING BREAKDOWN -->\n                  <tr>\n                    <td>\n                      <span\n                        style="\n                          font-size: 11px;\n                          font-weight: 600;\n                          text-transform: uppercase;\n                          letter-spacing: 1px;\n                          color: #71717a;\n                          display: block;\n                          margin-bottom: 8px;\n                        "\n                      >\n                        Reserved Services & Features\n                      </span>\n\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                        style="\n                          border: 1px solid #e4e4e7;\n                          border-radius: 8px;\n                          background-color: #ffffff;\n                        "\n                      >\n                        <!-- REPEATABLE ROW PER SERVICE -->\n                        {{#each cart}}\n                        <tr>\n                          <td\n                            style="\n                              padding: 12px 16px;\n                              border-bottom: 1px solid #e4e4e7;\n                            "\n                          >\n                            <span\n                              style="\n                                font-size: 13px;\n                                font-weight: 600;\n                                color: #18181b;\n                                display: block;\n                              "\n                            >\n                              {{this.serviceName}}\n                            </span>\n                            {{#if this.selectedOptions}}\n                            <span\n                              style="\n                                font-size: 11px;\n                                color: #71717a;\n                                display: block;\n                                margin-top: 2px;\n                              "\n                            >\n                              {{this.selectedOptionsText}}\n                            </span>\n                            {{/if}}\n                          </td>\n                          <td\n                            align="right"\n                            valign="top"\n                            style="\n                              padding: 12px 16px;\n                              border-bottom: 1px solid #e4e4e7;\n                              font-size: 13px;\n                              font-weight: 600;\n                              color: #18181b;\n                            "\n                          >\n                            \u20B9{{this.totalPrice}}\n                          </td>\n                        </tr>\n                        {{/each}}\n                        <!-- END REPEATABLE ROW -->\n\n                        <!-- TOTAL ROW -->\n                        <tr>\n                          <td\n                            style="\n                              padding: 14px 16px;\n                              font-size: 12px;\n                              font-weight: 700;\n                              text-transform: uppercase;\n                              letter-spacing: 0.5px;\n                              color: #18181b;\n                            "\n                          >\n                            Total Booking Revenue\n                          </td>\n                          <td\n                            align="right"\n                            style="\n                              padding: 14px 16px;\n                              font-size: 18px;\n                              font-weight: 700;\n                              color: #18181b;\n                            "\n                          >\n                            \u20B9{{totalAmount}}\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n\n                  <!-- SPECIAL REQUESTS BOX (Prominently styled for staff) -->\n                  {{#if notes}}\n                  <tr>\n                    <td style="padding-top: 18px">\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                        style="\n                          background-color: #fef3c7;\n                          border: 1px solid #fcd34d;\n                          border-radius: 8px;\n                          padding: 14px 16px;\n                        "\n                      >\n                        <tr>\n                          <td>\n                            <span\n                              style="\n                                font-size: 11px;\n                                font-weight: 700;\n                                color: #92400e;\n                                text-transform: uppercase;\n                                letter-spacing: 0.5px;\n                                display: block;\n                                margin-bottom: 4px;\n                              "\n                            >\n                              Guest Special Requests / Notes:\n                            </span>\n                            <span\n                              style="\n                                font-size: 13px;\n                                color: #78350f;\n                                line-height: 1.5;\n                                font-style: italic;\n                                display: block;\n                              "\n                            >\n                              "{{notes}}"\n                            </span>\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n                  {{/if}}\n\n                  <!-- SPACING -->\n                  <tr>\n                    <td height="24" style="font-size: 24px; line-height: 24px">\n                      &nbsp;\n                    </td>\n                  </tr>\n\n                  <!-- ADMIN CTA BUTTON -->\n                  <tr>\n                    <td align="center">\n                      <table\n                        border="0"\n                        cellpadding="0"\n                        cellspacing="0"\n                        width="100%"\n                      >\n                        <tr>\n                          <td align="center">\n                            <a\n                              href="{{googleCalendarUrl}}"\n                              target="_blank"\n                              style="\n                                display: inline-block;\n                                background-color: #e4e4e7;\n                                color: #18181b;\n                                border: 1px solid #d4d4d8;\n                                font-size: 12px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 1px;\n                                text-decoration: none;\n                                padding: 13px 26px;\n                                border-radius: 30px;\n                                margin: 4px;\n                                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);\n                              "\n                            >\n                              Add to Google Calendar\n                            </a>\n                            <a\n                              href="{{adminDashboardUrl}}/admin/edit-book"\n                              target="_blank"\n                              style="\n                                display: inline-block;\n                                background-color: #18181b;\n                                color: #ffffff;\n                                font-size: 12px;\n                                font-weight: 600;\n                                text-transform: uppercase;\n                                letter-spacing: 1px;\n                                text-decoration: none;\n                                padding: 13px 26px;\n                                border-radius: 30px;\n                                margin: 4px;\n                                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);\n                              "\n                            >\n                              Open Admin Booking Manager &rarr;\n                            </a>\n                          </td>\n                        </tr>\n                      </table>\n                    </td>\n                  </tr>\n                </table>\n              </td>\n            </tr>\n\n            <!-- FOOTER -->\n            <tr>\n              <td\n                align="center"\n                style="\n                  padding: 24px 16px;\n                  font-size: 11px;\n                  color: #a1a1aa;\n                  line-height: 1.6;\n                "\n              >\n                <p style="margin: 0 0 4px 0">\n                  Automated Internal Dispatch &bull; {{shopName}} Management\n                  System\n                </p>\n                <p style="margin: 0">\n                  Booking was captured on {{createdAt}} via public website.\n                </p>\n              </td>\n            </tr>\n          </table>\n        </td>\n      </tr>\n    </table>\n  </body>\n</html>\n', "customer-appointment-booked.html": `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Appointment Confirmed - Cherrybrush Studio</title>
+    <!--[if mso]>
+      <noscript>
+        <xml>
+          <o:OfficeDocumentSettings>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+          </o:OfficeDocumentSettings>
+        </xml>
+      </noscript>
+    <![endif]-->
+    <style>
+      /* Reset & Base Styles */
+      body,
+      table,
+      td,
+      p,
+      a,
+      li,
+      blockquote {
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+      }
+      body {
+        margin: 0 !important;
+        padding: 0 !important;
+        background-color: #f4f4f5;
+        width: 100% !important;
+        height: 100% !important;
+      }
+      img {
+        border: 0;
+        height: auto;
+        line-height: 100%;
+        outline: none;
+        text-decoration: none;
+        -ms-interpolation-mode: bicubic;
+      }
+      table {
+        border-collapse: collapse !important;
+      }
+      /* Mobile Responsive */
+      @media screen and (max-width: 600px) {
+        .email-container {
+          width: 100% !important;
+          margin: auto !important;
+        }
+        .stack-column {
+          display: block !important;
+          width: 100% !important;
+          max-width: 100% !important;
+          direction: ltr !important;
+        }
+        .stack-column-center {
+          display: block !important;
+          width: 100% !important;
+          max-width: 100% !important;
+          text-align: center !important;
+        }
+        .hero-pad {
+          padding: 24px 20px !important;
+        }
+        .content-pad {
+          padding: 20px !important;
+        }
+      }
+    </style>
+  </head>
+  <body style="margin: 0; padding: 0; background-color: #f4f4f5">
+    <!-- Preheader preview text (hidden from layout) -->
+    <div
+      style="
+        display: none;
+        font-size: 1px;
+        line-height: 1px;
+        max-height: 0px;
+        max-width: 0px;
+        opacity: 0;
+        overflow: hidden;
+        mso-hide: all;
+      "
+    >
+      Your appointment at {{shopName}} is confirmed for {{date}} at
+      {{timeSlot}}. Reference ID: {{bookingId}}.
+    </div>
+
+    <!-- Email Canvas Table -->
+    <table
+      border="0"
+      cellpadding="0"
+      cellspacing="0"
+      width="100%"
+      style="background-color: #f4f4f5; table-layout: fixed"
+    >
+      <tr>
+        <td align="center" style="padding: 32px 16px 48px 16px">
+          <!-- Main Email Container (Max 600px) -->
+          <table
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            width="600"
+            class="email-container"
+            style="max-width: 600px; width: 100%; margin: 0 auto"
+          >
+            <!-- BRAND HEADER -->
+            <tr>
+              <td align="center" style="padding-bottom: 24px">
+                <table border="0" cellpadding="0" cellspacing="0">
+                  <tr>
+                    <td align="center">
+                      <span
+                        style="
+                          font-size: 11px;
+                          font-weight: 700;
+                          letter-spacing: 2px;
+                          text-transform: uppercase;
+                          color: #71717a;
+                          display: block;
+                        "
+                      >
+                        Appointment Confirmation
+                      </span>
+                      <span
+                        style="
+                          font-size: 20px;
+                          font-weight: 700;
+                          color: #18181b;
+                          letter-spacing: -0.5px;
+                          margin-top: 4px;
+                          display: block;
+                        "
+                      >
+                        {{shopName}}
+                      </span>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- HERO BANNER CARD (Matching BookingConfirmed.tsx Horizontal Layout) -->
+            <tr>
+              <td
+                style="
+                  background-color: #ffffff;
+                  border: 1px solid #e4e4e7;
+                  border-radius: 12px;
+                  padding: 28px;
+                  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+                "
+                class="hero-pad"
+              >
+                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                  <tr>
+                    <!-- Left Checkmark Badge (Filled Green with White Checkmark) -->
+                    <td
+                      width="56"
+                      valign="top"
+                      style="padding-right: 18px"
+                      class="stack-column-center"
+                    >
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="52"
+                        height="52"
+                        style="
+                          background-color: #16a34a;
+                          border-radius: 50%;
+                          width: 52px;
+                          height: 52px;
+                          text-align: center;
+                        "
+                      >
+                        <tr>
+                          <td
+                            align="center"
+                            valign="middle"
+                            style="
+                              color: #ffffff;
+                              font-size: 26px;
+                              line-height: 52px;
+                              font-weight: bold;
+                            "
+                          >
+                            <!-- Crisp Unicode Checkmark -->
+                            &#10003;
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+
+                    <!-- Right Headings (flex-col) -->
+                    <td valign="middle" class="stack-column">
+                      <h1
+                        style="
+                          margin: 0 0 6px 0;
+                          font-size: 22px;
+                          font-weight: 700;
+                          color: #18181b;
+                          letter-spacing: -0.5px;
+                          line-height: 1.2;
+                        "
+                      >
+                        You're All Set!
+                      </h1>
+                      <p
+                        style="
+                          margin: 0;
+                          font-size: 13px;
+                          color: #71717a;
+                          line-height: 1.5;
+                        "
+                      >
+                        Your appointment has been successfully recorded and
+                        reserved.
+                      </p>
+                    </td>
+                  </tr>
+
+                  <!-- Divider & Reference ID / Status Row -->
+                  <tr>
+                    <td colspan="2" style="padding-top: 40px">
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                        style="border-top: 1px solid #e4e4e7; padding-top: 14px"
+                      >
+                        <tr>
+                          <td
+                            align="left"
+                            style="font-size: 12px; color: #71717a"
+                          >
+                            Reference ID:
+                            <strong
+                              style="
+                                font-family: monospace;
+                                font-size: 13px;
+                                color: #18181b;
+                              "
+                              >{{bookingId}}</strong
+                            >
+                          </td>
+                          <td
+                            align="right"
+                            style="font-size: 12px; color: #71717a"
+                          >
+                            Status:
+                            <span
+                              style="
+                                display: inline-block;
+                                padding: 2px 10px;
+                                background-color: #dcfce7;
+                                color: #15803d;
+                                font-weight: 700;
+                                font-size: 11px;
+                                border-radius: 20px;
+                                border: 1px solid #bbf7d0;
+                                text-transform: uppercase;
+                                letter-spacing: 0.5px;
+                              "
+                              >CONFIRMED</span
+                            >
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- SPACING -->
+            <tr>
+              <td height="16" style="font-size: 16px; line-height: 16px">
+                &nbsp;
+              </td>
+            </tr>
+
+            <!-- MAIN DETAILS CARD -->
+            <tr>
+              <td
+                style="
+                  background-color: #ffffff;
+                  border: 1px solid #e4e4e7;
+                  border-radius: 12px;
+                  padding: 28px;
+                "
+                class="content-pad"
+              >
+                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                  <!-- Section Header -->
+                  <tr>
+                    <td
+                      style="
+                        padding-bottom: 18px;
+                        border-bottom: 1px solid #e4e4e7;
+                      "
+                    >
+                      <h2
+                        style="
+                          margin: 0 0 4px 0;
+                          font-size: 16px;
+                          font-weight: 600;
+                          color: #18181b;
+                        "
+                      >
+                        Appointment Summary
+                      </h2>
+                      <p style="margin: 0; font-size: 12px; color: #71717a">
+                        Review your reserved schedule and service details
+                      </p>
+                    </td>
+                  </tr>
+
+                  <!-- SCHEDULE & STUDIO HIGHLIGHTS (2-Column Grid) -->
+                  <tr>
+                    <td style="padding-top: 20px; padding-bottom: 20px">
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                      >
+                        <tr>
+                          <!-- Reserved Date & Time -->
+                          <td
+                            width="48%"
+                            valign="top"
+                            style="
+                              background-color: #f4f4f5;
+                              border: 1px solid #e4e4e7;
+                              border-radius: 8px;
+                              padding: 14px;
+                            "
+                            class="stack-column"
+                          >
+                            <span
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 0.8px;
+                                color: #71717a;
+                                display: block;
+                                margin-bottom: 4px;
+                              "
+                            >
+                              Reserved Date & Time
+                            </span>
+                            <span
+                              style="
+                                font-size: 14px;
+                                font-weight: 600;
+                                color: #18181b;
+                                display: block;
+                                margin-bottom: 2px;
+                              "
+                            >
+                              {{date}}
+                            </span>
+                            <span
+                              style="
+                                font-size: 13px;
+                                font-weight: 600;
+                                color: #16a34a;
+                                display: block;
+                                margin-bottom: 4px;
+                              "
+                            >
+                              {{timeSlot}}
+                            </span>
+                            <span
+                              style="
+                                font-size: 11px;
+                                color: #71717a;
+                                display: block;
+                              "
+                            >
+                              Estimated Duration:
+                              <strong>{{durationText}}</strong>
+                            </span>
+                          </td>
+
+                          <td width="4%" class="stack-column" height="12">
+                            &nbsp;
+                          </td>
+
+                          <!-- Studio Location & Contact -->
+                          <td
+                            width="48%"
+                            valign="top"
+                            style="
+                              background-color: #f4f4f5;
+                              border: 1px solid #e4e4e7;
+                              border-radius: 8px;
+                              padding: 14px;
+                            "
+                            class="stack-column"
+                          >
+                            <span
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 0.8px;
+                                color: #71717a;
+                                display: block;
+                                margin-bottom: 4px;
+                              "
+                            >
+                              Studio Location
+                            </span>
+                            <span
+                              style="
+                                font-size: 14px;
+                                font-weight: 600;
+                                color: #18181b;
+                                display: block;
+                                margin-bottom: 2px;
+                              "
+                            >
+                              {{shopName}}
+                            </span>
+                            <span
+                              style="
+                                font-size: 12px;
+                                color: #71717a;
+                                display: block;
+                                margin-bottom: 4px;
+                                line-height: 1.4;
+                              "
+                            >
+                              {{location}}
+                            </span>
+                            <span
+                              style="
+                                font-size: 11px;
+                                color: #71717a;
+                                display: block;
+                              "
+                            >
+                              Phone:
+                              <a
+                                href="tel:{{phone}}"
+                                style="
+                                  color: #18181b;
+                                  text-decoration: none;
+                                  font-weight: 500;
+                                "
+                                >{{phone}}</a
+                              >
+                            </span>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+
+                  <!-- CLIENT INFORMATION STRIP -->
+                  <tr>
+                    <td
+                      style="
+                        background-color: #f4f4f5;
+                        border: 1px solid #e4e4e7;
+                        border-radius: 8px;
+                        padding: 14px;
+                        margin-bottom: 20px;
+                      "
+                    >
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                      >
+                        <tr>
+                          <td
+                            width="33%"
+                            valign="top"
+                            class="stack-column"
+                            style="padding-bottom: 6px"
+                          >
+                            <span
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 0.5px;
+                                color: #71717a;
+                                display: block;
+                              "
+                            >
+                              Guest Name
+                            </span>
+                            <span
+                              style="
+                                font-size: 13px;
+                                font-weight: 600;
+                                color: #18181b;
+                                display: block;
+                                margin-top: 2px;
+                              "
+                            >
+                              {{customerName}}
+                            </span>
+                          </td>
+                          <td
+                            width="33%"
+                            valign="top"
+                            class="stack-column"
+                            style="padding-bottom: 6px"
+                          >
+                            <span
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 0.5px;
+                                color: #71717a;
+                                display: block;
+                              "
+                            >
+                              Contact Phone
+                            </span>
+                            <span
+                              style="
+                                font-size: 13px;
+                                font-weight: 600;
+                                color: #18181b;
+                                display: block;
+                                margin-top: 2px;
+                              "
+                            >
+                              {{customerPhone}}
+                            </span>
+                          </td>
+                          <td
+                            width="34%"
+                            valign="top"
+                            class="stack-column"
+                            style="padding-bottom: 6px"
+                          >
+                            <span
+                              style="
+                                font-size: 10px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 0.5px;
+                                color: #71717a;
+                                display: block;
+                              "
+                            >
+                              Email Address
+                            </span>
+                            <span
+                              style="
+                                font-size: 13px;
+                                font-weight: 600;
+                                color: #18181b;
+                                display: block;
+                                margin-top: 2px;
+                                word-break: break-all;
+                              "
+                            >
+                              {{customerEmail}}
+                            </span>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+
+                  <!-- SPACING -->
+                  <tr>
+                    <td height="20" style="font-size: 20px; line-height: 20px">
+                      &nbsp;
+                    </td>
+                  </tr>
+
+                  <!-- ITEMIZED SERVICES BREAKDOWN -->
+                  <tr>
+                    <td>
+                      <span
+                        style="
+                          font-size: 11px;
+                          font-weight: 600;
+                          text-transform: uppercase;
+                          letter-spacing: 1px;
+                          color: #71717a;
+                          display: block;
+                          margin-bottom: 8px;
+                        "
+                      >
+                        Booked Services
+                      </span>
+
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                        style="
+                          border: 1px solid #e4e4e7;
+                          border-radius: 8px;
+                          background-color: #ffffff;
+                        "
+                      >
+                        <!-- REPEATABLE ROW PER SERVICE (Backend template loop or replacement) -->
+                        {{#each cart}}
+                        <tr>
+                          <td
+                            style="
+                              padding: 12px 16px;
+                              border-bottom: 1px solid #e4e4e7;
+                            "
+                          >
+                            <span
+                              style="
+                                font-size: 13px;
+                                font-weight: 600;
+                                color: #18181b;
+                                display: block;
+                              "
+                            >
+                              {{this.serviceName}}
+                            </span>
+                            {{#if this.selectedOptions}}
+                            <span
+                              style="
+                                font-size: 11px;
+                                color: #71717a;
+                                display: block;
+                                margin-top: 2px;
+                              "
+                            >
+                              {{this.selectedOptionsText}}
+                            </span>
+                            {{/if}}
+                          </td>
+                          <td
+                            align="right"
+                            valign="top"
+                            style="
+                              padding: 12px 16px;
+                              border-bottom: 1px solid #e4e4e7;
+                              font-size: 13px;
+                              font-weight: 600;
+                              color: #18181b;
+                            "
+                          >
+                            \u20B9{{this.totalPrice}}
+                          </td>
+                        </tr>
+                        {{/each}}
+                        <!-- END REPEATABLE ROW -->
+
+                        <!-- FALLBACK / STATIC SAMPLE IN CASE RAW HTML WITHOUT ENGINE -->
+                        <!-- {{servicesHtml}} -->
+
+                        <!-- TOTAL ROW -->
+                        <tr>
+                          <td
+                            style="
+                              padding: 14px 16px;
+                              font-size: 12px;
+                              font-weight: 700;
+                              text-transform: uppercase;
+                              letter-spacing: 0.5px;
+                              color: #18181b;
+                            "
+                          >
+                            Total Investment
+                          </td>
+                          <td
+                            align="right"
+                            style="
+                              padding: 14px 16px;
+                              font-size: 18px;
+                              font-weight: 700;
+                              color: #18181b;
+                            "
+                          >
+                            \u20B9{{totalAmount}}
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+
+                  <!-- CONDITIONAL SPECIAL REQUESTS (Only rendered if notes exist) -->
+                  {{#if notes}}
+                  <tr>
+                    <td style="padding-top: 16px">
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                        style="
+                          background-color: #f4f4f5;
+                          border: 1px solid #e4e4e7;
+                          border-radius: 8px;
+                          padding: 12px 14px;
+                        "
+                      >
+                        <tr>
+                          <td>
+                            <span
+                              style="
+                                font-size: 11px;
+                                font-weight: 600;
+                                color: #18181b;
+                                text-transform: uppercase;
+                                letter-spacing: 0.5px;
+                                display: block;
+                                margin-bottom: 2px;
+                              "
+                            >
+                              Special Requests / Notes:
+                            </span>
+                            <span
+                              style="
+                                font-size: 12px;
+                                color: #71717a;
+                                line-height: 1.4;
+                                display: block;
+                              "
+                            >
+                              {{notes}}
+                            </span>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  {{/if}}
+
+                  <!-- SPACING -->
+                  <tr>
+                    <td height="20" style="font-size: 20px; line-height: 20px">
+                      &nbsp;
+                    </td>
+                  </tr>
+
+                  <!-- ARRIVAL GUIDELINES (Amber Alert Box) -->
+                  <tr>
+                    <td
+                      style="
+                        background-color: #fffbeb;
+                        border: 1px solid #fde68a;
+                        border-radius: 8px;
+                        padding: 14px 16px;
+                      "
+                    >
+                      <span
+                        style="
+                          font-size: 12px;
+                          font-weight: 700;
+                          color: #78350f;
+                          display: block;
+                          margin-bottom: 4px;
+                        "
+                      >
+                        Appointment Arrival Guidelines
+                      </span>
+                      <span
+                        style="
+                          font-size: 12px;
+                          color: #92400e;
+                          line-height: 1.5;
+                          display: block;
+                        "
+                      >
+                        Please arrive <strong>5 to 10 minutes prior</strong> to
+                        your scheduled appointment so our artisans can prepare
+                        your ritual smoothly. If you need to reschedule or
+                        cancel, kindly contact the studio directly.
+                      </span>
+                    </td>
+                  </tr>
+
+                  <!-- ACTION BUTTONS -->
+                  <tr>
+                    <td align="center" style="padding-top: 24px">
+                      <table
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        width="100%"
+                      >
+                        <tr>
+                          <td align="center">
+                            <a
+                              href="{{googleCalendarUrl}}"
+                              target="_blank"
+                              style="
+                                display: inline-block;
+                                background-color: #e4e4e7;
+                                color: #18181b;
+                                border: 1px solid #d4d4d8;
+                                font-size: 12px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 1px;
+                                text-decoration: none;
+                                padding: 12px 24px;
+                                border-radius: 30px;
+                                margin: 4px;
+                                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+                              "
+                            >
+                              Add to Google Calendar
+                            </a>
+                            <a
+                              href="{{websiteUrl}}/book"
+                              target="_blank"
+                              style="
+                                display: inline-block;
+                                background-color: #18181b;
+                                color: #ffffff;
+                                font-size: 12px;
+                                font-weight: 600;
+                                text-transform: uppercase;
+                                letter-spacing: 1px;
+                                text-decoration: none;
+                                padding: 12px 24px;
+                                border-radius: 30px;
+                                margin: 4px;
+                                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+                              "
+                            >
+                              Book Another Appointment &rarr;
+                            </a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- FOOTER -->
+            <tr>
+              <td
+                align="center"
+                style="
+                  padding: 24px 16px;
+                  font-size: 11px;
+                  color: #a1a1aa;
+                  line-height: 1.6;
+                "
+              >
+                <p style="margin: 0 0 6px 0">
+                  {{shopName}} &bull; {{location}} &bull; Tel: {{phone}}
+                </p>
+                <p style="margin: 0">
+                  You are receiving this automated email because an appointment
+                  was confirmed under {{customerEmail}}.
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
+` };
+  }
+});
+
+// artifacts/api-server/node_modules/ms/index.js
 var require_ms = __commonJS({
-  "node_modules/ms/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/ms/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var s = 1e3;
     var m = s * 60;
     var h = m * 60;
@@ -158,9 +1050,10 @@ var require_ms = __commonJS({
   }
 });
 
-// node_modules/debug/src/common.js
+// artifacts/api-server/node_modules/debug/src/common.js
 var require_common = __commonJS({
-  "node_modules/debug/src/common.js"(exports, module) {
+  "artifacts/api-server/node_modules/debug/src/common.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function setup(env2) {
       createDebug.debug = createDebug;
       createDebug.default = createDebug;
@@ -177,12 +1070,12 @@ var require_common = __commonJS({
       createDebug.skips = [];
       createDebug.formatters = {};
       function selectColor(namespace) {
-        let hash = 0;
+        let hash2 = 0;
         for (let i = 0; i < namespace.length; i++) {
-          hash = (hash << 5) - hash + namespace.charCodeAt(i);
-          hash |= 0;
+          hash2 = (hash2 << 5) - hash2 + namespace.charCodeAt(i);
+          hash2 |= 0;
         }
-        return createDebug.colors[Math.abs(hash) % createDebug.colors.length];
+        return createDebug.colors[Math.abs(hash2) % createDebug.colors.length];
       }
       createDebug.selectColor = selectColor;
       function createDebug(namespace) {
@@ -335,9 +1228,10 @@ var require_common = __commonJS({
   }
 });
 
-// node_modules/debug/src/browser.js
+// artifacts/api-server/node_modules/debug/src/browser.js
 var require_browser = __commonJS({
-  "node_modules/debug/src/browser.js"(exports, module) {
+  "artifacts/api-server/node_modules/debug/src/browser.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     exports.formatArgs = formatArgs;
     exports.save = save;
     exports.load = load;
@@ -505,10 +1399,11 @@ var require_browser = __commonJS({
   }
 });
 
-// ../../node_modules/has-flag/index.js
+// node_modules/has-flag/index.js
 var require_has_flag = __commonJS({
-  "../../node_modules/has-flag/index.js"(exports, module) {
+  "node_modules/has-flag/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = (flag, argv = process.argv) => {
       const prefix = flag.startsWith("-") ? "" : flag.length === 1 ? "-" : "--";
       const position = argv.indexOf(prefix + flag);
@@ -518,10 +1413,11 @@ var require_has_flag = __commonJS({
   }
 });
 
-// ../../node_modules/supports-color/index.js
+// node_modules/supports-color/index.js
 var require_supports_color = __commonJS({
-  "../../node_modules/supports-color/index.js"(exports, module) {
+  "node_modules/supports-color/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var os3 = __require("os");
     var tty = __require("tty");
     var hasFlag = require_has_flag();
@@ -620,9 +1516,10 @@ var require_supports_color = __commonJS({
   }
 });
 
-// node_modules/debug/src/node.js
+// artifacts/api-server/node_modules/debug/src/node.js
 var require_node = __commonJS({
-  "node_modules/debug/src/node.js"(exports, module) {
+  "artifacts/api-server/node_modules/debug/src/node.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var tty = __require("tty");
     var util4 = __require("util");
     exports.init = init;
@@ -794,9 +1691,10 @@ var require_node = __commonJS({
   }
 });
 
-// node_modules/debug/src/index.js
+// artifacts/api-server/node_modules/debug/src/index.js
 var require_src = __commonJS({
-  "node_modules/debug/src/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/debug/src/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     if (typeof process === "undefined" || process.type === "renderer" || process.browser === true || process.__nwjs) {
       module.exports = require_browser();
     } else {
@@ -805,9 +1703,10 @@ var require_src = __commonJS({
   }
 });
 
-// node_modules/depd/index.js
+// artifacts/api-server/node_modules/depd/index.js
 var require_depd = __commonJS({
-  "node_modules/depd/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/depd/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var relative = __require("path").relative;
     module.exports = depd;
     var basePath = process.cwd();
@@ -1111,10 +2010,11 @@ var require_depd = __commonJS({
   }
 });
 
-// node_modules/setprototypeof/index.js
+// artifacts/api-server/node_modules/setprototypeof/index.js
 var require_setprototypeof = __commonJS({
-  "node_modules/setprototypeof/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/setprototypeof/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Object.setPrototypeOf || ({ __proto__: [] } instanceof Array ? setProtoOf : mixinProperties);
     function setProtoOf(obj, proto) {
       obj.__proto__ = proto;
@@ -1131,9 +2031,9 @@ var require_setprototypeof = __commonJS({
   }
 });
 
-// node_modules/statuses/codes.json
+// artifacts/api-server/node_modules/statuses/codes.json
 var require_codes = __commonJS({
-  "node_modules/statuses/codes.json"(exports, module) {
+  "artifacts/api-server/node_modules/statuses/codes.json"(exports, module) {
     module.exports = {
       "100": "Continue",
       "101": "Switching Protocols",
@@ -1202,10 +2102,11 @@ var require_codes = __commonJS({
   }
 });
 
-// node_modules/statuses/index.js
+// artifacts/api-server/node_modules/statuses/index.js
 var require_statuses = __commonJS({
-  "node_modules/statuses/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/statuses/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var codes = require_codes();
     module.exports = status;
     status.message = codes;
@@ -1273,9 +2174,10 @@ var require_statuses = __commonJS({
   }
 });
 
-// node_modules/inherits/inherits_browser.js
+// artifacts/api-server/node_modules/inherits/inherits_browser.js
 var require_inherits_browser = __commonJS({
-  "node_modules/inherits/inherits_browser.js"(exports, module) {
+  "artifacts/api-server/node_modules/inherits/inherits_browser.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     if (typeof Object.create === "function") {
       module.exports = function inherits(ctor, superCtor) {
         if (superCtor) {
@@ -1305,9 +2207,10 @@ var require_inherits_browser = __commonJS({
   }
 });
 
-// node_modules/inherits/inherits.js
+// artifacts/api-server/node_modules/inherits/inherits.js
 var require_inherits = __commonJS({
-  "node_modules/inherits/inherits.js"(exports, module) {
+  "artifacts/api-server/node_modules/inherits/inherits.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     try {
       util4 = __require("util");
       if (typeof util4.inherits !== "function") throw "";
@@ -1319,10 +2222,11 @@ var require_inherits = __commonJS({
   }
 });
 
-// node_modules/toidentifier/index.js
+// artifacts/api-server/node_modules/toidentifier/index.js
 var require_toidentifier = __commonJS({
-  "node_modules/toidentifier/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/toidentifier/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = toIdentifier;
     function toIdentifier(str) {
       return str.split(" ").map(function(token) {
@@ -1332,10 +2236,11 @@ var require_toidentifier = __commonJS({
   }
 });
 
-// node_modules/http-errors/index.js
+// artifacts/api-server/node_modules/http-errors/index.js
 var require_http_errors = __commonJS({
-  "node_modules/http-errors/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/http-errors/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var deprecate = require_depd()("http-errors");
     var setPrototypeOf = require_setprototypeof();
     var statuses = require_statuses();
@@ -1496,10 +2401,11 @@ var require_http_errors = __commonJS({
   }
 });
 
-// node_modules/bytes/index.js
+// artifacts/api-server/node_modules/bytes/index.js
 var require_bytes = __commonJS({
-  "node_modules/bytes/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/bytes/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = bytes;
     module.exports.format = format;
     module.exports.parse = parse2;
@@ -1585,10 +2491,11 @@ var require_bytes = __commonJS({
   }
 });
 
-// node_modules/safer-buffer/safer.js
+// artifacts/api-server/node_modules/safer-buffer/safer.js
 var require_safer = __commonJS({
-  "node_modules/safer-buffer/safer.js"(exports, module) {
+  "artifacts/api-server/node_modules/safer-buffer/safer.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var buffer = __require("buffer");
     var Buffer2 = buffer.Buffer;
     var safer = {};
@@ -1653,10 +2560,11 @@ var require_safer = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/lib/bom-handling.js
+// artifacts/api-server/node_modules/iconv-lite/lib/bom-handling.js
 var require_bom_handling = __commonJS({
-  "node_modules/iconv-lite/lib/bom-handling.js"(exports) {
+  "artifacts/api-server/node_modules/iconv-lite/lib/bom-handling.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var BOMChar = "\uFEFF";
     exports.PrependBOM = PrependBOMWrapper;
     function PrependBOMWrapper(encoder, options) {
@@ -1699,10 +2607,11 @@ var require_bom_handling = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/lib/helpers/merge-exports.js
+// artifacts/api-server/node_modules/iconv-lite/lib/helpers/merge-exports.js
 var require_merge_exports = __commonJS({
-  "node_modules/iconv-lite/lib/helpers/merge-exports.js"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/lib/helpers/merge-exports.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var hasOwn2 = typeof Object.hasOwn === "undefined" ? Function.call.bind(Object.prototype.hasOwnProperty) : Object.hasOwn;
     function mergeModules(target, module2) {
       for (var key in module2) {
@@ -1715,10 +2624,11 @@ var require_merge_exports = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/internal.js
+// artifacts/api-server/node_modules/iconv-lite/encodings/internal.js
 var require_internal = __commonJS({
-  "node_modules/iconv-lite/encodings/internal.js"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/internal.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     module.exports = {
       // Encodings
@@ -1896,10 +2806,11 @@ var require_internal = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/utf32.js
+// artifacts/api-server/node_modules/iconv-lite/encodings/utf32.js
 var require_utf32 = __commonJS({
-  "node_modules/iconv-lite/encodings/utf32.js"(exports) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/utf32.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     exports._utf32 = Utf32Codec;
     function Utf32Codec(codecOptions, iconv) {
@@ -2131,10 +3042,11 @@ var require_utf32 = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/utf16.js
+// artifacts/api-server/node_modules/iconv-lite/encodings/utf16.js
 var require_utf16 = __commonJS({
-  "node_modules/iconv-lite/encodings/utf16.js"(exports) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/utf16.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     exports.utf16be = Utf16BECodec;
     function Utf16BECodec() {
@@ -2274,10 +3186,11 @@ var require_utf16 = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/utf7.js
+// artifacts/api-server/node_modules/iconv-lite/encodings/utf7.js
 var require_utf7 = __commonJS({
-  "node_modules/iconv-lite/encodings/utf7.js"(exports) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/utf7.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     exports.utf7 = Utf7Codec;
     exports.unicode11utf7 = "utf7";
@@ -2492,10 +3405,11 @@ var require_utf7 = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/sbcs-codec.js
+// artifacts/api-server/node_modules/iconv-lite/encodings/sbcs-codec.js
 var require_sbcs_codec = __commonJS({
-  "node_modules/iconv-lite/encodings/sbcs-codec.js"(exports) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/sbcs-codec.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     exports._sbcs = SBCSCodec;
     function SBCSCodec(codecOptions, iconv) {
@@ -2554,10 +3468,11 @@ var require_sbcs_codec = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/sbcs-data.js
+// artifacts/api-server/node_modules/iconv-lite/encodings/sbcs-data.js
 var require_sbcs_data = __commonJS({
-  "node_modules/iconv-lite/encodings/sbcs-data.js"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/sbcs-data.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = {
       // Not supported by iconv, not sure why.
       10029: "maccenteuro",
@@ -2709,10 +3624,11 @@ var require_sbcs_data = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/sbcs-data-generated.js
+// artifacts/api-server/node_modules/iconv-lite/encodings/sbcs-data-generated.js
 var require_sbcs_data_generated = __commonJS({
-  "node_modules/iconv-lite/encodings/sbcs-data-generated.js"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/sbcs-data-generated.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = {
       "437": "cp437",
       "737": "cp737",
@@ -3164,10 +4080,11 @@ var require_sbcs_data_generated = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/dbcs-codec.js
+// artifacts/api-server/node_modules/iconv-lite/encodings/dbcs-codec.js
 var require_dbcs_codec = __commonJS({
-  "node_modules/iconv-lite/encodings/dbcs-codec.js"(exports) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/dbcs-codec.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     exports._dbcs = DBCSCodec;
     var UNASSIGNED = -1;
@@ -3624,9 +4541,9 @@ var require_dbcs_codec = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/tables/shiftjis.json
+// artifacts/api-server/node_modules/iconv-lite/encodings/tables/shiftjis.json
 var require_shiftjis = __commonJS({
-  "node_modules/iconv-lite/encodings/tables/shiftjis.json"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/tables/shiftjis.json"(exports, module) {
     module.exports = [
       ["0", "\0", 128],
       ["a1", "\uFF61", 62],
@@ -3755,9 +4672,9 @@ var require_shiftjis = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/tables/eucjp.json
+// artifacts/api-server/node_modules/iconv-lite/encodings/tables/eucjp.json
 var require_eucjp = __commonJS({
-  "node_modules/iconv-lite/encodings/tables/eucjp.json"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/tables/eucjp.json"(exports, module) {
     module.exports = [
       ["0", "\0", 127],
       ["8ea1", "\uFF61", 62],
@@ -3943,9 +4860,9 @@ var require_eucjp = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/tables/cp936.json
+// artifacts/api-server/node_modules/iconv-lite/encodings/tables/cp936.json
 var require_cp936 = __commonJS({
-  "node_modules/iconv-lite/encodings/tables/cp936.json"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/tables/cp936.json"(exports, module) {
     module.exports = [
       ["0", "\0", 127, "\u20AC"],
       ["8140", "\u4E02\u4E04\u4E05\u4E06\u4E0F\u4E12\u4E17\u4E1F\u4E20\u4E21\u4E23\u4E26\u4E29\u4E2E\u4E2F\u4E31\u4E33\u4E35\u4E37\u4E3C\u4E40\u4E41\u4E42\u4E44\u4E46\u4E4A\u4E51\u4E55\u4E57\u4E5A\u4E5B\u4E62\u4E63\u4E64\u4E65\u4E67\u4E68\u4E6A", 5, "\u4E72\u4E74", 9, "\u4E7F", 6, "\u4E87\u4E8A"],
@@ -4213,9 +5130,9 @@ var require_cp936 = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/tables/gbk-added.json
+// artifacts/api-server/node_modules/iconv-lite/encodings/tables/gbk-added.json
 var require_gbk_added = __commonJS({
-  "node_modules/iconv-lite/encodings/tables/gbk-added.json"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/tables/gbk-added.json"(exports, module) {
     module.exports = [
       ["a140", "\uE4C6", 62],
       ["a180", "\uE505", 32],
@@ -4275,16 +5192,16 @@ var require_gbk_added = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/tables/gb18030-ranges.json
+// artifacts/api-server/node_modules/iconv-lite/encodings/tables/gb18030-ranges.json
 var require_gb18030_ranges = __commonJS({
-  "node_modules/iconv-lite/encodings/tables/gb18030-ranges.json"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/tables/gb18030-ranges.json"(exports, module) {
     module.exports = { uChars: [128, 165, 169, 178, 184, 216, 226, 235, 238, 244, 248, 251, 253, 258, 276, 284, 300, 325, 329, 334, 364, 463, 465, 467, 469, 471, 473, 475, 477, 506, 594, 610, 712, 716, 730, 930, 938, 962, 970, 1026, 1104, 1106, 8209, 8215, 8218, 8222, 8231, 8241, 8244, 8246, 8252, 8365, 8452, 8454, 8458, 8471, 8482, 8556, 8570, 8596, 8602, 8713, 8720, 8722, 8726, 8731, 8737, 8740, 8742, 8748, 8751, 8760, 8766, 8777, 8781, 8787, 8802, 8808, 8816, 8854, 8858, 8870, 8896, 8979, 9322, 9372, 9548, 9588, 9616, 9622, 9634, 9652, 9662, 9672, 9676, 9680, 9702, 9735, 9738, 9793, 9795, 11906, 11909, 11913, 11917, 11928, 11944, 11947, 11951, 11956, 11960, 11964, 11979, 12284, 12292, 12312, 12319, 12330, 12351, 12436, 12447, 12535, 12543, 12586, 12842, 12850, 12964, 13200, 13215, 13218, 13253, 13263, 13267, 13270, 13384, 13428, 13727, 13839, 13851, 14617, 14703, 14801, 14816, 14964, 15183, 15471, 15585, 16471, 16736, 17208, 17325, 17330, 17374, 17623, 17997, 18018, 18212, 18218, 18301, 18318, 18760, 18811, 18814, 18820, 18823, 18844, 18848, 18872, 19576, 19620, 19738, 19887, 40870, 59244, 59336, 59367, 59413, 59417, 59423, 59431, 59437, 59443, 59452, 59460, 59478, 59493, 63789, 63866, 63894, 63976, 63986, 64016, 64018, 64021, 64025, 64034, 64037, 64042, 65074, 65093, 65107, 65112, 65127, 65132, 65375, 65510, 65536], gbChars: [0, 36, 38, 45, 50, 81, 89, 95, 96, 100, 103, 104, 105, 109, 126, 133, 148, 172, 175, 179, 208, 306, 307, 308, 309, 310, 311, 312, 313, 341, 428, 443, 544, 545, 558, 741, 742, 749, 750, 805, 819, 820, 7922, 7924, 7925, 7927, 7934, 7943, 7944, 7945, 7950, 8062, 8148, 8149, 8152, 8164, 8174, 8236, 8240, 8262, 8264, 8374, 8380, 8381, 8384, 8388, 8390, 8392, 8393, 8394, 8396, 8401, 8406, 8416, 8419, 8424, 8437, 8439, 8445, 8482, 8485, 8496, 8521, 8603, 8936, 8946, 9046, 9050, 9063, 9066, 9076, 9092, 9100, 9108, 9111, 9113, 9131, 9162, 9164, 9218, 9219, 11329, 11331, 11334, 11336, 11346, 11361, 11363, 11366, 11370, 11372, 11375, 11389, 11682, 11686, 11687, 11692, 11694, 11714, 11716, 11723, 11725, 11730, 11736, 11982, 11989, 12102, 12336, 12348, 12350, 12384, 12393, 12395, 12397, 12510, 12553, 12851, 12962, 12973, 13738, 13823, 13919, 13933, 14080, 14298, 14585, 14698, 15583, 15847, 16318, 16434, 16438, 16481, 16729, 17102, 17122, 17315, 17320, 17402, 17418, 17859, 17909, 17911, 17915, 17916, 17936, 17939, 17961, 18664, 18703, 18814, 18962, 19043, 33469, 33470, 33471, 33484, 33485, 33490, 33497, 33501, 33505, 33513, 33520, 33536, 33550, 37845, 37921, 37948, 38029, 38038, 38064, 38065, 38066, 38069, 38075, 38076, 38078, 39108, 39109, 39113, 39114, 39115, 39116, 39265, 39394, 189e3] };
   }
 });
 
-// node_modules/iconv-lite/encodings/tables/cp949.json
+// artifacts/api-server/node_modules/iconv-lite/encodings/tables/cp949.json
 var require_cp949 = __commonJS({
-  "node_modules/iconv-lite/encodings/tables/cp949.json"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/tables/cp949.json"(exports, module) {
     module.exports = [
       ["0", "\0", 127],
       ["8141", "\uAC02\uAC03\uAC05\uAC06\uAC0B", 4, "\uAC18\uAC1E\uAC1F\uAC21\uAC22\uAC23\uAC25", 6, "\uAC2E\uAC32\uAC33\uAC34"],
@@ -4561,9 +5478,9 @@ var require_cp949 = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/tables/cp950.json
+// artifacts/api-server/node_modules/iconv-lite/encodings/tables/cp950.json
 var require_cp950 = __commonJS({
-  "node_modules/iconv-lite/encodings/tables/cp950.json"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/tables/cp950.json"(exports, module) {
     module.exports = [
       ["0", "\0", 127],
       ["a140", "\u3000\uFF0C\u3001\u3002\uFF0E\u2027\uFF1B\uFF1A\uFF1F\uFF01\uFE30\u2026\u2025\uFE50\uFE51\uFE52\xB7\uFE54\uFE55\uFE56\uFE57\uFF5C\u2013\uFE31\u2014\uFE33\u2574\uFE34\uFE4F\uFF08\uFF09\uFE35\uFE36\uFF5B\uFF5D\uFE37\uFE38\u3014\u3015\uFE39\uFE3A\u3010\u3011\uFE3B\uFE3C\u300A\u300B\uFE3D\uFE3E\u3008\u3009\uFE3F\uFE40\u300C\u300D\uFE41\uFE42\u300E\u300F\uFE43\uFE44\uFE59\uFE5A"],
@@ -4744,9 +5661,9 @@ var require_cp950 = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/tables/big5-added.json
+// artifacts/api-server/node_modules/iconv-lite/encodings/tables/big5-added.json
 var require_big5_added = __commonJS({
-  "node_modules/iconv-lite/encodings/tables/big5-added.json"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/tables/big5-added.json"(exports, module) {
     module.exports = [
       ["8740", "\u43F0\u4C32\u4603\u45A6\u4578\u{27267}\u4D77\u45B3\u{27CB1}\u4CE2\u{27CC5}\u3B95\u4736\u4744\u4C47\u4C40\u{242BF}\u{23617}\u{27352}\u{26E8B}\u{270D2}\u4C57\u{2A351}\u474F\u45DA\u4C85\u{27C6C}\u4D07\u4AA4\u46A1\u{26B23}\u7225\u{25A54}\u{21A63}\u{23E06}\u{23F61}\u664D\u56FB"],
       ["8767", "\u7D95\u591D\u{28BB9}\u3DF4\u9734\u{27BEF}\u5BDB\u{21D5E}\u5AA4\u3625\u{29EB0}\u5AD1\u5BB7\u5CFC\u676E\u8593\u{29945}\u7461\u749D\u3875\u{21D53}\u{2369E}\u{26021}\u3EEC"],
@@ -4872,10 +5789,11 @@ var require_big5_added = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/dbcs-data.js
+// artifacts/api-server/node_modules/iconv-lite/encodings/dbcs-data.js
 var require_dbcs_data = __commonJS({
-  "node_modules/iconv-lite/encodings/dbcs-data.js"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/dbcs-data.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = {
       // == Japanese/ShiftJIS ====================================================
       // All japanese encodings are based on JIS X set of standards:
@@ -5119,10 +6037,11 @@ var require_dbcs_data = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/encodings/index.js
+// artifacts/api-server/node_modules/iconv-lite/encodings/index.js
 var require_encodings = __commonJS({
-  "node_modules/iconv-lite/encodings/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/encodings/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var mergeModules = require_merge_exports();
     var modules = [
       require_internal(),
@@ -5144,10 +6063,11 @@ var require_encodings = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/lib/streams.js
+// artifacts/api-server/node_modules/iconv-lite/lib/streams.js
 var require_streams = __commonJS({
-  "node_modules/iconv-lite/lib/streams.js"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/lib/streams.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     module.exports = function(streamModule) {
       var Transform9 = streamModule.Transform;
@@ -5241,10 +6161,11 @@ var require_streams = __commonJS({
   }
 });
 
-// node_modules/iconv-lite/lib/index.js
+// artifacts/api-server/node_modules/iconv-lite/lib/index.js
 var require_lib = __commonJS({
-  "node_modules/iconv-lite/lib/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/iconv-lite/lib/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safer().Buffer;
     var bomHandling = require_bom_handling();
     var mergeModules = require_merge_exports();
@@ -5373,10 +6294,11 @@ var require_lib = __commonJS({
   }
 });
 
-// node_modules/unpipe/index.js
+// artifacts/api-server/node_modules/unpipe/index.js
 var require_unpipe = __commonJS({
-  "node_modules/unpipe/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/unpipe/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = unpipe;
     function hasPipeDataListeners(stream) {
       var listeners = stream.listeners("data");
@@ -5411,10 +6333,11 @@ var require_unpipe = __commonJS({
   }
 });
 
-// node_modules/raw-body/index.js
+// artifacts/api-server/node_modules/raw-body/index.js
 var require_raw_body = __commonJS({
-  "node_modules/raw-body/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/raw-body/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var asyncHooks = tryRequireAsyncHooks();
     var bytes = require_bytes();
     var createError = require_http_errors();
@@ -5600,10 +6523,11 @@ var require_raw_body = __commonJS({
   }
 });
 
-// node_modules/ee-first/index.js
+// artifacts/api-server/node_modules/ee-first/index.js
 var require_ee_first = __commonJS({
-  "node_modules/ee-first/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/ee-first/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = first;
     function first(stuff, done) {
       if (!Array.isArray(stuff))
@@ -5656,10 +6580,11 @@ var require_ee_first = __commonJS({
   }
 });
 
-// node_modules/on-finished/index.js
+// artifacts/api-server/node_modules/on-finished/index.js
 var require_on_finished = __commonJS({
-  "node_modules/on-finished/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/on-finished/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = onFinished;
     module.exports.isFinished = isFinished;
     var asyncHooks = tryRequireAsyncHooks();
@@ -5764,10 +6689,11 @@ var require_on_finished = __commonJS({
   }
 });
 
-// node_modules/content-type/dist/index.js
+// artifacts/api-server/node_modules/content-type/dist/index.js
 var require_dist = __commonJS({
-  "node_modules/content-type/dist/index.js"(exports) {
+  "artifacts/api-server/node_modules/content-type/dist/index.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.format = format;
     exports.parse = parse2;
@@ -5903,9 +6829,9 @@ var require_dist = __commonJS({
   }
 });
 
-// node_modules/type-is/node_modules/mime-db/db.json
+// artifacts/api-server/node_modules/type-is/node_modules/mime-db/db.json
 var require_db = __commonJS({
-  "node_modules/type-is/node_modules/mime-db/db.json"(exports, module) {
+  "artifacts/api-server/node_modules/type-is/node_modules/mime-db/db.json"(exports, module) {
     module.exports = {
       "application/1d-interleaved-parityfec": {
         source: "iana"
@@ -15251,16 +16177,18 @@ var require_db = __commonJS({
   }
 });
 
-// node_modules/type-is/node_modules/mime-db/index.js
+// artifacts/api-server/node_modules/type-is/node_modules/mime-db/index.js
 var require_mime_db = __commonJS({
-  "node_modules/type-is/node_modules/mime-db/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/type-is/node_modules/mime-db/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_db();
   }
 });
 
-// node_modules/type-is/node_modules/mime-types/mimeScore.js
+// artifacts/api-server/node_modules/type-is/node_modules/mime-types/mimeScore.js
 var require_mimeScore = __commonJS({
-  "node_modules/type-is/node_modules/mime-types/mimeScore.js"(exports, module) {
+  "artifacts/api-server/node_modules/type-is/node_modules/mime-types/mimeScore.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var FACET_SCORES = {
       "prs.": 100,
       "x-": 200,
@@ -15302,11 +16230,12 @@ var require_mimeScore = __commonJS({
   }
 });
 
-// node_modules/type-is/node_modules/mime-types/index.js
+// artifacts/api-server/node_modules/type-is/node_modules/mime-types/index.js
 var require_mime_types = __commonJS({
-  "node_modules/type-is/node_modules/mime-types/index.js"(exports) {
+  "artifacts/api-server/node_modules/type-is/node_modules/mime-types/index.js"(exports) {
     "use strict";
-    var db2 = require_mime_db();
+    init_define_BUNDLED_EMAIL_TEMPLATES();
+    var db = require_mime_db();
     var extname = __require("path").extname;
     var mimeScore = require_mimeScore();
     var EXTRACT_TYPE_REGEXP = /^\s*([^;\s]*)(?:;|\s|$)/;
@@ -15325,7 +16254,7 @@ var require_mime_types = __commonJS({
         return false;
       }
       var match = EXTRACT_TYPE_REGEXP.exec(type);
-      var mime = match && db2[match[1].toLowerCase()];
+      var mime = match && db[match[1].toLowerCase()];
       if (mime && mime.charset) {
         return mime.charset;
       }
@@ -15370,8 +16299,8 @@ var require_mime_types = __commonJS({
       return exports.types[extension2] || false;
     }
     function populateMaps(extensions2, types) {
-      Object.keys(db2).forEach(function forEachMimeType(type) {
-        var mime = db2[type];
+      Object.keys(db).forEach(function forEachMimeType(type) {
+        var mime = db[type];
         var exts = mime.extensions;
         if (!exts || !exts.length) {
           return;
@@ -15392,14 +16321,14 @@ var require_mime_types = __commonJS({
       });
     }
     function _preferredType(ext, type0, type1) {
-      var score0 = type0 ? mimeScore(type0, db2[type0].source) : 0;
-      var score1 = type1 ? mimeScore(type1, db2[type1].source) : 0;
+      var score0 = type0 ? mimeScore(type0, db[type0].source) : 0;
+      var score1 = type1 ? mimeScore(type1, db[type1].source) : 0;
       return score0 > score1 ? type0 : type1;
     }
     function _preferredTypeLegacy(ext, type0, type1) {
       var SOURCE_RANK = ["nginx", "apache", void 0, "iana"];
-      var score0 = type0 ? SOURCE_RANK.indexOf(db2[type0].source) : 0;
-      var score1 = type1 ? SOURCE_RANK.indexOf(db2[type1].source) : 0;
+      var score0 = type0 ? SOURCE_RANK.indexOf(db[type0].source) : 0;
+      var score1 = type1 ? SOURCE_RANK.indexOf(db[type1].source) : 0;
       if (exports.types[extension] !== "application/octet-stream" && (score0 > score1 || score0 === score1 && exports.types[extension]?.slice(0, 12) === "application/")) {
         return type0;
       }
@@ -15408,10 +16337,11 @@ var require_mime_types = __commonJS({
   }
 });
 
-// node_modules/media-typer/index.js
+// artifacts/api-server/node_modules/media-typer/index.js
 var require_media_typer = __commonJS({
-  "node_modules/media-typer/index.js"(exports) {
+  "artifacts/api-server/node_modules/media-typer/index.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SUBTYPE_NAME_REGEXP = /^[A-Za-z0-9][A-Za-z0-9!#$&^_.-]{0,126}$/;
     var TYPE_NAME_REGEXP = /^[A-Za-z0-9][A-Za-z0-9!#$&^_-]{0,126}$/;
     var TYPE_REGEXP = /^ *([A-Za-z0-9][A-Za-z0-9!#$&^_-]{0,126})\/([A-Za-z0-9][A-Za-z0-9!#$&^_.+-]{0,126}) *$/;
@@ -15472,10 +16402,11 @@ var require_media_typer = __commonJS({
   }
 });
 
-// node_modules/type-is/index.js
+// artifacts/api-server/node_modules/type-is/index.js
 var require_type_is = __commonJS({
-  "node_modules/type-is/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/type-is/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var contentType = require_dist();
     var mime = require_mime_types();
     var typer = require_media_typer();
@@ -15563,10 +16494,11 @@ var require_type_is = __commonJS({
   }
 });
 
-// node_modules/body-parser/lib/read.js
+// artifacts/api-server/node_modules/body-parser/lib/read.js
 var require_read = __commonJS({
-  "node_modules/body-parser/lib/read.js"(exports, module) {
+  "artifacts/api-server/node_modules/body-parser/lib/read.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var createError = require_http_errors();
     var getBody = require_raw_body();
     var iconv = require_lib();
@@ -15734,10 +16666,11 @@ var require_read = __commonJS({
   }
 });
 
-// node_modules/body-parser/lib/utils.js
+// artifacts/api-server/node_modules/body-parser/lib/utils.js
 var require_utils = __commonJS({
-  "node_modules/body-parser/lib/utils.js"(exports, module) {
+  "artifacts/api-server/node_modules/body-parser/lib/utils.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var bytes = require_bytes();
     var typeis = require_type_is();
     module.exports = {
@@ -15779,10 +16712,11 @@ var require_utils = __commonJS({
   }
 });
 
-// node_modules/body-parser/lib/types/json.js
+// artifacts/api-server/node_modules/body-parser/lib/types/json.js
 var require_json = __commonJS({
-  "node_modules/body-parser/lib/types/json.js"(exports, module) {
+  "artifacts/api-server/node_modules/body-parser/lib/types/json.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = require_src()("body-parser:json");
     var read = require_read();
     var { normalizeOptions } = require_utils();
@@ -15880,10 +16814,11 @@ var require_json = __commonJS({
   }
 });
 
-// node_modules/body-parser/lib/types/raw.js
+// artifacts/api-server/node_modules/body-parser/lib/types/raw.js
 var require_raw = __commonJS({
-  "node_modules/body-parser/lib/types/raw.js"(exports, module) {
+  "artifacts/api-server/node_modules/body-parser/lib/types/raw.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = require_src()("body-parser:raw");
     var read = require_read();
     var { normalizeOptions, passthrough } = require_utils();
@@ -15902,10 +16837,11 @@ var require_raw = __commonJS({
   }
 });
 
-// node_modules/body-parser/lib/types/text.js
+// artifacts/api-server/node_modules/body-parser/lib/types/text.js
 var require_text = __commonJS({
-  "node_modules/body-parser/lib/types/text.js"(exports, module) {
+  "artifacts/api-server/node_modules/body-parser/lib/types/text.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = require_src()("body-parser:text");
     var read = require_read();
     var { normalizeOptions, passthrough } = require_utils();
@@ -15919,24 +16855,27 @@ var require_text = __commonJS({
   }
 });
 
-// node_modules/es-errors/type.js
+// artifacts/api-server/node_modules/es-errors/type.js
 var require_type = __commonJS({
-  "node_modules/es-errors/type.js"(exports, module) {
+  "artifacts/api-server/node_modules/es-errors/type.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = TypeError;
   }
 });
 
-// node_modules/object-inspect/util.inspect.js
+// artifacts/api-server/node_modules/object-inspect/util.inspect.js
 var require_util_inspect = __commonJS({
-  "node_modules/object-inspect/util.inspect.js"(exports, module) {
+  "artifacts/api-server/node_modules/object-inspect/util.inspect.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = __require("util").inspect;
   }
 });
 
-// node_modules/object-inspect/index.js
+// artifacts/api-server/node_modules/object-inspect/index.js
 var require_object_inspect = __commonJS({
-  "node_modules/object-inspect/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/object-inspect/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var hasMap = typeof Map === "function" && Map.prototype;
     var mapSizeDescriptor = Object.getOwnPropertyDescriptor && hasMap ? Object.getOwnPropertyDescriptor(Map.prototype, "size") : null;
     var mapSize = hasMap && mapSizeDescriptor && typeof mapSizeDescriptor.get === "function" ? mapSizeDescriptor.get : null;
@@ -16465,10 +17404,11 @@ var require_object_inspect = __commonJS({
   }
 });
 
-// node_modules/side-channel-list/index.js
+// artifacts/api-server/node_modules/side-channel-list/index.js
 var require_side_channel_list = __commonJS({
-  "node_modules/side-channel-list/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/side-channel-list/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var inspect = require_object_inspect();
     var $TypeError = require_type();
     var listGetNode = function(list, key, isDelete) {
@@ -16558,124 +17498,139 @@ var require_side_channel_list = __commonJS({
   }
 });
 
-// node_modules/es-object-atoms/index.js
+// artifacts/api-server/node_modules/es-object-atoms/index.js
 var require_es_object_atoms = __commonJS({
-  "node_modules/es-object-atoms/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/es-object-atoms/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Object;
   }
 });
 
-// node_modules/es-errors/index.js
+// artifacts/api-server/node_modules/es-errors/index.js
 var require_es_errors = __commonJS({
-  "node_modules/es-errors/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/es-errors/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Error;
   }
 });
 
-// node_modules/es-errors/eval.js
+// artifacts/api-server/node_modules/es-errors/eval.js
 var require_eval = __commonJS({
-  "node_modules/es-errors/eval.js"(exports, module) {
+  "artifacts/api-server/node_modules/es-errors/eval.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = EvalError;
   }
 });
 
-// node_modules/es-errors/range.js
+// artifacts/api-server/node_modules/es-errors/range.js
 var require_range = __commonJS({
-  "node_modules/es-errors/range.js"(exports, module) {
+  "artifacts/api-server/node_modules/es-errors/range.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = RangeError;
   }
 });
 
-// node_modules/es-errors/ref.js
+// artifacts/api-server/node_modules/es-errors/ref.js
 var require_ref = __commonJS({
-  "node_modules/es-errors/ref.js"(exports, module) {
+  "artifacts/api-server/node_modules/es-errors/ref.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = ReferenceError;
   }
 });
 
-// node_modules/es-errors/syntax.js
+// artifacts/api-server/node_modules/es-errors/syntax.js
 var require_syntax = __commonJS({
-  "node_modules/es-errors/syntax.js"(exports, module) {
+  "artifacts/api-server/node_modules/es-errors/syntax.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = SyntaxError;
   }
 });
 
-// node_modules/es-errors/uri.js
+// artifacts/api-server/node_modules/es-errors/uri.js
 var require_uri = __commonJS({
-  "node_modules/es-errors/uri.js"(exports, module) {
+  "artifacts/api-server/node_modules/es-errors/uri.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = URIError;
   }
 });
 
-// node_modules/math-intrinsics/abs.js
+// artifacts/api-server/node_modules/math-intrinsics/abs.js
 var require_abs = __commonJS({
-  "node_modules/math-intrinsics/abs.js"(exports, module) {
+  "artifacts/api-server/node_modules/math-intrinsics/abs.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Math.abs;
   }
 });
 
-// node_modules/math-intrinsics/floor.js
+// artifacts/api-server/node_modules/math-intrinsics/floor.js
 var require_floor = __commonJS({
-  "node_modules/math-intrinsics/floor.js"(exports, module) {
+  "artifacts/api-server/node_modules/math-intrinsics/floor.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Math.floor;
   }
 });
 
-// node_modules/math-intrinsics/max.js
+// artifacts/api-server/node_modules/math-intrinsics/max.js
 var require_max = __commonJS({
-  "node_modules/math-intrinsics/max.js"(exports, module) {
+  "artifacts/api-server/node_modules/math-intrinsics/max.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Math.max;
   }
 });
 
-// node_modules/math-intrinsics/min.js
+// artifacts/api-server/node_modules/math-intrinsics/min.js
 var require_min = __commonJS({
-  "node_modules/math-intrinsics/min.js"(exports, module) {
+  "artifacts/api-server/node_modules/math-intrinsics/min.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Math.min;
   }
 });
 
-// node_modules/math-intrinsics/pow.js
+// artifacts/api-server/node_modules/math-intrinsics/pow.js
 var require_pow = __commonJS({
-  "node_modules/math-intrinsics/pow.js"(exports, module) {
+  "artifacts/api-server/node_modules/math-intrinsics/pow.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Math.pow;
   }
 });
 
-// node_modules/math-intrinsics/round.js
+// artifacts/api-server/node_modules/math-intrinsics/round.js
 var require_round = __commonJS({
-  "node_modules/math-intrinsics/round.js"(exports, module) {
+  "artifacts/api-server/node_modules/math-intrinsics/round.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Math.round;
   }
 });
 
-// node_modules/math-intrinsics/isNaN.js
+// artifacts/api-server/node_modules/math-intrinsics/isNaN.js
 var require_isNaN = __commonJS({
-  "node_modules/math-intrinsics/isNaN.js"(exports, module) {
+  "artifacts/api-server/node_modules/math-intrinsics/isNaN.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Number.isNaN || function isNaN2(a) {
       return a !== a;
     };
   }
 });
 
-// node_modules/math-intrinsics/sign.js
+// artifacts/api-server/node_modules/math-intrinsics/sign.js
 var require_sign = __commonJS({
-  "node_modules/math-intrinsics/sign.js"(exports, module) {
+  "artifacts/api-server/node_modules/math-intrinsics/sign.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var $isNaN = require_isNaN();
     module.exports = function sign2(number) {
       if ($isNaN(number) || number === 0) {
@@ -16686,18 +17641,20 @@ var require_sign = __commonJS({
   }
 });
 
-// node_modules/gopd/gOPD.js
+// artifacts/api-server/node_modules/gopd/gOPD.js
 var require_gOPD = __commonJS({
-  "node_modules/gopd/gOPD.js"(exports, module) {
+  "artifacts/api-server/node_modules/gopd/gOPD.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Object.getOwnPropertyDescriptor;
   }
 });
 
-// node_modules/gopd/index.js
+// artifacts/api-server/node_modules/gopd/index.js
 var require_gopd = __commonJS({
-  "node_modules/gopd/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/gopd/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var $gOPD = require_gOPD();
     if ($gOPD) {
       try {
@@ -16710,10 +17667,11 @@ var require_gopd = __commonJS({
   }
 });
 
-// node_modules/es-define-property/index.js
+// artifacts/api-server/node_modules/es-define-property/index.js
 var require_es_define_property = __commonJS({
-  "node_modules/es-define-property/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/es-define-property/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var $defineProperty = Object.defineProperty || false;
     if ($defineProperty) {
       try {
@@ -16726,10 +17684,11 @@ var require_es_define_property = __commonJS({
   }
 });
 
-// node_modules/has-symbols/shams.js
+// artifacts/api-server/node_modules/has-symbols/shams.js
 var require_shams = __commonJS({
-  "node_modules/has-symbols/shams.js"(exports, module) {
+  "artifacts/api-server/node_modules/has-symbols/shams.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = function hasSymbols() {
       if (typeof Symbol !== "function" || typeof Object.getOwnPropertySymbols !== "function") {
         return false;
@@ -16781,10 +17740,11 @@ var require_shams = __commonJS({
   }
 });
 
-// node_modules/has-symbols/index.js
+// artifacts/api-server/node_modules/has-symbols/index.js
 var require_has_symbols = __commonJS({
-  "node_modules/has-symbols/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/has-symbols/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var origSymbol = typeof Symbol !== "undefined" && Symbol;
     var hasSymbolSham = require_shams();
     module.exports = function hasNativeSymbols() {
@@ -16805,27 +17765,30 @@ var require_has_symbols = __commonJS({
   }
 });
 
-// node_modules/get-proto/Reflect.getPrototypeOf.js
+// artifacts/api-server/node_modules/get-proto/Reflect.getPrototypeOf.js
 var require_Reflect_getPrototypeOf = __commonJS({
-  "node_modules/get-proto/Reflect.getPrototypeOf.js"(exports, module) {
+  "artifacts/api-server/node_modules/get-proto/Reflect.getPrototypeOf.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = typeof Reflect !== "undefined" && Reflect.getPrototypeOf || null;
   }
 });
 
-// node_modules/get-proto/Object.getPrototypeOf.js
+// artifacts/api-server/node_modules/get-proto/Object.getPrototypeOf.js
 var require_Object_getPrototypeOf = __commonJS({
-  "node_modules/get-proto/Object.getPrototypeOf.js"(exports, module) {
+  "artifacts/api-server/node_modules/get-proto/Object.getPrototypeOf.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var $Object = require_es_object_atoms();
     module.exports = $Object.getPrototypeOf || null;
   }
 });
 
-// node_modules/function-bind/implementation.js
+// artifacts/api-server/node_modules/function-bind/implementation.js
 var require_implementation = __commonJS({
-  "node_modules/function-bind/implementation.js"(exports, module) {
+  "artifacts/api-server/node_modules/function-bind/implementation.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var ERROR_MESSAGE = "Function.prototype.bind called on incompatible ";
     var toStr = Object.prototype.toString;
     var max = Math.max;
@@ -16898,43 +17861,48 @@ var require_implementation = __commonJS({
   }
 });
 
-// node_modules/function-bind/index.js
+// artifacts/api-server/node_modules/function-bind/index.js
 var require_function_bind = __commonJS({
-  "node_modules/function-bind/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/function-bind/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var implementation = require_implementation();
     module.exports = Function.prototype.bind || implementation;
   }
 });
 
-// node_modules/call-bind-apply-helpers/functionCall.js
+// artifacts/api-server/node_modules/call-bind-apply-helpers/functionCall.js
 var require_functionCall = __commonJS({
-  "node_modules/call-bind-apply-helpers/functionCall.js"(exports, module) {
+  "artifacts/api-server/node_modules/call-bind-apply-helpers/functionCall.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Function.prototype.call;
   }
 });
 
-// node_modules/call-bind-apply-helpers/functionApply.js
+// artifacts/api-server/node_modules/call-bind-apply-helpers/functionApply.js
 var require_functionApply = __commonJS({
-  "node_modules/call-bind-apply-helpers/functionApply.js"(exports, module) {
+  "artifacts/api-server/node_modules/call-bind-apply-helpers/functionApply.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Function.prototype.apply;
   }
 });
 
-// node_modules/call-bind-apply-helpers/reflectApply.js
+// artifacts/api-server/node_modules/call-bind-apply-helpers/reflectApply.js
 var require_reflectApply = __commonJS({
-  "node_modules/call-bind-apply-helpers/reflectApply.js"(exports, module) {
+  "artifacts/api-server/node_modules/call-bind-apply-helpers/reflectApply.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = typeof Reflect !== "undefined" && Reflect && Reflect.apply;
   }
 });
 
-// node_modules/call-bind-apply-helpers/actualApply.js
+// artifacts/api-server/node_modules/call-bind-apply-helpers/actualApply.js
 var require_actualApply = __commonJS({
-  "node_modules/call-bind-apply-helpers/actualApply.js"(exports, module) {
+  "artifacts/api-server/node_modules/call-bind-apply-helpers/actualApply.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var bind = require_function_bind();
     var $apply = require_functionApply();
     var $call = require_functionCall();
@@ -16943,10 +17911,11 @@ var require_actualApply = __commonJS({
   }
 });
 
-// node_modules/call-bind-apply-helpers/index.js
+// artifacts/api-server/node_modules/call-bind-apply-helpers/index.js
 var require_call_bind_apply_helpers = __commonJS({
-  "node_modules/call-bind-apply-helpers/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/call-bind-apply-helpers/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var bind = require_function_bind();
     var $TypeError = require_type();
     var $call = require_functionCall();
@@ -16960,10 +17929,11 @@ var require_call_bind_apply_helpers = __commonJS({
   }
 });
 
-// node_modules/dunder-proto/get.js
+// artifacts/api-server/node_modules/dunder-proto/get.js
 var require_get = __commonJS({
-  "node_modules/dunder-proto/get.js"(exports, module) {
+  "artifacts/api-server/node_modules/dunder-proto/get.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var callBind = require_call_bind_apply_helpers();
     var gOPD = require_gopd();
     var hasProtoAccessor;
@@ -16991,10 +17961,11 @@ var require_get = __commonJS({
   }
 });
 
-// node_modules/get-proto/index.js
+// artifacts/api-server/node_modules/get-proto/index.js
 var require_get_proto = __commonJS({
-  "node_modules/get-proto/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/get-proto/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var reflectGetProto = require_Reflect_getPrototypeOf();
     var originalGetProto = require_Object_getPrototypeOf();
     var getDunderProto = require_get();
@@ -17011,10 +17982,11 @@ var require_get_proto = __commonJS({
   }
 });
 
-// node_modules/hasown/index.js
+// artifacts/api-server/node_modules/hasown/index.js
 var require_hasown = __commonJS({
-  "node_modules/hasown/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/hasown/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var call = Function.prototype.call;
     var $hasOwn = Object.prototype.hasOwnProperty;
     var bind = require_function_bind();
@@ -17022,10 +17994,11 @@ var require_hasown = __commonJS({
   }
 });
 
-// node_modules/get-intrinsic/index.js
+// artifacts/api-server/node_modules/get-intrinsic/index.js
 var require_get_intrinsic = __commonJS({
-  "node_modules/get-intrinsic/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/get-intrinsic/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var undefined2;
     var $Object = require_es_object_atoms();
     var $Error = require_es_errors();
@@ -17353,10 +18326,11 @@ var require_get_intrinsic = __commonJS({
   }
 });
 
-// node_modules/call-bound/index.js
+// artifacts/api-server/node_modules/call-bound/index.js
 var require_call_bound = __commonJS({
-  "node_modules/call-bound/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/call-bound/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var GetIntrinsic = require_get_intrinsic();
     var callBindBasic = require_call_bind_apply_helpers();
     var $indexOf = callBindBasic([GetIntrinsic("%String.prototype.indexOf%")]);
@@ -17376,10 +18350,11 @@ var require_call_bound = __commonJS({
   }
 });
 
-// node_modules/side-channel-map/index.js
+// artifacts/api-server/node_modules/side-channel-map/index.js
 var require_side_channel_map = __commonJS({
-  "node_modules/side-channel-map/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/side-channel-map/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var GetIntrinsic = require_get_intrinsic();
     var callBound = require_call_bound();
     var inspect = require_object_inspect();
@@ -17432,10 +18407,11 @@ var require_side_channel_map = __commonJS({
   }
 });
 
-// node_modules/side-channel-weakmap/index.js
+// artifacts/api-server/node_modules/side-channel-weakmap/index.js
 var require_side_channel_weakmap = __commonJS({
-  "node_modules/side-channel-weakmap/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/side-channel-weakmap/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var GetIntrinsic = require_get_intrinsic();
     var callBound = require_call_bound();
     var inspect = require_object_inspect();
@@ -17505,10 +18481,11 @@ var require_side_channel_weakmap = __commonJS({
   }
 });
 
-// node_modules/side-channel/index.js
+// artifacts/api-server/node_modules/side-channel/index.js
 var require_side_channel = __commonJS({
-  "node_modules/side-channel/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/side-channel/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var $TypeError = require_type();
     var inspect = require_object_inspect();
     var getSideChannelList = require_side_channel_list();
@@ -17545,10 +18522,11 @@ var require_side_channel = __commonJS({
   }
 });
 
-// node_modules/qs/lib/formats.js
+// artifacts/api-server/node_modules/qs/lib/formats.js
 var require_formats = __commonJS({
-  "node_modules/qs/lib/formats.js"(exports, module) {
+  "artifacts/api-server/node_modules/qs/lib/formats.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var replace = String.prototype.replace;
     var percentTwenties = /%20/g;
     var Format = {
@@ -17576,10 +18554,11 @@ var require_formats = __commonJS({
   }
 });
 
-// node_modules/qs/lib/utils.js
+// artifacts/api-server/node_modules/qs/lib/utils.js
 var require_utils2 = __commonJS({
-  "node_modules/qs/lib/utils.js"(exports, module) {
+  "artifacts/api-server/node_modules/qs/lib/utils.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var formats = require_formats();
     var getSideChannel = require_side_channel();
     var defineProperty = require_es_define_property();
@@ -17996,10 +18975,11 @@ var require_utils2 = __commonJS({
   }
 });
 
-// node_modules/qs/lib/stringify.js
+// artifacts/api-server/node_modules/qs/lib/stringify.js
 var require_stringify = __commonJS({
-  "node_modules/qs/lib/stringify.js"(exports, module) {
+  "artifacts/api-server/node_modules/qs/lib/stringify.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getSideChannel = require_side_channel();
     var utils = require_utils2();
     var formats = require_formats();
@@ -18293,10 +19273,11 @@ var require_stringify = __commonJS({
   }
 });
 
-// node_modules/qs/lib/parse.js
+// artifacts/api-server/node_modules/qs/lib/parse.js
 var require_parse = __commonJS({
-  "node_modules/qs/lib/parse.js"(exports, module) {
+  "artifacts/api-server/node_modules/qs/lib/parse.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getSideChannel = require_side_channel();
     var utils = require_utils2();
     var has = Object.prototype.hasOwnProperty;
@@ -18704,10 +19685,11 @@ var require_parse = __commonJS({
   }
 });
 
-// node_modules/qs/lib/index.js
+// artifacts/api-server/node_modules/qs/lib/index.js
 var require_lib2 = __commonJS({
-  "node_modules/qs/lib/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/qs/lib/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var stringify = require_stringify();
     var parse2 = require_parse();
     var formats = require_formats();
@@ -18719,10 +19701,11 @@ var require_lib2 = __commonJS({
   }
 });
 
-// node_modules/body-parser/lib/types/urlencoded.js
+// artifacts/api-server/node_modules/body-parser/lib/types/urlencoded.js
 var require_urlencoded = __commonJS({
-  "node_modules/body-parser/lib/types/urlencoded.js"(exports, module) {
+  "artifacts/api-server/node_modules/body-parser/lib/types/urlencoded.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var createError = require_http_errors();
     var debug = require_src()("body-parser:urlencoded");
     var read = require_read();
@@ -18805,10 +19788,11 @@ var require_urlencoded = __commonJS({
   }
 });
 
-// node_modules/body-parser/index.js
+// artifacts/api-server/node_modules/body-parser/index.js
 var require_body_parser = __commonJS({
-  "node_modules/body-parser/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/body-parser/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     exports = module.exports = bodyParser;
     exports.json = require_json();
     exports.raw = require_raw();
@@ -18820,10 +19804,11 @@ var require_body_parser = __commonJS({
   }
 });
 
-// node_modules/merge-descriptors/index.js
+// artifacts/api-server/node_modules/merge-descriptors/index.js
 var require_merge_descriptors = __commonJS({
-  "node_modules/merge-descriptors/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/merge-descriptors/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function mergeDescriptors(destination, source, overwrite = true) {
       if (!destination) {
         throw new TypeError("The `destination` argument is required.");
@@ -18844,10 +19829,11 @@ var require_merge_descriptors = __commonJS({
   }
 });
 
-// node_modules/encodeurl/index.js
+// artifacts/api-server/node_modules/encodeurl/index.js
 var require_encodeurl = __commonJS({
-  "node_modules/encodeurl/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/encodeurl/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = encodeUrl;
     var ENCODE_CHARS_REGEXP = /(?:[^\x21\x23-\x3B\x3D\x3F-\x5F\x61-\x7A\x7C\x7E]+|%+(?![0-9A-Fa-f]{2})){1,1024}/g;
     var SURROGATE_REGEXP = /([\uD800-\uDBFF][\uDC00-\uDFFF])|[\uD800-\uDFFF]/g;
@@ -18859,10 +19845,11 @@ var require_encodeurl = __commonJS({
   }
 });
 
-// node_modules/escape-html/index.js
+// artifacts/api-server/node_modules/escape-html/index.js
 var require_escape_html = __commonJS({
-  "node_modules/escape-html/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/escape-html/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var matchHtmlRegExp = /["'&<>]/;
     module.exports = escapeHtml;
     function escapeHtml(string) {
@@ -18906,10 +19893,11 @@ var require_escape_html = __commonJS({
   }
 });
 
-// node_modules/parseurl/index.js
+// artifacts/api-server/node_modules/parseurl/index.js
 var require_parseurl = __commonJS({
-  "node_modules/parseurl/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/parseurl/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var url = __require("url");
     var parse2 = url.parse;
     var Url = url.Url;
@@ -18920,26 +19908,26 @@ var require_parseurl = __commonJS({
       if (url2 === void 0) {
         return void 0;
       }
-      var parsed2 = req._parsedUrl;
-      if (fresh(url2, parsed2)) {
-        return parsed2;
+      var parsed = req._parsedUrl;
+      if (fresh(url2, parsed)) {
+        return parsed;
       }
-      parsed2 = fastparse(url2);
-      parsed2._raw = url2;
-      return req._parsedUrl = parsed2;
+      parsed = fastparse(url2);
+      parsed._raw = url2;
+      return req._parsedUrl = parsed;
     }
     function originalurl(req) {
       var url2 = req.originalUrl;
       if (typeof url2 !== "string") {
         return parseurl(req);
       }
-      var parsed2 = req._parsedOriginalUrl;
-      if (fresh(url2, parsed2)) {
-        return parsed2;
+      var parsed = req._parsedOriginalUrl;
+      if (fresh(url2, parsed)) {
+        return parsed;
       }
-      parsed2 = fastparse(url2);
-      parsed2._raw = url2;
-      return req._parsedOriginalUrl = parsed2;
+      parsed = fastparse(url2);
+      parsed._raw = url2;
+      return req._parsedOriginalUrl = parsed;
     }
     function fastparse(str) {
       if (typeof str !== "string" || str.charCodeAt(0) !== 47) {
@@ -18990,10 +19978,11 @@ var require_parseurl = __commonJS({
   }
 });
 
-// node_modules/finalhandler/index.js
+// artifacts/api-server/node_modules/finalhandler/index.js
 var require_finalhandler = __commonJS({
-  "node_modules/finalhandler/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/finalhandler/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = require_src()("finalhandler");
     var encodeUrl = require_encodeurl();
     var escapeHtml = require_escape_html();
@@ -19117,10 +20106,11 @@ var require_finalhandler = __commonJS({
   }
 });
 
-// node_modules/express/lib/view.js
+// artifacts/api-server/node_modules/express/lib/view.js
 var require_view = __commonJS({
-  "node_modules/express/lib/view.js"(exports, module) {
+  "artifacts/api-server/node_modules/express/lib/view.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = require_src()("express:view");
     var path4 = __require("node:path");
     var fs5 = __require("node:fs");
@@ -19211,10 +20201,11 @@ var require_view = __commonJS({
   }
 });
 
-// node_modules/etag/index.js
+// artifacts/api-server/node_modules/etag/index.js
 var require_etag = __commonJS({
-  "node_modules/etag/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/etag/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = etag;
     var crypto9 = __require("crypto");
     var Stats = __require("fs").Stats;
@@ -19223,9 +20214,9 @@ var require_etag = __commonJS({
       if (entity.length === 0) {
         return '"0-2jmj7l5rSw0yVb/vlWAYkK/YBwk"';
       }
-      var hash = crypto9.createHash("sha1").update(entity, "utf8").digest("base64").substring(0, 27);
+      var hash2 = crypto9.createHash("sha1").update(entity, "utf8").digest("base64").substring(0, 27);
       var len = typeof entity === "string" ? Buffer.byteLength(entity, "utf8") : entity.length;
-      return '"' + len.toString(16) + "-" + hash + '"';
+      return '"' + len.toString(16) + "-" + hash2 + '"';
     }
     function etag(entity, options) {
       if (entity == null) {
@@ -19253,9 +20244,9 @@ var require_etag = __commonJS({
   }
 });
 
-// node_modules/express/node_modules/mime-db/db.json
+// artifacts/api-server/node_modules/express/node_modules/mime-db/db.json
 var require_db2 = __commonJS({
-  "node_modules/express/node_modules/mime-db/db.json"(exports, module) {
+  "artifacts/api-server/node_modules/express/node_modules/mime-db/db.json"(exports, module) {
     module.exports = {
       "application/1d-interleaved-parityfec": {
         source: "iana"
@@ -28601,16 +29592,18 @@ var require_db2 = __commonJS({
   }
 });
 
-// node_modules/express/node_modules/mime-db/index.js
+// artifacts/api-server/node_modules/express/node_modules/mime-db/index.js
 var require_mime_db2 = __commonJS({
-  "node_modules/express/node_modules/mime-db/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/express/node_modules/mime-db/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_db2();
   }
 });
 
-// node_modules/express/node_modules/mime-types/mimeScore.js
+// artifacts/api-server/node_modules/express/node_modules/mime-types/mimeScore.js
 var require_mimeScore2 = __commonJS({
-  "node_modules/express/node_modules/mime-types/mimeScore.js"(exports, module) {
+  "artifacts/api-server/node_modules/express/node_modules/mime-types/mimeScore.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var FACET_SCORES = {
       "prs.": 100,
       "x-": 200,
@@ -28652,11 +29645,12 @@ var require_mimeScore2 = __commonJS({
   }
 });
 
-// node_modules/express/node_modules/mime-types/index.js
+// artifacts/api-server/node_modules/express/node_modules/mime-types/index.js
 var require_mime_types2 = __commonJS({
-  "node_modules/express/node_modules/mime-types/index.js"(exports) {
+  "artifacts/api-server/node_modules/express/node_modules/mime-types/index.js"(exports) {
     "use strict";
-    var db2 = require_mime_db2();
+    init_define_BUNDLED_EMAIL_TEMPLATES();
+    var db = require_mime_db2();
     var extname = __require("path").extname;
     var mimeScore = require_mimeScore2();
     var EXTRACT_TYPE_REGEXP = /^\s*([^;\s]*)(?:;|\s|$)/;
@@ -28675,7 +29669,7 @@ var require_mime_types2 = __commonJS({
         return false;
       }
       var match = EXTRACT_TYPE_REGEXP.exec(type);
-      var mime = match && db2[match[1].toLowerCase()];
+      var mime = match && db[match[1].toLowerCase()];
       if (mime && mime.charset) {
         return mime.charset;
       }
@@ -28720,8 +29714,8 @@ var require_mime_types2 = __commonJS({
       return exports.types[extension2] || false;
     }
     function populateMaps(extensions2, types) {
-      Object.keys(db2).forEach(function forEachMimeType(type) {
-        var mime = db2[type];
+      Object.keys(db).forEach(function forEachMimeType(type) {
+        var mime = db[type];
         var exts = mime.extensions;
         if (!exts || !exts.length) {
           return;
@@ -28742,14 +29736,14 @@ var require_mime_types2 = __commonJS({
       });
     }
     function _preferredType(ext, type0, type1) {
-      var score0 = type0 ? mimeScore(type0, db2[type0].source) : 0;
-      var score1 = type1 ? mimeScore(type1, db2[type1].source) : 0;
+      var score0 = type0 ? mimeScore(type0, db[type0].source) : 0;
+      var score1 = type1 ? mimeScore(type1, db[type1].source) : 0;
       return score0 > score1 ? type0 : type1;
     }
     function _preferredTypeLegacy(ext, type0, type1) {
       var SOURCE_RANK = ["nginx", "apache", void 0, "iana"];
-      var score0 = type0 ? SOURCE_RANK.indexOf(db2[type0].source) : 0;
-      var score1 = type1 ? SOURCE_RANK.indexOf(db2[type1].source) : 0;
+      var score0 = type0 ? SOURCE_RANK.indexOf(db[type0].source) : 0;
+      var score1 = type1 ? SOURCE_RANK.indexOf(db[type1].source) : 0;
       if (exports.types[extension] !== "application/octet-stream" && (score0 > score1 || score0 === score1 && exports.types[extension]?.slice(0, 12) === "application/")) {
         return type0;
       }
@@ -28758,10 +29752,11 @@ var require_mime_types2 = __commonJS({
   }
 });
 
-// node_modules/forwarded/index.js
+// artifacts/api-server/node_modules/forwarded/index.js
 var require_forwarded = __commonJS({
-  "node_modules/forwarded/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/forwarded/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = forwarded;
     function forwarded(req) {
       if (!req) {
@@ -28805,9 +29800,10 @@ var require_forwarded = __commonJS({
   }
 });
 
-// node_modules/ipaddr.js/lib/ipaddr.js
+// artifacts/api-server/node_modules/ipaddr.js/lib/ipaddr.js
 var require_ipaddr = __commonJS({
-  "node_modules/ipaddr.js/lib/ipaddr.js"(exports, module) {
+  "artifacts/api-server/node_modules/ipaddr.js/lib/ipaddr.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     (function() {
       var expandIPv6, ipaddr, ipv4Part, ipv4Regexes, ipv6Part, ipv6Regexes, matchCIDR, root, zoneIndex;
       ipaddr = {};
@@ -29292,17 +30288,17 @@ var require_ipaddr = __commonJS({
         return new this(addr.parts, addr.zoneId);
       };
       ipaddr.IPv4.parseCIDR = function(string) {
-        var maskLength, match, parsed2;
+        var maskLength, match, parsed;
         if (match = string.match(/^(.+)\/(\d+)$/)) {
           maskLength = parseInt(match[2]);
           if (maskLength >= 0 && maskLength <= 32) {
-            parsed2 = [this.parse(match[1]), maskLength];
-            Object.defineProperty(parsed2, "toString", {
+            parsed = [this.parse(match[1]), maskLength];
+            Object.defineProperty(parsed, "toString", {
               value: function() {
                 return this.join("/");
               }
             });
-            return parsed2;
+            return parsed;
           }
         }
         throw new Error("ipaddr: string is not formatted like an IPv4 CIDR range");
@@ -29362,17 +30358,17 @@ var require_ipaddr = __commonJS({
         }
       };
       ipaddr.IPv6.parseCIDR = function(string) {
-        var maskLength, match, parsed2;
+        var maskLength, match, parsed;
         if (match = string.match(/^(.+)\/(\d+)$/)) {
           maskLength = parseInt(match[2]);
           if (maskLength >= 0 && maskLength <= 128) {
-            parsed2 = [this.parse(match[1]), maskLength];
-            Object.defineProperty(parsed2, "toString", {
+            parsed = [this.parse(match[1]), maskLength];
+            Object.defineProperty(parsed, "toString", {
               value: function() {
                 return this.join("/");
               }
             });
-            return parsed2;
+            return parsed;
           }
         }
         throw new Error("ipaddr: string is not formatted like an IPv6 CIDR range");
@@ -29427,10 +30423,11 @@ var require_ipaddr = __commonJS({
   }
 });
 
-// node_modules/proxy-addr/index.js
+// artifacts/api-server/node_modules/proxy-addr/index.js
 var require_proxy_addr = __commonJS({
-  "node_modules/proxy-addr/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/proxy-addr/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = proxyaddr;
     module.exports.all = alladdrs;
     module.exports.compile = compile;
@@ -29602,10 +30599,11 @@ var require_proxy_addr = __commonJS({
   }
 });
 
-// node_modules/express/lib/utils.js
+// artifacts/api-server/node_modules/express/lib/utils.js
 var require_utils3 = __commonJS({
-  "node_modules/express/lib/utils.js"(exports) {
+  "artifacts/api-server/node_modules/express/lib/utils.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { METHODS } = __require("node:http");
     var contentType = require_dist();
     var etag = require_etag();
@@ -29711,9 +30709,9 @@ var require_utils3 = __commonJS({
       if (!type || !charset) {
         return type;
       }
-      var parsed2 = contentType.parse(type);
-      parsed2.parameters.charset = charset;
-      return contentType.format(parsed2);
+      var parsed = contentType.parse(type);
+      parsed.parameters.charset = charset;
+      return contentType.format(parsed);
     };
     function createETagGenerator(options) {
       return function generateETag(body, encoding) {
@@ -29729,9 +30727,10 @@ var require_utils3 = __commonJS({
   }
 });
 
-// node_modules/wrappy/wrappy.js
+// artifacts/api-server/node_modules/wrappy/wrappy.js
 var require_wrappy = __commonJS({
-  "node_modules/wrappy/wrappy.js"(exports, module) {
+  "artifacts/api-server/node_modules/wrappy/wrappy.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = wrappy;
     function wrappy(fn, cb) {
       if (fn && cb) return wrappy(fn)(cb);
@@ -29759,9 +30758,10 @@ var require_wrappy = __commonJS({
   }
 });
 
-// node_modules/once/once.js
+// artifacts/api-server/node_modules/once/once.js
 var require_once = __commonJS({
-  "node_modules/once/once.js"(exports, module) {
+  "artifacts/api-server/node_modules/once/once.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var wrappy = require_wrappy();
     module.exports = wrappy(once);
     module.exports.strict = wrappy(onceStrict);
@@ -29803,9 +30803,10 @@ var require_once = __commonJS({
   }
 });
 
-// node_modules/is-promise/index.js
+// artifacts/api-server/node_modules/is-promise/index.js
 var require_is_promise = __commonJS({
-  "node_modules/is-promise/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/is-promise/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = isPromise;
     module.exports.default = isPromise;
     function isPromise(obj) {
@@ -29814,10 +30815,11 @@ var require_is_promise = __commonJS({
   }
 });
 
-// node_modules/router/node_modules/path-to-regexp/dist/index.js
+// artifacts/api-server/node_modules/router/node_modules/path-to-regexp/dist/index.js
 var require_dist2 = __commonJS({
-  "node_modules/router/node_modules/path-to-regexp/dist/index.js"(exports) {
+  "artifacts/api-server/node_modules/router/node_modules/path-to-regexp/dist/index.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.PathError = exports.TokenData = void 0;
     exports.parse = parse2;
@@ -30183,10 +31185,11 @@ var require_dist2 = __commonJS({
   }
 });
 
-// node_modules/router/lib/layer.js
+// artifacts/api-server/node_modules/router/lib/layer.js
 var require_layer = __commonJS({
-  "node_modules/router/lib/layer.js"(exports, module) {
+  "artifacts/api-server/node_modules/router/lib/layer.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isPromise = require_is_promise();
     var pathRegexp = require_dist2();
     var debug = require_src()("router:layer");
@@ -30333,10 +31336,11 @@ var require_layer = __commonJS({
   }
 });
 
-// node_modules/router/lib/route.js
+// artifacts/api-server/node_modules/router/lib/route.js
 var require_route = __commonJS({
-  "node_modules/router/lib/route.js"(exports, module) {
+  "artifacts/api-server/node_modules/router/lib/route.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = require_src()("router:route");
     var Layer = require_layer();
     var { METHODS } = __require("node:http");
@@ -30453,10 +31457,11 @@ var require_route = __commonJS({
   }
 });
 
-// node_modules/router/index.js
+// artifacts/api-server/node_modules/router/index.js
 var require_router = __commonJS({
-  "node_modules/router/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/router/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isPromise = require_is_promise();
     var Layer = require_layer();
     var { METHODS } = __require("node:http");
@@ -30851,10 +31856,11 @@ var require_router = __commonJS({
   }
 });
 
-// node_modules/express/lib/application.js
+// artifacts/api-server/node_modules/express/lib/application.js
 var require_application = __commonJS({
-  "node_modules/express/lib/application.js"(exports, module) {
+  "artifacts/api-server/node_modules/express/lib/application.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var finalhandler = require_finalhandler();
     var debug = require_src()("express:application");
     var View = require_view();
@@ -31112,10 +32118,11 @@ var require_application = __commonJS({
   }
 });
 
-// node_modules/negotiator/lib/accept.js
+// artifacts/api-server/node_modules/negotiator/lib/accept.js
 var require_accept = __commonJS({
-  "node_modules/negotiator/lib/accept.js"(exports, module) {
+  "artifacts/api-server/node_modules/negotiator/lib/accept.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var contentType = require_dist();
     module.exports = parseAccept;
     function parseAccept(header) {
@@ -31123,10 +32130,10 @@ var require_accept = __commonJS({
       var index = 0;
       while (index < header.length) {
         var start = skipOptionalWhitespace(header, index);
-        var parsed2 = contentType.parse(header, { comma: true, start });
-        parsed2.type = header.slice(start, start + parsed2.type.length);
-        values.push(parsed2);
-        index = parsed2.index + 1;
+        var parsed = contentType.parse(header, { comma: true, start });
+        parsed.type = header.slice(start, start + parsed.type.length);
+        values.push(parsed);
+        index = parsed.index + 1;
       }
       return values;
     }
@@ -31140,10 +32147,11 @@ var require_accept = __commonJS({
   }
 });
 
-// node_modules/negotiator/lib/charset.js
+// artifacts/api-server/node_modules/negotiator/lib/charset.js
 var require_charset = __commonJS({
-  "node_modules/negotiator/lib/charset.js"(exports, module) {
+  "artifacts/api-server/node_modules/negotiator/lib/charset.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parseAccept = require_accept();
     module.exports = preferredCharsets;
     module.exports.preferredCharsets = preferredCharsets;
@@ -31156,11 +32164,11 @@ var require_charset = __commonJS({
       accepts.length = j;
       return accepts;
     }
-    function formatCharset(parsed2, i) {
-      if (!parsed2.type) return null;
+    function formatCharset(parsed, i) {
+      if (!parsed.type) return null;
       return {
-        charset: parsed2.type,
-        q: parsed2.parameters.q ? parseFloat(parsed2.parameters.q) : 1,
+        charset: parsed.type,
+        q: parsed.parameters.q ? parseFloat(parsed.parameters.q) : 1,
         i
       };
     }
@@ -31212,10 +32220,11 @@ var require_charset = __commonJS({
   }
 });
 
-// node_modules/negotiator/lib/encoding.js
+// artifacts/api-server/node_modules/negotiator/lib/encoding.js
 var require_encoding = __commonJS({
-  "node_modules/negotiator/lib/encoding.js"(exports, module) {
+  "artifacts/api-server/node_modules/negotiator/lib/encoding.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parseAccept = require_accept();
     module.exports = preferredEncodings;
     module.exports.preferredEncodings = preferredEncodings;
@@ -31241,11 +32250,11 @@ var require_encoding = __commonJS({
       accepts.length = j;
       return accepts;
     }
-    function formatEncoding(parsed2, i) {
-      if (!parsed2.type) return null;
+    function formatEncoding(parsed, i) {
+      if (!parsed.type) return null;
       return {
-        encoding: parsed2.type,
-        q: parsed2.parameters.q ? parseFloat(parsed2.parameters.q) : 1,
+        encoding: parsed.type,
+        q: parsed.parameters.q ? parseFloat(parsed.parameters.q) : 1,
         i
       };
     }
@@ -31312,10 +32321,11 @@ var require_encoding = __commonJS({
   }
 });
 
-// node_modules/negotiator/lib/language.js
+// artifacts/api-server/node_modules/negotiator/lib/language.js
 var require_language = __commonJS({
-  "node_modules/negotiator/lib/language.js"(exports, module) {
+  "artifacts/api-server/node_modules/negotiator/lib/language.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var contentType = require_dist();
     var parseAccept = require_accept();
     module.exports = preferredLanguages;
@@ -31329,17 +32339,17 @@ var require_language = __commonJS({
       accepts.length = j;
       return accepts;
     }
-    function formatLanguage(parsed2, i) {
-      if (!parsed2.type) return null;
-      var hyphen = parsed2.type.indexOf("-");
-      var prefix = hyphen === -1 ? parsed2.type : parsed2.type.slice(0, hyphen);
-      var suffix = hyphen === -1 ? void 0 : parsed2.type.slice(hyphen + 1);
+    function formatLanguage(parsed, i) {
+      if (!parsed.type) return null;
+      var hyphen = parsed.type.indexOf("-");
+      var prefix = hyphen === -1 ? parsed.type : parsed.type.slice(0, hyphen);
+      var suffix = hyphen === -1 ? void 0 : parsed.type.slice(hyphen + 1);
       return {
         prefix,
         suffix,
-        q: parsed2.parameters.q ? parseFloat(parsed2.parameters.q) : 1,
+        q: parsed.parameters.q ? parseFloat(parsed.parameters.q) : 1,
         i,
-        full: parsed2.type
+        full: parsed.type
       };
     }
     function getLanguagePriority(language, accepted, index) {
@@ -31396,10 +32406,11 @@ var require_language = __commonJS({
   }
 });
 
-// node_modules/negotiator/lib/mediaType.js
+// artifacts/api-server/node_modules/negotiator/lib/mediaType.js
 var require_mediaType = __commonJS({
-  "node_modules/negotiator/lib/mediaType.js"(exports, module) {
+  "artifacts/api-server/node_modules/negotiator/lib/mediaType.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var contentType = require_dist();
     var parseAcceptHeader = require_accept();
     module.exports = preferredMediaTypes;
@@ -31413,15 +32424,15 @@ var require_mediaType = __commonJS({
       accepts.length = j;
       return accepts;
     }
-    function formatMediaType(parsed2, i) {
-      var slash = parsed2.type.indexOf("/");
+    function formatMediaType(parsed, i) {
+      var slash = parsed.type.indexOf("/");
       if (slash === -1) return null;
-      var q = parsed2.parameters.q ? parseFloat(parsed2.parameters.q) : 1;
-      delete parsed2.parameters.q;
+      var q = parsed.parameters.q ? parseFloat(parsed.parameters.q) : 1;
+      delete parsed.parameters.q;
       return {
-        type: parsed2.type.slice(0, slash),
-        subtype: parsed2.type.slice(slash + 1),
-        params: parsed2.parameters,
+        type: parsed.type.slice(0, slash),
+        subtype: parsed.type.slice(slash + 1),
+        params: parsed.parameters,
         q,
         i
       };
@@ -31493,10 +32504,11 @@ var require_mediaType = __commonJS({
   }
 });
 
-// node_modules/negotiator/index.js
+// artifacts/api-server/node_modules/negotiator/index.js
 var require_negotiator = __commonJS({
-  "node_modules/negotiator/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/negotiator/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var preferredCharsets = require_charset();
     var preferredEncodings = require_encoding();
     var preferredLanguages = require_language();
@@ -31549,9 +32561,9 @@ var require_negotiator = __commonJS({
   }
 });
 
-// node_modules/accepts/node_modules/mime-db/db.json
+// artifacts/api-server/node_modules/accepts/node_modules/mime-db/db.json
 var require_db3 = __commonJS({
-  "node_modules/accepts/node_modules/mime-db/db.json"(exports, module) {
+  "artifacts/api-server/node_modules/accepts/node_modules/mime-db/db.json"(exports, module) {
     module.exports = {
       "application/1d-interleaved-parityfec": {
         source: "iana"
@@ -40897,16 +41909,18 @@ var require_db3 = __commonJS({
   }
 });
 
-// node_modules/accepts/node_modules/mime-db/index.js
+// artifacts/api-server/node_modules/accepts/node_modules/mime-db/index.js
 var require_mime_db3 = __commonJS({
-  "node_modules/accepts/node_modules/mime-db/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/accepts/node_modules/mime-db/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_db3();
   }
 });
 
-// node_modules/accepts/node_modules/mime-types/mimeScore.js
+// artifacts/api-server/node_modules/accepts/node_modules/mime-types/mimeScore.js
 var require_mimeScore3 = __commonJS({
-  "node_modules/accepts/node_modules/mime-types/mimeScore.js"(exports, module) {
+  "artifacts/api-server/node_modules/accepts/node_modules/mime-types/mimeScore.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var FACET_SCORES = {
       "prs.": 100,
       "x-": 200,
@@ -40948,11 +41962,12 @@ var require_mimeScore3 = __commonJS({
   }
 });
 
-// node_modules/accepts/node_modules/mime-types/index.js
+// artifacts/api-server/node_modules/accepts/node_modules/mime-types/index.js
 var require_mime_types3 = __commonJS({
-  "node_modules/accepts/node_modules/mime-types/index.js"(exports) {
+  "artifacts/api-server/node_modules/accepts/node_modules/mime-types/index.js"(exports) {
     "use strict";
-    var db2 = require_mime_db3();
+    init_define_BUNDLED_EMAIL_TEMPLATES();
+    var db = require_mime_db3();
     var extname = __require("path").extname;
     var mimeScore = require_mimeScore3();
     var EXTRACT_TYPE_REGEXP = /^\s*([^;\s]*)(?:;|\s|$)/;
@@ -40971,7 +41986,7 @@ var require_mime_types3 = __commonJS({
         return false;
       }
       var match = EXTRACT_TYPE_REGEXP.exec(type);
-      var mime = match && db2[match[1].toLowerCase()];
+      var mime = match && db[match[1].toLowerCase()];
       if (mime && mime.charset) {
         return mime.charset;
       }
@@ -41016,8 +42031,8 @@ var require_mime_types3 = __commonJS({
       return exports.types[extension2] || false;
     }
     function populateMaps(extensions2, types) {
-      Object.keys(db2).forEach(function forEachMimeType(type) {
-        var mime = db2[type];
+      Object.keys(db).forEach(function forEachMimeType(type) {
+        var mime = db[type];
         var exts = mime.extensions;
         if (!exts || !exts.length) {
           return;
@@ -41038,14 +42053,14 @@ var require_mime_types3 = __commonJS({
       });
     }
     function _preferredType(ext, type0, type1) {
-      var score0 = type0 ? mimeScore(type0, db2[type0].source) : 0;
-      var score1 = type1 ? mimeScore(type1, db2[type1].source) : 0;
+      var score0 = type0 ? mimeScore(type0, db[type0].source) : 0;
+      var score1 = type1 ? mimeScore(type1, db[type1].source) : 0;
       return score0 > score1 ? type0 : type1;
     }
     function _preferredTypeLegacy(ext, type0, type1) {
       var SOURCE_RANK = ["nginx", "apache", void 0, "iana"];
-      var score0 = type0 ? SOURCE_RANK.indexOf(db2[type0].source) : 0;
-      var score1 = type1 ? SOURCE_RANK.indexOf(db2[type1].source) : 0;
+      var score0 = type0 ? SOURCE_RANK.indexOf(db[type0].source) : 0;
+      var score1 = type1 ? SOURCE_RANK.indexOf(db[type1].source) : 0;
       if (exports.types[extension] !== "application/octet-stream" && (score0 > score1 || score0 === score1 && exports.types[extension]?.slice(0, 12) === "application/")) {
         return type0;
       }
@@ -41054,10 +42069,11 @@ var require_mime_types3 = __commonJS({
   }
 });
 
-// node_modules/accepts/index.js
+// artifacts/api-server/node_modules/accepts/index.js
 var require_accepts = __commonJS({
-  "node_modules/accepts/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/accepts/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Negotiator = require_negotiator();
     var mime = require_mime_types3();
     module.exports = Accepts;
@@ -41135,10 +42151,11 @@ var require_accepts = __commonJS({
   }
 });
 
-// node_modules/fresh/index.js
+// artifacts/api-server/node_modules/fresh/index.js
 var require_fresh = __commonJS({
-  "node_modules/fresh/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/fresh/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var CACHE_CONTROL_NO_CACHE_REGEXP = /(?:^|,)\s*?no-cache\s*?(?:,|$)/;
     module.exports = fresh;
     function fresh(reqHeaders, resHeaders) {
@@ -41207,10 +42224,11 @@ var require_fresh = __commonJS({
   }
 });
 
-// node_modules/range-parser/index.js
+// artifacts/api-server/node_modules/range-parser/index.js
 var require_range_parser = __commonJS({
-  "node_modules/range-parser/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/range-parser/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = rangeParser;
     function rangeParser(size, str, options) {
       if (typeof str !== "string") {
@@ -41300,10 +42318,11 @@ var require_range_parser = __commonJS({
   }
 });
 
-// node_modules/express/lib/request.js
+// artifacts/api-server/node_modules/express/lib/request.js
 var require_request = __commonJS({
-  "node_modules/express/lib/request.js"(exports, module) {
+  "artifacts/api-server/node_modules/express/lib/request.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var accepts = require_accepts();
     var isIP = __require("node:net").isIP;
     var typeis = require_type_is();
@@ -41448,10 +42467,11 @@ var require_request = __commonJS({
   }
 });
 
-// node_modules/content-disposition/dist/index.js
+// artifacts/api-server/node_modules/content-disposition/dist/index.js
 var require_dist3 = __commonJS({
-  "node_modules/content-disposition/dist/index.js"(exports) {
+  "artifacts/api-server/node_modules/content-disposition/dist/index.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.create = create;
     exports.parse = parse2;
@@ -41737,9 +42757,10 @@ var require_dist3 = __commonJS({
   }
 });
 
-// node_modules/express/node_modules/cookie-signature/index.js
+// artifacts/api-server/node_modules/express/node_modules/cookie-signature/index.js
 var require_cookie_signature = __commonJS({
-  "node_modules/express/node_modules/cookie-signature/index.js"(exports) {
+  "artifacts/api-server/node_modules/express/node_modules/cookie-signature/index.js"(exports) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var crypto9 = __require("crypto");
     exports.sign = function(val, secret) {
       if ("string" != typeof val) throw new TypeError("Cookie value must be provided as a string.");
@@ -41755,10 +42776,11 @@ var require_cookie_signature = __commonJS({
   }
 });
 
-// node_modules/cookie/index.js
+// artifacts/api-server/node_modules/cookie/index.js
 var require_cookie = __commonJS({
-  "node_modules/cookie/index.js"(exports) {
+  "artifacts/api-server/node_modules/cookie/index.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     exports.parse = parse2;
     exports.serialize = serialize;
     var __toString = Object.prototype.toString;
@@ -41921,9 +42943,9 @@ var require_cookie = __commonJS({
   }
 });
 
-// node_modules/send/node_modules/mime-db/db.json
+// artifacts/api-server/node_modules/send/node_modules/mime-db/db.json
 var require_db4 = __commonJS({
-  "node_modules/send/node_modules/mime-db/db.json"(exports, module) {
+  "artifacts/api-server/node_modules/send/node_modules/mime-db/db.json"(exports, module) {
     module.exports = {
       "application/1d-interleaved-parityfec": {
         source: "iana"
@@ -51269,16 +52291,18 @@ var require_db4 = __commonJS({
   }
 });
 
-// node_modules/send/node_modules/mime-db/index.js
+// artifacts/api-server/node_modules/send/node_modules/mime-db/index.js
 var require_mime_db4 = __commonJS({
-  "node_modules/send/node_modules/mime-db/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/send/node_modules/mime-db/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_db4();
   }
 });
 
-// node_modules/send/node_modules/mime-types/mimeScore.js
+// artifacts/api-server/node_modules/send/node_modules/mime-types/mimeScore.js
 var require_mimeScore4 = __commonJS({
-  "node_modules/send/node_modules/mime-types/mimeScore.js"(exports, module) {
+  "artifacts/api-server/node_modules/send/node_modules/mime-types/mimeScore.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var FACET_SCORES = {
       "prs.": 100,
       "x-": 200,
@@ -51320,11 +52344,12 @@ var require_mimeScore4 = __commonJS({
   }
 });
 
-// node_modules/send/node_modules/mime-types/index.js
+// artifacts/api-server/node_modules/send/node_modules/mime-types/index.js
 var require_mime_types4 = __commonJS({
-  "node_modules/send/node_modules/mime-types/index.js"(exports) {
+  "artifacts/api-server/node_modules/send/node_modules/mime-types/index.js"(exports) {
     "use strict";
-    var db2 = require_mime_db4();
+    init_define_BUNDLED_EMAIL_TEMPLATES();
+    var db = require_mime_db4();
     var extname = __require("path").extname;
     var mimeScore = require_mimeScore4();
     var EXTRACT_TYPE_REGEXP = /^\s*([^;\s]*)(?:;|\s|$)/;
@@ -51343,7 +52368,7 @@ var require_mime_types4 = __commonJS({
         return false;
       }
       var match = EXTRACT_TYPE_REGEXP.exec(type);
-      var mime = match && db2[match[1].toLowerCase()];
+      var mime = match && db[match[1].toLowerCase()];
       if (mime && mime.charset) {
         return mime.charset;
       }
@@ -51388,8 +52413,8 @@ var require_mime_types4 = __commonJS({
       return exports.types[extension2] || false;
     }
     function populateMaps(extensions2, types) {
-      Object.keys(db2).forEach(function forEachMimeType(type) {
-        var mime = db2[type];
+      Object.keys(db).forEach(function forEachMimeType(type) {
+        var mime = db[type];
         var exts = mime.extensions;
         if (!exts || !exts.length) {
           return;
@@ -51410,14 +52435,14 @@ var require_mime_types4 = __commonJS({
       });
     }
     function _preferredType(ext, type0, type1) {
-      var score0 = type0 ? mimeScore(type0, db2[type0].source) : 0;
-      var score1 = type1 ? mimeScore(type1, db2[type1].source) : 0;
+      var score0 = type0 ? mimeScore(type0, db[type0].source) : 0;
+      var score1 = type1 ? mimeScore(type1, db[type1].source) : 0;
       return score0 > score1 ? type0 : type1;
     }
     function _preferredTypeLegacy(ext, type0, type1) {
       var SOURCE_RANK = ["nginx", "apache", void 0, "iana"];
-      var score0 = type0 ? SOURCE_RANK.indexOf(db2[type0].source) : 0;
-      var score1 = type1 ? SOURCE_RANK.indexOf(db2[type1].source) : 0;
+      var score0 = type0 ? SOURCE_RANK.indexOf(db[type0].source) : 0;
+      var score1 = type1 ? SOURCE_RANK.indexOf(db[type1].source) : 0;
       if (exports.types[extension] !== "application/octet-stream" && (score0 > score1 || score0 === score1 && exports.types[extension]?.slice(0, 12) === "application/")) {
         return type0;
       }
@@ -51426,10 +52451,11 @@ var require_mime_types4 = __commonJS({
   }
 });
 
-// node_modules/send/index.js
+// artifacts/api-server/node_modules/send/index.js
 var require_send = __commonJS({
-  "node_modules/send/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/send/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var createError = require_http_errors();
     var debug = require_src()("send");
     var encodeUrl = require_encodeurl();
@@ -51909,10 +52935,11 @@ var require_send = __commonJS({
   }
 });
 
-// node_modules/vary/index.js
+// artifacts/api-server/node_modules/vary/index.js
 var require_vary = __commonJS({
-  "node_modules/vary/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/vary/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = vary;
     module.exports.append = append;
     var FIELD_NAME_REGEXP = /^[!#$%&'*+\-.^_`|~0-9A-Za-z]+$/;
@@ -51982,10 +53009,11 @@ var require_vary = __commonJS({
   }
 });
 
-// node_modules/express/lib/response.js
+// artifacts/api-server/node_modules/express/lib/response.js
 var require_response = __commonJS({
-  "node_modules/express/lib/response.js"(exports, module) {
+  "artifacts/api-server/node_modules/express/lib/response.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var contentDisposition = require_dist3();
     var createError = require_http_errors();
     var deprecate = require_depd()("express");
@@ -52452,10 +53480,11 @@ var require_response = __commonJS({
   }
 });
 
-// node_modules/serve-static/index.js
+// artifacts/api-server/node_modules/serve-static/index.js
 var require_serve_static = __commonJS({
-  "node_modules/serve-static/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/serve-static/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var encodeUrl = require_encodeurl();
     var escapeHtml = require_escape_html();
     var parseUrl = require_parseurl();
@@ -52556,10 +53585,11 @@ var require_serve_static = __commonJS({
   }
 });
 
-// node_modules/express/lib/express.js
+// artifacts/api-server/node_modules/express/lib/express.js
 var require_express = __commonJS({
-  "node_modules/express/lib/express.js"(exports, module) {
+  "artifacts/api-server/node_modules/express/lib/express.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var bodyParser = require_body_parser();
     var EventEmitter7 = __require("node:events").EventEmitter;
     var mixin = require_merge_descriptors();
@@ -52596,18 +53626,20 @@ var require_express = __commonJS({
   }
 });
 
-// node_modules/express/index.js
+// artifacts/api-server/node_modules/express/index.js
 var require_express2 = __commonJS({
-  "node_modules/express/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/express/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_express();
   }
 });
 
-// node_modules/object-assign/index.js
+// artifacts/api-server/node_modules/object-assign/index.js
 var require_object_assign = __commonJS({
-  "node_modules/object-assign/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/object-assign/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getOwnPropertySymbols = Object.getOwnPropertySymbols;
     var hasOwnProperty = Object.prototype.hasOwnProperty;
     var propIsEnumerable = Object.prototype.propertyIsEnumerable;
@@ -52674,9 +53706,10 @@ var require_object_assign = __commonJS({
   }
 });
 
-// node_modules/cors/lib/index.js
+// artifacts/api-server/node_modules/cors/lib/index.js
 var require_lib3 = __commonJS({
-  "node_modules/cors/lib/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/cors/lib/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     (function() {
       "use strict";
       var assign2 = require_object_assign();
@@ -52882,9 +53915,10 @@ var require_lib3 = __commonJS({
   }
 });
 
-// node_modules/cookie-signature/index.js
+// artifacts/api-server/node_modules/cookie-signature/index.js
 var require_cookie_signature2 = __commonJS({
-  "node_modules/cookie-signature/index.js"(exports) {
+  "artifacts/api-server/node_modules/cookie-signature/index.js"(exports) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var crypto9 = __require("crypto");
     exports.sign = function(val, secret) {
       if ("string" != typeof val) throw new TypeError("Cookie value must be provided as a string.");
@@ -52903,10 +53937,11 @@ var require_cookie_signature2 = __commonJS({
   }
 });
 
-// node_modules/cookie-parser/index.js
+// artifacts/api-server/node_modules/cookie-parser/index.js
 var require_cookie_parser = __commonJS({
-  "node_modules/cookie-parser/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/cookie-parser/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var cookie = require_cookie();
     var signature = require_cookie_signature2();
     module.exports = cookieParser2;
@@ -52995,9 +54030,10 @@ var require_cookie_parser = __commonJS({
   }
 });
 
-// node_modules/dotenv/dist/index.cjs
+// artifacts/api-server/node_modules/dotenv/dist/index.cjs
 var require_dist4 = __commonJS({
-  "node_modules/dotenv/dist/index.cjs"(exports, module) {
+  "artifacts/api-server/node_modules/dotenv/dist/index.cjs"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var j = (e, n) => () => {
       try {
         return n || e((n = { exports: {} }).exports, n), n.exports;
@@ -53196,10 +54232,11 @@ var require_dist4 = __commonJS({
   }
 });
 
-// node_modules/bson/lib/bson.cjs
+// artifacts/api-server/node_modules/bson/lib/bson.cjs
 var require_bson = __commonJS({
-  "node_modules/bson/lib/bson.cjs"(exports) {
+  "artifacts/api-server/node_modules/bson/lib/bson.cjs"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var TypedArrayPrototypeGetSymbolToStringTag = (() => {
       const g = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), Symbol.toStringTag).get;
       return (value) => g.call(value);
@@ -54236,16 +55273,16 @@ var require_bson = __commonJS({
       oid;
       db;
       fields;
-      constructor(collection6, oid, db2, fields) {
+      constructor(collection, oid, db, fields) {
         super();
-        const parts = collection6.split(".");
+        const parts = collection.split(".");
         if (parts.length === 2) {
-          db2 = parts.shift();
-          collection6 = parts.shift();
+          db = parts.shift();
+          collection = parts.shift();
         }
-        this.collection = collection6;
+        this.collection = collection;
         this.oid = oid;
-        this.db = db2;
+        this.db = db;
         this.fields = fields || {};
       }
       get namespace() {
@@ -57674,10 +58711,11 @@ var require_bson = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/bson.js
+// artifacts/api-server/node_modules/mongodb/lib/bson.js
 var require_bson2 = __commonJS({
-  "node_modules/mongodb/lib/bson.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/bson.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.setUint32LE = exports.readUint8 = exports.readInt32LE = exports.UUID = exports.Timestamp = exports.serialize = exports.ObjectId = exports.NumberUtils = exports.MinKey = exports.MaxKey = exports.Long = exports.Int32 = exports.EJSON = exports.Double = exports.deserialize = exports.Decimal128 = exports.DBRef = exports.Code = exports.calculateObjectSize = exports.ByteUtils = exports.BSONType = exports.BSONSymbol = exports.BSONRegExp = exports.BSONError = exports.BSON = exports.Binary = void 0;
     exports.parseToElementsToArray = parseToElementsToArray;
@@ -57825,10 +58863,11 @@ var require_bson2 = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/wire_protocol/constants.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/constants.js
 var require_constants = __commonJS({
-  "node_modules/mongodb/lib/cmap/wire_protocol/constants.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/constants.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.OP_MSG = exports.OP_COMPRESSED = exports.OP_DELETE = exports.OP_QUERY = exports.OP_INSERT = exports.OP_UPDATE = exports.OP_REPLY = exports.MIN_SUPPORTED_RAW_DATA_SERVER_VERSION = exports.MIN_SUPPORTED_RAW_DATA_WIRE_VERSION = exports.MIN_SUPPORTED_QE_SERVER_VERSION = exports.MIN_SUPPORTED_QE_WIRE_VERSION = exports.MAX_SUPPORTED_WIRE_VERSION = exports.MIN_SUPPORTED_WIRE_VERSION = exports.MIN_SUPPORTED_SNAPSHOT_READS_SERVER_VERSION = exports.MIN_SUPPORTED_SNAPSHOT_READS_WIRE_VERSION = exports.MAX_SUPPORTED_SERVER_VERSION = exports.MIN_SUPPORTED_SERVER_VERSION = void 0;
     exports.MIN_SUPPORTED_SERVER_VERSION = "4.4";
@@ -57851,10 +58890,11 @@ var require_constants = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/error.js
+// artifacts/api-server/node_modules/mongodb/lib/error.js
 var require_error = __commonJS({
-  "node_modules/mongodb/lib/error.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/error.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoWriteConcernError = exports.MongoServerSelectionError = exports.MongoSystemError = exports.MongoMissingDependencyError = exports.MongoMissingCredentialsError = exports.MongoCompatibilityError = exports.MongoInvalidArgumentError = exports.MongoParseError = exports.MongoNetworkTimeoutError = exports.MongoNetworkError = exports.MongoClientClosedError = exports.MongoTopologyClosedError = exports.MongoCursorExhaustedError = exports.MongoServerClosedError = exports.MongoCursorInUseError = exports.MongoOperationTimeoutError = exports.MongoUnexpectedServerResponseError = exports.MongoGridFSChunkError = exports.MongoGridFSStreamError = exports.MongoTailableCursorError = exports.MongoChangeStreamError = exports.MongoClientBulkWriteExecutionError = exports.MongoClientBulkWriteCursorError = exports.MongoClientBulkWriteError = exports.MongoGCPError = exports.MongoAzureError = exports.MongoOIDCError = exports.MongoAWSError = exports.MongoKerberosError = exports.MongoExpiredSessionError = exports.MongoTransactionError = exports.MongoNotConnectedError = exports.MongoDecompressionError = exports.MongoBatchReExecutionError = exports.MongoStalePrimaryError = exports.MongoRuntimeError = exports.MongoAPIError = exports.MongoDriverError = exports.MongoServerError = exports.MongoError = exports.MongoErrorLabel = exports.GET_MORE_RESUMABLE_CODES = exports.MONGODB_ERROR_CODES = exports.NODE_IS_RECOVERING_ERROR_MESSAGE = exports.LEGACY_NOT_PRIMARY_OR_SECONDARY_ERROR_MESSAGE = exports.LEGACY_NOT_WRITABLE_PRIMARY_ERROR_MESSAGE = void 0;
     exports.isNamespaceNotFoundError = isNamespaceNotFoundError;
@@ -58900,10 +59940,11 @@ var require_error = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/read_preference.js
+// artifacts/api-server/node_modules/mongodb/lib/read_preference.js
 var require_read_preference = __commonJS({
-  "node_modules/mongodb/lib/read_preference.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/read_preference.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ReadPreference = exports.ReadPreferenceMode = void 0;
     var error_1 = require_error();
@@ -59104,10 +60145,11 @@ var require_read_preference = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/sdam/common.js
+// artifacts/api-server/node_modules/mongodb/lib/sdam/common.js
 var require_common2 = __commonJS({
-  "node_modules/mongodb/lib/sdam/common.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/sdam/common.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ServerType = exports.TopologyType = exports.STATE_CONNECTED = exports.STATE_CONNECTING = exports.STATE_CLOSED = exports.STATE_CLOSING = void 0;
     exports._advanceClusterTime = _advanceClusterTime;
@@ -59147,10 +60189,11 @@ var require_common2 = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/sdam/server_selection.js
+// artifacts/api-server/node_modules/mongodb/lib/sdam/server_selection.js
 var require_server_selection = __commonJS({
-  "node_modules/mongodb/lib/sdam/server_selection.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/sdam/server_selection.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.DeprioritizedServers = exports.MIN_SECONDARY_WRITE_WIRE_VERSION = void 0;
     exports.writableServerSelector = writableServerSelector;
@@ -59352,10 +60395,11 @@ var require_server_selection = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/constants.js
+// artifacts/api-server/node_modules/mongodb/lib/constants.js
 var require_constants2 = __commonJS({
-  "node_modules/mongodb/lib/constants.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/constants.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.END = exports.CHANGE = exports.INIT = exports.MORE = exports.RESPONSE = exports.SERVER_HEARTBEAT_FAILED = exports.SERVER_HEARTBEAT_SUCCEEDED = exports.SERVER_HEARTBEAT_STARTED = exports.COMMAND_FAILED = exports.COMMAND_SUCCEEDED = exports.COMMAND_STARTED = exports.CLUSTER_TIME_RECEIVED = exports.CONNECTION_CHECKED_IN = exports.CONNECTION_CHECKED_OUT = exports.CONNECTION_CHECK_OUT_FAILED = exports.CONNECTION_CHECK_OUT_STARTED = exports.CONNECTION_CLOSED = exports.CONNECTION_READY = exports.CONNECTION_CREATED = exports.CONNECTION_POOL_READY = exports.CONNECTION_POOL_CLEARED = exports.CONNECTION_POOL_CLOSED = exports.CONNECTION_POOL_CREATED = exports.WAITING_FOR_SUITABLE_SERVER = exports.SERVER_SELECTION_SUCCEEDED = exports.SERVER_SELECTION_FAILED = exports.SERVER_SELECTION_STARTED = exports.TOPOLOGY_DESCRIPTION_CHANGED = exports.TOPOLOGY_CLOSED = exports.TOPOLOGY_OPENING = exports.SERVER_DESCRIPTION_CHANGED = exports.SERVER_CLOSED = exports.SERVER_OPENING = exports.DESCRIPTION_RECEIVED = exports.UNPINNED = exports.PINNED = exports.MESSAGE = exports.ENDED = exports.CLOSED = exports.CONNECT = exports.OPEN = exports.CLOSE = exports.TIMEOUT = exports.ERROR = exports.SYSTEM_JS_COLLECTION = exports.SYSTEM_COMMAND_COLLECTION = exports.SYSTEM_USER_COLLECTION = exports.SYSTEM_PROFILE_COLLECTION = exports.SYSTEM_INDEX_COLLECTION = exports.SYSTEM_NAMESPACE_COLLECTION = void 0;
     exports.kDecoratedKeys = exports.kDecorateResult = exports.LEGACY_HELLO_COMMAND_CAMEL_CASE = exports.LEGACY_HELLO_COMMAND = exports.MONGO_CLIENT_EVENTS = exports.LOCAL_SERVER_EVENTS = exports.SERVER_RELAY_EVENTS = exports.APM_EVENTS = exports.TOPOLOGY_EVENTS = exports.CMAP_EVENTS = exports.HEARTBEAT_EVENTS = exports.RESUME_TOKEN_CHANGED = void 0;
@@ -59472,10 +60516,11 @@ var require_constants2 = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/read_concern.js
+// artifacts/api-server/node_modules/mongodb/lib/read_concern.js
 var require_read_concern = __commonJS({
-  "node_modules/mongodb/lib/read_concern.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/read_concern.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ReadConcern = exports.ReadConcernLevel = void 0;
     exports.ReadConcernLevel = Object.freeze({
@@ -59534,10 +60579,11 @@ var require_read_concern = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/wire_protocol/on_demand/document.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/on_demand/document.js
 var require_document = __commonJS({
-  "node_modules/mongodb/lib/cmap/wire_protocol/on_demand/document.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/on_demand/document.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.OnDemandDocument = void 0;
     var bson_1 = require_bson2();
@@ -59743,10 +60789,11 @@ var require_document = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/wire_protocol/responses.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/responses.js
 var require_responses = __commonJS({
-  "node_modules/mongodb/lib/cmap/wire_protocol/responses.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/responses.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ClientBulkWriteCursorResponse = exports.ExplainedCursorResponse = exports.CursorResponse = exports.MongoDBResponse = void 0;
     exports.isErrorResponse = isErrorResponse;
@@ -60026,10 +61073,11 @@ var require_responses = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/write_concern.js
+// artifacts/api-server/node_modules/mongodb/lib/write_concern.js
 var require_write_concern = __commonJS({
-  "node_modules/mongodb/lib/write_concern.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/write_concern.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.WriteConcern = exports.WRITE_CONCERN_KEYS = void 0;
     exports.throwIfWriteConcernError = throwIfWriteConcernError;
@@ -60110,10 +61158,11 @@ var require_write_concern = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/utils.js
+// artifacts/api-server/node_modules/mongodb/lib/utils.js
 var require_utils4 = __commonJS({
-  "node_modules/mongodb/lib/utils.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/utils.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.kDispose = exports.randomBytes = exports.COSMOS_DB_MSG = exports.DOCUMENT_DB_MSG = exports.COSMOS_DB_CHECK = exports.DOCUMENT_DB_CHECK = exports.MONGODB_WARNING_CODE = exports.DEFAULT_PK_FACTORY = exports.HostAddress = exports.BufferPool = exports.List = exports.MongoDBCollectionNamespace = exports.MongoDBNamespace = void 0;
     exports.isUint8Array = isUint8Array;
@@ -60275,30 +61324,30 @@ var require_utils4 = __commonJS({
        * @param db - database name
        * @param collection - collection name
        */
-      constructor(db2, collection6) {
-        this.db = db2;
-        this.collection = collection6 === "" ? void 0 : collection6;
+      constructor(db, collection) {
+        this.db = db;
+        this.collection = collection === "" ? void 0 : collection;
       }
       toString() {
         return this.collection ? `${this.db}.${this.collection}` : this.db;
       }
-      withCollection(collection6) {
-        return new MongoDBCollectionNamespace(this.db, collection6);
+      withCollection(collection) {
+        return new MongoDBCollectionNamespace(this.db, collection);
       }
       static fromString(namespace) {
         if (typeof namespace !== "string" || namespace === "") {
           throw new error_1.MongoRuntimeError(`Cannot parse namespace from "${namespace}"`);
         }
-        const [db2, ...collectionParts] = namespace.split(".");
-        const collection6 = collectionParts.join(".");
-        return new _MongoDBNamespace(db2, collection6 === "" ? void 0 : collection6);
+        const [db, ...collectionParts] = namespace.split(".");
+        const collection = collectionParts.join(".");
+        return new _MongoDBNamespace(db, collection === "" ? void 0 : collection);
       }
     };
     exports.MongoDBNamespace = MongoDBNamespace;
     var MongoDBCollectionNamespace = class extends MongoDBNamespace {
-      constructor(db2, collection6) {
-        super(db2, collection6);
-        this.collection = collection6;
+      constructor(db, collection) {
+        super(db, collection);
+        this.collection = collection;
       }
       static fromString(namespace) {
         return super.fromString(namespace);
@@ -60410,8 +61459,8 @@ var require_utils4 = __commonJS({
       }
       return keys.length > 0 && keys[0][0] === "$";
     }
-    function resolveTimeoutOptions(client2, options) {
-      const { socketTimeoutMS, serverSelectionTimeoutMS, waitQueueTimeoutMS } = client2.s.options;
+    function resolveTimeoutOptions(client, options) {
+      const { socketTimeoutMS, serverSelectionTimeoutMS, waitQueueTimeoutMS } = client.s.options;
       return {
         socketTimeoutMS,
         serverSelectionTimeoutMS,
@@ -60896,10 +61945,10 @@ var require_utils4 = __commonJS({
     function squashError(_error) {
       return;
     }
-    var randomBytes = (size) => {
+    var randomBytes2 = (size) => {
       return Promise.resolve(crypto.getRandomValues(new Uint8Array(size)));
     };
-    exports.randomBytes = randomBytes;
+    exports.randomBytes = randomBytes2;
     async function once(ee, name2, options) {
       options?.signal?.throwIfAborted();
       const { promise, resolve: resolve3, reject } = promiseWithResolvers();
@@ -60917,13 +61966,13 @@ var require_utils4 = __commonJS({
         abortListener?.[exports.kDispose]();
       }
     }
-    function maybeAddIdToDocuments(collection6, document2, options) {
-      const forceServerObjectId = options.forceServerObjectId ?? collection6.db.options?.forceServerObjectId ?? false;
+    function maybeAddIdToDocuments(collection, document2, options) {
+      const forceServerObjectId = options.forceServerObjectId ?? collection.db.options?.forceServerObjectId ?? false;
       if (forceServerObjectId) {
         return document2;
       }
       if (document2._id == null) {
-        document2._id = collection6.s.pkFactory.createPk();
+        document2._id = collection.s.pkFactory.createPk();
       }
       return document2;
     }
@@ -60997,10 +62046,11 @@ var require_utils4 = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/timeout.js
+// artifacts/api-server/node_modules/mongodb/lib/timeout.js
 var require_timeout = __commonJS({
-  "node_modules/mongodb/lib/timeout.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/timeout.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.LegacyTimeoutContext = exports.CSOTTimeoutContext = exports.TimeoutContext = exports.Timeout = exports.TimeoutError = void 0;
     var timers_1 = __require("timers");
@@ -61260,10 +62310,11 @@ var require_timeout = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/explain.js
+// artifacts/api-server/node_modules/mongodb/lib/explain.js
 var require_explain = __commonJS({
-  "node_modules/mongodb/lib/explain.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/explain.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Explain = exports.ExplainVerbosity = void 0;
     exports.decorateWithExplain = decorateWithExplain;
@@ -61304,10 +62355,11 @@ var require_explain = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/operation.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/operation.js
 var require_operation = __commonJS({
-  "node_modules/mongodb/lib/operations/operation.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/operation.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AbstractOperation = exports.Aspect = void 0;
     exports.defineAspects = defineAspects;
@@ -61402,10 +62454,11 @@ var require_operation = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/command.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/command.js
 var require_command = __commonJS({
-  "node_modules/mongodb/lib/operations/command.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/command.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CommandOperation = void 0;
     var constants_1 = require_constants();
@@ -61476,10 +62529,11 @@ var require_command = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/aggregate.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/aggregate.js
 var require_aggregate = __commonJS({
-  "node_modules/mongodb/lib/operations/aggregate.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/aggregate.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AggregateOperation = exports.DB_AGGREGATE_COLLECTION = void 0;
     var responses_1 = require_responses();
@@ -61564,10 +62618,11 @@ var require_aggregate = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/run_command.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/run_command.js
 var require_run_command = __commonJS({
-  "node_modules/mongodb/lib/operations/run_command.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/run_command.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.RunCursorCommandOperation = exports.RunCommandOperation = void 0;
     var responses_1 = require_responses();
@@ -61610,10 +62665,11 @@ var require_run_command = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/execute_operation.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/execute_operation.js
 var require_execute_operation = __commonJS({
-  "node_modules/mongodb/lib/operations/execute_operation.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/execute_operation.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.BASE_BACKOFF_MS = void 0;
     exports.executeOperation = executeOperation;
@@ -61632,21 +62688,21 @@ var require_execute_operation = __commonJS({
     var run_command_1 = require_run_command();
     var MMAPv1_RETRY_WRITES_ERROR_CODE = error_1.MONGODB_ERROR_CODES.IllegalOperation;
     var MMAPv1_RETRY_WRITES_ERROR_MESSAGE = "This MongoDB deployment does not support retryable writes. Please add retryWrites=false to your connection string.";
-    async function executeOperation(client2, operation, timeoutContext) {
+    async function executeOperation(client, operation, timeoutContext) {
       if (!(operation instanceof operation_1.AbstractOperation)) {
         throw new error_1.MongoRuntimeError("This method requires a valid operation instance");
       }
-      const topology = client2.topology == null ? await (0, utils_1.abortable)(autoConnect(client2), operation.options) : client2.topology;
+      const topology = client.topology == null ? await (0, utils_1.abortable)(autoConnect(client), operation.options) : client.topology;
       let session = operation.session;
       let owner;
       if (session == null) {
         owner = /* @__PURE__ */ Symbol();
-        session = client2.startSession({ owner, explicit: false });
+        session = client.startSession({ owner, explicit: false });
       } else if (session.hasEnded) {
         throw new error_1.MongoExpiredSessionError("Use of expired sessions is not permitted");
       } else if (session.snapshotEnabled && (0, utils_1.maxWireVersion)(topology) < constants_1.MIN_SUPPORTED_SNAPSHOT_READS_WIRE_VERSION) {
         throw new error_1.MongoCompatibilityError("Snapshot reads require MongoDB 5.0 or later");
-      } else if (session.client !== client2) {
+      } else if (session.client !== client) {
         throw new error_1.MongoInvalidArgumentError("ClientSession must be from the same MongoClient");
       }
       operation.session ??= session;
@@ -61661,8 +62717,8 @@ var require_execute_operation = __commonJS({
       }
       timeoutContext ??= timeout_1.TimeoutContext.create({
         session,
-        serverSelectionTimeoutMS: client2.s.options.serverSelectionTimeoutMS,
-        waitQueueTimeoutMS: client2.s.options.waitQueueTimeoutMS,
+        serverSelectionTimeoutMS: client.s.options.serverSelectionTimeoutMS,
+        waitQueueTimeoutMS: client.s.options.waitQueueTimeoutMS,
         timeoutMS: operation.options.timeoutMS
       });
       try {
@@ -61678,23 +62734,23 @@ var require_execute_operation = __commonJS({
         }
       }
     }
-    async function autoConnect(client2) {
-      if (client2.topology == null) {
-        if (client2.s.hasBeenClosed) {
+    async function autoConnect(client) {
+      if (client.topology == null) {
+        if (client.s.hasBeenClosed) {
           throw new error_1.MongoNotConnectedError("Client must be connected before running operations");
         }
-        client2.s.options.__skipPingOnConnect = true;
+        client.s.options.__skipPingOnConnect = true;
         try {
-          await client2.connect();
-          if (client2.topology == null) {
+          await client.connect();
+          if (client.topology == null) {
             throw new error_1.MongoRuntimeError("client.connect did not create a topology but also did not throw");
           }
-          return client2.topology;
+          return client.topology;
         } finally {
-          delete client2.s.options.__skipPingOnConnect;
+          delete client.s.options.__skipPingOnConnect;
         }
       }
-      return client2.topology;
+      return client.topology;
     }
     exports.BASE_BACKOFF_MS = 100;
     var MAX_BACKOFF_MS = 1e4;
@@ -61831,10 +62887,11 @@ var require_execute_operation = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/list_databases.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/list_databases.js
 var require_list_databases = __commonJS({
-  "node_modules/mongodb/lib/operations/list_databases.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/list_databases.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ListDatabasesOperation = void 0;
     var responses_1 = require_responses();
@@ -61842,8 +62899,8 @@ var require_list_databases = __commonJS({
     var command_1 = require_command();
     var operation_1 = require_operation();
     var ListDatabasesOperation = class extends command_1.CommandOperation {
-      constructor(db2, options) {
-        super(db2, options);
+      constructor(db, options) {
+        super(db, options);
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.MongoDBResponse;
         this.options = options ?? {};
         this.ns = new utils_1.MongoDBNamespace("admin", "$cmd");
@@ -61873,18 +62930,19 @@ var require_list_databases = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/remove_user.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/remove_user.js
 var require_remove_user = __commonJS({
-  "node_modules/mongodb/lib/operations/remove_user.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/remove_user.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.RemoveUserOperation = void 0;
     var responses_1 = require_responses();
     var command_1 = require_command();
     var operation_1 = require_operation();
     var RemoveUserOperation = class extends command_1.CommandOperation {
-      constructor(db2, username, options) {
-        super(db2, options);
+      constructor(db, username, options) {
+        super(db, options);
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.MongoDBResponse;
         this.options = options;
         this.username = username;
@@ -61904,10 +62962,11 @@ var require_remove_user = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/validate_collection.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/validate_collection.js
 var require_validate_collection = __commonJS({
-  "node_modules/mongodb/lib/operations/validate_collection.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/validate_collection.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ValidateCollectionOperation = void 0;
     var responses_1 = require_responses();
@@ -61944,10 +63003,11 @@ var require_validate_collection = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/admin.js
+// artifacts/api-server/node_modules/mongodb/lib/admin.js
 var require_admin = __commonJS({
-  "node_modules/mongodb/lib/admin.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/admin.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Admin = void 0;
     var bson_1 = require_bson2();
@@ -61962,8 +63022,8 @@ var require_admin = __commonJS({
        * Create a new Admin instance
        * @internal
        */
-      constructor(db2) {
-        this.s = { db: db2 };
+      constructor(db) {
+        this.s = { db };
       }
       /**
        * Execute a command
@@ -62066,10 +63126,11 @@ var require_admin = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/deps.js
+// artifacts/api-server/node_modules/mongodb/lib/deps.js
 var require_deps = __commonJS({
-  "node_modules/mongodb/lib/deps.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/deps.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.getKerberos = getKerberos;
     exports.getZstdLibrary = getZstdLibrary;
@@ -62189,10 +63250,11 @@ var require_deps = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/wire_protocol/compression.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/compression.js
 var require_compression = __commonJS({
-  "node_modules/mongodb/lib/cmap/wire_protocol/compression.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/compression.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.uncompressibleCommands = exports.Compressor = void 0;
     exports.compress = compress;
@@ -62350,10 +63412,11 @@ var require_compression = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/commands.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/commands.js
 var require_commands = __commonJS({
-  "node_modules/mongodb/lib/cmap/commands.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/commands.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.OpCompressedRequest = exports.OpMsgResponse = exports.OpMsgRequest = exports.DocumentSequence = exports.OpReply = exports.OpQueryRequest = void 0;
     exports.makeDocumentSequence = makeDocumentSequence;
@@ -62802,10 +63865,11 @@ var require_commands = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/delete.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/delete.js
 var require_delete = __commonJS({
-  "node_modules/mongodb/lib/operations/delete.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/delete.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.DeleteManyOperation = exports.DeleteOneOperation = exports.DeleteOperation = void 0;
     exports.makeDeleteStatement = makeDeleteStatement;
@@ -62922,10 +63986,11 @@ var require_delete = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/insert.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/insert.js
 var require_insert = __commonJS({
-  "node_modules/mongodb/lib/operations/insert.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/insert.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.InsertOneOperation = exports.InsertOperation = void 0;
     var commands_1 = require_commands();
@@ -62965,8 +64030,8 @@ var require_insert = __commonJS({
     };
     exports.InsertOperation = InsertOperation;
     var InsertOneOperation = class extends InsertOperation {
-      constructor(collection6, doc, options) {
-        super(collection6.s.namespace, [(0, utils_1.maybeAddIdToDocuments)(collection6, doc, options)], options);
+      constructor(collection, doc, options) {
+        super(collection.s.namespace, [(0, utils_1.maybeAddIdToDocuments)(collection, doc, options)], options);
       }
       handleOk(response) {
         const res = super.handleOk(response);
@@ -62995,10 +64060,11 @@ var require_insert = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/sort.js
+// artifacts/api-server/node_modules/mongodb/lib/sort.js
 var require_sort = __commonJS({
-  "node_modules/mongodb/lib/sort.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/sort.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.formatSort = formatSort;
     var error_1 = require_error();
@@ -63093,10 +64159,11 @@ var require_sort = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/update.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/update.js
 var require_update = __commonJS({
-  "node_modules/mongodb/lib/operations/update.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/update.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ReplaceOneOperation = exports.UpdateManyOperation = exports.UpdateOneOperation = exports.UpdateOperation = void 0;
     exports.makeUpdateStatement = makeUpdateStatement;
@@ -63276,10 +64343,11 @@ var require_update = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/bulk/common.js
+// artifacts/api-server/node_modules/mongodb/lib/bulk/common.js
 var require_common3 = __commonJS({
-  "node_modules/mongodb/lib/bulk/common.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/bulk/common.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.BulkOperationBase = exports.FindOperators = exports.MongoBulkWriteError = exports.WriteError = exports.WriteConcernError = exports.BulkWriteResult = exports.Batch = exports.BatchType = void 0;
     exports.mergeBatchResults = mergeBatchResults;
@@ -63725,13 +64793,13 @@ var require_common3 = __commonJS({
        * Create a new OrderedBulkOperation or UnorderedBulkOperation instance
        * @internal
        */
-      constructor(collection6, options, isOrdered) {
-        this.collection = collection6;
-        this.retryWrites = collection6.db.options?.retryWrites;
+      constructor(collection, options, isOrdered) {
+        this.collection = collection;
+        this.retryWrites = collection.db.options?.retryWrites;
         this.isOrdered = isOrdered;
-        const topology = (0, utils_1.getTopology)(collection6);
+        const topology = (0, utils_1.getTopology)(collection);
         options = options == null ? {} : options;
-        const namespace = collection6.s.namespace;
+        const namespace = collection.s.namespace;
         const executed = false;
         const currentOp = void 0;
         const hello = topology.lastHello();
@@ -63786,7 +64854,7 @@ var require_common3 = __commonJS({
           // Executed
           executed,
           // Collection
-          collection: collection6,
+          collection,
           // Fundamental error
           err: void 0,
           // check keys
@@ -64031,10 +65099,11 @@ var require_common3 = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/bulk/ordered.js
+// artifacts/api-server/node_modules/mongodb/lib/bulk/ordered.js
 var require_ordered = __commonJS({
-  "node_modules/mongodb/lib/bulk/ordered.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/bulk/ordered.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.OrderedBulkOperation = void 0;
     var BSON = require_bson2();
@@ -64042,8 +65111,8 @@ var require_ordered = __commonJS({
     var common_1 = require_common3();
     var OrderedBulkOperation = class extends common_1.BulkOperationBase {
       /** @internal */
-      constructor(collection6, options) {
-        super(collection6, options, true);
+      constructor(collection, options) {
+        super(collection, options, true);
       }
       addToOperationsList(batchType, document2) {
         let buffer;
@@ -64103,10 +65172,11 @@ var require_ordered = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/bulk/unordered.js
+// artifacts/api-server/node_modules/mongodb/lib/bulk/unordered.js
 var require_unordered = __commonJS({
-  "node_modules/mongodb/lib/bulk/unordered.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/bulk/unordered.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.UnorderedBulkOperation = void 0;
     var BSON = require_bson2();
@@ -64114,8 +65184,8 @@ var require_unordered = __commonJS({
     var common_1 = require_common3();
     var UnorderedBulkOperation = class extends common_1.BulkOperationBase {
       /** @internal */
-      constructor(collection6, options) {
-        super(collection6, options, false);
+      constructor(collection, options) {
+        super(collection, options, false);
       }
       handleWriteError(writeResult) {
         if (this.s.batches.length) {
@@ -64193,10 +65263,11 @@ var require_unordered = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/mongo_logger.js
+// artifacts/api-server/node_modules/mongodb/lib/mongo_logger.js
 var require_mongo_logger = __commonJS({
-  "node_modules/mongodb/lib/mongo_logger.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/mongo_logger.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoLogger = exports.MongoLoggableComponent = exports.SEVERITY_LEVEL_MAP = exports.DEFAULT_MAX_DOCUMENT_LENGTH = exports.SeverityLevel = void 0;
     exports.parseSeverityFromString = parseSeverityFromString;
@@ -64758,10 +65829,11 @@ var require_mongo_logger = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/mongo_types.js
+// artifacts/api-server/node_modules/mongodb/lib/mongo_types.js
 var require_mongo_types = __commonJS({
-  "node_modules/mongodb/lib/mongo_types.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/mongo_types.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CancellationToken = exports.TypedEventEmitter = void 0;
     var events_1 = __require("events");
@@ -64811,10 +65883,11 @@ var require_mongo_types = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/get_more.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/get_more.js
 var require_get_more = __commonJS({
-  "node_modules/mongodb/lib/operations/get_more.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/get_more.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.GetMoreOperation = void 0;
     var responses_1 = require_responses();
@@ -64836,13 +65909,13 @@ var require_get_more = __commonJS({
         if (this.cursorId == null || this.cursorId.isZero()) {
           throw new error_1.MongoRuntimeError("Unable to iterate cursor with no id");
         }
-        const collection6 = this.ns.collection;
-        if (collection6 == null) {
+        const collection = this.ns.collection;
+        if (collection == null) {
           throw new error_1.MongoRuntimeError("A collection name must be determined before getMore");
         }
         const getMoreCmd = {
           getMore: this.cursorId,
-          collection: collection6
+          collection
         };
         if (typeof this.options.batchSize === "number") {
           getMoreCmd.batchSize = Math.abs(this.options.batchSize);
@@ -64872,10 +65945,11 @@ var require_get_more = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/kill_cursors.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/kill_cursors.js
 var require_kill_cursors = __commonJS({
-  "node_modules/mongodb/lib/operations/kill_cursors.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/kill_cursors.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.KillCursorsOperation = void 0;
     var responses_1 = require_responses();
@@ -64917,10 +65991,11 @@ var require_kill_cursors = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/metrics.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/metrics.js
 var require_metrics = __commonJS({
-  "node_modules/mongodb/lib/cmap/metrics.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/metrics.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ConnectionPoolMetrics = void 0;
     var ConnectionPoolMetrics = class _ConnectionPoolMetrics {
@@ -64981,10 +66056,11 @@ var require_metrics = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/transactions.js
+// artifacts/api-server/node_modules/mongodb/lib/transactions.js
 var require_transactions = __commonJS({
-  "node_modules/mongodb/lib/transactions.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/transactions.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Transaction = exports.TxnState = void 0;
     exports.isTransactionCommand = isTransactionCommand;
@@ -65114,10 +66190,11 @@ var require_transactions = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/sessions.js
+// artifacts/api-server/node_modules/mongodb/lib/sessions.js
 var require_sessions = __commonJS({
-  "node_modules/mongodb/lib/sessions.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/sessions.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ServerSessionPool = exports.ServerSession = exports.ClientSession = void 0;
     exports.maybeClearPinnedConnection = maybeClearPinnedConnection;
@@ -65146,11 +66223,11 @@ var require_sessions = __commonJS({
        * @param options - Optional settings
        * @param clientOptions - Optional settings provided when creating a MongoClient
        */
-      constructor(client2, sessionPool, options, clientOptions) {
+      constructor(client, sessionPool, options, clientOptions) {
         super();
         this.timeoutContext = null;
         this.on("error", utils_1.noop);
-        if (client2 == null) {
+        if (client == null) {
           throw new error_1.MongoRuntimeError("ClientSession requires a MongoClient");
         }
         if (sessionPool == null || !(sessionPool instanceof ServerSessionPool)) {
@@ -65161,7 +66238,7 @@ var require_sessions = __commonJS({
         if (options.causalConsistency === true && this.snapshotEnabled) {
           throw new error_1.MongoInvalidArgumentError('Properties "causalConsistency" and "snapshot" are mutually exclusive');
         }
-        this.client = client2;
+        this.client = client;
         this.sessionPool = sessionPool;
         this.hasEnded = false;
         this.clientOptions = clientOptions;
@@ -65705,11 +66782,11 @@ var require_sessions = __commonJS({
     };
     exports.ServerSession = ServerSession;
     var ServerSessionPool = class {
-      constructor(client2) {
-        if (client2 == null) {
+      constructor(client) {
+        if (client == null) {
           throw new error_1.MongoRuntimeError("ServerSessionPool requires a MongoClient");
         }
-        this.client = client2;
+        this.client = client;
         this.sessions = new utils_1.List();
       }
       /**
@@ -65841,10 +66918,11 @@ var require_sessions = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cursor/abstract_cursor.js
+// artifacts/api-server/node_modules/mongodb/lib/cursor/abstract_cursor.js
 var require_abstract_cursor = __commonJS({
-  "node_modules/mongodb/lib/cursor/abstract_cursor.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cursor/abstract_cursor.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CursorTimeoutContext = exports.AbstractCursor = exports.CursorTimeoutMode = exports.CURSOR_FLAGS = void 0;
     var stream_1 = __require("stream");
@@ -65879,17 +66957,17 @@ var require_abstract_cursor = __commonJS({
         this.CLOSE = "close";
       }
       /** @internal */
-      constructor(client2, namespace, options = {}) {
+      constructor(client, namespace, options = {}) {
         super();
         this.documents = null;
         this.hasEmittedClose = false;
         this.on("error", utils_1.noop);
         options.timeoutMS = void 0;
         options.timeoutMode = void 0;
-        if (!client2.s.isMongoClient) {
+        if (!client.s.isMongoClient) {
           throw new error_1.MongoRuntimeError("Cursor must be constructed with MongoClient");
         }
-        this.cursorClient = client2;
+        this.cursorClient = client;
         this.cursorNamespace = namespace;
         this.cursorId = null;
         this.initialized = false;
@@ -66620,10 +67698,11 @@ var require_abstract_cursor = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cursor/explainable_cursor.js
+// artifacts/api-server/node_modules/mongodb/lib/cursor/explainable_cursor.js
 var require_explainable_cursor = __commonJS({
-  "node_modules/mongodb/lib/cursor/explainable_cursor.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cursor/explainable_cursor.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ExplainableCursor = void 0;
     var abstract_cursor_1 = require_abstract_cursor();
@@ -66648,10 +67727,11 @@ var require_explainable_cursor = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cursor/aggregation_cursor.js
+// artifacts/api-server/node_modules/mongodb/lib/cursor/aggregation_cursor.js
 var require_aggregation_cursor = __commonJS({
-  "node_modules/mongodb/lib/cursor/aggregation_cursor.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cursor/aggregation_cursor.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AggregationCursor = void 0;
     var error_1 = require_error();
@@ -66662,8 +67742,8 @@ var require_aggregation_cursor = __commonJS({
     var explainable_cursor_1 = require_explainable_cursor();
     var AggregationCursor = class _AggregationCursor extends explainable_cursor_1.ExplainableCursor {
       /** @internal */
-      constructor(client2, namespace, pipeline3 = [], options = {}) {
-        super(client2, namespace, options);
+      constructor(client, namespace, pipeline3 = [], options = {}) {
+        super(client, namespace, options);
         this.pipeline = pipeline3;
         this.aggregateOptions = options;
         const lastStage = this.pipeline[this.pipeline.length - 1];
@@ -66798,10 +67878,11 @@ var require_aggregation_cursor = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/count.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/count.js
 var require_count = __commonJS({
-  "node_modules/mongodb/lib/operations/count.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/count.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CountOperation = void 0;
     var responses_1 = require_responses();
@@ -66847,10 +67928,11 @@ var require_count = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/find.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/find.js
 var require_find = __commonJS({
-  "node_modules/mongodb/lib/operations/find.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/find.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.FindOperation = void 0;
     var responses_1 = require_responses();
@@ -66988,10 +68070,11 @@ var require_find = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cursor/find_cursor.js
+// artifacts/api-server/node_modules/mongodb/lib/cursor/find_cursor.js
 var require_find_cursor = __commonJS({
-  "node_modules/mongodb/lib/cursor/find_cursor.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cursor/find_cursor.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.FindCursor = exports.FLAGS = void 0;
     var responses_1 = require_responses();
@@ -67012,8 +68095,8 @@ var require_find_cursor = __commonJS({
     ];
     var FindCursor = class _FindCursor extends explainable_cursor_1.ExplainableCursor {
       /** @internal */
-      constructor(client2, namespace, filter = {}, options = {}) {
-        super(client2, namespace, options);
+      constructor(client, namespace, filter = {}, options = {}) {
+        super(client, namespace, options);
         this.numReturned = 0;
         this.cursorFilter = filter;
         this.findOptions = options;
@@ -67366,10 +68449,11 @@ var require_find_cursor = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/indexes.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/indexes.js
 var require_indexes = __commonJS({
-  "node_modules/mongodb/lib/operations/indexes.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/indexes.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ListIndexesOperation = exports.DropIndexOperation = exports.CreateIndexesOperation = void 0;
     var responses_1 = require_responses();
@@ -67499,13 +68583,13 @@ var require_indexes = __commonJS({
     };
     exports.CreateIndexesOperation = CreateIndexesOperation;
     var DropIndexOperation = class extends command_1.CommandOperation {
-      constructor(collection6, indexName, options) {
-        super(collection6, options);
+      constructor(collection, indexName, options) {
+        super(collection, options);
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.MongoDBResponse;
         this.options = options ?? {};
-        this.collection = collection6;
+        this.collection = collection;
         this.indexName = indexName;
-        this.ns = collection6.fullNamespace;
+        this.ns = collection.fullNamespace;
       }
       get commandName() {
         return "dropIndexes";
@@ -67516,12 +68600,12 @@ var require_indexes = __commonJS({
     };
     exports.DropIndexOperation = DropIndexOperation;
     var ListIndexesOperation = class extends command_1.CommandOperation {
-      constructor(collection6, options) {
-        super(collection6, options);
+      constructor(collection, options) {
+        super(collection, options);
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.CursorResponse;
         this.options = { ...options };
         delete this.options.writeConcern;
-        this.collectionNamespace = collection6.s.namespace;
+        this.collectionNamespace = collection.s.namespace;
       }
       get commandName() {
         return "listIndexes";
@@ -67550,19 +68634,20 @@ var require_indexes = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cursor/list_indexes_cursor.js
+// artifacts/api-server/node_modules/mongodb/lib/cursor/list_indexes_cursor.js
 var require_list_indexes_cursor = __commonJS({
-  "node_modules/mongodb/lib/cursor/list_indexes_cursor.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cursor/list_indexes_cursor.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ListIndexesCursor = void 0;
     var execute_operation_1 = require_execute_operation();
     var indexes_1 = require_indexes();
     var abstract_cursor_1 = require_abstract_cursor();
     var ListIndexesCursor = class _ListIndexesCursor extends abstract_cursor_1.AbstractCursor {
-      constructor(collection6, options) {
-        super(collection6.client, collection6.s.namespace, { ...options });
-        this.parent = collection6;
+      constructor(collection, options) {
+        super(collection.client, collection.s.namespace, { ...options });
+        this.parent = collection;
         this.options = options;
       }
       clone() {
@@ -67586,28 +68671,30 @@ var require_list_indexes_cursor = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cursor/list_search_indexes_cursor.js
+// artifacts/api-server/node_modules/mongodb/lib/cursor/list_search_indexes_cursor.js
 var require_list_search_indexes_cursor = __commonJS({
-  "node_modules/mongodb/lib/cursor/list_search_indexes_cursor.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cursor/list_search_indexes_cursor.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ListSearchIndexesCursor = void 0;
     var aggregation_cursor_1 = require_aggregation_cursor();
     var ListSearchIndexesCursor = class extends aggregation_cursor_1.AggregationCursor {
       /** @internal */
-      constructor({ fullNamespace: ns, client: client2 }, name2, options = {}) {
+      constructor({ fullNamespace: ns, client }, name2, options = {}) {
         const pipeline3 = name2 == null ? [{ $listSearchIndexes: {} }] : [{ $listSearchIndexes: { name: name2 } }];
-        super(client2, ns, pipeline3, options);
+        super(client, ns, pipeline3, options);
       }
     };
     exports.ListSearchIndexesCursor = ListSearchIndexesCursor;
   }
 });
 
-// node_modules/mongodb/lib/operations/distinct.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/distinct.js
 var require_distinct = __commonJS({
-  "node_modules/mongodb/lib/operations/distinct.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/distinct.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.DistinctOperation = void 0;
     var responses_1 = require_responses();
@@ -67622,11 +68709,11 @@ var require_distinct = __commonJS({
        * @param query - The query for filtering the set of documents to which we apply the distinct filter.
        * @param options - Optional settings. See Collection.prototype.distinct for a list of options.
        */
-      constructor(collection6, key, query, options) {
-        super(collection6, options);
+      constructor(collection, key, query, options) {
+        super(collection, options);
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.MongoDBResponse;
         this.options = options ?? {};
-        this.collection = collection6;
+        this.collection = collection;
         this.key = key;
         this.query = query;
       }
@@ -67664,21 +68751,22 @@ var require_distinct = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/estimated_document_count.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/estimated_document_count.js
 var require_estimated_document_count = __commonJS({
-  "node_modules/mongodb/lib/operations/estimated_document_count.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/estimated_document_count.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.EstimatedDocumentCountOperation = void 0;
     var responses_1 = require_responses();
     var command_1 = require_command();
     var operation_1 = require_operation();
     var EstimatedDocumentCountOperation = class extends command_1.CommandOperation {
-      constructor(collection6, options = {}) {
-        super(collection6, options);
+      constructor(collection, options = {}) {
+        super(collection, options);
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.MongoDBResponse;
         this.options = options;
-        this.collectionName = collection6.collectionName;
+        this.collectionName = collection.collectionName;
       }
       get commandName() {
         return "count";
@@ -67707,10 +68795,11 @@ var require_estimated_document_count = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/find_and_modify.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/find_and_modify.js
 var require_find_and_modify = __commonJS({
-  "node_modules/mongodb/lib/operations/find_and_modify.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/find_and_modify.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.FindOneAndUpdateOperation = exports.FindOneAndReplaceOperation = exports.FindOneAndDeleteOperation = exports.FindAndModifyOperation = exports.ReturnDocument = void 0;
     var responses_1 = require_responses();
@@ -67733,12 +68822,12 @@ var require_find_and_modify = __commonJS({
       return cmdBase;
     }
     var FindAndModifyOperation = class extends command_1.CommandOperation {
-      constructor(collection6, query, options) {
-        super(collection6, options);
+      constructor(collection, query, options) {
+        super(collection, options);
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.MongoDBResponse;
         this.options = options;
         this.readPreference = read_preference_1.ReadPreference.primary;
-        this.collection = collection6;
+        this.collection = collection;
         this.query = query;
       }
       get commandName() {
@@ -67786,11 +68875,11 @@ var require_find_and_modify = __commonJS({
     };
     exports.FindAndModifyOperation = FindAndModifyOperation;
     var FindOneAndDeleteOperation = class extends FindAndModifyOperation {
-      constructor(collection6, filter, options) {
+      constructor(collection, filter, options) {
         if (filter == null || typeof filter !== "object") {
           throw new error_1.MongoInvalidArgumentError('Argument "filter" must be an object');
         }
-        super(collection6, filter, options);
+        super(collection, filter, options);
       }
       buildCommandDocument(connection, session) {
         const document2 = super.buildCommandDocument(connection, session);
@@ -67800,7 +68889,7 @@ var require_find_and_modify = __commonJS({
     };
     exports.FindOneAndDeleteOperation = FindOneAndDeleteOperation;
     var FindOneAndReplaceOperation = class extends FindAndModifyOperation {
-      constructor(collection6, filter, replacement, options) {
+      constructor(collection, filter, replacement, options) {
         if (filter == null || typeof filter !== "object") {
           throw new error_1.MongoInvalidArgumentError('Argument "filter" must be an object');
         }
@@ -67810,7 +68899,7 @@ var require_find_and_modify = __commonJS({
         if ((0, utils_1.hasAtomicOperators)(replacement)) {
           throw new error_1.MongoInvalidArgumentError("Replacement document must not contain atomic operators");
         }
-        super(collection6, filter, options);
+        super(collection, filter, options);
         this.replacement = replacement;
       }
       buildCommandDocument(connection, session) {
@@ -67822,7 +68911,7 @@ var require_find_and_modify = __commonJS({
     };
     exports.FindOneAndReplaceOperation = FindOneAndReplaceOperation;
     var FindOneAndUpdateOperation = class extends FindAndModifyOperation {
-      constructor(collection6, filter, update, options) {
+      constructor(collection, filter, update, options) {
         if (filter == null || typeof filter !== "object") {
           throw new error_1.MongoInvalidArgumentError('Argument "filter" must be an object');
         }
@@ -67832,7 +68921,7 @@ var require_find_and_modify = __commonJS({
         if (!(0, utils_1.hasAtomicOperators)(update, options)) {
           throw new error_1.MongoInvalidArgumentError("Update document requires atomic operators");
         }
-        super(collection6, filter, options);
+        super(collection, filter, options);
         this.update = update;
         this.options = options;
       }
@@ -67856,10 +68945,11 @@ var require_find_and_modify = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/rename.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/rename.js
 var require_rename = __commonJS({
-  "node_modules/mongodb/lib/operations/rename.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/rename.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.RenameOperation = void 0;
     var responses_1 = require_responses();
@@ -67868,10 +68958,10 @@ var require_rename = __commonJS({
     var command_1 = require_command();
     var operation_1 = require_operation();
     var RenameOperation = class extends command_1.CommandOperation {
-      constructor(collection6, newName, options) {
-        super(collection6, options);
+      constructor(collection, newName, options) {
+        super(collection, options);
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.MongoDBResponse;
-        this.collection = collection6;
+        this.collection = collection;
         this.newName = newName;
         this.options = options;
         this.ns = new utils_1.MongoDBNamespace("admin", "$cmd");
@@ -67898,21 +68988,22 @@ var require_rename = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/search_indexes/create.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/search_indexes/create.js
 var require_create = __commonJS({
-  "node_modules/mongodb/lib/operations/search_indexes/create.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/search_indexes/create.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CreateSearchIndexesOperation = void 0;
     var responses_1 = require_responses();
     var operation_1 = require_operation();
     var CreateSearchIndexesOperation = class extends operation_1.AbstractOperation {
-      constructor(collection6, descriptions) {
+      constructor(collection, descriptions) {
         super();
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.MongoDBResponse;
-        this.collection = collection6;
+        this.collection = collection;
         this.descriptions = descriptions;
-        this.ns = collection6.fullNamespace;
+        this.ns = collection.fullNamespace;
       }
       get commandName() {
         return "createSearchIndexes";
@@ -67935,22 +69026,23 @@ var require_create = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/search_indexes/drop.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/search_indexes/drop.js
 var require_drop = __commonJS({
-  "node_modules/mongodb/lib/operations/search_indexes/drop.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/search_indexes/drop.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.DropSearchIndexOperation = void 0;
     var responses_1 = require_responses();
     var error_1 = require_error();
     var operation_1 = require_operation();
     var DropSearchIndexOperation = class extends operation_1.AbstractOperation {
-      constructor(collection6, name2) {
+      constructor(collection, name2) {
         super();
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.MongoDBResponse;
-        this.collection = collection6;
+        this.collection = collection;
         this.name = name2;
-        this.ns = collection6.fullNamespace;
+        this.ns = collection.fullNamespace;
       }
       get commandName() {
         return "dropSearchIndex";
@@ -67980,22 +69072,23 @@ var require_drop = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/search_indexes/update.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/search_indexes/update.js
 var require_update2 = __commonJS({
-  "node_modules/mongodb/lib/operations/search_indexes/update.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/search_indexes/update.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.UpdateSearchIndexOperation = void 0;
     var responses_1 = require_responses();
     var operation_1 = require_operation();
     var UpdateSearchIndexOperation = class extends operation_1.AbstractOperation {
-      constructor(collection6, name2, definition) {
+      constructor(collection, name2, definition) {
         super();
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.MongoDBResponse;
-        this.collection = collection6;
+        this.collection = collection;
         this.name = name2;
         this.definition = definition;
-        this.ns = collection6.fullNamespace;
+        this.ns = collection.fullNamespace;
       }
       get commandName() {
         return "updateSearchIndex";
@@ -68018,10 +69111,11 @@ var require_update2 = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/collection.js
+// artifacts/api-server/node_modules/mongodb/lib/collection.js
 var require_collection = __commonJS({
-  "node_modules/mongodb/lib/collection.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/collection.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Collection = void 0;
     var bson_1 = require_bson2();
@@ -68055,19 +69149,19 @@ var require_collection = __commonJS({
        * Create a new Collection instance
        * @internal
        */
-      constructor(db2, name2, options) {
-        this.db = db2;
+      constructor(db, name2, options) {
+        this.db = db;
         this.s = {
-          db: db2,
+          db,
           options,
-          namespace: new utils_1.MongoDBCollectionNamespace(db2.databaseName, name2),
-          pkFactory: db2.options?.pkFactory ?? utils_1.DEFAULT_PK_FACTORY,
+          namespace: new utils_1.MongoDBCollectionNamespace(db.databaseName, name2),
+          pkFactory: db.options?.pkFactory ?? utils_1.DEFAULT_PK_FACTORY,
           readPreference: read_preference_1.ReadPreference.fromOptions(options),
-          bsonOptions: (0, bson_1.resolveBSONOptions)(options, db2),
+          bsonOptions: (0, bson_1.resolveBSONOptions)(options, db),
           readConcern: read_concern_1.ReadConcern.fromOptions(options),
           writeConcern: write_concern_1.WriteConcern.fromOptions(options)
         };
-        this.client = db2.client;
+        this.client = db.client;
       }
       /**
        * The name of the database this collection belongs to
@@ -68309,11 +69403,11 @@ var require_collection = __commonJS({
        */
       async options(options) {
         options = (0, utils_1.resolveOptions)(this, options);
-        const [collection6] = await this.db.listCollections({ name: this.collectionName }, { ...options, nameOnly: false }).toArray();
-        if (collection6 == null || collection6.options == null) {
+        const [collection] = await this.db.listCollections({ name: this.collectionName }, { ...options, nameOnly: false }).toArray();
+        if (collection == null || collection.options == null) {
           throw new error_1.MongoAPIError(`collection ${this.namespace} not found`);
         }
-        return collection6.options;
+        return collection.options;
       }
       /**
        * Returns if the collection is a capped collection
@@ -68627,10 +69721,11 @@ var require_collection = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cursor/change_stream_cursor.js
+// artifacts/api-server/node_modules/mongodb/lib/cursor/change_stream_cursor.js
 var require_change_stream_cursor = __commonJS({
-  "node_modules/mongodb/lib/cursor/change_stream_cursor.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cursor/change_stream_cursor.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ChangeStreamCursor = void 0;
     var change_stream_1 = require_change_stream();
@@ -68640,8 +69735,8 @@ var require_change_stream_cursor = __commonJS({
     var utils_1 = require_utils4();
     var abstract_cursor_1 = require_abstract_cursor();
     var ChangeStreamCursor = class _ChangeStreamCursor extends abstract_cursor_1.AbstractCursor {
-      constructor(client2, namespace, pipeline3 = [], options = {}) {
-        super(client2, namespace, { ...options, tailable: true, awaitData: true });
+      constructor(client, namespace, pipeline3 = [], options = {}) {
+        super(client, namespace, { ...options, tailable: true, awaitData: true });
         this.pipeline = pipeline3;
         this.changeStreamCursorOptions = options;
         this._resumeToken = null;
@@ -68729,22 +69824,23 @@ var require_change_stream_cursor = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/list_collections.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/list_collections.js
 var require_list_collections = __commonJS({
-  "node_modules/mongodb/lib/operations/list_collections.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/list_collections.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ListCollectionsOperation = void 0;
     var responses_1 = require_responses();
     var command_1 = require_command();
     var operation_1 = require_operation();
     var ListCollectionsOperation = class extends command_1.CommandOperation {
-      constructor(db2, filter, options) {
-        super(db2, options);
+      constructor(db, filter, options) {
+        super(db, options);
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.CursorResponse;
         this.options = { ...options };
         delete this.options.writeConcern;
-        this.db = db2;
+        this.db = db;
         this.filter = filter;
         this.nameOnly = !!this.options.nameOnly;
         this.authorizedCollections = !!this.options.authorizedCollections;
@@ -68783,19 +69879,20 @@ var require_list_collections = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cursor/list_collections_cursor.js
+// artifacts/api-server/node_modules/mongodb/lib/cursor/list_collections_cursor.js
 var require_list_collections_cursor = __commonJS({
-  "node_modules/mongodb/lib/cursor/list_collections_cursor.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cursor/list_collections_cursor.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ListCollectionsCursor = void 0;
     var execute_operation_1 = require_execute_operation();
     var list_collections_1 = require_list_collections();
     var abstract_cursor_1 = require_abstract_cursor();
     var ListCollectionsCursor = class _ListCollectionsCursor extends abstract_cursor_1.AbstractCursor {
-      constructor(db2, filter, options) {
-        super(db2.client, db2.s.namespace, { ...options });
-        this.parent = db2;
+      constructor(db, filter, options) {
+        super(db.client, db.s.namespace, { ...options });
+        this.parent = db;
         this.filter = filter;
         this.options = options;
       }
@@ -68821,10 +69918,11 @@ var require_list_collections_cursor = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cursor/run_command_cursor.js
+// artifacts/api-server/node_modules/mongodb/lib/cursor/run_command_cursor.js
 var require_run_command_cursor = __commonJS({
-  "node_modules/mongodb/lib/cursor/run_command_cursor.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cursor/run_command_cursor.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.RunCommandCursor = void 0;
     var error_1 = require_error();
@@ -68881,10 +69979,10 @@ var require_run_command_cursor = __commonJS({
         throw new error_1.MongoAPIError("batchSize must be configured on the command document directly, to configure getMore.batchSize use cursor.setBatchSize()");
       }
       /** @internal */
-      constructor(db2, command, options = {}) {
-        super(db2.client, (0, utils_1.ns)(db2.namespace), options);
+      constructor(db, command, options = {}) {
+        super(db.client, (0, utils_1.ns)(db.namespace), options);
         this.getMoreOptions = {};
-        this.db = db2;
+        this.db = db;
         this.command = Object.freeze({ ...command });
       }
       /** @internal */
@@ -68918,10 +70016,11 @@ var require_run_command_cursor = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/create_collection.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/create_collection.js
 var require_create_collection = __commonJS({
-  "node_modules/mongodb/lib/operations/create_collection.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/create_collection.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CreateCollectionOperation = void 0;
     exports.createCollections = createCollections;
@@ -68960,11 +70059,11 @@ var require_create_collection = __commonJS({
     ]);
     var INVALID_QE_VERSION = "Driver support of Queryable Encryption is incompatible with server. Upgrade server to use Queryable Encryption.";
     var CreateCollectionOperation = class extends command_1.CommandOperation {
-      constructor(db2, name2, options = {}) {
-        super(db2, options);
+      constructor(db, name2, options = {}) {
+        super(db, options);
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.MongoDBResponse;
         this.options = options;
-        this.db = db2;
+        this.db = db;
         this.name = name2;
       }
       get commandName() {
@@ -68982,14 +70081,14 @@ var require_create_collection = __commonJS({
       }
     };
     exports.CreateCollectionOperation = CreateCollectionOperation;
-    async function createCollections(db2, name2, options) {
+    async function createCollections(db, name2, options) {
       const timeoutContext = timeout_1.TimeoutContext.create({
         session: options.session,
-        serverSelectionTimeoutMS: db2.client.s.options.serverSelectionTimeoutMS,
-        waitQueueTimeoutMS: db2.client.s.options.waitQueueTimeoutMS,
+        serverSelectionTimeoutMS: db.client.s.options.serverSelectionTimeoutMS,
+        waitQueueTimeoutMS: db.client.s.options.waitQueueTimeoutMS,
         timeoutMS: options.timeoutMS
       });
-      const encryptedFields = options.encryptedFields ?? db2.client.s.options.autoEncryption?.encryptedFieldsMap?.[`${db2.databaseName}.${name2}`];
+      const encryptedFields = options.encryptedFields ?? db.client.s.options.autoEncryption?.encryptedFieldsMap?.[`${db.databaseName}.${name2}`];
       if (encryptedFields) {
         class CreateSupportingFLEv2CollectionOperation extends CreateCollectionOperation {
           buildCommandDocument(connection, session) {
@@ -69002,23 +70101,23 @@ var require_create_collection = __commonJS({
         const escCollection = encryptedFields.escCollection ?? `enxcol_.${name2}.esc`;
         const ecocCollection = encryptedFields.ecocCollection ?? `enxcol_.${name2}.ecoc`;
         for (const collectionName of [escCollection, ecocCollection]) {
-          const createOp = new CreateSupportingFLEv2CollectionOperation(db2, collectionName, {
+          const createOp = new CreateSupportingFLEv2CollectionOperation(db, collectionName, {
             clusteredIndex: {
               key: { _id: 1 },
               unique: true
             },
             session: options.session
           });
-          await (0, execute_operation_1.executeOperation)(db2.client, createOp, timeoutContext);
+          await (0, execute_operation_1.executeOperation)(db.client, createOp, timeoutContext);
         }
         if (!options.encryptedFields) {
           options = { ...options, encryptedFields };
         }
       }
-      const coll = await (0, execute_operation_1.executeOperation)(db2.client, new CreateCollectionOperation(db2, name2, options), timeoutContext);
+      const coll = await (0, execute_operation_1.executeOperation)(db.client, new CreateCollectionOperation(db, name2, options), timeoutContext);
       if (encryptedFields) {
-        const createIndexOp = indexes_1.CreateIndexesOperation.fromIndexSpecification(db2, name2, { __safeContent__: 1 }, false, { session: options.session }, void 0);
-        await (0, execute_operation_1.executeOperation)(db2.client, createIndexOp, timeoutContext);
+        const createIndexOp = indexes_1.CreateIndexesOperation.fromIndexSpecification(db, name2, { __safeContent__: 1 }, false, { session: options.session }, void 0);
+        await (0, execute_operation_1.executeOperation)(db.client, createIndexOp, timeoutContext);
       }
       return coll;
     }
@@ -69026,10 +70125,11 @@ var require_create_collection = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/drop.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/drop.js
 var require_drop2 = __commonJS({
-  "node_modules/mongodb/lib/operations/drop.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/drop.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.DropDatabaseOperation = exports.DropCollectionOperation = void 0;
     exports.dropCollections = dropCollections;
@@ -69042,8 +70142,8 @@ var require_drop2 = __commonJS({
     var execute_operation_1 = require_execute_operation();
     var operation_1 = require_operation();
     var DropCollectionOperation = class extends command_1.CommandOperation {
-      constructor(db2, name2, options = {}) {
-        super(db2, options);
+      constructor(db, name2, options = {}) {
+        super(db, options);
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.MongoDBResponse;
         this.options = options;
         this.name = name2;
@@ -69064,17 +70164,17 @@ var require_drop2 = __commonJS({
       }
     };
     exports.DropCollectionOperation = DropCollectionOperation;
-    async function dropCollections(db2, name2, options) {
+    async function dropCollections(db, name2, options) {
       const timeoutContext = timeout_1.TimeoutContext.create({
         session: options.session,
-        serverSelectionTimeoutMS: db2.client.s.options.serverSelectionTimeoutMS,
-        waitQueueTimeoutMS: db2.client.s.options.waitQueueTimeoutMS,
+        serverSelectionTimeoutMS: db.client.s.options.serverSelectionTimeoutMS,
+        waitQueueTimeoutMS: db.client.s.options.waitQueueTimeoutMS,
         timeoutMS: options.timeoutMS
       });
-      const encryptedFieldsMap = db2.client.s.options.autoEncryption?.encryptedFieldsMap;
-      let encryptedFields = options.encryptedFields ?? encryptedFieldsMap?.[`${db2.databaseName}.${name2}`];
+      const encryptedFieldsMap = db.client.s.options.autoEncryption?.encryptedFieldsMap;
+      let encryptedFields = options.encryptedFields ?? encryptedFieldsMap?.[`${db.databaseName}.${name2}`];
       if (!encryptedFields && encryptedFieldsMap) {
-        const listCollectionsResult = await db2.listCollections({ name: name2 }, {
+        const listCollectionsResult = await db.listCollections({ name: name2 }, {
           nameOnly: false,
           session: options.session,
           timeoutContext: new abstract_cursor_1.CursorTimeoutContext(timeoutContext, /* @__PURE__ */ Symbol())
@@ -69085,15 +70185,15 @@ var require_drop2 = __commonJS({
         const escCollection = encryptedFields.escCollection || `enxcol_.${name2}.esc`;
         const ecocCollection = encryptedFields.ecocCollection || `enxcol_.${name2}.ecoc`;
         for (const collectionName of [escCollection, ecocCollection]) {
-          const dropOp = new DropCollectionOperation(db2, collectionName, options);
-          await (0, execute_operation_1.executeOperation)(db2.client, dropOp, timeoutContext);
+          const dropOp = new DropCollectionOperation(db, collectionName, options);
+          await (0, execute_operation_1.executeOperation)(db.client, dropOp, timeoutContext);
         }
       }
-      return await (0, execute_operation_1.executeOperation)(db2.client, new DropCollectionOperation(db2, name2, options), timeoutContext);
+      return await (0, execute_operation_1.executeOperation)(db.client, new DropCollectionOperation(db, name2, options), timeoutContext);
     }
     var DropDatabaseOperation = class extends command_1.CommandOperation {
-      constructor(db2, options) {
-        super(db2, options);
+      constructor(db, options) {
+        super(db, options);
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.MongoDBResponse;
         this.options = options;
       }
@@ -69113,10 +70213,11 @@ var require_drop2 = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/profiling_level.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/profiling_level.js
 var require_profiling_level = __commonJS({
-  "node_modules/mongodb/lib/operations/profiling_level.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/profiling_level.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ProfilingLevelOperation = void 0;
     var bson_1 = require_bson2();
@@ -69129,8 +70230,8 @@ var require_profiling_level = __commonJS({
       }
     };
     var ProfilingLevelOperation = class extends command_1.CommandOperation {
-      constructor(db2, options) {
-        super(db2, options);
+      constructor(db, options) {
+        super(db, options);
         this.SERVER_COMMAND_RESPONSE_TYPE = ProfilingLevelResponse;
         this.options = options;
       }
@@ -69159,10 +70260,11 @@ var require_profiling_level = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/set_profiling_level.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/set_profiling_level.js
 var require_set_profiling_level = __commonJS({
-  "node_modules/mongodb/lib/operations/set_profiling_level.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/set_profiling_level.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.SetProfilingLevelOperation = exports.ProfilingLevel = void 0;
     var responses_1 = require_responses();
@@ -69176,8 +70278,8 @@ var require_set_profiling_level = __commonJS({
       all: "all"
     });
     var SetProfilingLevelOperation = class extends command_1.CommandOperation {
-      constructor(db2, level, options) {
-        super(db2, options);
+      constructor(db, level, options) {
+        super(db, options);
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.MongoDBResponse;
         this.options = options;
         switch (level) {
@@ -69214,18 +70316,19 @@ var require_set_profiling_level = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/stats.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/stats.js
 var require_stats = __commonJS({
-  "node_modules/mongodb/lib/operations/stats.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/stats.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.DbStatsOperation = void 0;
     var responses_1 = require_responses();
     var command_1 = require_command();
     var operation_1 = require_operation();
     var DbStatsOperation = class extends command_1.CommandOperation {
-      constructor(db2, options) {
-        super(db2, options);
+      constructor(db, options) {
+        super(db, options);
         this.SERVER_COMMAND_RESPONSE_TYPE = responses_1.MongoDBResponse;
         this.options = options;
       }
@@ -69245,10 +70348,11 @@ var require_stats = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/db.js
+// artifacts/api-server/node_modules/mongodb/lib/db.js
 var require_db5 = __commonJS({
-  "node_modules/mongodb/lib/db.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/db.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Db = void 0;
     var admin_1 = require_admin();
@@ -69325,7 +70429,7 @@ var require_db5 = __commonJS({
        * @param databaseName - The name of the database this instance represents.
        * @param options - Optional settings for Db construction.
        */
-      constructor(client2, databaseName, options) {
+      constructor(client, databaseName, options) {
         options = options ?? {};
         options = (0, utils_1.filterOptions)(options, DB_OPTIONS_ALLOW_LIST);
         if (typeof databaseName === "string" && databaseName.includes(".")) {
@@ -69337,7 +70441,7 @@ var require_db5 = __commonJS({
           // Unpack read preference
           readPreference: read_preference_1.ReadPreference.fromOptions(options),
           // Merge bson options
-          bsonOptions: (0, bson_1.resolveBSONOptions)(options, client2),
+          bsonOptions: (0, bson_1.resolveBSONOptions)(options, client),
           // Set up the primary key factory or fallback to ObjectId
           pkFactory: options?.pkFactory ?? utils_1.DEFAULT_PK_FACTORY,
           // ReadConcern
@@ -69346,7 +70450,7 @@ var require_db5 = __commonJS({
           // Namespace
           namespace: new utils_1.MongoDBNamespace(databaseName)
         };
-        this.client = client2;
+        this.client = client;
       }
       get databaseName() {
         return this.s.namespace.db;
@@ -69598,10 +70702,11 @@ var require_db5 = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/auth_provider.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/auth_provider.js
 var require_auth_provider = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/auth_provider.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/auth_provider.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AuthProvider = exports.AuthContext = void 0;
     var error_1 = require_error();
@@ -69644,10 +70749,11 @@ var require_auth_provider = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/gssapi.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/gssapi.js
 var require_gssapi = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/gssapi.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/gssapi.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.GSSAPI = exports.GSSAPICanonicalizationValue = void 0;
     exports.performGSSAPICanonicalizeHostName = performGSSAPICanonicalizeHostName;
@@ -69676,12 +70782,12 @@ var require_gssapi = __commonJS({
           throw new error_1.MongoMissingCredentialsError("Credentials required for GSSAPI authentication");
         }
         const { username } = credentials;
-        const client2 = await makeKerberosClient(authContext);
-        const payload = await client2.step("");
+        const client = await makeKerberosClient(authContext);
+        const payload = await client.step("");
         const saslStartResponse = await externalCommand(connection, saslStart(payload));
-        const negotiatedPayload = await negotiate(client2, 10, saslStartResponse.payload);
+        const negotiatedPayload = await negotiate(client, 10, saslStartResponse.payload);
         const saslContinueResponse = await externalCommand(connection, saslContinue(negotiatedPayload, saslStartResponse.conversationId));
-        const finalizePayload = await finalize(client2, username, saslContinueResponse.payload);
+        const finalizePayload = await finalize(client, username, saslContinueResponse.payload);
         await externalCommand(connection, {
           saslContinue: 1,
           conversationId: saslContinueResponse.conversationId,
@@ -69730,20 +70836,20 @@ var require_gssapi = __commonJS({
         payload
       };
     }
-    async function negotiate(client2, retries, payload) {
+    async function negotiate(client, retries, payload) {
       try {
-        const response = await client2.step(payload);
+        const response = await client.step(payload);
         return response || "";
       } catch (error2) {
         if (retries === 0) {
           throw error2;
         }
-        return await negotiate(client2, retries - 1, payload);
+        return await negotiate(client, retries - 1, payload);
       }
     }
-    async function finalize(client2, user, payload) {
-      const response = await client2.unwrap(payload);
-      return await client2.wrap(response || "", { user });
+    async function finalize(client, user, payload) {
+      const response = await client.unwrap(payload);
+      return await client.wrap(response || "", { user });
     }
     async function performGSSAPICanonicalizeHostName(host, mechanismProperties) {
       const mode = mechanismProperties.CANONICALIZE_HOST_NAME;
@@ -69778,10 +70884,11 @@ var require_gssapi = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/providers.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/providers.js
 var require_providers = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/providers.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/providers.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AUTH_MECHS_AUTH_SRC_EXTERNAL = exports.AuthMechanism = void 0;
     exports.AuthMechanism = Object.freeze({
@@ -69803,10 +70910,11 @@ var require_providers = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/mongo_credentials.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongo_credentials.js
 var require_mongo_credentials = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/mongo_credentials.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongo_credentials.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoCredentials = exports.DEFAULT_ALLOWED_HOSTS = void 0;
     var error_1 = require_error();
@@ -69948,9 +71056,9 @@ var require_mongo_credentials = __commonJS({
   }
 });
 
-// node_modules/mongodb/package.json
+// artifacts/api-server/node_modules/mongodb/package.json
 var require_package = __commonJS({
-  "node_modules/mongodb/package.json"(exports, module) {
+  "artifacts/api-server/node_modules/mongodb/package.json"(exports, module) {
     module.exports = {
       name: "mongodb",
       version: "7.9.0",
@@ -70138,10 +71246,11 @@ var require_package = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/handshake/client_metadata.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/handshake/client_metadata.js
 var require_client_metadata = __commonJS({
-  "node_modules/mongodb/lib/cmap/handshake/client_metadata.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/handshake/client_metadata.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.LimitedSizeDocument = void 0;
     exports.isDriverInfoEqual = isDriverInfoEqual;
@@ -70335,10 +71444,11 @@ var require_client_metadata = __commonJS({
   }
 });
 
-// node_modules/webidl-conversions/lib/index.js
+// artifacts/api-server/node_modules/webidl-conversions/lib/index.js
 var require_lib4 = __commonJS({
-  "node_modules/webidl-conversions/lib/index.js"(exports) {
+  "artifacts/api-server/node_modules/webidl-conversions/lib/index.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function makeException(ErrorType, message, options) {
       if (options.globals) {
         ErrorType = options.globals[ErrorType.name];
@@ -70681,10 +71791,11 @@ var require_lib4 = __commonJS({
   }
 });
 
-// node_modules/whatwg-url/lib/utils.js
+// artifacts/api-server/node_modules/whatwg-url/lib/utils.js
 var require_utils5 = __commonJS({
-  "node_modules/whatwg-url/lib/utils.js"(exports, module) {
+  "artifacts/api-server/node_modules/whatwg-url/lib/utils.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function isObject(value) {
       return typeof value === "object" && value !== null || typeof value === "function";
     }
@@ -70846,10 +71957,11 @@ var require_utils5 = __commonJS({
   }
 });
 
-// node_modules/punycode/punycode.js
+// artifacts/api-server/node_modules/punycode/punycode.js
 var require_punycode = __commonJS({
-  "node_modules/punycode/punycode.js"(exports, module) {
+  "artifacts/api-server/node_modules/punycode/punycode.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var maxInt2 = 2147483647;
     var base2 = 36;
     var tMin2 = 1;
@@ -71085,10 +72197,11 @@ var require_punycode = __commonJS({
   }
 });
 
-// node_modules/tr46/lib/regexes.js
+// artifacts/api-server/node_modules/tr46/lib/regexes.js
 var require_regexes = __commonJS({
-  "node_modules/tr46/lib/regexes.js"(exports, module) {
+  "artifacts/api-server/node_modules/tr46/lib/regexes.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var combiningMarks = /[\u0300-\u036F\u0483-\u0489\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED\u0711\u0730-\u074A\u07A6-\u07B0\u07EB-\u07F3\u07FD\u0816-\u0819\u081B-\u0823\u0825-\u0827\u0829-\u082D\u0859-\u085B\u0897-\u089F\u08CA-\u08E1\u08E3-\u0903\u093A-\u093C\u093E-\u094F\u0951-\u0957\u0962\u0963\u0981-\u0983\u09BC\u09BE-\u09C4\u09C7\u09C8\u09CB-\u09CD\u09D7\u09E2\u09E3\u09FE\u0A01-\u0A03\u0A3C\u0A3E-\u0A42\u0A47\u0A48\u0A4B-\u0A4D\u0A51\u0A70\u0A71\u0A75\u0A81-\u0A83\u0ABC\u0ABE-\u0AC5\u0AC7-\u0AC9\u0ACB-\u0ACD\u0AE2\u0AE3\u0AFA-\u0AFF\u0B01-\u0B03\u0B3C\u0B3E-\u0B44\u0B47\u0B48\u0B4B-\u0B4D\u0B55-\u0B57\u0B62\u0B63\u0B82\u0BBE-\u0BC2\u0BC6-\u0BC8\u0BCA-\u0BCD\u0BD7\u0C00-\u0C04\u0C3C\u0C3E-\u0C44\u0C46-\u0C48\u0C4A-\u0C4D\u0C55\u0C56\u0C62\u0C63\u0C81-\u0C83\u0CBC\u0CBE-\u0CC4\u0CC6-\u0CC8\u0CCA-\u0CCD\u0CD5\u0CD6\u0CE2\u0CE3\u0CF3\u0D00-\u0D03\u0D3B\u0D3C\u0D3E-\u0D44\u0D46-\u0D48\u0D4A-\u0D4D\u0D57\u0D62\u0D63\u0D81-\u0D83\u0DCA\u0DCF-\u0DD4\u0DD6\u0DD8-\u0DDF\u0DF2\u0DF3\u0E31\u0E34-\u0E3A\u0E47-\u0E4E\u0EB1\u0EB4-\u0EBC\u0EC8-\u0ECE\u0F18\u0F19\u0F35\u0F37\u0F39\u0F3E\u0F3F\u0F71-\u0F84\u0F86\u0F87\u0F8D-\u0F97\u0F99-\u0FBC\u0FC6\u102B-\u103E\u1056-\u1059\u105E-\u1060\u1062-\u1064\u1067-\u106D\u1071-\u1074\u1082-\u108D\u108F\u109A-\u109D\u135D-\u135F\u1712-\u1715\u1732-\u1734\u1752\u1753\u1772\u1773\u17B4-\u17D3\u17DD\u180B-\u180D\u180F\u1885\u1886\u18A9\u1920-\u192B\u1930-\u193B\u1A17-\u1A1B\u1A55-\u1A5E\u1A60-\u1A7C\u1A7F\u1AB0-\u1ACE\u1B00-\u1B04\u1B34-\u1B44\u1B6B-\u1B73\u1B80-\u1B82\u1BA1-\u1BAD\u1BE6-\u1BF3\u1C24-\u1C37\u1CD0-\u1CD2\u1CD4-\u1CE8\u1CED\u1CF4\u1CF7-\u1CF9\u1DC0-\u1DFF\u20D0-\u20F0\u2CEF-\u2CF1\u2D7F\u2DE0-\u2DFF\u302A-\u302F\u3099\u309A\uA66F-\uA672\uA674-\uA67D\uA69E\uA69F\uA6F0\uA6F1\uA802\uA806\uA80B\uA823-\uA827\uA82C\uA880\uA881\uA8B4-\uA8C5\uA8E0-\uA8F1\uA8FF\uA926-\uA92D\uA947-\uA953\uA980-\uA983\uA9B3-\uA9C0\uA9E5\uAA29-\uAA36\uAA43\uAA4C\uAA4D\uAA7B-\uAA7D\uAAB0\uAAB2-\uAAB4\uAAB7\uAAB8\uAABE\uAABF\uAAC1\uAAEB-\uAAEF\uAAF5\uAAF6\uABE3-\uABEA\uABEC\uABED\uFB1E\uFE00-\uFE0F\uFE20-\uFE2F\u{101FD}\u{102E0}\u{10376}-\u{1037A}\u{10A01}-\u{10A03}\u{10A05}\u{10A06}\u{10A0C}-\u{10A0F}\u{10A38}-\u{10A3A}\u{10A3F}\u{10AE5}\u{10AE6}\u{10D24}-\u{10D27}\u{10D69}-\u{10D6D}\u{10EAB}\u{10EAC}\u{10EFC}-\u{10EFF}\u{10F46}-\u{10F50}\u{10F82}-\u{10F85}\u{11000}-\u{11002}\u{11038}-\u{11046}\u{11070}\u{11073}\u{11074}\u{1107F}-\u{11082}\u{110B0}-\u{110BA}\u{110C2}\u{11100}-\u{11102}\u{11127}-\u{11134}\u{11145}\u{11146}\u{11173}\u{11180}-\u{11182}\u{111B3}-\u{111C0}\u{111C9}-\u{111CC}\u{111CE}\u{111CF}\u{1122C}-\u{11237}\u{1123E}\u{11241}\u{112DF}-\u{112EA}\u{11300}-\u{11303}\u{1133B}\u{1133C}\u{1133E}-\u{11344}\u{11347}\u{11348}\u{1134B}-\u{1134D}\u{11357}\u{11362}\u{11363}\u{11366}-\u{1136C}\u{11370}-\u{11374}\u{113B8}-\u{113C0}\u{113C2}\u{113C5}\u{113C7}-\u{113CA}\u{113CC}-\u{113D0}\u{113D2}\u{113E1}\u{113E2}\u{11435}-\u{11446}\u{1145E}\u{114B0}-\u{114C3}\u{115AF}-\u{115B5}\u{115B8}-\u{115C0}\u{115DC}\u{115DD}\u{11630}-\u{11640}\u{116AB}-\u{116B7}\u{1171D}-\u{1172B}\u{1182C}-\u{1183A}\u{11930}-\u{11935}\u{11937}\u{11938}\u{1193B}-\u{1193E}\u{11940}\u{11942}\u{11943}\u{119D1}-\u{119D7}\u{119DA}-\u{119E0}\u{119E4}\u{11A01}-\u{11A0A}\u{11A33}-\u{11A39}\u{11A3B}-\u{11A3E}\u{11A47}\u{11A51}-\u{11A5B}\u{11A8A}-\u{11A99}\u{11C2F}-\u{11C36}\u{11C38}-\u{11C3F}\u{11C92}-\u{11CA7}\u{11CA9}-\u{11CB6}\u{11D31}-\u{11D36}\u{11D3A}\u{11D3C}\u{11D3D}\u{11D3F}-\u{11D45}\u{11D47}\u{11D8A}-\u{11D8E}\u{11D90}\u{11D91}\u{11D93}-\u{11D97}\u{11EF3}-\u{11EF6}\u{11F00}\u{11F01}\u{11F03}\u{11F34}-\u{11F3A}\u{11F3E}-\u{11F42}\u{11F5A}\u{13440}\u{13447}-\u{13455}\u{1611E}-\u{1612F}\u{16AF0}-\u{16AF4}\u{16B30}-\u{16B36}\u{16F4F}\u{16F51}-\u{16F87}\u{16F8F}-\u{16F92}\u{16FE4}\u{16FF0}\u{16FF1}\u{1BC9D}\u{1BC9E}\u{1CF00}-\u{1CF2D}\u{1CF30}-\u{1CF46}\u{1D165}-\u{1D169}\u{1D16D}-\u{1D172}\u{1D17B}-\u{1D182}\u{1D185}-\u{1D18B}\u{1D1AA}-\u{1D1AD}\u{1D242}-\u{1D244}\u{1DA00}-\u{1DA36}\u{1DA3B}-\u{1DA6C}\u{1DA75}\u{1DA84}\u{1DA9B}-\u{1DA9F}\u{1DAA1}-\u{1DAAF}\u{1E000}-\u{1E006}\u{1E008}-\u{1E018}\u{1E01B}-\u{1E021}\u{1E023}\u{1E024}\u{1E026}-\u{1E02A}\u{1E08F}\u{1E130}-\u{1E136}\u{1E2AE}\u{1E2EC}-\u{1E2EF}\u{1E4EC}-\u{1E4EF}\u{1E5EE}\u{1E5EF}\u{1E8D0}-\u{1E8D6}\u{1E944}-\u{1E94A}\u{E0100}-\u{E01EF}]/u;
     var combiningClassVirama = /[\u094D\u09CD\u0A4D\u0ACD\u0B4D\u0BCD\u0C4D\u0CCD\u0D3B\u0D3C\u0D4D\u0DCA\u0E3A\u0EBA\u0F84\u1039\u103A\u1714\u1715\u1734\u17D2\u1A60\u1B44\u1BAA\u1BAB\u1BF2\u1BF3\u2D7F\uA806\uA82C\uA8C4\uA953\uA9C0\uAAF6\uABED\u{10A3F}\u{11046}\u{11070}\u{1107F}\u{110B9}\u{11133}\u{11134}\u{111C0}\u{11235}\u{112EA}\u{1134D}\u{113CE}-\u{113D0}\u{11442}\u{114C2}\u{115BF}\u{1163F}\u{116B6}\u{1172B}\u{11839}\u{1193D}\u{1193E}\u{119E0}\u{11A34}\u{11A47}\u{11A99}\u{11C3F}\u{11D44}\u{11D45}\u{11D97}\u{11F41}\u{11F42}\u{1612F}]/u;
     var validZWNJ = /[\u0620\u0626\u0628\u062A-\u062E\u0633-\u063F\u0641-\u0647\u0649\u064A\u066E\u066F\u0678-\u0687\u069A-\u06BF\u06C1\u06C2\u06CC\u06CE\u06D0\u06D1\u06FA-\u06FC\u06FF\u0712-\u0714\u071A-\u071D\u071F-\u0727\u0729\u072B\u072D\u072E\u074E-\u0758\u075C-\u076A\u076D-\u0770\u0772\u0775-\u0777\u077A-\u077F\u07CA-\u07EA\u0841-\u0845\u0848\u084A-\u0853\u0855\u0860\u0862-\u0865\u0868\u0886\u0889-\u088D\u08A0-\u08A9\u08AF\u08B0\u08B3-\u08B8\u08BA-\u08C8\u1807\u1820-\u1878\u1887-\u18A8\u18AA\uA840-\uA872\u{10AC0}-\u{10AC4}\u{10ACD}\u{10AD3}-\u{10ADC}\u{10ADE}-\u{10AE0}\u{10AEB}-\u{10AEE}\u{10B80}\u{10B82}\u{10B86}-\u{10B88}\u{10B8A}\u{10B8B}\u{10B8D}\u{10B90}\u{10BAD}\u{10BAE}\u{10D00}-\u{10D21}\u{10D23}\u{10EC3}\u{10EC4}\u{10F30}-\u{10F32}\u{10F34}-\u{10F44}\u{10F51}-\u{10F53}\u{10F70}-\u{10F73}\u{10F76}-\u{10F81}\u{10FB0}\u{10FB2}\u{10FB3}\u{10FB8}\u{10FBB}\u{10FBC}\u{10FBE}\u{10FBF}\u{10FC1}\u{10FC4}\u{10FCA}\u{10FCB}\u{1E900}-\u{1E943}][\xAD\u0300-\u036F\u0483-\u0489\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7\u0610-\u061A\u061C\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED\u070F\u0711\u0730-\u074A\u07A6-\u07B0\u07EB-\u07F3\u07FD\u0816-\u0819\u081B-\u0823\u0825-\u0827\u0829-\u082D\u0859-\u085B\u0897-\u089F\u08CA-\u08E1\u08E3-\u0902\u093A\u093C\u0941-\u0948\u094D\u0951-\u0957\u0962\u0963\u0981\u09BC\u09C1-\u09C4\u09CD\u09E2\u09E3\u09FE\u0A01\u0A02\u0A3C\u0A41\u0A42\u0A47\u0A48\u0A4B-\u0A4D\u0A51\u0A70\u0A71\u0A75\u0A81\u0A82\u0ABC\u0AC1-\u0AC5\u0AC7\u0AC8\u0ACD\u0AE2\u0AE3\u0AFA-\u0AFF\u0B01\u0B3C\u0B3F\u0B41-\u0B44\u0B4D\u0B55\u0B56\u0B62\u0B63\u0B82\u0BC0\u0BCD\u0C00\u0C04\u0C3C\u0C3E-\u0C40\u0C46-\u0C48\u0C4A-\u0C4D\u0C55\u0C56\u0C62\u0C63\u0C81\u0CBC\u0CBF\u0CC6\u0CCC\u0CCD\u0CE2\u0CE3\u0D00\u0D01\u0D3B\u0D3C\u0D41-\u0D44\u0D4D\u0D62\u0D63\u0D81\u0DCA\u0DD2-\u0DD4\u0DD6\u0E31\u0E34-\u0E3A\u0E47-\u0E4E\u0EB1\u0EB4-\u0EBC\u0EC8-\u0ECE\u0F18\u0F19\u0F35\u0F37\u0F39\u0F71-\u0F7E\u0F80-\u0F84\u0F86\u0F87\u0F8D-\u0F97\u0F99-\u0FBC\u0FC6\u102D-\u1030\u1032-\u1037\u1039\u103A\u103D\u103E\u1058\u1059\u105E-\u1060\u1071-\u1074\u1082\u1085\u1086\u108D\u109D\u135D-\u135F\u1712-\u1714\u1732\u1733\u1752\u1753\u1772\u1773\u17B4\u17B5\u17B7-\u17BD\u17C6\u17C9-\u17D3\u17DD\u180B-\u180D\u180F\u1885\u1886\u18A9\u1920-\u1922\u1927\u1928\u1932\u1939-\u193B\u1A17\u1A18\u1A1B\u1A56\u1A58-\u1A5E\u1A60\u1A62\u1A65-\u1A6C\u1A73-\u1A7C\u1A7F\u1AB0-\u1ACE\u1B00-\u1B03\u1B34\u1B36-\u1B3A\u1B3C\u1B42\u1B6B-\u1B73\u1B80\u1B81\u1BA2-\u1BA5\u1BA8\u1BA9\u1BAB-\u1BAD\u1BE6\u1BE8\u1BE9\u1BED\u1BEF-\u1BF1\u1C2C-\u1C33\u1C36\u1C37\u1CD0-\u1CD2\u1CD4-\u1CE0\u1CE2-\u1CE8\u1CED\u1CF4\u1CF8\u1CF9\u1DC0-\u1DFF\u200B\u200E\u200F\u202A-\u202E\u2060-\u2064\u206A-\u206F\u20D0-\u20F0\u2CEF-\u2CF1\u2D7F\u2DE0-\u2DFF\u302A-\u302D\u3099\u309A\uA66F-\uA672\uA674-\uA67D\uA69E\uA69F\uA6F0\uA6F1\uA802\uA806\uA80B\uA825\uA826\uA82C\uA8C4\uA8C5\uA8E0-\uA8F1\uA8FF\uA926-\uA92D\uA947-\uA951\uA980-\uA982\uA9B3\uA9B6-\uA9B9\uA9BC\uA9BD\uA9E5\uAA29-\uAA2E\uAA31\uAA32\uAA35\uAA36\uAA43\uAA4C\uAA7C\uAAB0\uAAB2-\uAAB4\uAAB7\uAAB8\uAABE\uAABF\uAAC1\uAAEC\uAAED\uAAF6\uABE5\uABE8\uABED\uFB1E\uFE00-\uFE0F\uFE20-\uFE2F\uFEFF\uFFF9-\uFFFB\u{101FD}\u{102E0}\u{10376}-\u{1037A}\u{10A01}-\u{10A03}\u{10A05}\u{10A06}\u{10A0C}-\u{10A0F}\u{10A38}-\u{10A3A}\u{10A3F}\u{10AE5}\u{10AE6}\u{10D24}-\u{10D27}\u{10D69}-\u{10D6D}\u{10EAB}\u{10EAC}\u{10EFC}-\u{10EFF}\u{10F46}-\u{10F50}\u{10F82}-\u{10F85}\u{11001}\u{11038}-\u{11046}\u{11070}\u{11073}\u{11074}\u{1107F}-\u{11081}\u{110B3}-\u{110B6}\u{110B9}\u{110BA}\u{110C2}\u{11100}-\u{11102}\u{11127}-\u{1112B}\u{1112D}-\u{11134}\u{11173}\u{11180}\u{11181}\u{111B6}-\u{111BE}\u{111C9}-\u{111CC}\u{111CF}\u{1122F}-\u{11231}\u{11234}\u{11236}\u{11237}\u{1123E}\u{11241}\u{112DF}\u{112E3}-\u{112EA}\u{11300}\u{11301}\u{1133B}\u{1133C}\u{11340}\u{11366}-\u{1136C}\u{11370}-\u{11374}\u{113BB}-\u{113C0}\u{113CE}\u{113D0}\u{113D2}\u{113E1}\u{113E2}\u{11438}-\u{1143F}\u{11442}-\u{11444}\u{11446}\u{1145E}\u{114B3}-\u{114B8}\u{114BA}\u{114BF}\u{114C0}\u{114C2}\u{114C3}\u{115B2}-\u{115B5}\u{115BC}\u{115BD}\u{115BF}\u{115C0}\u{115DC}\u{115DD}\u{11633}-\u{1163A}\u{1163D}\u{1163F}\u{11640}\u{116AB}\u{116AD}\u{116B0}-\u{116B5}\u{116B7}\u{1171D}\u{1171F}\u{11722}-\u{11725}\u{11727}-\u{1172B}\u{1182F}-\u{11837}\u{11839}\u{1183A}\u{1193B}\u{1193C}\u{1193E}\u{11943}\u{119D4}-\u{119D7}\u{119DA}\u{119DB}\u{119E0}\u{11A01}-\u{11A0A}\u{11A33}-\u{11A38}\u{11A3B}-\u{11A3E}\u{11A47}\u{11A51}-\u{11A56}\u{11A59}-\u{11A5B}\u{11A8A}-\u{11A96}\u{11A98}\u{11A99}\u{11C30}-\u{11C36}\u{11C38}-\u{11C3D}\u{11C3F}\u{11C92}-\u{11CA7}\u{11CAA}-\u{11CB0}\u{11CB2}\u{11CB3}\u{11CB5}\u{11CB6}\u{11D31}-\u{11D36}\u{11D3A}\u{11D3C}\u{11D3D}\u{11D3F}-\u{11D45}\u{11D47}\u{11D90}\u{11D91}\u{11D95}\u{11D97}\u{11EF3}\u{11EF4}\u{11F00}\u{11F01}\u{11F36}-\u{11F3A}\u{11F40}\u{11F42}\u{11F5A}\u{13430}-\u{13440}\u{13447}-\u{13455}\u{1611E}-\u{16129}\u{1612D}-\u{1612F}\u{16AF0}-\u{16AF4}\u{16B30}-\u{16B36}\u{16F4F}\u{16F8F}-\u{16F92}\u{16FE4}\u{1BC9D}\u{1BC9E}\u{1BCA0}-\u{1BCA3}\u{1CF00}-\u{1CF2D}\u{1CF30}-\u{1CF46}\u{1D167}-\u{1D169}\u{1D173}-\u{1D182}\u{1D185}-\u{1D18B}\u{1D1AA}-\u{1D1AD}\u{1D242}-\u{1D244}\u{1DA00}-\u{1DA36}\u{1DA3B}-\u{1DA6C}\u{1DA75}\u{1DA84}\u{1DA9B}-\u{1DA9F}\u{1DAA1}-\u{1DAAF}\u{1E000}-\u{1E006}\u{1E008}-\u{1E018}\u{1E01B}-\u{1E021}\u{1E023}\u{1E024}\u{1E026}-\u{1E02A}\u{1E08F}\u{1E130}-\u{1E136}\u{1E2AE}\u{1E2EC}-\u{1E2EF}\u{1E4EC}-\u{1E4EF}\u{1E5EE}\u{1E5EF}\u{1E8D0}-\u{1E8D6}\u{1E944}-\u{1E94B}\u{E0001}\u{E0020}-\u{E007F}\u{E0100}-\u{E01EF}]*\u200C[\xAD\u0300-\u036F\u0483-\u0489\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7\u0610-\u061A\u061C\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E4\u06E7\u06E8\u06EA-\u06ED\u070F\u0711\u0730-\u074A\u07A6-\u07B0\u07EB-\u07F3\u07FD\u0816-\u0819\u081B-\u0823\u0825-\u0827\u0829-\u082D\u0859-\u085B\u0897-\u089F\u08CA-\u08E1\u08E3-\u0902\u093A\u093C\u0941-\u0948\u094D\u0951-\u0957\u0962\u0963\u0981\u09BC\u09C1-\u09C4\u09CD\u09E2\u09E3\u09FE\u0A01\u0A02\u0A3C\u0A41\u0A42\u0A47\u0A48\u0A4B-\u0A4D\u0A51\u0A70\u0A71\u0A75\u0A81\u0A82\u0ABC\u0AC1-\u0AC5\u0AC7\u0AC8\u0ACD\u0AE2\u0AE3\u0AFA-\u0AFF\u0B01\u0B3C\u0B3F\u0B41-\u0B44\u0B4D\u0B55\u0B56\u0B62\u0B63\u0B82\u0BC0\u0BCD\u0C00\u0C04\u0C3C\u0C3E-\u0C40\u0C46-\u0C48\u0C4A-\u0C4D\u0C55\u0C56\u0C62\u0C63\u0C81\u0CBC\u0CBF\u0CC6\u0CCC\u0CCD\u0CE2\u0CE3\u0D00\u0D01\u0D3B\u0D3C\u0D41-\u0D44\u0D4D\u0D62\u0D63\u0D81\u0DCA\u0DD2-\u0DD4\u0DD6\u0E31\u0E34-\u0E3A\u0E47-\u0E4E\u0EB1\u0EB4-\u0EBC\u0EC8-\u0ECE\u0F18\u0F19\u0F35\u0F37\u0F39\u0F71-\u0F7E\u0F80-\u0F84\u0F86\u0F87\u0F8D-\u0F97\u0F99-\u0FBC\u0FC6\u102D-\u1030\u1032-\u1037\u1039\u103A\u103D\u103E\u1058\u1059\u105E-\u1060\u1071-\u1074\u1082\u1085\u1086\u108D\u109D\u135D-\u135F\u1712-\u1714\u1732\u1733\u1752\u1753\u1772\u1773\u17B4\u17B5\u17B7-\u17BD\u17C6\u17C9-\u17D3\u17DD\u180B-\u180D\u180F\u1885\u1886\u18A9\u1920-\u1922\u1927\u1928\u1932\u1939-\u193B\u1A17\u1A18\u1A1B\u1A56\u1A58-\u1A5E\u1A60\u1A62\u1A65-\u1A6C\u1A73-\u1A7C\u1A7F\u1AB0-\u1ACE\u1B00-\u1B03\u1B34\u1B36-\u1B3A\u1B3C\u1B42\u1B6B-\u1B73\u1B80\u1B81\u1BA2-\u1BA5\u1BA8\u1BA9\u1BAB-\u1BAD\u1BE6\u1BE8\u1BE9\u1BED\u1BEF-\u1BF1\u1C2C-\u1C33\u1C36\u1C37\u1CD0-\u1CD2\u1CD4-\u1CE0\u1CE2-\u1CE8\u1CED\u1CF4\u1CF8\u1CF9\u1DC0-\u1DFF\u200B\u200E\u200F\u202A-\u202E\u2060-\u2064\u206A-\u206F\u20D0-\u20F0\u2CEF-\u2CF1\u2D7F\u2DE0-\u2DFF\u302A-\u302D\u3099\u309A\uA66F-\uA672\uA674-\uA67D\uA69E\uA69F\uA6F0\uA6F1\uA802\uA806\uA80B\uA825\uA826\uA82C\uA8C4\uA8C5\uA8E0-\uA8F1\uA8FF\uA926-\uA92D\uA947-\uA951\uA980-\uA982\uA9B3\uA9B6-\uA9B9\uA9BC\uA9BD\uA9E5\uAA29-\uAA2E\uAA31\uAA32\uAA35\uAA36\uAA43\uAA4C\uAA7C\uAAB0\uAAB2-\uAAB4\uAAB7\uAAB8\uAABE\uAABF\uAAC1\uAAEC\uAAED\uAAF6\uABE5\uABE8\uABED\uFB1E\uFE00-\uFE0F\uFE20-\uFE2F\uFEFF\uFFF9-\uFFFB\u{101FD}\u{102E0}\u{10376}-\u{1037A}\u{10A01}-\u{10A03}\u{10A05}\u{10A06}\u{10A0C}-\u{10A0F}\u{10A38}-\u{10A3A}\u{10A3F}\u{10AE5}\u{10AE6}\u{10D24}-\u{10D27}\u{10D69}-\u{10D6D}\u{10EAB}\u{10EAC}\u{10EFC}-\u{10EFF}\u{10F46}-\u{10F50}\u{10F82}-\u{10F85}\u{11001}\u{11038}-\u{11046}\u{11070}\u{11073}\u{11074}\u{1107F}-\u{11081}\u{110B3}-\u{110B6}\u{110B9}\u{110BA}\u{110C2}\u{11100}-\u{11102}\u{11127}-\u{1112B}\u{1112D}-\u{11134}\u{11173}\u{11180}\u{11181}\u{111B6}-\u{111BE}\u{111C9}-\u{111CC}\u{111CF}\u{1122F}-\u{11231}\u{11234}\u{11236}\u{11237}\u{1123E}\u{11241}\u{112DF}\u{112E3}-\u{112EA}\u{11300}\u{11301}\u{1133B}\u{1133C}\u{11340}\u{11366}-\u{1136C}\u{11370}-\u{11374}\u{113BB}-\u{113C0}\u{113CE}\u{113D0}\u{113D2}\u{113E1}\u{113E2}\u{11438}-\u{1143F}\u{11442}-\u{11444}\u{11446}\u{1145E}\u{114B3}-\u{114B8}\u{114BA}\u{114BF}\u{114C0}\u{114C2}\u{114C3}\u{115B2}-\u{115B5}\u{115BC}\u{115BD}\u{115BF}\u{115C0}\u{115DC}\u{115DD}\u{11633}-\u{1163A}\u{1163D}\u{1163F}\u{11640}\u{116AB}\u{116AD}\u{116B0}-\u{116B5}\u{116B7}\u{1171D}\u{1171F}\u{11722}-\u{11725}\u{11727}-\u{1172B}\u{1182F}-\u{11837}\u{11839}\u{1183A}\u{1193B}\u{1193C}\u{1193E}\u{11943}\u{119D4}-\u{119D7}\u{119DA}\u{119DB}\u{119E0}\u{11A01}-\u{11A0A}\u{11A33}-\u{11A38}\u{11A3B}-\u{11A3E}\u{11A47}\u{11A51}-\u{11A56}\u{11A59}-\u{11A5B}\u{11A8A}-\u{11A96}\u{11A98}\u{11A99}\u{11C30}-\u{11C36}\u{11C38}-\u{11C3D}\u{11C3F}\u{11C92}-\u{11CA7}\u{11CAA}-\u{11CB0}\u{11CB2}\u{11CB3}\u{11CB5}\u{11CB6}\u{11D31}-\u{11D36}\u{11D3A}\u{11D3C}\u{11D3D}\u{11D3F}-\u{11D45}\u{11D47}\u{11D90}\u{11D91}\u{11D95}\u{11D97}\u{11EF3}\u{11EF4}\u{11F00}\u{11F01}\u{11F36}-\u{11F3A}\u{11F40}\u{11F42}\u{11F5A}\u{13430}-\u{13440}\u{13447}-\u{13455}\u{1611E}-\u{16129}\u{1612D}-\u{1612F}\u{16AF0}-\u{16AF4}\u{16B30}-\u{16B36}\u{16F4F}\u{16F8F}-\u{16F92}\u{16FE4}\u{1BC9D}\u{1BC9E}\u{1BCA0}-\u{1BCA3}\u{1CF00}-\u{1CF2D}\u{1CF30}-\u{1CF46}\u{1D167}-\u{1D169}\u{1D173}-\u{1D182}\u{1D185}-\u{1D18B}\u{1D1AA}-\u{1D1AD}\u{1D242}-\u{1D244}\u{1DA00}-\u{1DA36}\u{1DA3B}-\u{1DA6C}\u{1DA75}\u{1DA84}\u{1DA9B}-\u{1DA9F}\u{1DAA1}-\u{1DAAF}\u{1E000}-\u{1E006}\u{1E008}-\u{1E018}\u{1E01B}-\u{1E021}\u{1E023}\u{1E024}\u{1E026}-\u{1E02A}\u{1E08F}\u{1E130}-\u{1E136}\u{1E2AE}\u{1E2EC}-\u{1E2EF}\u{1E4EC}-\u{1E4EF}\u{1E5EE}\u{1E5EF}\u{1E8D0}-\u{1E8D6}\u{1E944}-\u{1E94B}\u{E0001}\u{E0020}-\u{E007F}\u{E0100}-\u{E01EF}]*[\u0620\u0622-\u063F\u0641-\u064A\u066E\u066F\u0671-\u0673\u0675-\u06D3\u06D5\u06EE\u06EF\u06FA-\u06FC\u06FF\u0710\u0712-\u072F\u074D-\u077F\u07CA-\u07EA\u0840-\u0858\u0860\u0862-\u0865\u0867-\u086A\u0870-\u0882\u0886\u0889-\u088E\u08A0-\u08AC\u08AE-\u08C8\u1807\u1820-\u1878\u1887-\u18A8\u18AA\uA840-\uA871\u{10AC0}-\u{10AC5}\u{10AC7}\u{10AC9}\u{10ACA}\u{10ACE}-\u{10AD6}\u{10AD8}-\u{10AE1}\u{10AE4}\u{10AEB}-\u{10AEF}\u{10B80}-\u{10B91}\u{10BA9}-\u{10BAE}\u{10D01}-\u{10D23}\u{10EC2}-\u{10EC4}\u{10F30}-\u{10F44}\u{10F51}-\u{10F54}\u{10F70}-\u{10F81}\u{10FB0}\u{10FB2}-\u{10FB6}\u{10FB8}-\u{10FBF}\u{10FC1}-\u{10FC4}\u{10FC9}\u{10FCA}\u{1E900}-\u{1E943}]/u;
@@ -71118,17 +72231,18 @@ var require_regexes = __commonJS({
   }
 });
 
-// node_modules/tr46/lib/mappingTable.json
+// artifacts/api-server/node_modules/tr46/lib/mappingTable.json
 var require_mappingTable = __commonJS({
-  "node_modules/tr46/lib/mappingTable.json"(exports, module) {
+  "artifacts/api-server/node_modules/tr46/lib/mappingTable.json"(exports, module) {
     module.exports = [[[0, 44], 2], [[45, 46], 2], [47, 2], [[48, 57], 2], [[58, 64], 2], [65, 1, "a"], [66, 1, "b"], [67, 1, "c"], [68, 1, "d"], [69, 1, "e"], [70, 1, "f"], [71, 1, "g"], [72, 1, "h"], [73, 1, "i"], [74, 1, "j"], [75, 1, "k"], [76, 1, "l"], [77, 1, "m"], [78, 1, "n"], [79, 1, "o"], [80, 1, "p"], [81, 1, "q"], [82, 1, "r"], [83, 1, "s"], [84, 1, "t"], [85, 1, "u"], [86, 1, "v"], [87, 1, "w"], [88, 1, "x"], [89, 1, "y"], [90, 1, "z"], [[91, 96], 2], [[97, 122], 2], [[123, 127], 2], [[128, 159], 3], [160, 1, " "], [[161, 167], 2], [168, 1, " \u0308"], [169, 2], [170, 1, "a"], [[171, 172], 2], [173, 7], [174, 2], [175, 1, " \u0304"], [[176, 177], 2], [178, 1, "2"], [179, 1, "3"], [180, 1, " \u0301"], [181, 1, "\u03BC"], [182, 2], [183, 2], [184, 1, " \u0327"], [185, 1, "1"], [186, 1, "o"], [187, 2], [188, 1, "1\u20444"], [189, 1, "1\u20442"], [190, 1, "3\u20444"], [191, 2], [192, 1, "\xE0"], [193, 1, "\xE1"], [194, 1, "\xE2"], [195, 1, "\xE3"], [196, 1, "\xE4"], [197, 1, "\xE5"], [198, 1, "\xE6"], [199, 1, "\xE7"], [200, 1, "\xE8"], [201, 1, "\xE9"], [202, 1, "\xEA"], [203, 1, "\xEB"], [204, 1, "\xEC"], [205, 1, "\xED"], [206, 1, "\xEE"], [207, 1, "\xEF"], [208, 1, "\xF0"], [209, 1, "\xF1"], [210, 1, "\xF2"], [211, 1, "\xF3"], [212, 1, "\xF4"], [213, 1, "\xF5"], [214, 1, "\xF6"], [215, 2], [216, 1, "\xF8"], [217, 1, "\xF9"], [218, 1, "\xFA"], [219, 1, "\xFB"], [220, 1, "\xFC"], [221, 1, "\xFD"], [222, 1, "\xFE"], [223, 6, "ss"], [[224, 246], 2], [247, 2], [[248, 255], 2], [256, 1, "\u0101"], [257, 2], [258, 1, "\u0103"], [259, 2], [260, 1, "\u0105"], [261, 2], [262, 1, "\u0107"], [263, 2], [264, 1, "\u0109"], [265, 2], [266, 1, "\u010B"], [267, 2], [268, 1, "\u010D"], [269, 2], [270, 1, "\u010F"], [271, 2], [272, 1, "\u0111"], [273, 2], [274, 1, "\u0113"], [275, 2], [276, 1, "\u0115"], [277, 2], [278, 1, "\u0117"], [279, 2], [280, 1, "\u0119"], [281, 2], [282, 1, "\u011B"], [283, 2], [284, 1, "\u011D"], [285, 2], [286, 1, "\u011F"], [287, 2], [288, 1, "\u0121"], [289, 2], [290, 1, "\u0123"], [291, 2], [292, 1, "\u0125"], [293, 2], [294, 1, "\u0127"], [295, 2], [296, 1, "\u0129"], [297, 2], [298, 1, "\u012B"], [299, 2], [300, 1, "\u012D"], [301, 2], [302, 1, "\u012F"], [303, 2], [304, 1, "i\u0307"], [305, 2], [[306, 307], 1, "ij"], [308, 1, "\u0135"], [309, 2], [310, 1, "\u0137"], [[311, 312], 2], [313, 1, "\u013A"], [314, 2], [315, 1, "\u013C"], [316, 2], [317, 1, "\u013E"], [318, 2], [[319, 320], 1, "l\xB7"], [321, 1, "\u0142"], [322, 2], [323, 1, "\u0144"], [324, 2], [325, 1, "\u0146"], [326, 2], [327, 1, "\u0148"], [328, 2], [329, 1, "\u02BCn"], [330, 1, "\u014B"], [331, 2], [332, 1, "\u014D"], [333, 2], [334, 1, "\u014F"], [335, 2], [336, 1, "\u0151"], [337, 2], [338, 1, "\u0153"], [339, 2], [340, 1, "\u0155"], [341, 2], [342, 1, "\u0157"], [343, 2], [344, 1, "\u0159"], [345, 2], [346, 1, "\u015B"], [347, 2], [348, 1, "\u015D"], [349, 2], [350, 1, "\u015F"], [351, 2], [352, 1, "\u0161"], [353, 2], [354, 1, "\u0163"], [355, 2], [356, 1, "\u0165"], [357, 2], [358, 1, "\u0167"], [359, 2], [360, 1, "\u0169"], [361, 2], [362, 1, "\u016B"], [363, 2], [364, 1, "\u016D"], [365, 2], [366, 1, "\u016F"], [367, 2], [368, 1, "\u0171"], [369, 2], [370, 1, "\u0173"], [371, 2], [372, 1, "\u0175"], [373, 2], [374, 1, "\u0177"], [375, 2], [376, 1, "\xFF"], [377, 1, "\u017A"], [378, 2], [379, 1, "\u017C"], [380, 2], [381, 1, "\u017E"], [382, 2], [383, 1, "s"], [384, 2], [385, 1, "\u0253"], [386, 1, "\u0183"], [387, 2], [388, 1, "\u0185"], [389, 2], [390, 1, "\u0254"], [391, 1, "\u0188"], [392, 2], [393, 1, "\u0256"], [394, 1, "\u0257"], [395, 1, "\u018C"], [[396, 397], 2], [398, 1, "\u01DD"], [399, 1, "\u0259"], [400, 1, "\u025B"], [401, 1, "\u0192"], [402, 2], [403, 1, "\u0260"], [404, 1, "\u0263"], [405, 2], [406, 1, "\u0269"], [407, 1, "\u0268"], [408, 1, "\u0199"], [[409, 411], 2], [412, 1, "\u026F"], [413, 1, "\u0272"], [414, 2], [415, 1, "\u0275"], [416, 1, "\u01A1"], [417, 2], [418, 1, "\u01A3"], [419, 2], [420, 1, "\u01A5"], [421, 2], [422, 1, "\u0280"], [423, 1, "\u01A8"], [424, 2], [425, 1, "\u0283"], [[426, 427], 2], [428, 1, "\u01AD"], [429, 2], [430, 1, "\u0288"], [431, 1, "\u01B0"], [432, 2], [433, 1, "\u028A"], [434, 1, "\u028B"], [435, 1, "\u01B4"], [436, 2], [437, 1, "\u01B6"], [438, 2], [439, 1, "\u0292"], [440, 1, "\u01B9"], [[441, 443], 2], [444, 1, "\u01BD"], [[445, 451], 2], [[452, 454], 1, "d\u017E"], [[455, 457], 1, "lj"], [[458, 460], 1, "nj"], [461, 1, "\u01CE"], [462, 2], [463, 1, "\u01D0"], [464, 2], [465, 1, "\u01D2"], [466, 2], [467, 1, "\u01D4"], [468, 2], [469, 1, "\u01D6"], [470, 2], [471, 1, "\u01D8"], [472, 2], [473, 1, "\u01DA"], [474, 2], [475, 1, "\u01DC"], [[476, 477], 2], [478, 1, "\u01DF"], [479, 2], [480, 1, "\u01E1"], [481, 2], [482, 1, "\u01E3"], [483, 2], [484, 1, "\u01E5"], [485, 2], [486, 1, "\u01E7"], [487, 2], [488, 1, "\u01E9"], [489, 2], [490, 1, "\u01EB"], [491, 2], [492, 1, "\u01ED"], [493, 2], [494, 1, "\u01EF"], [[495, 496], 2], [[497, 499], 1, "dz"], [500, 1, "\u01F5"], [501, 2], [502, 1, "\u0195"], [503, 1, "\u01BF"], [504, 1, "\u01F9"], [505, 2], [506, 1, "\u01FB"], [507, 2], [508, 1, "\u01FD"], [509, 2], [510, 1, "\u01FF"], [511, 2], [512, 1, "\u0201"], [513, 2], [514, 1, "\u0203"], [515, 2], [516, 1, "\u0205"], [517, 2], [518, 1, "\u0207"], [519, 2], [520, 1, "\u0209"], [521, 2], [522, 1, "\u020B"], [523, 2], [524, 1, "\u020D"], [525, 2], [526, 1, "\u020F"], [527, 2], [528, 1, "\u0211"], [529, 2], [530, 1, "\u0213"], [531, 2], [532, 1, "\u0215"], [533, 2], [534, 1, "\u0217"], [535, 2], [536, 1, "\u0219"], [537, 2], [538, 1, "\u021B"], [539, 2], [540, 1, "\u021D"], [541, 2], [542, 1, "\u021F"], [543, 2], [544, 1, "\u019E"], [545, 2], [546, 1, "\u0223"], [547, 2], [548, 1, "\u0225"], [549, 2], [550, 1, "\u0227"], [551, 2], [552, 1, "\u0229"], [553, 2], [554, 1, "\u022B"], [555, 2], [556, 1, "\u022D"], [557, 2], [558, 1, "\u022F"], [559, 2], [560, 1, "\u0231"], [561, 2], [562, 1, "\u0233"], [563, 2], [[564, 566], 2], [[567, 569], 2], [570, 1, "\u2C65"], [571, 1, "\u023C"], [572, 2], [573, 1, "\u019A"], [574, 1, "\u2C66"], [[575, 576], 2], [577, 1, "\u0242"], [578, 2], [579, 1, "\u0180"], [580, 1, "\u0289"], [581, 1, "\u028C"], [582, 1, "\u0247"], [583, 2], [584, 1, "\u0249"], [585, 2], [586, 1, "\u024B"], [587, 2], [588, 1, "\u024D"], [589, 2], [590, 1, "\u024F"], [591, 2], [[592, 680], 2], [[681, 685], 2], [[686, 687], 2], [688, 1, "h"], [689, 1, "\u0266"], [690, 1, "j"], [691, 1, "r"], [692, 1, "\u0279"], [693, 1, "\u027B"], [694, 1, "\u0281"], [695, 1, "w"], [696, 1, "y"], [[697, 705], 2], [[706, 709], 2], [[710, 721], 2], [[722, 727], 2], [728, 1, " \u0306"], [729, 1, " \u0307"], [730, 1, " \u030A"], [731, 1, " \u0328"], [732, 1, " \u0303"], [733, 1, " \u030B"], [734, 2], [735, 2], [736, 1, "\u0263"], [737, 1, "l"], [738, 1, "s"], [739, 1, "x"], [740, 1, "\u0295"], [[741, 745], 2], [[746, 747], 2], [748, 2], [749, 2], [750, 2], [[751, 767], 2], [[768, 831], 2], [832, 1, "\u0300"], [833, 1, "\u0301"], [834, 2], [835, 1, "\u0313"], [836, 1, "\u0308\u0301"], [837, 1, "\u03B9"], [[838, 846], 2], [847, 7], [[848, 855], 2], [[856, 860], 2], [[861, 863], 2], [[864, 865], 2], [866, 2], [[867, 879], 2], [880, 1, "\u0371"], [881, 2], [882, 1, "\u0373"], [883, 2], [884, 1, "\u02B9"], [885, 2], [886, 1, "\u0377"], [887, 2], [[888, 889], 3], [890, 1, " \u03B9"], [[891, 893], 2], [894, 1, ";"], [895, 1, "\u03F3"], [[896, 899], 3], [900, 1, " \u0301"], [901, 1, " \u0308\u0301"], [902, 1, "\u03AC"], [903, 1, "\xB7"], [904, 1, "\u03AD"], [905, 1, "\u03AE"], [906, 1, "\u03AF"], [907, 3], [908, 1, "\u03CC"], [909, 3], [910, 1, "\u03CD"], [911, 1, "\u03CE"], [912, 2], [913, 1, "\u03B1"], [914, 1, "\u03B2"], [915, 1, "\u03B3"], [916, 1, "\u03B4"], [917, 1, "\u03B5"], [918, 1, "\u03B6"], [919, 1, "\u03B7"], [920, 1, "\u03B8"], [921, 1, "\u03B9"], [922, 1, "\u03BA"], [923, 1, "\u03BB"], [924, 1, "\u03BC"], [925, 1, "\u03BD"], [926, 1, "\u03BE"], [927, 1, "\u03BF"], [928, 1, "\u03C0"], [929, 1, "\u03C1"], [930, 3], [931, 1, "\u03C3"], [932, 1, "\u03C4"], [933, 1, "\u03C5"], [934, 1, "\u03C6"], [935, 1, "\u03C7"], [936, 1, "\u03C8"], [937, 1, "\u03C9"], [938, 1, "\u03CA"], [939, 1, "\u03CB"], [[940, 961], 2], [962, 6, "\u03C3"], [[963, 974], 2], [975, 1, "\u03D7"], [976, 1, "\u03B2"], [977, 1, "\u03B8"], [978, 1, "\u03C5"], [979, 1, "\u03CD"], [980, 1, "\u03CB"], [981, 1, "\u03C6"], [982, 1, "\u03C0"], [983, 2], [984, 1, "\u03D9"], [985, 2], [986, 1, "\u03DB"], [987, 2], [988, 1, "\u03DD"], [989, 2], [990, 1, "\u03DF"], [991, 2], [992, 1, "\u03E1"], [993, 2], [994, 1, "\u03E3"], [995, 2], [996, 1, "\u03E5"], [997, 2], [998, 1, "\u03E7"], [999, 2], [1e3, 1, "\u03E9"], [1001, 2], [1002, 1, "\u03EB"], [1003, 2], [1004, 1, "\u03ED"], [1005, 2], [1006, 1, "\u03EF"], [1007, 2], [1008, 1, "\u03BA"], [1009, 1, "\u03C1"], [1010, 1, "\u03C3"], [1011, 2], [1012, 1, "\u03B8"], [1013, 1, "\u03B5"], [1014, 2], [1015, 1, "\u03F8"], [1016, 2], [1017, 1, "\u03C3"], [1018, 1, "\u03FB"], [1019, 2], [1020, 2], [1021, 1, "\u037B"], [1022, 1, "\u037C"], [1023, 1, "\u037D"], [1024, 1, "\u0450"], [1025, 1, "\u0451"], [1026, 1, "\u0452"], [1027, 1, "\u0453"], [1028, 1, "\u0454"], [1029, 1, "\u0455"], [1030, 1, "\u0456"], [1031, 1, "\u0457"], [1032, 1, "\u0458"], [1033, 1, "\u0459"], [1034, 1, "\u045A"], [1035, 1, "\u045B"], [1036, 1, "\u045C"], [1037, 1, "\u045D"], [1038, 1, "\u045E"], [1039, 1, "\u045F"], [1040, 1, "\u0430"], [1041, 1, "\u0431"], [1042, 1, "\u0432"], [1043, 1, "\u0433"], [1044, 1, "\u0434"], [1045, 1, "\u0435"], [1046, 1, "\u0436"], [1047, 1, "\u0437"], [1048, 1, "\u0438"], [1049, 1, "\u0439"], [1050, 1, "\u043A"], [1051, 1, "\u043B"], [1052, 1, "\u043C"], [1053, 1, "\u043D"], [1054, 1, "\u043E"], [1055, 1, "\u043F"], [1056, 1, "\u0440"], [1057, 1, "\u0441"], [1058, 1, "\u0442"], [1059, 1, "\u0443"], [1060, 1, "\u0444"], [1061, 1, "\u0445"], [1062, 1, "\u0446"], [1063, 1, "\u0447"], [1064, 1, "\u0448"], [1065, 1, "\u0449"], [1066, 1, "\u044A"], [1067, 1, "\u044B"], [1068, 1, "\u044C"], [1069, 1, "\u044D"], [1070, 1, "\u044E"], [1071, 1, "\u044F"], [[1072, 1103], 2], [1104, 2], [[1105, 1116], 2], [1117, 2], [[1118, 1119], 2], [1120, 1, "\u0461"], [1121, 2], [1122, 1, "\u0463"], [1123, 2], [1124, 1, "\u0465"], [1125, 2], [1126, 1, "\u0467"], [1127, 2], [1128, 1, "\u0469"], [1129, 2], [1130, 1, "\u046B"], [1131, 2], [1132, 1, "\u046D"], [1133, 2], [1134, 1, "\u046F"], [1135, 2], [1136, 1, "\u0471"], [1137, 2], [1138, 1, "\u0473"], [1139, 2], [1140, 1, "\u0475"], [1141, 2], [1142, 1, "\u0477"], [1143, 2], [1144, 1, "\u0479"], [1145, 2], [1146, 1, "\u047B"], [1147, 2], [1148, 1, "\u047D"], [1149, 2], [1150, 1, "\u047F"], [1151, 2], [1152, 1, "\u0481"], [1153, 2], [1154, 2], [[1155, 1158], 2], [1159, 2], [[1160, 1161], 2], [1162, 1, "\u048B"], [1163, 2], [1164, 1, "\u048D"], [1165, 2], [1166, 1, "\u048F"], [1167, 2], [1168, 1, "\u0491"], [1169, 2], [1170, 1, "\u0493"], [1171, 2], [1172, 1, "\u0495"], [1173, 2], [1174, 1, "\u0497"], [1175, 2], [1176, 1, "\u0499"], [1177, 2], [1178, 1, "\u049B"], [1179, 2], [1180, 1, "\u049D"], [1181, 2], [1182, 1, "\u049F"], [1183, 2], [1184, 1, "\u04A1"], [1185, 2], [1186, 1, "\u04A3"], [1187, 2], [1188, 1, "\u04A5"], [1189, 2], [1190, 1, "\u04A7"], [1191, 2], [1192, 1, "\u04A9"], [1193, 2], [1194, 1, "\u04AB"], [1195, 2], [1196, 1, "\u04AD"], [1197, 2], [1198, 1, "\u04AF"], [1199, 2], [1200, 1, "\u04B1"], [1201, 2], [1202, 1, "\u04B3"], [1203, 2], [1204, 1, "\u04B5"], [1205, 2], [1206, 1, "\u04B7"], [1207, 2], [1208, 1, "\u04B9"], [1209, 2], [1210, 1, "\u04BB"], [1211, 2], [1212, 1, "\u04BD"], [1213, 2], [1214, 1, "\u04BF"], [1215, 2], [1216, 1, "\u04CF"], [1217, 1, "\u04C2"], [1218, 2], [1219, 1, "\u04C4"], [1220, 2], [1221, 1, "\u04C6"], [1222, 2], [1223, 1, "\u04C8"], [1224, 2], [1225, 1, "\u04CA"], [1226, 2], [1227, 1, "\u04CC"], [1228, 2], [1229, 1, "\u04CE"], [1230, 2], [1231, 2], [1232, 1, "\u04D1"], [1233, 2], [1234, 1, "\u04D3"], [1235, 2], [1236, 1, "\u04D5"], [1237, 2], [1238, 1, "\u04D7"], [1239, 2], [1240, 1, "\u04D9"], [1241, 2], [1242, 1, "\u04DB"], [1243, 2], [1244, 1, "\u04DD"], [1245, 2], [1246, 1, "\u04DF"], [1247, 2], [1248, 1, "\u04E1"], [1249, 2], [1250, 1, "\u04E3"], [1251, 2], [1252, 1, "\u04E5"], [1253, 2], [1254, 1, "\u04E7"], [1255, 2], [1256, 1, "\u04E9"], [1257, 2], [1258, 1, "\u04EB"], [1259, 2], [1260, 1, "\u04ED"], [1261, 2], [1262, 1, "\u04EF"], [1263, 2], [1264, 1, "\u04F1"], [1265, 2], [1266, 1, "\u04F3"], [1267, 2], [1268, 1, "\u04F5"], [1269, 2], [1270, 1, "\u04F7"], [1271, 2], [1272, 1, "\u04F9"], [1273, 2], [1274, 1, "\u04FB"], [1275, 2], [1276, 1, "\u04FD"], [1277, 2], [1278, 1, "\u04FF"], [1279, 2], [1280, 1, "\u0501"], [1281, 2], [1282, 1, "\u0503"], [1283, 2], [1284, 1, "\u0505"], [1285, 2], [1286, 1, "\u0507"], [1287, 2], [1288, 1, "\u0509"], [1289, 2], [1290, 1, "\u050B"], [1291, 2], [1292, 1, "\u050D"], [1293, 2], [1294, 1, "\u050F"], [1295, 2], [1296, 1, "\u0511"], [1297, 2], [1298, 1, "\u0513"], [1299, 2], [1300, 1, "\u0515"], [1301, 2], [1302, 1, "\u0517"], [1303, 2], [1304, 1, "\u0519"], [1305, 2], [1306, 1, "\u051B"], [1307, 2], [1308, 1, "\u051D"], [1309, 2], [1310, 1, "\u051F"], [1311, 2], [1312, 1, "\u0521"], [1313, 2], [1314, 1, "\u0523"], [1315, 2], [1316, 1, "\u0525"], [1317, 2], [1318, 1, "\u0527"], [1319, 2], [1320, 1, "\u0529"], [1321, 2], [1322, 1, "\u052B"], [1323, 2], [1324, 1, "\u052D"], [1325, 2], [1326, 1, "\u052F"], [1327, 2], [1328, 3], [1329, 1, "\u0561"], [1330, 1, "\u0562"], [1331, 1, "\u0563"], [1332, 1, "\u0564"], [1333, 1, "\u0565"], [1334, 1, "\u0566"], [1335, 1, "\u0567"], [1336, 1, "\u0568"], [1337, 1, "\u0569"], [1338, 1, "\u056A"], [1339, 1, "\u056B"], [1340, 1, "\u056C"], [1341, 1, "\u056D"], [1342, 1, "\u056E"], [1343, 1, "\u056F"], [1344, 1, "\u0570"], [1345, 1, "\u0571"], [1346, 1, "\u0572"], [1347, 1, "\u0573"], [1348, 1, "\u0574"], [1349, 1, "\u0575"], [1350, 1, "\u0576"], [1351, 1, "\u0577"], [1352, 1, "\u0578"], [1353, 1, "\u0579"], [1354, 1, "\u057A"], [1355, 1, "\u057B"], [1356, 1, "\u057C"], [1357, 1, "\u057D"], [1358, 1, "\u057E"], [1359, 1, "\u057F"], [1360, 1, "\u0580"], [1361, 1, "\u0581"], [1362, 1, "\u0582"], [1363, 1, "\u0583"], [1364, 1, "\u0584"], [1365, 1, "\u0585"], [1366, 1, "\u0586"], [[1367, 1368], 3], [1369, 2], [[1370, 1375], 2], [1376, 2], [[1377, 1414], 2], [1415, 1, "\u0565\u0582"], [1416, 2], [1417, 2], [1418, 2], [[1419, 1420], 3], [[1421, 1422], 2], [1423, 2], [1424, 3], [[1425, 1441], 2], [1442, 2], [[1443, 1455], 2], [[1456, 1465], 2], [1466, 2], [[1467, 1469], 2], [1470, 2], [1471, 2], [1472, 2], [[1473, 1474], 2], [1475, 2], [1476, 2], [1477, 2], [1478, 2], [1479, 2], [[1480, 1487], 3], [[1488, 1514], 2], [[1515, 1518], 3], [1519, 2], [[1520, 1524], 2], [[1525, 1535], 3], [[1536, 1539], 3], [1540, 3], [1541, 3], [[1542, 1546], 2], [1547, 2], [1548, 2], [[1549, 1551], 2], [[1552, 1557], 2], [[1558, 1562], 2], [1563, 2], [1564, 3], [1565, 2], [1566, 2], [1567, 2], [1568, 2], [[1569, 1594], 2], [[1595, 1599], 2], [1600, 2], [[1601, 1618], 2], [[1619, 1621], 2], [[1622, 1624], 2], [[1625, 1630], 2], [1631, 2], [[1632, 1641], 2], [[1642, 1645], 2], [[1646, 1647], 2], [[1648, 1652], 2], [1653, 1, "\u0627\u0674"], [1654, 1, "\u0648\u0674"], [1655, 1, "\u06C7\u0674"], [1656, 1, "\u064A\u0674"], [[1657, 1719], 2], [[1720, 1721], 2], [[1722, 1726], 2], [1727, 2], [[1728, 1742], 2], [1743, 2], [[1744, 1747], 2], [1748, 2], [[1749, 1756], 2], [1757, 3], [1758, 2], [[1759, 1768], 2], [1769, 2], [[1770, 1773], 2], [[1774, 1775], 2], [[1776, 1785], 2], [[1786, 1790], 2], [1791, 2], [[1792, 1805], 2], [1806, 3], [1807, 3], [[1808, 1836], 2], [[1837, 1839], 2], [[1840, 1866], 2], [[1867, 1868], 3], [[1869, 1871], 2], [[1872, 1901], 2], [[1902, 1919], 2], [[1920, 1968], 2], [1969, 2], [[1970, 1983], 3], [[1984, 2037], 2], [[2038, 2042], 2], [[2043, 2044], 3], [2045, 2], [[2046, 2047], 2], [[2048, 2093], 2], [[2094, 2095], 3], [[2096, 2110], 2], [2111, 3], [[2112, 2139], 2], [[2140, 2141], 3], [2142, 2], [2143, 3], [[2144, 2154], 2], [[2155, 2159], 3], [[2160, 2183], 2], [2184, 2], [[2185, 2190], 2], [2191, 3], [[2192, 2193], 3], [[2194, 2198], 3], [2199, 2], [[2200, 2207], 2], [2208, 2], [2209, 2], [[2210, 2220], 2], [[2221, 2226], 2], [[2227, 2228], 2], [2229, 2], [[2230, 2237], 2], [[2238, 2247], 2], [[2248, 2258], 2], [2259, 2], [[2260, 2273], 2], [2274, 3], [2275, 2], [[2276, 2302], 2], [2303, 2], [2304, 2], [[2305, 2307], 2], [2308, 2], [[2309, 2361], 2], [[2362, 2363], 2], [[2364, 2381], 2], [2382, 2], [2383, 2], [[2384, 2388], 2], [2389, 2], [[2390, 2391], 2], [2392, 1, "\u0915\u093C"], [2393, 1, "\u0916\u093C"], [2394, 1, "\u0917\u093C"], [2395, 1, "\u091C\u093C"], [2396, 1, "\u0921\u093C"], [2397, 1, "\u0922\u093C"], [2398, 1, "\u092B\u093C"], [2399, 1, "\u092F\u093C"], [[2400, 2403], 2], [[2404, 2405], 2], [[2406, 2415], 2], [2416, 2], [[2417, 2418], 2], [[2419, 2423], 2], [2424, 2], [[2425, 2426], 2], [[2427, 2428], 2], [2429, 2], [[2430, 2431], 2], [2432, 2], [[2433, 2435], 2], [2436, 3], [[2437, 2444], 2], [[2445, 2446], 3], [[2447, 2448], 2], [[2449, 2450], 3], [[2451, 2472], 2], [2473, 3], [[2474, 2480], 2], [2481, 3], [2482, 2], [[2483, 2485], 3], [[2486, 2489], 2], [[2490, 2491], 3], [2492, 2], [2493, 2], [[2494, 2500], 2], [[2501, 2502], 3], [[2503, 2504], 2], [[2505, 2506], 3], [[2507, 2509], 2], [2510, 2], [[2511, 2518], 3], [2519, 2], [[2520, 2523], 3], [2524, 1, "\u09A1\u09BC"], [2525, 1, "\u09A2\u09BC"], [2526, 3], [2527, 1, "\u09AF\u09BC"], [[2528, 2531], 2], [[2532, 2533], 3], [[2534, 2545], 2], [[2546, 2554], 2], [2555, 2], [2556, 2], [2557, 2], [2558, 2], [[2559, 2560], 3], [2561, 2], [2562, 2], [2563, 2], [2564, 3], [[2565, 2570], 2], [[2571, 2574], 3], [[2575, 2576], 2], [[2577, 2578], 3], [[2579, 2600], 2], [2601, 3], [[2602, 2608], 2], [2609, 3], [2610, 2], [2611, 1, "\u0A32\u0A3C"], [2612, 3], [2613, 2], [2614, 1, "\u0A38\u0A3C"], [2615, 3], [[2616, 2617], 2], [[2618, 2619], 3], [2620, 2], [2621, 3], [[2622, 2626], 2], [[2627, 2630], 3], [[2631, 2632], 2], [[2633, 2634], 3], [[2635, 2637], 2], [[2638, 2640], 3], [2641, 2], [[2642, 2648], 3], [2649, 1, "\u0A16\u0A3C"], [2650, 1, "\u0A17\u0A3C"], [2651, 1, "\u0A1C\u0A3C"], [2652, 2], [2653, 3], [2654, 1, "\u0A2B\u0A3C"], [[2655, 2661], 3], [[2662, 2676], 2], [2677, 2], [2678, 2], [[2679, 2688], 3], [[2689, 2691], 2], [2692, 3], [[2693, 2699], 2], [2700, 2], [2701, 2], [2702, 3], [[2703, 2705], 2], [2706, 3], [[2707, 2728], 2], [2729, 3], [[2730, 2736], 2], [2737, 3], [[2738, 2739], 2], [2740, 3], [[2741, 2745], 2], [[2746, 2747], 3], [[2748, 2757], 2], [2758, 3], [[2759, 2761], 2], [2762, 3], [[2763, 2765], 2], [[2766, 2767], 3], [2768, 2], [[2769, 2783], 3], [2784, 2], [[2785, 2787], 2], [[2788, 2789], 3], [[2790, 2799], 2], [2800, 2], [2801, 2], [[2802, 2808], 3], [2809, 2], [[2810, 2815], 2], [2816, 3], [[2817, 2819], 2], [2820, 3], [[2821, 2828], 2], [[2829, 2830], 3], [[2831, 2832], 2], [[2833, 2834], 3], [[2835, 2856], 2], [2857, 3], [[2858, 2864], 2], [2865, 3], [[2866, 2867], 2], [2868, 3], [2869, 2], [[2870, 2873], 2], [[2874, 2875], 3], [[2876, 2883], 2], [2884, 2], [[2885, 2886], 3], [[2887, 2888], 2], [[2889, 2890], 3], [[2891, 2893], 2], [[2894, 2900], 3], [2901, 2], [[2902, 2903], 2], [[2904, 2907], 3], [2908, 1, "\u0B21\u0B3C"], [2909, 1, "\u0B22\u0B3C"], [2910, 3], [[2911, 2913], 2], [[2914, 2915], 2], [[2916, 2917], 3], [[2918, 2927], 2], [2928, 2], [2929, 2], [[2930, 2935], 2], [[2936, 2945], 3], [[2946, 2947], 2], [2948, 3], [[2949, 2954], 2], [[2955, 2957], 3], [[2958, 2960], 2], [2961, 3], [[2962, 2965], 2], [[2966, 2968], 3], [[2969, 2970], 2], [2971, 3], [2972, 2], [2973, 3], [[2974, 2975], 2], [[2976, 2978], 3], [[2979, 2980], 2], [[2981, 2983], 3], [[2984, 2986], 2], [[2987, 2989], 3], [[2990, 2997], 2], [2998, 2], [[2999, 3001], 2], [[3002, 3005], 3], [[3006, 3010], 2], [[3011, 3013], 3], [[3014, 3016], 2], [3017, 3], [[3018, 3021], 2], [[3022, 3023], 3], [3024, 2], [[3025, 3030], 3], [3031, 2], [[3032, 3045], 3], [3046, 2], [[3047, 3055], 2], [[3056, 3058], 2], [[3059, 3066], 2], [[3067, 3071], 3], [3072, 2], [[3073, 3075], 2], [3076, 2], [[3077, 3084], 2], [3085, 3], [[3086, 3088], 2], [3089, 3], [[3090, 3112], 2], [3113, 3], [[3114, 3123], 2], [3124, 2], [[3125, 3129], 2], [[3130, 3131], 3], [3132, 2], [3133, 2], [[3134, 3140], 2], [3141, 3], [[3142, 3144], 2], [3145, 3], [[3146, 3149], 2], [[3150, 3156], 3], [[3157, 3158], 2], [3159, 3], [[3160, 3161], 2], [3162, 2], [[3163, 3164], 3], [3165, 2], [[3166, 3167], 3], [[3168, 3169], 2], [[3170, 3171], 2], [[3172, 3173], 3], [[3174, 3183], 2], [[3184, 3190], 3], [3191, 2], [[3192, 3199], 2], [3200, 2], [3201, 2], [[3202, 3203], 2], [3204, 2], [[3205, 3212], 2], [3213, 3], [[3214, 3216], 2], [3217, 3], [[3218, 3240], 2], [3241, 3], [[3242, 3251], 2], [3252, 3], [[3253, 3257], 2], [[3258, 3259], 3], [[3260, 3261], 2], [[3262, 3268], 2], [3269, 3], [[3270, 3272], 2], [3273, 3], [[3274, 3277], 2], [[3278, 3284], 3], [[3285, 3286], 2], [[3287, 3292], 3], [3293, 2], [3294, 2], [3295, 3], [[3296, 3297], 2], [[3298, 3299], 2], [[3300, 3301], 3], [[3302, 3311], 2], [3312, 3], [[3313, 3314], 2], [3315, 2], [[3316, 3327], 3], [3328, 2], [3329, 2], [[3330, 3331], 2], [3332, 2], [[3333, 3340], 2], [3341, 3], [[3342, 3344], 2], [3345, 3], [[3346, 3368], 2], [3369, 2], [[3370, 3385], 2], [3386, 2], [[3387, 3388], 2], [3389, 2], [[3390, 3395], 2], [3396, 2], [3397, 3], [[3398, 3400], 2], [3401, 3], [[3402, 3405], 2], [3406, 2], [3407, 2], [[3408, 3411], 3], [[3412, 3414], 2], [3415, 2], [[3416, 3422], 2], [3423, 2], [[3424, 3425], 2], [[3426, 3427], 2], [[3428, 3429], 3], [[3430, 3439], 2], [[3440, 3445], 2], [[3446, 3448], 2], [3449, 2], [[3450, 3455], 2], [3456, 3], [3457, 2], [[3458, 3459], 2], [3460, 3], [[3461, 3478], 2], [[3479, 3481], 3], [[3482, 3505], 2], [3506, 3], [[3507, 3515], 2], [3516, 3], [3517, 2], [[3518, 3519], 3], [[3520, 3526], 2], [[3527, 3529], 3], [3530, 2], [[3531, 3534], 3], [[3535, 3540], 2], [3541, 3], [3542, 2], [3543, 3], [[3544, 3551], 2], [[3552, 3557], 3], [[3558, 3567], 2], [[3568, 3569], 3], [[3570, 3571], 2], [3572, 2], [[3573, 3584], 3], [[3585, 3634], 2], [3635, 1, "\u0E4D\u0E32"], [[3636, 3642], 2], [[3643, 3646], 3], [3647, 2], [[3648, 3662], 2], [3663, 2], [[3664, 3673], 2], [[3674, 3675], 2], [[3676, 3712], 3], [[3713, 3714], 2], [3715, 3], [3716, 2], [3717, 3], [3718, 2], [[3719, 3720], 2], [3721, 2], [3722, 2], [3723, 3], [3724, 2], [3725, 2], [[3726, 3731], 2], [[3732, 3735], 2], [3736, 2], [[3737, 3743], 2], [3744, 2], [[3745, 3747], 2], [3748, 3], [3749, 2], [3750, 3], [3751, 2], [[3752, 3753], 2], [[3754, 3755], 2], [3756, 2], [[3757, 3762], 2], [3763, 1, "\u0ECD\u0EB2"], [[3764, 3769], 2], [3770, 2], [[3771, 3773], 2], [[3774, 3775], 3], [[3776, 3780], 2], [3781, 3], [3782, 2], [3783, 3], [[3784, 3789], 2], [3790, 2], [3791, 3], [[3792, 3801], 2], [[3802, 3803], 3], [3804, 1, "\u0EAB\u0E99"], [3805, 1, "\u0EAB\u0EA1"], [[3806, 3807], 2], [[3808, 3839], 3], [3840, 2], [[3841, 3850], 2], [3851, 2], [3852, 1, "\u0F0B"], [[3853, 3863], 2], [[3864, 3865], 2], [[3866, 3871], 2], [[3872, 3881], 2], [[3882, 3892], 2], [3893, 2], [3894, 2], [3895, 2], [3896, 2], [3897, 2], [[3898, 3901], 2], [[3902, 3906], 2], [3907, 1, "\u0F42\u0FB7"], [[3908, 3911], 2], [3912, 3], [[3913, 3916], 2], [3917, 1, "\u0F4C\u0FB7"], [[3918, 3921], 2], [3922, 1, "\u0F51\u0FB7"], [[3923, 3926], 2], [3927, 1, "\u0F56\u0FB7"], [[3928, 3931], 2], [3932, 1, "\u0F5B\u0FB7"], [[3933, 3944], 2], [3945, 1, "\u0F40\u0FB5"], [3946, 2], [[3947, 3948], 2], [[3949, 3952], 3], [[3953, 3954], 2], [3955, 1, "\u0F71\u0F72"], [3956, 2], [3957, 1, "\u0F71\u0F74"], [3958, 1, "\u0FB2\u0F80"], [3959, 1, "\u0FB2\u0F71\u0F80"], [3960, 1, "\u0FB3\u0F80"], [3961, 1, "\u0FB3\u0F71\u0F80"], [[3962, 3968], 2], [3969, 1, "\u0F71\u0F80"], [[3970, 3972], 2], [3973, 2], [[3974, 3979], 2], [[3980, 3983], 2], [[3984, 3986], 2], [3987, 1, "\u0F92\u0FB7"], [[3988, 3989], 2], [3990, 2], [3991, 2], [3992, 3], [[3993, 3996], 2], [3997, 1, "\u0F9C\u0FB7"], [[3998, 4001], 2], [4002, 1, "\u0FA1\u0FB7"], [[4003, 4006], 2], [4007, 1, "\u0FA6\u0FB7"], [[4008, 4011], 2], [4012, 1, "\u0FAB\u0FB7"], [4013, 2], [[4014, 4016], 2], [[4017, 4023], 2], [4024, 2], [4025, 1, "\u0F90\u0FB5"], [[4026, 4028], 2], [4029, 3], [[4030, 4037], 2], [4038, 2], [[4039, 4044], 2], [4045, 3], [4046, 2], [4047, 2], [[4048, 4049], 2], [[4050, 4052], 2], [[4053, 4056], 2], [[4057, 4058], 2], [[4059, 4095], 3], [[4096, 4129], 2], [4130, 2], [[4131, 4135], 2], [4136, 2], [[4137, 4138], 2], [4139, 2], [[4140, 4146], 2], [[4147, 4149], 2], [[4150, 4153], 2], [[4154, 4159], 2], [[4160, 4169], 2], [[4170, 4175], 2], [[4176, 4185], 2], [[4186, 4249], 2], [[4250, 4253], 2], [[4254, 4255], 2], [4256, 1, "\u2D00"], [4257, 1, "\u2D01"], [4258, 1, "\u2D02"], [4259, 1, "\u2D03"], [4260, 1, "\u2D04"], [4261, 1, "\u2D05"], [4262, 1, "\u2D06"], [4263, 1, "\u2D07"], [4264, 1, "\u2D08"], [4265, 1, "\u2D09"], [4266, 1, "\u2D0A"], [4267, 1, "\u2D0B"], [4268, 1, "\u2D0C"], [4269, 1, "\u2D0D"], [4270, 1, "\u2D0E"], [4271, 1, "\u2D0F"], [4272, 1, "\u2D10"], [4273, 1, "\u2D11"], [4274, 1, "\u2D12"], [4275, 1, "\u2D13"], [4276, 1, "\u2D14"], [4277, 1, "\u2D15"], [4278, 1, "\u2D16"], [4279, 1, "\u2D17"], [4280, 1, "\u2D18"], [4281, 1, "\u2D19"], [4282, 1, "\u2D1A"], [4283, 1, "\u2D1B"], [4284, 1, "\u2D1C"], [4285, 1, "\u2D1D"], [4286, 1, "\u2D1E"], [4287, 1, "\u2D1F"], [4288, 1, "\u2D20"], [4289, 1, "\u2D21"], [4290, 1, "\u2D22"], [4291, 1, "\u2D23"], [4292, 1, "\u2D24"], [4293, 1, "\u2D25"], [4294, 3], [4295, 1, "\u2D27"], [[4296, 4300], 3], [4301, 1, "\u2D2D"], [[4302, 4303], 3], [[4304, 4342], 2], [[4343, 4344], 2], [[4345, 4346], 2], [4347, 2], [4348, 1, "\u10DC"], [[4349, 4351], 2], [[4352, 4441], 2], [[4442, 4446], 2], [[4447, 4448], 7], [[4449, 4514], 2], [[4515, 4519], 2], [[4520, 4601], 2], [[4602, 4607], 2], [[4608, 4614], 2], [4615, 2], [[4616, 4678], 2], [4679, 2], [4680, 2], [4681, 3], [[4682, 4685], 2], [[4686, 4687], 3], [[4688, 4694], 2], [4695, 3], [4696, 2], [4697, 3], [[4698, 4701], 2], [[4702, 4703], 3], [[4704, 4742], 2], [4743, 2], [4744, 2], [4745, 3], [[4746, 4749], 2], [[4750, 4751], 3], [[4752, 4782], 2], [4783, 2], [4784, 2], [4785, 3], [[4786, 4789], 2], [[4790, 4791], 3], [[4792, 4798], 2], [4799, 3], [4800, 2], [4801, 3], [[4802, 4805], 2], [[4806, 4807], 3], [[4808, 4814], 2], [4815, 2], [[4816, 4822], 2], [4823, 3], [[4824, 4846], 2], [4847, 2], [[4848, 4878], 2], [4879, 2], [4880, 2], [4881, 3], [[4882, 4885], 2], [[4886, 4887], 3], [[4888, 4894], 2], [4895, 2], [[4896, 4934], 2], [4935, 2], [[4936, 4954], 2], [[4955, 4956], 3], [[4957, 4958], 2], [4959, 2], [4960, 2], [[4961, 4988], 2], [[4989, 4991], 3], [[4992, 5007], 2], [[5008, 5017], 2], [[5018, 5023], 3], [[5024, 5108], 2], [5109, 2], [[5110, 5111], 3], [5112, 1, "\u13F0"], [5113, 1, "\u13F1"], [5114, 1, "\u13F2"], [5115, 1, "\u13F3"], [5116, 1, "\u13F4"], [5117, 1, "\u13F5"], [[5118, 5119], 3], [5120, 2], [[5121, 5740], 2], [[5741, 5742], 2], [[5743, 5750], 2], [[5751, 5759], 2], [5760, 3], [[5761, 5786], 2], [[5787, 5788], 2], [[5789, 5791], 3], [[5792, 5866], 2], [[5867, 5872], 2], [[5873, 5880], 2], [[5881, 5887], 3], [[5888, 5900], 2], [5901, 2], [[5902, 5908], 2], [5909, 2], [[5910, 5918], 3], [5919, 2], [[5920, 5940], 2], [[5941, 5942], 2], [[5943, 5951], 3], [[5952, 5971], 2], [[5972, 5983], 3], [[5984, 5996], 2], [5997, 3], [[5998, 6e3], 2], [6001, 3], [[6002, 6003], 2], [[6004, 6015], 3], [[6016, 6067], 2], [[6068, 6069], 7], [[6070, 6099], 2], [[6100, 6102], 2], [6103, 2], [[6104, 6107], 2], [6108, 2], [6109, 2], [[6110, 6111], 3], [[6112, 6121], 2], [[6122, 6127], 3], [[6128, 6137], 2], [[6138, 6143], 3], [[6144, 6154], 2], [[6155, 6158], 7], [6159, 7], [[6160, 6169], 2], [[6170, 6175], 3], [[6176, 6263], 2], [6264, 2], [[6265, 6271], 3], [[6272, 6313], 2], [6314, 2], [[6315, 6319], 3], [[6320, 6389], 2], [[6390, 6399], 3], [[6400, 6428], 2], [[6429, 6430], 2], [6431, 3], [[6432, 6443], 2], [[6444, 6447], 3], [[6448, 6459], 2], [[6460, 6463], 3], [6464, 2], [[6465, 6467], 3], [[6468, 6469], 2], [[6470, 6509], 2], [[6510, 6511], 3], [[6512, 6516], 2], [[6517, 6527], 3], [[6528, 6569], 2], [[6570, 6571], 2], [[6572, 6575], 3], [[6576, 6601], 2], [[6602, 6607], 3], [[6608, 6617], 2], [6618, 2], [[6619, 6621], 3], [[6622, 6623], 2], [[6624, 6655], 2], [[6656, 6683], 2], [[6684, 6685], 3], [[6686, 6687], 2], [[6688, 6750], 2], [6751, 3], [[6752, 6780], 2], [[6781, 6782], 3], [[6783, 6793], 2], [[6794, 6799], 3], [[6800, 6809], 2], [[6810, 6815], 3], [[6816, 6822], 2], [6823, 2], [[6824, 6829], 2], [[6830, 6831], 3], [[6832, 6845], 2], [6846, 2], [[6847, 6848], 2], [[6849, 6862], 2], [[6863, 6911], 3], [[6912, 6987], 2], [6988, 2], [6989, 3], [[6990, 6991], 2], [[6992, 7001], 2], [[7002, 7018], 2], [[7019, 7027], 2], [[7028, 7036], 2], [[7037, 7038], 2], [7039, 2], [[7040, 7082], 2], [[7083, 7085], 2], [[7086, 7097], 2], [[7098, 7103], 2], [[7104, 7155], 2], [[7156, 7163], 3], [[7164, 7167], 2], [[7168, 7223], 2], [[7224, 7226], 3], [[7227, 7231], 2], [[7232, 7241], 2], [[7242, 7244], 3], [[7245, 7293], 2], [[7294, 7295], 2], [7296, 1, "\u0432"], [7297, 1, "\u0434"], [7298, 1, "\u043E"], [7299, 1, "\u0441"], [[7300, 7301], 1, "\u0442"], [7302, 1, "\u044A"], [7303, 1, "\u0463"], [7304, 1, "\uA64B"], [7305, 1, "\u1C8A"], [7306, 2], [[7307, 7311], 3], [7312, 1, "\u10D0"], [7313, 1, "\u10D1"], [7314, 1, "\u10D2"], [7315, 1, "\u10D3"], [7316, 1, "\u10D4"], [7317, 1, "\u10D5"], [7318, 1, "\u10D6"], [7319, 1, "\u10D7"], [7320, 1, "\u10D8"], [7321, 1, "\u10D9"], [7322, 1, "\u10DA"], [7323, 1, "\u10DB"], [7324, 1, "\u10DC"], [7325, 1, "\u10DD"], [7326, 1, "\u10DE"], [7327, 1, "\u10DF"], [7328, 1, "\u10E0"], [7329, 1, "\u10E1"], [7330, 1, "\u10E2"], [7331, 1, "\u10E3"], [7332, 1, "\u10E4"], [7333, 1, "\u10E5"], [7334, 1, "\u10E6"], [7335, 1, "\u10E7"], [7336, 1, "\u10E8"], [7337, 1, "\u10E9"], [7338, 1, "\u10EA"], [7339, 1, "\u10EB"], [7340, 1, "\u10EC"], [7341, 1, "\u10ED"], [7342, 1, "\u10EE"], [7343, 1, "\u10EF"], [7344, 1, "\u10F0"], [7345, 1, "\u10F1"], [7346, 1, "\u10F2"], [7347, 1, "\u10F3"], [7348, 1, "\u10F4"], [7349, 1, "\u10F5"], [7350, 1, "\u10F6"], [7351, 1, "\u10F7"], [7352, 1, "\u10F8"], [7353, 1, "\u10F9"], [7354, 1, "\u10FA"], [[7355, 7356], 3], [7357, 1, "\u10FD"], [7358, 1, "\u10FE"], [7359, 1, "\u10FF"], [[7360, 7367], 2], [[7368, 7375], 3], [[7376, 7378], 2], [7379, 2], [[7380, 7410], 2], [[7411, 7414], 2], [7415, 2], [[7416, 7417], 2], [7418, 2], [[7419, 7423], 3], [[7424, 7467], 2], [7468, 1, "a"], [7469, 1, "\xE6"], [7470, 1, "b"], [7471, 2], [7472, 1, "d"], [7473, 1, "e"], [7474, 1, "\u01DD"], [7475, 1, "g"], [7476, 1, "h"], [7477, 1, "i"], [7478, 1, "j"], [7479, 1, "k"], [7480, 1, "l"], [7481, 1, "m"], [7482, 1, "n"], [7483, 2], [7484, 1, "o"], [7485, 1, "\u0223"], [7486, 1, "p"], [7487, 1, "r"], [7488, 1, "t"], [7489, 1, "u"], [7490, 1, "w"], [7491, 1, "a"], [7492, 1, "\u0250"], [7493, 1, "\u0251"], [7494, 1, "\u1D02"], [7495, 1, "b"], [7496, 1, "d"], [7497, 1, "e"], [7498, 1, "\u0259"], [7499, 1, "\u025B"], [7500, 1, "\u025C"], [7501, 1, "g"], [7502, 2], [7503, 1, "k"], [7504, 1, "m"], [7505, 1, "\u014B"], [7506, 1, "o"], [7507, 1, "\u0254"], [7508, 1, "\u1D16"], [7509, 1, "\u1D17"], [7510, 1, "p"], [7511, 1, "t"], [7512, 1, "u"], [7513, 1, "\u1D1D"], [7514, 1, "\u026F"], [7515, 1, "v"], [7516, 1, "\u1D25"], [7517, 1, "\u03B2"], [7518, 1, "\u03B3"], [7519, 1, "\u03B4"], [7520, 1, "\u03C6"], [7521, 1, "\u03C7"], [7522, 1, "i"], [7523, 1, "r"], [7524, 1, "u"], [7525, 1, "v"], [7526, 1, "\u03B2"], [7527, 1, "\u03B3"], [7528, 1, "\u03C1"], [7529, 1, "\u03C6"], [7530, 1, "\u03C7"], [7531, 2], [[7532, 7543], 2], [7544, 1, "\u043D"], [[7545, 7578], 2], [7579, 1, "\u0252"], [7580, 1, "c"], [7581, 1, "\u0255"], [7582, 1, "\xF0"], [7583, 1, "\u025C"], [7584, 1, "f"], [7585, 1, "\u025F"], [7586, 1, "\u0261"], [7587, 1, "\u0265"], [7588, 1, "\u0268"], [7589, 1, "\u0269"], [7590, 1, "\u026A"], [7591, 1, "\u1D7B"], [7592, 1, "\u029D"], [7593, 1, "\u026D"], [7594, 1, "\u1D85"], [7595, 1, "\u029F"], [7596, 1, "\u0271"], [7597, 1, "\u0270"], [7598, 1, "\u0272"], [7599, 1, "\u0273"], [7600, 1, "\u0274"], [7601, 1, "\u0275"], [7602, 1, "\u0278"], [7603, 1, "\u0282"], [7604, 1, "\u0283"], [7605, 1, "\u01AB"], [7606, 1, "\u0289"], [7607, 1, "\u028A"], [7608, 1, "\u1D1C"], [7609, 1, "\u028B"], [7610, 1, "\u028C"], [7611, 1, "z"], [7612, 1, "\u0290"], [7613, 1, "\u0291"], [7614, 1, "\u0292"], [7615, 1, "\u03B8"], [[7616, 7619], 2], [[7620, 7626], 2], [[7627, 7654], 2], [[7655, 7669], 2], [[7670, 7673], 2], [7674, 2], [7675, 2], [7676, 2], [7677, 2], [[7678, 7679], 2], [7680, 1, "\u1E01"], [7681, 2], [7682, 1, "\u1E03"], [7683, 2], [7684, 1, "\u1E05"], [7685, 2], [7686, 1, "\u1E07"], [7687, 2], [7688, 1, "\u1E09"], [7689, 2], [7690, 1, "\u1E0B"], [7691, 2], [7692, 1, "\u1E0D"], [7693, 2], [7694, 1, "\u1E0F"], [7695, 2], [7696, 1, "\u1E11"], [7697, 2], [7698, 1, "\u1E13"], [7699, 2], [7700, 1, "\u1E15"], [7701, 2], [7702, 1, "\u1E17"], [7703, 2], [7704, 1, "\u1E19"], [7705, 2], [7706, 1, "\u1E1B"], [7707, 2], [7708, 1, "\u1E1D"], [7709, 2], [7710, 1, "\u1E1F"], [7711, 2], [7712, 1, "\u1E21"], [7713, 2], [7714, 1, "\u1E23"], [7715, 2], [7716, 1, "\u1E25"], [7717, 2], [7718, 1, "\u1E27"], [7719, 2], [7720, 1, "\u1E29"], [7721, 2], [7722, 1, "\u1E2B"], [7723, 2], [7724, 1, "\u1E2D"], [7725, 2], [7726, 1, "\u1E2F"], [7727, 2], [7728, 1, "\u1E31"], [7729, 2], [7730, 1, "\u1E33"], [7731, 2], [7732, 1, "\u1E35"], [7733, 2], [7734, 1, "\u1E37"], [7735, 2], [7736, 1, "\u1E39"], [7737, 2], [7738, 1, "\u1E3B"], [7739, 2], [7740, 1, "\u1E3D"], [7741, 2], [7742, 1, "\u1E3F"], [7743, 2], [7744, 1, "\u1E41"], [7745, 2], [7746, 1, "\u1E43"], [7747, 2], [7748, 1, "\u1E45"], [7749, 2], [7750, 1, "\u1E47"], [7751, 2], [7752, 1, "\u1E49"], [7753, 2], [7754, 1, "\u1E4B"], [7755, 2], [7756, 1, "\u1E4D"], [7757, 2], [7758, 1, "\u1E4F"], [7759, 2], [7760, 1, "\u1E51"], [7761, 2], [7762, 1, "\u1E53"], [7763, 2], [7764, 1, "\u1E55"], [7765, 2], [7766, 1, "\u1E57"], [7767, 2], [7768, 1, "\u1E59"], [7769, 2], [7770, 1, "\u1E5B"], [7771, 2], [7772, 1, "\u1E5D"], [7773, 2], [7774, 1, "\u1E5F"], [7775, 2], [7776, 1, "\u1E61"], [7777, 2], [7778, 1, "\u1E63"], [7779, 2], [7780, 1, "\u1E65"], [7781, 2], [7782, 1, "\u1E67"], [7783, 2], [7784, 1, "\u1E69"], [7785, 2], [7786, 1, "\u1E6B"], [7787, 2], [7788, 1, "\u1E6D"], [7789, 2], [7790, 1, "\u1E6F"], [7791, 2], [7792, 1, "\u1E71"], [7793, 2], [7794, 1, "\u1E73"], [7795, 2], [7796, 1, "\u1E75"], [7797, 2], [7798, 1, "\u1E77"], [7799, 2], [7800, 1, "\u1E79"], [7801, 2], [7802, 1, "\u1E7B"], [7803, 2], [7804, 1, "\u1E7D"], [7805, 2], [7806, 1, "\u1E7F"], [7807, 2], [7808, 1, "\u1E81"], [7809, 2], [7810, 1, "\u1E83"], [7811, 2], [7812, 1, "\u1E85"], [7813, 2], [7814, 1, "\u1E87"], [7815, 2], [7816, 1, "\u1E89"], [7817, 2], [7818, 1, "\u1E8B"], [7819, 2], [7820, 1, "\u1E8D"], [7821, 2], [7822, 1, "\u1E8F"], [7823, 2], [7824, 1, "\u1E91"], [7825, 2], [7826, 1, "\u1E93"], [7827, 2], [7828, 1, "\u1E95"], [[7829, 7833], 2], [7834, 1, "a\u02BE"], [7835, 1, "\u1E61"], [[7836, 7837], 2], [7838, 1, "\xDF"], [7839, 2], [7840, 1, "\u1EA1"], [7841, 2], [7842, 1, "\u1EA3"], [7843, 2], [7844, 1, "\u1EA5"], [7845, 2], [7846, 1, "\u1EA7"], [7847, 2], [7848, 1, "\u1EA9"], [7849, 2], [7850, 1, "\u1EAB"], [7851, 2], [7852, 1, "\u1EAD"], [7853, 2], [7854, 1, "\u1EAF"], [7855, 2], [7856, 1, "\u1EB1"], [7857, 2], [7858, 1, "\u1EB3"], [7859, 2], [7860, 1, "\u1EB5"], [7861, 2], [7862, 1, "\u1EB7"], [7863, 2], [7864, 1, "\u1EB9"], [7865, 2], [7866, 1, "\u1EBB"], [7867, 2], [7868, 1, "\u1EBD"], [7869, 2], [7870, 1, "\u1EBF"], [7871, 2], [7872, 1, "\u1EC1"], [7873, 2], [7874, 1, "\u1EC3"], [7875, 2], [7876, 1, "\u1EC5"], [7877, 2], [7878, 1, "\u1EC7"], [7879, 2], [7880, 1, "\u1EC9"], [7881, 2], [7882, 1, "\u1ECB"], [7883, 2], [7884, 1, "\u1ECD"], [7885, 2], [7886, 1, "\u1ECF"], [7887, 2], [7888, 1, "\u1ED1"], [7889, 2], [7890, 1, "\u1ED3"], [7891, 2], [7892, 1, "\u1ED5"], [7893, 2], [7894, 1, "\u1ED7"], [7895, 2], [7896, 1, "\u1ED9"], [7897, 2], [7898, 1, "\u1EDB"], [7899, 2], [7900, 1, "\u1EDD"], [7901, 2], [7902, 1, "\u1EDF"], [7903, 2], [7904, 1, "\u1EE1"], [7905, 2], [7906, 1, "\u1EE3"], [7907, 2], [7908, 1, "\u1EE5"], [7909, 2], [7910, 1, "\u1EE7"], [7911, 2], [7912, 1, "\u1EE9"], [7913, 2], [7914, 1, "\u1EEB"], [7915, 2], [7916, 1, "\u1EED"], [7917, 2], [7918, 1, "\u1EEF"], [7919, 2], [7920, 1, "\u1EF1"], [7921, 2], [7922, 1, "\u1EF3"], [7923, 2], [7924, 1, "\u1EF5"], [7925, 2], [7926, 1, "\u1EF7"], [7927, 2], [7928, 1, "\u1EF9"], [7929, 2], [7930, 1, "\u1EFB"], [7931, 2], [7932, 1, "\u1EFD"], [7933, 2], [7934, 1, "\u1EFF"], [7935, 2], [[7936, 7943], 2], [7944, 1, "\u1F00"], [7945, 1, "\u1F01"], [7946, 1, "\u1F02"], [7947, 1, "\u1F03"], [7948, 1, "\u1F04"], [7949, 1, "\u1F05"], [7950, 1, "\u1F06"], [7951, 1, "\u1F07"], [[7952, 7957], 2], [[7958, 7959], 3], [7960, 1, "\u1F10"], [7961, 1, "\u1F11"], [7962, 1, "\u1F12"], [7963, 1, "\u1F13"], [7964, 1, "\u1F14"], [7965, 1, "\u1F15"], [[7966, 7967], 3], [[7968, 7975], 2], [7976, 1, "\u1F20"], [7977, 1, "\u1F21"], [7978, 1, "\u1F22"], [7979, 1, "\u1F23"], [7980, 1, "\u1F24"], [7981, 1, "\u1F25"], [7982, 1, "\u1F26"], [7983, 1, "\u1F27"], [[7984, 7991], 2], [7992, 1, "\u1F30"], [7993, 1, "\u1F31"], [7994, 1, "\u1F32"], [7995, 1, "\u1F33"], [7996, 1, "\u1F34"], [7997, 1, "\u1F35"], [7998, 1, "\u1F36"], [7999, 1, "\u1F37"], [[8e3, 8005], 2], [[8006, 8007], 3], [8008, 1, "\u1F40"], [8009, 1, "\u1F41"], [8010, 1, "\u1F42"], [8011, 1, "\u1F43"], [8012, 1, "\u1F44"], [8013, 1, "\u1F45"], [[8014, 8015], 3], [[8016, 8023], 2], [8024, 3], [8025, 1, "\u1F51"], [8026, 3], [8027, 1, "\u1F53"], [8028, 3], [8029, 1, "\u1F55"], [8030, 3], [8031, 1, "\u1F57"], [[8032, 8039], 2], [8040, 1, "\u1F60"], [8041, 1, "\u1F61"], [8042, 1, "\u1F62"], [8043, 1, "\u1F63"], [8044, 1, "\u1F64"], [8045, 1, "\u1F65"], [8046, 1, "\u1F66"], [8047, 1, "\u1F67"], [8048, 2], [8049, 1, "\u03AC"], [8050, 2], [8051, 1, "\u03AD"], [8052, 2], [8053, 1, "\u03AE"], [8054, 2], [8055, 1, "\u03AF"], [8056, 2], [8057, 1, "\u03CC"], [8058, 2], [8059, 1, "\u03CD"], [8060, 2], [8061, 1, "\u03CE"], [[8062, 8063], 3], [8064, 1, "\u1F00\u03B9"], [8065, 1, "\u1F01\u03B9"], [8066, 1, "\u1F02\u03B9"], [8067, 1, "\u1F03\u03B9"], [8068, 1, "\u1F04\u03B9"], [8069, 1, "\u1F05\u03B9"], [8070, 1, "\u1F06\u03B9"], [8071, 1, "\u1F07\u03B9"], [8072, 1, "\u1F00\u03B9"], [8073, 1, "\u1F01\u03B9"], [8074, 1, "\u1F02\u03B9"], [8075, 1, "\u1F03\u03B9"], [8076, 1, "\u1F04\u03B9"], [8077, 1, "\u1F05\u03B9"], [8078, 1, "\u1F06\u03B9"], [8079, 1, "\u1F07\u03B9"], [8080, 1, "\u1F20\u03B9"], [8081, 1, "\u1F21\u03B9"], [8082, 1, "\u1F22\u03B9"], [8083, 1, "\u1F23\u03B9"], [8084, 1, "\u1F24\u03B9"], [8085, 1, "\u1F25\u03B9"], [8086, 1, "\u1F26\u03B9"], [8087, 1, "\u1F27\u03B9"], [8088, 1, "\u1F20\u03B9"], [8089, 1, "\u1F21\u03B9"], [8090, 1, "\u1F22\u03B9"], [8091, 1, "\u1F23\u03B9"], [8092, 1, "\u1F24\u03B9"], [8093, 1, "\u1F25\u03B9"], [8094, 1, "\u1F26\u03B9"], [8095, 1, "\u1F27\u03B9"], [8096, 1, "\u1F60\u03B9"], [8097, 1, "\u1F61\u03B9"], [8098, 1, "\u1F62\u03B9"], [8099, 1, "\u1F63\u03B9"], [8100, 1, "\u1F64\u03B9"], [8101, 1, "\u1F65\u03B9"], [8102, 1, "\u1F66\u03B9"], [8103, 1, "\u1F67\u03B9"], [8104, 1, "\u1F60\u03B9"], [8105, 1, "\u1F61\u03B9"], [8106, 1, "\u1F62\u03B9"], [8107, 1, "\u1F63\u03B9"], [8108, 1, "\u1F64\u03B9"], [8109, 1, "\u1F65\u03B9"], [8110, 1, "\u1F66\u03B9"], [8111, 1, "\u1F67\u03B9"], [[8112, 8113], 2], [8114, 1, "\u1F70\u03B9"], [8115, 1, "\u03B1\u03B9"], [8116, 1, "\u03AC\u03B9"], [8117, 3], [8118, 2], [8119, 1, "\u1FB6\u03B9"], [8120, 1, "\u1FB0"], [8121, 1, "\u1FB1"], [8122, 1, "\u1F70"], [8123, 1, "\u03AC"], [8124, 1, "\u03B1\u03B9"], [8125, 1, " \u0313"], [8126, 1, "\u03B9"], [8127, 1, " \u0313"], [8128, 1, " \u0342"], [8129, 1, " \u0308\u0342"], [8130, 1, "\u1F74\u03B9"], [8131, 1, "\u03B7\u03B9"], [8132, 1, "\u03AE\u03B9"], [8133, 3], [8134, 2], [8135, 1, "\u1FC6\u03B9"], [8136, 1, "\u1F72"], [8137, 1, "\u03AD"], [8138, 1, "\u1F74"], [8139, 1, "\u03AE"], [8140, 1, "\u03B7\u03B9"], [8141, 1, " \u0313\u0300"], [8142, 1, " \u0313\u0301"], [8143, 1, " \u0313\u0342"], [[8144, 8146], 2], [8147, 1, "\u0390"], [[8148, 8149], 3], [[8150, 8151], 2], [8152, 1, "\u1FD0"], [8153, 1, "\u1FD1"], [8154, 1, "\u1F76"], [8155, 1, "\u03AF"], [8156, 3], [8157, 1, " \u0314\u0300"], [8158, 1, " \u0314\u0301"], [8159, 1, " \u0314\u0342"], [[8160, 8162], 2], [8163, 1, "\u03B0"], [[8164, 8167], 2], [8168, 1, "\u1FE0"], [8169, 1, "\u1FE1"], [8170, 1, "\u1F7A"], [8171, 1, "\u03CD"], [8172, 1, "\u1FE5"], [8173, 1, " \u0308\u0300"], [8174, 1, " \u0308\u0301"], [8175, 1, "`"], [[8176, 8177], 3], [8178, 1, "\u1F7C\u03B9"], [8179, 1, "\u03C9\u03B9"], [8180, 1, "\u03CE\u03B9"], [8181, 3], [8182, 2], [8183, 1, "\u1FF6\u03B9"], [8184, 1, "\u1F78"], [8185, 1, "\u03CC"], [8186, 1, "\u1F7C"], [8187, 1, "\u03CE"], [8188, 1, "\u03C9\u03B9"], [8189, 1, " \u0301"], [8190, 1, " \u0314"], [8191, 3], [[8192, 8202], 1, " "], [8203, 7], [[8204, 8205], 6, ""], [[8206, 8207], 3], [8208, 2], [8209, 1, "\u2010"], [[8210, 8214], 2], [8215, 1, " \u0333"], [[8216, 8227], 2], [[8228, 8230], 3], [8231, 2], [[8232, 8238], 3], [8239, 1, " "], [[8240, 8242], 2], [8243, 1, "\u2032\u2032"], [8244, 1, "\u2032\u2032\u2032"], [8245, 2], [8246, 1, "\u2035\u2035"], [8247, 1, "\u2035\u2035\u2035"], [[8248, 8251], 2], [8252, 1, "!!"], [8253, 2], [8254, 1, " \u0305"], [[8255, 8262], 2], [8263, 1, "??"], [8264, 1, "?!"], [8265, 1, "!?"], [[8266, 8269], 2], [[8270, 8274], 2], [[8275, 8276], 2], [[8277, 8278], 2], [8279, 1, "\u2032\u2032\u2032\u2032"], [[8280, 8286], 2], [8287, 1, " "], [[8288, 8291], 7], [8292, 7], [8293, 3], [[8294, 8297], 3], [[8298, 8303], 7], [8304, 1, "0"], [8305, 1, "i"], [[8306, 8307], 3], [8308, 1, "4"], [8309, 1, "5"], [8310, 1, "6"], [8311, 1, "7"], [8312, 1, "8"], [8313, 1, "9"], [8314, 1, "+"], [8315, 1, "\u2212"], [8316, 1, "="], [8317, 1, "("], [8318, 1, ")"], [8319, 1, "n"], [8320, 1, "0"], [8321, 1, "1"], [8322, 1, "2"], [8323, 1, "3"], [8324, 1, "4"], [8325, 1, "5"], [8326, 1, "6"], [8327, 1, "7"], [8328, 1, "8"], [8329, 1, "9"], [8330, 1, "+"], [8331, 1, "\u2212"], [8332, 1, "="], [8333, 1, "("], [8334, 1, ")"], [8335, 3], [8336, 1, "a"], [8337, 1, "e"], [8338, 1, "o"], [8339, 1, "x"], [8340, 1, "\u0259"], [8341, 1, "h"], [8342, 1, "k"], [8343, 1, "l"], [8344, 1, "m"], [8345, 1, "n"], [8346, 1, "p"], [8347, 1, "s"], [8348, 1, "t"], [[8349, 8351], 3], [[8352, 8359], 2], [8360, 1, "rs"], [[8361, 8362], 2], [8363, 2], [8364, 2], [[8365, 8367], 2], [[8368, 8369], 2], [[8370, 8373], 2], [[8374, 8376], 2], [8377, 2], [8378, 2], [[8379, 8381], 2], [8382, 2], [8383, 2], [8384, 2], [[8385, 8399], 3], [[8400, 8417], 2], [[8418, 8419], 2], [[8420, 8426], 2], [8427, 2], [[8428, 8431], 2], [8432, 2], [[8433, 8447], 3], [8448, 1, "a/c"], [8449, 1, "a/s"], [8450, 1, "c"], [8451, 1, "\xB0c"], [8452, 2], [8453, 1, "c/o"], [8454, 1, "c/u"], [8455, 1, "\u025B"], [8456, 2], [8457, 1, "\xB0f"], [8458, 1, "g"], [[8459, 8462], 1, "h"], [8463, 1, "\u0127"], [[8464, 8465], 1, "i"], [[8466, 8467], 1, "l"], [8468, 2], [8469, 1, "n"], [8470, 1, "no"], [[8471, 8472], 2], [8473, 1, "p"], [8474, 1, "q"], [[8475, 8477], 1, "r"], [[8478, 8479], 2], [8480, 1, "sm"], [8481, 1, "tel"], [8482, 1, "tm"], [8483, 2], [8484, 1, "z"], [8485, 2], [8486, 1, "\u03C9"], [8487, 2], [8488, 1, "z"], [8489, 2], [8490, 1, "k"], [8491, 1, "\xE5"], [8492, 1, "b"], [8493, 1, "c"], [8494, 2], [[8495, 8496], 1, "e"], [8497, 1, "f"], [8498, 1, "\u214E"], [8499, 1, "m"], [8500, 1, "o"], [8501, 1, "\u05D0"], [8502, 1, "\u05D1"], [8503, 1, "\u05D2"], [8504, 1, "\u05D3"], [8505, 1, "i"], [8506, 2], [8507, 1, "fax"], [8508, 1, "\u03C0"], [[8509, 8510], 1, "\u03B3"], [8511, 1, "\u03C0"], [8512, 1, "\u2211"], [[8513, 8516], 2], [[8517, 8518], 1, "d"], [8519, 1, "e"], [8520, 1, "i"], [8521, 1, "j"], [[8522, 8523], 2], [8524, 2], [8525, 2], [8526, 2], [8527, 2], [8528, 1, "1\u20447"], [8529, 1, "1\u20449"], [8530, 1, "1\u204410"], [8531, 1, "1\u20443"], [8532, 1, "2\u20443"], [8533, 1, "1\u20445"], [8534, 1, "2\u20445"], [8535, 1, "3\u20445"], [8536, 1, "4\u20445"], [8537, 1, "1\u20446"], [8538, 1, "5\u20446"], [8539, 1, "1\u20448"], [8540, 1, "3\u20448"], [8541, 1, "5\u20448"], [8542, 1, "7\u20448"], [8543, 1, "1\u2044"], [8544, 1, "i"], [8545, 1, "ii"], [8546, 1, "iii"], [8547, 1, "iv"], [8548, 1, "v"], [8549, 1, "vi"], [8550, 1, "vii"], [8551, 1, "viii"], [8552, 1, "ix"], [8553, 1, "x"], [8554, 1, "xi"], [8555, 1, "xii"], [8556, 1, "l"], [8557, 1, "c"], [8558, 1, "d"], [8559, 1, "m"], [8560, 1, "i"], [8561, 1, "ii"], [8562, 1, "iii"], [8563, 1, "iv"], [8564, 1, "v"], [8565, 1, "vi"], [8566, 1, "vii"], [8567, 1, "viii"], [8568, 1, "ix"], [8569, 1, "x"], [8570, 1, "xi"], [8571, 1, "xii"], [8572, 1, "l"], [8573, 1, "c"], [8574, 1, "d"], [8575, 1, "m"], [[8576, 8578], 2], [8579, 1, "\u2184"], [8580, 2], [[8581, 8584], 2], [8585, 1, "0\u20443"], [[8586, 8587], 2], [[8588, 8591], 3], [[8592, 8682], 2], [[8683, 8691], 2], [[8692, 8703], 2], [[8704, 8747], 2], [8748, 1, "\u222B\u222B"], [8749, 1, "\u222B\u222B\u222B"], [8750, 2], [8751, 1, "\u222E\u222E"], [8752, 1, "\u222E\u222E\u222E"], [[8753, 8945], 2], [[8946, 8959], 2], [8960, 2], [8961, 2], [[8962, 9e3], 2], [9001, 1, "\u3008"], [9002, 1, "\u3009"], [[9003, 9082], 2], [9083, 2], [9084, 2], [[9085, 9114], 2], [[9115, 9166], 2], [[9167, 9168], 2], [[9169, 9179], 2], [[9180, 9191], 2], [9192, 2], [[9193, 9203], 2], [[9204, 9210], 2], [[9211, 9214], 2], [9215, 2], [[9216, 9252], 2], [[9253, 9254], 2], [[9255, 9257], 2], [[9258, 9279], 3], [[9280, 9290], 2], [[9291, 9311], 3], [9312, 1, "1"], [9313, 1, "2"], [9314, 1, "3"], [9315, 1, "4"], [9316, 1, "5"], [9317, 1, "6"], [9318, 1, "7"], [9319, 1, "8"], [9320, 1, "9"], [9321, 1, "10"], [9322, 1, "11"], [9323, 1, "12"], [9324, 1, "13"], [9325, 1, "14"], [9326, 1, "15"], [9327, 1, "16"], [9328, 1, "17"], [9329, 1, "18"], [9330, 1, "19"], [9331, 1, "20"], [9332, 1, "(1)"], [9333, 1, "(2)"], [9334, 1, "(3)"], [9335, 1, "(4)"], [9336, 1, "(5)"], [9337, 1, "(6)"], [9338, 1, "(7)"], [9339, 1, "(8)"], [9340, 1, "(9)"], [9341, 1, "(10)"], [9342, 1, "(11)"], [9343, 1, "(12)"], [9344, 1, "(13)"], [9345, 1, "(14)"], [9346, 1, "(15)"], [9347, 1, "(16)"], [9348, 1, "(17)"], [9349, 1, "(18)"], [9350, 1, "(19)"], [9351, 1, "(20)"], [[9352, 9371], 3], [9372, 1, "(a)"], [9373, 1, "(b)"], [9374, 1, "(c)"], [9375, 1, "(d)"], [9376, 1, "(e)"], [9377, 1, "(f)"], [9378, 1, "(g)"], [9379, 1, "(h)"], [9380, 1, "(i)"], [9381, 1, "(j)"], [9382, 1, "(k)"], [9383, 1, "(l)"], [9384, 1, "(m)"], [9385, 1, "(n)"], [9386, 1, "(o)"], [9387, 1, "(p)"], [9388, 1, "(q)"], [9389, 1, "(r)"], [9390, 1, "(s)"], [9391, 1, "(t)"], [9392, 1, "(u)"], [9393, 1, "(v)"], [9394, 1, "(w)"], [9395, 1, "(x)"], [9396, 1, "(y)"], [9397, 1, "(z)"], [9398, 1, "a"], [9399, 1, "b"], [9400, 1, "c"], [9401, 1, "d"], [9402, 1, "e"], [9403, 1, "f"], [9404, 1, "g"], [9405, 1, "h"], [9406, 1, "i"], [9407, 1, "j"], [9408, 1, "k"], [9409, 1, "l"], [9410, 1, "m"], [9411, 1, "n"], [9412, 1, "o"], [9413, 1, "p"], [9414, 1, "q"], [9415, 1, "r"], [9416, 1, "s"], [9417, 1, "t"], [9418, 1, "u"], [9419, 1, "v"], [9420, 1, "w"], [9421, 1, "x"], [9422, 1, "y"], [9423, 1, "z"], [9424, 1, "a"], [9425, 1, "b"], [9426, 1, "c"], [9427, 1, "d"], [9428, 1, "e"], [9429, 1, "f"], [9430, 1, "g"], [9431, 1, "h"], [9432, 1, "i"], [9433, 1, "j"], [9434, 1, "k"], [9435, 1, "l"], [9436, 1, "m"], [9437, 1, "n"], [9438, 1, "o"], [9439, 1, "p"], [9440, 1, "q"], [9441, 1, "r"], [9442, 1, "s"], [9443, 1, "t"], [9444, 1, "u"], [9445, 1, "v"], [9446, 1, "w"], [9447, 1, "x"], [9448, 1, "y"], [9449, 1, "z"], [9450, 1, "0"], [[9451, 9470], 2], [9471, 2], [[9472, 9621], 2], [[9622, 9631], 2], [[9632, 9711], 2], [[9712, 9719], 2], [[9720, 9727], 2], [[9728, 9747], 2], [[9748, 9749], 2], [[9750, 9751], 2], [9752, 2], [9753, 2], [[9754, 9839], 2], [[9840, 9841], 2], [[9842, 9853], 2], [[9854, 9855], 2], [[9856, 9865], 2], [[9866, 9873], 2], [[9874, 9884], 2], [9885, 2], [[9886, 9887], 2], [[9888, 9889], 2], [[9890, 9905], 2], [9906, 2], [[9907, 9916], 2], [[9917, 9919], 2], [[9920, 9923], 2], [[9924, 9933], 2], [9934, 2], [[9935, 9953], 2], [9954, 2], [9955, 2], [[9956, 9959], 2], [[9960, 9983], 2], [9984, 2], [[9985, 9988], 2], [9989, 2], [[9990, 9993], 2], [[9994, 9995], 2], [[9996, 10023], 2], [10024, 2], [[10025, 10059], 2], [10060, 2], [10061, 2], [10062, 2], [[10063, 10066], 2], [[10067, 10069], 2], [10070, 2], [10071, 2], [[10072, 10078], 2], [[10079, 10080], 2], [[10081, 10087], 2], [[10088, 10101], 2], [[10102, 10132], 2], [[10133, 10135], 2], [[10136, 10159], 2], [10160, 2], [[10161, 10174], 2], [10175, 2], [[10176, 10182], 2], [[10183, 10186], 2], [10187, 2], [10188, 2], [10189, 2], [[10190, 10191], 2], [[10192, 10219], 2], [[10220, 10223], 2], [[10224, 10239], 2], [[10240, 10495], 2], [[10496, 10763], 2], [10764, 1, "\u222B\u222B\u222B\u222B"], [[10765, 10867], 2], [10868, 1, "::="], [10869, 1, "=="], [10870, 1, "==="], [[10871, 10971], 2], [10972, 1, "\u2ADD\u0338"], [[10973, 11007], 2], [[11008, 11021], 2], [[11022, 11027], 2], [[11028, 11034], 2], [[11035, 11039], 2], [[11040, 11043], 2], [[11044, 11084], 2], [[11085, 11087], 2], [[11088, 11092], 2], [[11093, 11097], 2], [[11098, 11123], 2], [[11124, 11125], 3], [[11126, 11157], 2], [11158, 3], [11159, 2], [[11160, 11193], 2], [[11194, 11196], 2], [[11197, 11208], 2], [11209, 2], [[11210, 11217], 2], [11218, 2], [[11219, 11243], 2], [[11244, 11247], 2], [[11248, 11262], 2], [11263, 2], [11264, 1, "\u2C30"], [11265, 1, "\u2C31"], [11266, 1, "\u2C32"], [11267, 1, "\u2C33"], [11268, 1, "\u2C34"], [11269, 1, "\u2C35"], [11270, 1, "\u2C36"], [11271, 1, "\u2C37"], [11272, 1, "\u2C38"], [11273, 1, "\u2C39"], [11274, 1, "\u2C3A"], [11275, 1, "\u2C3B"], [11276, 1, "\u2C3C"], [11277, 1, "\u2C3D"], [11278, 1, "\u2C3E"], [11279, 1, "\u2C3F"], [11280, 1, "\u2C40"], [11281, 1, "\u2C41"], [11282, 1, "\u2C42"], [11283, 1, "\u2C43"], [11284, 1, "\u2C44"], [11285, 1, "\u2C45"], [11286, 1, "\u2C46"], [11287, 1, "\u2C47"], [11288, 1, "\u2C48"], [11289, 1, "\u2C49"], [11290, 1, "\u2C4A"], [11291, 1, "\u2C4B"], [11292, 1, "\u2C4C"], [11293, 1, "\u2C4D"], [11294, 1, "\u2C4E"], [11295, 1, "\u2C4F"], [11296, 1, "\u2C50"], [11297, 1, "\u2C51"], [11298, 1, "\u2C52"], [11299, 1, "\u2C53"], [11300, 1, "\u2C54"], [11301, 1, "\u2C55"], [11302, 1, "\u2C56"], [11303, 1, "\u2C57"], [11304, 1, "\u2C58"], [11305, 1, "\u2C59"], [11306, 1, "\u2C5A"], [11307, 1, "\u2C5B"], [11308, 1, "\u2C5C"], [11309, 1, "\u2C5D"], [11310, 1, "\u2C5E"], [11311, 1, "\u2C5F"], [[11312, 11358], 2], [11359, 2], [11360, 1, "\u2C61"], [11361, 2], [11362, 1, "\u026B"], [11363, 1, "\u1D7D"], [11364, 1, "\u027D"], [[11365, 11366], 2], [11367, 1, "\u2C68"], [11368, 2], [11369, 1, "\u2C6A"], [11370, 2], [11371, 1, "\u2C6C"], [11372, 2], [11373, 1, "\u0251"], [11374, 1, "\u0271"], [11375, 1, "\u0250"], [11376, 1, "\u0252"], [11377, 2], [11378, 1, "\u2C73"], [11379, 2], [11380, 2], [11381, 1, "\u2C76"], [[11382, 11383], 2], [[11384, 11387], 2], [11388, 1, "j"], [11389, 1, "v"], [11390, 1, "\u023F"], [11391, 1, "\u0240"], [11392, 1, "\u2C81"], [11393, 2], [11394, 1, "\u2C83"], [11395, 2], [11396, 1, "\u2C85"], [11397, 2], [11398, 1, "\u2C87"], [11399, 2], [11400, 1, "\u2C89"], [11401, 2], [11402, 1, "\u2C8B"], [11403, 2], [11404, 1, "\u2C8D"], [11405, 2], [11406, 1, "\u2C8F"], [11407, 2], [11408, 1, "\u2C91"], [11409, 2], [11410, 1, "\u2C93"], [11411, 2], [11412, 1, "\u2C95"], [11413, 2], [11414, 1, "\u2C97"], [11415, 2], [11416, 1, "\u2C99"], [11417, 2], [11418, 1, "\u2C9B"], [11419, 2], [11420, 1, "\u2C9D"], [11421, 2], [11422, 1, "\u2C9F"], [11423, 2], [11424, 1, "\u2CA1"], [11425, 2], [11426, 1, "\u2CA3"], [11427, 2], [11428, 1, "\u2CA5"], [11429, 2], [11430, 1, "\u2CA7"], [11431, 2], [11432, 1, "\u2CA9"], [11433, 2], [11434, 1, "\u2CAB"], [11435, 2], [11436, 1, "\u2CAD"], [11437, 2], [11438, 1, "\u2CAF"], [11439, 2], [11440, 1, "\u2CB1"], [11441, 2], [11442, 1, "\u2CB3"], [11443, 2], [11444, 1, "\u2CB5"], [11445, 2], [11446, 1, "\u2CB7"], [11447, 2], [11448, 1, "\u2CB9"], [11449, 2], [11450, 1, "\u2CBB"], [11451, 2], [11452, 1, "\u2CBD"], [11453, 2], [11454, 1, "\u2CBF"], [11455, 2], [11456, 1, "\u2CC1"], [11457, 2], [11458, 1, "\u2CC3"], [11459, 2], [11460, 1, "\u2CC5"], [11461, 2], [11462, 1, "\u2CC7"], [11463, 2], [11464, 1, "\u2CC9"], [11465, 2], [11466, 1, "\u2CCB"], [11467, 2], [11468, 1, "\u2CCD"], [11469, 2], [11470, 1, "\u2CCF"], [11471, 2], [11472, 1, "\u2CD1"], [11473, 2], [11474, 1, "\u2CD3"], [11475, 2], [11476, 1, "\u2CD5"], [11477, 2], [11478, 1, "\u2CD7"], [11479, 2], [11480, 1, "\u2CD9"], [11481, 2], [11482, 1, "\u2CDB"], [11483, 2], [11484, 1, "\u2CDD"], [11485, 2], [11486, 1, "\u2CDF"], [11487, 2], [11488, 1, "\u2CE1"], [11489, 2], [11490, 1, "\u2CE3"], [[11491, 11492], 2], [[11493, 11498], 2], [11499, 1, "\u2CEC"], [11500, 2], [11501, 1, "\u2CEE"], [[11502, 11505], 2], [11506, 1, "\u2CF3"], [11507, 2], [[11508, 11512], 3], [[11513, 11519], 2], [[11520, 11557], 2], [11558, 3], [11559, 2], [[11560, 11564], 3], [11565, 2], [[11566, 11567], 3], [[11568, 11621], 2], [[11622, 11623], 2], [[11624, 11630], 3], [11631, 1, "\u2D61"], [11632, 2], [[11633, 11646], 3], [11647, 2], [[11648, 11670], 2], [[11671, 11679], 3], [[11680, 11686], 2], [11687, 3], [[11688, 11694], 2], [11695, 3], [[11696, 11702], 2], [11703, 3], [[11704, 11710], 2], [11711, 3], [[11712, 11718], 2], [11719, 3], [[11720, 11726], 2], [11727, 3], [[11728, 11734], 2], [11735, 3], [[11736, 11742], 2], [11743, 3], [[11744, 11775], 2], [[11776, 11799], 2], [[11800, 11803], 2], [[11804, 11805], 2], [[11806, 11822], 2], [11823, 2], [11824, 2], [11825, 2], [[11826, 11835], 2], [[11836, 11842], 2], [[11843, 11844], 2], [[11845, 11849], 2], [[11850, 11854], 2], [11855, 2], [[11856, 11858], 2], [[11859, 11869], 2], [[11870, 11903], 3], [[11904, 11929], 2], [11930, 3], [[11931, 11934], 2], [11935, 1, "\u6BCD"], [[11936, 12018], 2], [12019, 1, "\u9F9F"], [[12020, 12031], 3], [12032, 1, "\u4E00"], [12033, 1, "\u4E28"], [12034, 1, "\u4E36"], [12035, 1, "\u4E3F"], [12036, 1, "\u4E59"], [12037, 1, "\u4E85"], [12038, 1, "\u4E8C"], [12039, 1, "\u4EA0"], [12040, 1, "\u4EBA"], [12041, 1, "\u513F"], [12042, 1, "\u5165"], [12043, 1, "\u516B"], [12044, 1, "\u5182"], [12045, 1, "\u5196"], [12046, 1, "\u51AB"], [12047, 1, "\u51E0"], [12048, 1, "\u51F5"], [12049, 1, "\u5200"], [12050, 1, "\u529B"], [12051, 1, "\u52F9"], [12052, 1, "\u5315"], [12053, 1, "\u531A"], [12054, 1, "\u5338"], [12055, 1, "\u5341"], [12056, 1, "\u535C"], [12057, 1, "\u5369"], [12058, 1, "\u5382"], [12059, 1, "\u53B6"], [12060, 1, "\u53C8"], [12061, 1, "\u53E3"], [12062, 1, "\u56D7"], [12063, 1, "\u571F"], [12064, 1, "\u58EB"], [12065, 1, "\u5902"], [12066, 1, "\u590A"], [12067, 1, "\u5915"], [12068, 1, "\u5927"], [12069, 1, "\u5973"], [12070, 1, "\u5B50"], [12071, 1, "\u5B80"], [12072, 1, "\u5BF8"], [12073, 1, "\u5C0F"], [12074, 1, "\u5C22"], [12075, 1, "\u5C38"], [12076, 1, "\u5C6E"], [12077, 1, "\u5C71"], [12078, 1, "\u5DDB"], [12079, 1, "\u5DE5"], [12080, 1, "\u5DF1"], [12081, 1, "\u5DFE"], [12082, 1, "\u5E72"], [12083, 1, "\u5E7A"], [12084, 1, "\u5E7F"], [12085, 1, "\u5EF4"], [12086, 1, "\u5EFE"], [12087, 1, "\u5F0B"], [12088, 1, "\u5F13"], [12089, 1, "\u5F50"], [12090, 1, "\u5F61"], [12091, 1, "\u5F73"], [12092, 1, "\u5FC3"], [12093, 1, "\u6208"], [12094, 1, "\u6236"], [12095, 1, "\u624B"], [12096, 1, "\u652F"], [12097, 1, "\u6534"], [12098, 1, "\u6587"], [12099, 1, "\u6597"], [12100, 1, "\u65A4"], [12101, 1, "\u65B9"], [12102, 1, "\u65E0"], [12103, 1, "\u65E5"], [12104, 1, "\u66F0"], [12105, 1, "\u6708"], [12106, 1, "\u6728"], [12107, 1, "\u6B20"], [12108, 1, "\u6B62"], [12109, 1, "\u6B79"], [12110, 1, "\u6BB3"], [12111, 1, "\u6BCB"], [12112, 1, "\u6BD4"], [12113, 1, "\u6BDB"], [12114, 1, "\u6C0F"], [12115, 1, "\u6C14"], [12116, 1, "\u6C34"], [12117, 1, "\u706B"], [12118, 1, "\u722A"], [12119, 1, "\u7236"], [12120, 1, "\u723B"], [12121, 1, "\u723F"], [12122, 1, "\u7247"], [12123, 1, "\u7259"], [12124, 1, "\u725B"], [12125, 1, "\u72AC"], [12126, 1, "\u7384"], [12127, 1, "\u7389"], [12128, 1, "\u74DC"], [12129, 1, "\u74E6"], [12130, 1, "\u7518"], [12131, 1, "\u751F"], [12132, 1, "\u7528"], [12133, 1, "\u7530"], [12134, 1, "\u758B"], [12135, 1, "\u7592"], [12136, 1, "\u7676"], [12137, 1, "\u767D"], [12138, 1, "\u76AE"], [12139, 1, "\u76BF"], [12140, 1, "\u76EE"], [12141, 1, "\u77DB"], [12142, 1, "\u77E2"], [12143, 1, "\u77F3"], [12144, 1, "\u793A"], [12145, 1, "\u79B8"], [12146, 1, "\u79BE"], [12147, 1, "\u7A74"], [12148, 1, "\u7ACB"], [12149, 1, "\u7AF9"], [12150, 1, "\u7C73"], [12151, 1, "\u7CF8"], [12152, 1, "\u7F36"], [12153, 1, "\u7F51"], [12154, 1, "\u7F8A"], [12155, 1, "\u7FBD"], [12156, 1, "\u8001"], [12157, 1, "\u800C"], [12158, 1, "\u8012"], [12159, 1, "\u8033"], [12160, 1, "\u807F"], [12161, 1, "\u8089"], [12162, 1, "\u81E3"], [12163, 1, "\u81EA"], [12164, 1, "\u81F3"], [12165, 1, "\u81FC"], [12166, 1, "\u820C"], [12167, 1, "\u821B"], [12168, 1, "\u821F"], [12169, 1, "\u826E"], [12170, 1, "\u8272"], [12171, 1, "\u8278"], [12172, 1, "\u864D"], [12173, 1, "\u866B"], [12174, 1, "\u8840"], [12175, 1, "\u884C"], [12176, 1, "\u8863"], [12177, 1, "\u897E"], [12178, 1, "\u898B"], [12179, 1, "\u89D2"], [12180, 1, "\u8A00"], [12181, 1, "\u8C37"], [12182, 1, "\u8C46"], [12183, 1, "\u8C55"], [12184, 1, "\u8C78"], [12185, 1, "\u8C9D"], [12186, 1, "\u8D64"], [12187, 1, "\u8D70"], [12188, 1, "\u8DB3"], [12189, 1, "\u8EAB"], [12190, 1, "\u8ECA"], [12191, 1, "\u8F9B"], [12192, 1, "\u8FB0"], [12193, 1, "\u8FB5"], [12194, 1, "\u9091"], [12195, 1, "\u9149"], [12196, 1, "\u91C6"], [12197, 1, "\u91CC"], [12198, 1, "\u91D1"], [12199, 1, "\u9577"], [12200, 1, "\u9580"], [12201, 1, "\u961C"], [12202, 1, "\u96B6"], [12203, 1, "\u96B9"], [12204, 1, "\u96E8"], [12205, 1, "\u9751"], [12206, 1, "\u975E"], [12207, 1, "\u9762"], [12208, 1, "\u9769"], [12209, 1, "\u97CB"], [12210, 1, "\u97ED"], [12211, 1, "\u97F3"], [12212, 1, "\u9801"], [12213, 1, "\u98A8"], [12214, 1, "\u98DB"], [12215, 1, "\u98DF"], [12216, 1, "\u9996"], [12217, 1, "\u9999"], [12218, 1, "\u99AC"], [12219, 1, "\u9AA8"], [12220, 1, "\u9AD8"], [12221, 1, "\u9ADF"], [12222, 1, "\u9B25"], [12223, 1, "\u9B2F"], [12224, 1, "\u9B32"], [12225, 1, "\u9B3C"], [12226, 1, "\u9B5A"], [12227, 1, "\u9CE5"], [12228, 1, "\u9E75"], [12229, 1, "\u9E7F"], [12230, 1, "\u9EA5"], [12231, 1, "\u9EBB"], [12232, 1, "\u9EC3"], [12233, 1, "\u9ECD"], [12234, 1, "\u9ED1"], [12235, 1, "\u9EF9"], [12236, 1, "\u9EFD"], [12237, 1, "\u9F0E"], [12238, 1, "\u9F13"], [12239, 1, "\u9F20"], [12240, 1, "\u9F3B"], [12241, 1, "\u9F4A"], [12242, 1, "\u9F52"], [12243, 1, "\u9F8D"], [12244, 1, "\u9F9C"], [12245, 1, "\u9FA0"], [[12246, 12271], 3], [[12272, 12283], 3], [[12284, 12287], 3], [12288, 1, " "], [12289, 2], [12290, 1, "."], [[12291, 12292], 2], [[12293, 12295], 2], [[12296, 12329], 2], [[12330, 12333], 2], [[12334, 12341], 2], [12342, 1, "\u3012"], [12343, 2], [12344, 1, "\u5341"], [12345, 1, "\u5344"], [12346, 1, "\u5345"], [12347, 2], [12348, 2], [12349, 2], [12350, 2], [12351, 2], [12352, 3], [[12353, 12436], 2], [[12437, 12438], 2], [[12439, 12440], 3], [[12441, 12442], 2], [12443, 1, " \u3099"], [12444, 1, " \u309A"], [[12445, 12446], 2], [12447, 1, "\u3088\u308A"], [12448, 2], [[12449, 12542], 2], [12543, 1, "\u30B3\u30C8"], [[12544, 12548], 3], [[12549, 12588], 2], [12589, 2], [12590, 2], [12591, 2], [12592, 3], [12593, 1, "\u1100"], [12594, 1, "\u1101"], [12595, 1, "\u11AA"], [12596, 1, "\u1102"], [12597, 1, "\u11AC"], [12598, 1, "\u11AD"], [12599, 1, "\u1103"], [12600, 1, "\u1104"], [12601, 1, "\u1105"], [12602, 1, "\u11B0"], [12603, 1, "\u11B1"], [12604, 1, "\u11B2"], [12605, 1, "\u11B3"], [12606, 1, "\u11B4"], [12607, 1, "\u11B5"], [12608, 1, "\u111A"], [12609, 1, "\u1106"], [12610, 1, "\u1107"], [12611, 1, "\u1108"], [12612, 1, "\u1121"], [12613, 1, "\u1109"], [12614, 1, "\u110A"], [12615, 1, "\u110B"], [12616, 1, "\u110C"], [12617, 1, "\u110D"], [12618, 1, "\u110E"], [12619, 1, "\u110F"], [12620, 1, "\u1110"], [12621, 1, "\u1111"], [12622, 1, "\u1112"], [12623, 1, "\u1161"], [12624, 1, "\u1162"], [12625, 1, "\u1163"], [12626, 1, "\u1164"], [12627, 1, "\u1165"], [12628, 1, "\u1166"], [12629, 1, "\u1167"], [12630, 1, "\u1168"], [12631, 1, "\u1169"], [12632, 1, "\u116A"], [12633, 1, "\u116B"], [12634, 1, "\u116C"], [12635, 1, "\u116D"], [12636, 1, "\u116E"], [12637, 1, "\u116F"], [12638, 1, "\u1170"], [12639, 1, "\u1171"], [12640, 1, "\u1172"], [12641, 1, "\u1173"], [12642, 1, "\u1174"], [12643, 1, "\u1175"], [12644, 7], [12645, 1, "\u1114"], [12646, 1, "\u1115"], [12647, 1, "\u11C7"], [12648, 1, "\u11C8"], [12649, 1, "\u11CC"], [12650, 1, "\u11CE"], [12651, 1, "\u11D3"], [12652, 1, "\u11D7"], [12653, 1, "\u11D9"], [12654, 1, "\u111C"], [12655, 1, "\u11DD"], [12656, 1, "\u11DF"], [12657, 1, "\u111D"], [12658, 1, "\u111E"], [12659, 1, "\u1120"], [12660, 1, "\u1122"], [12661, 1, "\u1123"], [12662, 1, "\u1127"], [12663, 1, "\u1129"], [12664, 1, "\u112B"], [12665, 1, "\u112C"], [12666, 1, "\u112D"], [12667, 1, "\u112E"], [12668, 1, "\u112F"], [12669, 1, "\u1132"], [12670, 1, "\u1136"], [12671, 1, "\u1140"], [12672, 1, "\u1147"], [12673, 1, "\u114C"], [12674, 1, "\u11F1"], [12675, 1, "\u11F2"], [12676, 1, "\u1157"], [12677, 1, "\u1158"], [12678, 1, "\u1159"], [12679, 1, "\u1184"], [12680, 1, "\u1185"], [12681, 1, "\u1188"], [12682, 1, "\u1191"], [12683, 1, "\u1192"], [12684, 1, "\u1194"], [12685, 1, "\u119E"], [12686, 1, "\u11A1"], [12687, 3], [[12688, 12689], 2], [12690, 1, "\u4E00"], [12691, 1, "\u4E8C"], [12692, 1, "\u4E09"], [12693, 1, "\u56DB"], [12694, 1, "\u4E0A"], [12695, 1, "\u4E2D"], [12696, 1, "\u4E0B"], [12697, 1, "\u7532"], [12698, 1, "\u4E59"], [12699, 1, "\u4E19"], [12700, 1, "\u4E01"], [12701, 1, "\u5929"], [12702, 1, "\u5730"], [12703, 1, "\u4EBA"], [[12704, 12727], 2], [[12728, 12730], 2], [[12731, 12735], 2], [[12736, 12751], 2], [[12752, 12771], 2], [[12772, 12773], 2], [[12774, 12782], 3], [12783, 3], [[12784, 12799], 2], [12800, 1, "(\u1100)"], [12801, 1, "(\u1102)"], [12802, 1, "(\u1103)"], [12803, 1, "(\u1105)"], [12804, 1, "(\u1106)"], [12805, 1, "(\u1107)"], [12806, 1, "(\u1109)"], [12807, 1, "(\u110B)"], [12808, 1, "(\u110C)"], [12809, 1, "(\u110E)"], [12810, 1, "(\u110F)"], [12811, 1, "(\u1110)"], [12812, 1, "(\u1111)"], [12813, 1, "(\u1112)"], [12814, 1, "(\uAC00)"], [12815, 1, "(\uB098)"], [12816, 1, "(\uB2E4)"], [12817, 1, "(\uB77C)"], [12818, 1, "(\uB9C8)"], [12819, 1, "(\uBC14)"], [12820, 1, "(\uC0AC)"], [12821, 1, "(\uC544)"], [12822, 1, "(\uC790)"], [12823, 1, "(\uCC28)"], [12824, 1, "(\uCE74)"], [12825, 1, "(\uD0C0)"], [12826, 1, "(\uD30C)"], [12827, 1, "(\uD558)"], [12828, 1, "(\uC8FC)"], [12829, 1, "(\uC624\uC804)"], [12830, 1, "(\uC624\uD6C4)"], [12831, 3], [12832, 1, "(\u4E00)"], [12833, 1, "(\u4E8C)"], [12834, 1, "(\u4E09)"], [12835, 1, "(\u56DB)"], [12836, 1, "(\u4E94)"], [12837, 1, "(\u516D)"], [12838, 1, "(\u4E03)"], [12839, 1, "(\u516B)"], [12840, 1, "(\u4E5D)"], [12841, 1, "(\u5341)"], [12842, 1, "(\u6708)"], [12843, 1, "(\u706B)"], [12844, 1, "(\u6C34)"], [12845, 1, "(\u6728)"], [12846, 1, "(\u91D1)"], [12847, 1, "(\u571F)"], [12848, 1, "(\u65E5)"], [12849, 1, "(\u682A)"], [12850, 1, "(\u6709)"], [12851, 1, "(\u793E)"], [12852, 1, "(\u540D)"], [12853, 1, "(\u7279)"], [12854, 1, "(\u8CA1)"], [12855, 1, "(\u795D)"], [12856, 1, "(\u52B4)"], [12857, 1, "(\u4EE3)"], [12858, 1, "(\u547C)"], [12859, 1, "(\u5B66)"], [12860, 1, "(\u76E3)"], [12861, 1, "(\u4F01)"], [12862, 1, "(\u8CC7)"], [12863, 1, "(\u5354)"], [12864, 1, "(\u796D)"], [12865, 1, "(\u4F11)"], [12866, 1, "(\u81EA)"], [12867, 1, "(\u81F3)"], [12868, 1, "\u554F"], [12869, 1, "\u5E7C"], [12870, 1, "\u6587"], [12871, 1, "\u7B8F"], [[12872, 12879], 2], [12880, 1, "pte"], [12881, 1, "21"], [12882, 1, "22"], [12883, 1, "23"], [12884, 1, "24"], [12885, 1, "25"], [12886, 1, "26"], [12887, 1, "27"], [12888, 1, "28"], [12889, 1, "29"], [12890, 1, "30"], [12891, 1, "31"], [12892, 1, "32"], [12893, 1, "33"], [12894, 1, "34"], [12895, 1, "35"], [12896, 1, "\u1100"], [12897, 1, "\u1102"], [12898, 1, "\u1103"], [12899, 1, "\u1105"], [12900, 1, "\u1106"], [12901, 1, "\u1107"], [12902, 1, "\u1109"], [12903, 1, "\u110B"], [12904, 1, "\u110C"], [12905, 1, "\u110E"], [12906, 1, "\u110F"], [12907, 1, "\u1110"], [12908, 1, "\u1111"], [12909, 1, "\u1112"], [12910, 1, "\uAC00"], [12911, 1, "\uB098"], [12912, 1, "\uB2E4"], [12913, 1, "\uB77C"], [12914, 1, "\uB9C8"], [12915, 1, "\uBC14"], [12916, 1, "\uC0AC"], [12917, 1, "\uC544"], [12918, 1, "\uC790"], [12919, 1, "\uCC28"], [12920, 1, "\uCE74"], [12921, 1, "\uD0C0"], [12922, 1, "\uD30C"], [12923, 1, "\uD558"], [12924, 1, "\uCC38\uACE0"], [12925, 1, "\uC8FC\uC758"], [12926, 1, "\uC6B0"], [12927, 2], [12928, 1, "\u4E00"], [12929, 1, "\u4E8C"], [12930, 1, "\u4E09"], [12931, 1, "\u56DB"], [12932, 1, "\u4E94"], [12933, 1, "\u516D"], [12934, 1, "\u4E03"], [12935, 1, "\u516B"], [12936, 1, "\u4E5D"], [12937, 1, "\u5341"], [12938, 1, "\u6708"], [12939, 1, "\u706B"], [12940, 1, "\u6C34"], [12941, 1, "\u6728"], [12942, 1, "\u91D1"], [12943, 1, "\u571F"], [12944, 1, "\u65E5"], [12945, 1, "\u682A"], [12946, 1, "\u6709"], [12947, 1, "\u793E"], [12948, 1, "\u540D"], [12949, 1, "\u7279"], [12950, 1, "\u8CA1"], [12951, 1, "\u795D"], [12952, 1, "\u52B4"], [12953, 1, "\u79D8"], [12954, 1, "\u7537"], [12955, 1, "\u5973"], [12956, 1, "\u9069"], [12957, 1, "\u512A"], [12958, 1, "\u5370"], [12959, 1, "\u6CE8"], [12960, 1, "\u9805"], [12961, 1, "\u4F11"], [12962, 1, "\u5199"], [12963, 1, "\u6B63"], [12964, 1, "\u4E0A"], [12965, 1, "\u4E2D"], [12966, 1, "\u4E0B"], [12967, 1, "\u5DE6"], [12968, 1, "\u53F3"], [12969, 1, "\u533B"], [12970, 1, "\u5B97"], [12971, 1, "\u5B66"], [12972, 1, "\u76E3"], [12973, 1, "\u4F01"], [12974, 1, "\u8CC7"], [12975, 1, "\u5354"], [12976, 1, "\u591C"], [12977, 1, "36"], [12978, 1, "37"], [12979, 1, "38"], [12980, 1, "39"], [12981, 1, "40"], [12982, 1, "41"], [12983, 1, "42"], [12984, 1, "43"], [12985, 1, "44"], [12986, 1, "45"], [12987, 1, "46"], [12988, 1, "47"], [12989, 1, "48"], [12990, 1, "49"], [12991, 1, "50"], [12992, 1, "1\u6708"], [12993, 1, "2\u6708"], [12994, 1, "3\u6708"], [12995, 1, "4\u6708"], [12996, 1, "5\u6708"], [12997, 1, "6\u6708"], [12998, 1, "7\u6708"], [12999, 1, "8\u6708"], [13e3, 1, "9\u6708"], [13001, 1, "10\u6708"], [13002, 1, "11\u6708"], [13003, 1, "12\u6708"], [13004, 1, "hg"], [13005, 1, "erg"], [13006, 1, "ev"], [13007, 1, "ltd"], [13008, 1, "\u30A2"], [13009, 1, "\u30A4"], [13010, 1, "\u30A6"], [13011, 1, "\u30A8"], [13012, 1, "\u30AA"], [13013, 1, "\u30AB"], [13014, 1, "\u30AD"], [13015, 1, "\u30AF"], [13016, 1, "\u30B1"], [13017, 1, "\u30B3"], [13018, 1, "\u30B5"], [13019, 1, "\u30B7"], [13020, 1, "\u30B9"], [13021, 1, "\u30BB"], [13022, 1, "\u30BD"], [13023, 1, "\u30BF"], [13024, 1, "\u30C1"], [13025, 1, "\u30C4"], [13026, 1, "\u30C6"], [13027, 1, "\u30C8"], [13028, 1, "\u30CA"], [13029, 1, "\u30CB"], [13030, 1, "\u30CC"], [13031, 1, "\u30CD"], [13032, 1, "\u30CE"], [13033, 1, "\u30CF"], [13034, 1, "\u30D2"], [13035, 1, "\u30D5"], [13036, 1, "\u30D8"], [13037, 1, "\u30DB"], [13038, 1, "\u30DE"], [13039, 1, "\u30DF"], [13040, 1, "\u30E0"], [13041, 1, "\u30E1"], [13042, 1, "\u30E2"], [13043, 1, "\u30E4"], [13044, 1, "\u30E6"], [13045, 1, "\u30E8"], [13046, 1, "\u30E9"], [13047, 1, "\u30EA"], [13048, 1, "\u30EB"], [13049, 1, "\u30EC"], [13050, 1, "\u30ED"], [13051, 1, "\u30EF"], [13052, 1, "\u30F0"], [13053, 1, "\u30F1"], [13054, 1, "\u30F2"], [13055, 1, "\u4EE4\u548C"], [13056, 1, "\u30A2\u30D1\u30FC\u30C8"], [13057, 1, "\u30A2\u30EB\u30D5\u30A1"], [13058, 1, "\u30A2\u30F3\u30DA\u30A2"], [13059, 1, "\u30A2\u30FC\u30EB"], [13060, 1, "\u30A4\u30CB\u30F3\u30B0"], [13061, 1, "\u30A4\u30F3\u30C1"], [13062, 1, "\u30A6\u30A9\u30F3"], [13063, 1, "\u30A8\u30B9\u30AF\u30FC\u30C9"], [13064, 1, "\u30A8\u30FC\u30AB\u30FC"], [13065, 1, "\u30AA\u30F3\u30B9"], [13066, 1, "\u30AA\u30FC\u30E0"], [13067, 1, "\u30AB\u30A4\u30EA"], [13068, 1, "\u30AB\u30E9\u30C3\u30C8"], [13069, 1, "\u30AB\u30ED\u30EA\u30FC"], [13070, 1, "\u30AC\u30ED\u30F3"], [13071, 1, "\u30AC\u30F3\u30DE"], [13072, 1, "\u30AE\u30AC"], [13073, 1, "\u30AE\u30CB\u30FC"], [13074, 1, "\u30AD\u30E5\u30EA\u30FC"], [13075, 1, "\u30AE\u30EB\u30C0\u30FC"], [13076, 1, "\u30AD\u30ED"], [13077, 1, "\u30AD\u30ED\u30B0\u30E9\u30E0"], [13078, 1, "\u30AD\u30ED\u30E1\u30FC\u30C8\u30EB"], [13079, 1, "\u30AD\u30ED\u30EF\u30C3\u30C8"], [13080, 1, "\u30B0\u30E9\u30E0"], [13081, 1, "\u30B0\u30E9\u30E0\u30C8\u30F3"], [13082, 1, "\u30AF\u30EB\u30BC\u30A4\u30ED"], [13083, 1, "\u30AF\u30ED\u30FC\u30CD"], [13084, 1, "\u30B1\u30FC\u30B9"], [13085, 1, "\u30B3\u30EB\u30CA"], [13086, 1, "\u30B3\u30FC\u30DD"], [13087, 1, "\u30B5\u30A4\u30AF\u30EB"], [13088, 1, "\u30B5\u30F3\u30C1\u30FC\u30E0"], [13089, 1, "\u30B7\u30EA\u30F3\u30B0"], [13090, 1, "\u30BB\u30F3\u30C1"], [13091, 1, "\u30BB\u30F3\u30C8"], [13092, 1, "\u30C0\u30FC\u30B9"], [13093, 1, "\u30C7\u30B7"], [13094, 1, "\u30C9\u30EB"], [13095, 1, "\u30C8\u30F3"], [13096, 1, "\u30CA\u30CE"], [13097, 1, "\u30CE\u30C3\u30C8"], [13098, 1, "\u30CF\u30A4\u30C4"], [13099, 1, "\u30D1\u30FC\u30BB\u30F3\u30C8"], [13100, 1, "\u30D1\u30FC\u30C4"], [13101, 1, "\u30D0\u30FC\u30EC\u30EB"], [13102, 1, "\u30D4\u30A2\u30B9\u30C8\u30EB"], [13103, 1, "\u30D4\u30AF\u30EB"], [13104, 1, "\u30D4\u30B3"], [13105, 1, "\u30D3\u30EB"], [13106, 1, "\u30D5\u30A1\u30E9\u30C3\u30C9"], [13107, 1, "\u30D5\u30A3\u30FC\u30C8"], [13108, 1, "\u30D6\u30C3\u30B7\u30A7\u30EB"], [13109, 1, "\u30D5\u30E9\u30F3"], [13110, 1, "\u30D8\u30AF\u30BF\u30FC\u30EB"], [13111, 1, "\u30DA\u30BD"], [13112, 1, "\u30DA\u30CB\u30D2"], [13113, 1, "\u30D8\u30EB\u30C4"], [13114, 1, "\u30DA\u30F3\u30B9"], [13115, 1, "\u30DA\u30FC\u30B8"], [13116, 1, "\u30D9\u30FC\u30BF"], [13117, 1, "\u30DD\u30A4\u30F3\u30C8"], [13118, 1, "\u30DC\u30EB\u30C8"], [13119, 1, "\u30DB\u30F3"], [13120, 1, "\u30DD\u30F3\u30C9"], [13121, 1, "\u30DB\u30FC\u30EB"], [13122, 1, "\u30DB\u30FC\u30F3"], [13123, 1, "\u30DE\u30A4\u30AF\u30ED"], [13124, 1, "\u30DE\u30A4\u30EB"], [13125, 1, "\u30DE\u30C3\u30CF"], [13126, 1, "\u30DE\u30EB\u30AF"], [13127, 1, "\u30DE\u30F3\u30B7\u30E7\u30F3"], [13128, 1, "\u30DF\u30AF\u30ED\u30F3"], [13129, 1, "\u30DF\u30EA"], [13130, 1, "\u30DF\u30EA\u30D0\u30FC\u30EB"], [13131, 1, "\u30E1\u30AC"], [13132, 1, "\u30E1\u30AC\u30C8\u30F3"], [13133, 1, "\u30E1\u30FC\u30C8\u30EB"], [13134, 1, "\u30E4\u30FC\u30C9"], [13135, 1, "\u30E4\u30FC\u30EB"], [13136, 1, "\u30E6\u30A2\u30F3"], [13137, 1, "\u30EA\u30C3\u30C8\u30EB"], [13138, 1, "\u30EA\u30E9"], [13139, 1, "\u30EB\u30D4\u30FC"], [13140, 1, "\u30EB\u30FC\u30D6\u30EB"], [13141, 1, "\u30EC\u30E0"], [13142, 1, "\u30EC\u30F3\u30C8\u30B2\u30F3"], [13143, 1, "\u30EF\u30C3\u30C8"], [13144, 1, "0\u70B9"], [13145, 1, "1\u70B9"], [13146, 1, "2\u70B9"], [13147, 1, "3\u70B9"], [13148, 1, "4\u70B9"], [13149, 1, "5\u70B9"], [13150, 1, "6\u70B9"], [13151, 1, "7\u70B9"], [13152, 1, "8\u70B9"], [13153, 1, "9\u70B9"], [13154, 1, "10\u70B9"], [13155, 1, "11\u70B9"], [13156, 1, "12\u70B9"], [13157, 1, "13\u70B9"], [13158, 1, "14\u70B9"], [13159, 1, "15\u70B9"], [13160, 1, "16\u70B9"], [13161, 1, "17\u70B9"], [13162, 1, "18\u70B9"], [13163, 1, "19\u70B9"], [13164, 1, "20\u70B9"], [13165, 1, "21\u70B9"], [13166, 1, "22\u70B9"], [13167, 1, "23\u70B9"], [13168, 1, "24\u70B9"], [13169, 1, "hpa"], [13170, 1, "da"], [13171, 1, "au"], [13172, 1, "bar"], [13173, 1, "ov"], [13174, 1, "pc"], [13175, 1, "dm"], [13176, 1, "dm2"], [13177, 1, "dm3"], [13178, 1, "iu"], [13179, 1, "\u5E73\u6210"], [13180, 1, "\u662D\u548C"], [13181, 1, "\u5927\u6B63"], [13182, 1, "\u660E\u6CBB"], [13183, 1, "\u682A\u5F0F\u4F1A\u793E"], [13184, 1, "pa"], [13185, 1, "na"], [13186, 1, "\u03BCa"], [13187, 1, "ma"], [13188, 1, "ka"], [13189, 1, "kb"], [13190, 1, "mb"], [13191, 1, "gb"], [13192, 1, "cal"], [13193, 1, "kcal"], [13194, 1, "pf"], [13195, 1, "nf"], [13196, 1, "\u03BCf"], [13197, 1, "\u03BCg"], [13198, 1, "mg"], [13199, 1, "kg"], [13200, 1, "hz"], [13201, 1, "khz"], [13202, 1, "mhz"], [13203, 1, "ghz"], [13204, 1, "thz"], [13205, 1, "\u03BCl"], [13206, 1, "ml"], [13207, 1, "dl"], [13208, 1, "kl"], [13209, 1, "fm"], [13210, 1, "nm"], [13211, 1, "\u03BCm"], [13212, 1, "mm"], [13213, 1, "cm"], [13214, 1, "km"], [13215, 1, "mm2"], [13216, 1, "cm2"], [13217, 1, "m2"], [13218, 1, "km2"], [13219, 1, "mm3"], [13220, 1, "cm3"], [13221, 1, "m3"], [13222, 1, "km3"], [13223, 1, "m\u2215s"], [13224, 1, "m\u2215s2"], [13225, 1, "pa"], [13226, 1, "kpa"], [13227, 1, "mpa"], [13228, 1, "gpa"], [13229, 1, "rad"], [13230, 1, "rad\u2215s"], [13231, 1, "rad\u2215s2"], [13232, 1, "ps"], [13233, 1, "ns"], [13234, 1, "\u03BCs"], [13235, 1, "ms"], [13236, 1, "pv"], [13237, 1, "nv"], [13238, 1, "\u03BCv"], [13239, 1, "mv"], [13240, 1, "kv"], [13241, 1, "mv"], [13242, 1, "pw"], [13243, 1, "nw"], [13244, 1, "\u03BCw"], [13245, 1, "mw"], [13246, 1, "kw"], [13247, 1, "mw"], [13248, 1, "k\u03C9"], [13249, 1, "m\u03C9"], [13250, 3], [13251, 1, "bq"], [13252, 1, "cc"], [13253, 1, "cd"], [13254, 1, "c\u2215kg"], [13255, 3], [13256, 1, "db"], [13257, 1, "gy"], [13258, 1, "ha"], [13259, 1, "hp"], [13260, 1, "in"], [13261, 1, "kk"], [13262, 1, "km"], [13263, 1, "kt"], [13264, 1, "lm"], [13265, 1, "ln"], [13266, 1, "log"], [13267, 1, "lx"], [13268, 1, "mb"], [13269, 1, "mil"], [13270, 1, "mol"], [13271, 1, "ph"], [13272, 3], [13273, 1, "ppm"], [13274, 1, "pr"], [13275, 1, "sr"], [13276, 1, "sv"], [13277, 1, "wb"], [13278, 1, "v\u2215m"], [13279, 1, "a\u2215m"], [13280, 1, "1\u65E5"], [13281, 1, "2\u65E5"], [13282, 1, "3\u65E5"], [13283, 1, "4\u65E5"], [13284, 1, "5\u65E5"], [13285, 1, "6\u65E5"], [13286, 1, "7\u65E5"], [13287, 1, "8\u65E5"], [13288, 1, "9\u65E5"], [13289, 1, "10\u65E5"], [13290, 1, "11\u65E5"], [13291, 1, "12\u65E5"], [13292, 1, "13\u65E5"], [13293, 1, "14\u65E5"], [13294, 1, "15\u65E5"], [13295, 1, "16\u65E5"], [13296, 1, "17\u65E5"], [13297, 1, "18\u65E5"], [13298, 1, "19\u65E5"], [13299, 1, "20\u65E5"], [13300, 1, "21\u65E5"], [13301, 1, "22\u65E5"], [13302, 1, "23\u65E5"], [13303, 1, "24\u65E5"], [13304, 1, "25\u65E5"], [13305, 1, "26\u65E5"], [13306, 1, "27\u65E5"], [13307, 1, "28\u65E5"], [13308, 1, "29\u65E5"], [13309, 1, "30\u65E5"], [13310, 1, "31\u65E5"], [13311, 1, "gal"], [[13312, 19893], 2], [[19894, 19903], 2], [[19904, 19967], 2], [[19968, 40869], 2], [[40870, 40891], 2], [[40892, 40899], 2], [[40900, 40907], 2], [40908, 2], [[40909, 40917], 2], [[40918, 40938], 2], [[40939, 40943], 2], [[40944, 40956], 2], [[40957, 40959], 2], [[40960, 42124], 2], [[42125, 42127], 3], [[42128, 42145], 2], [[42146, 42147], 2], [[42148, 42163], 2], [42164, 2], [[42165, 42176], 2], [42177, 2], [[42178, 42180], 2], [42181, 2], [42182, 2], [[42183, 42191], 3], [[42192, 42237], 2], [[42238, 42239], 2], [[42240, 42508], 2], [[42509, 42511], 2], [[42512, 42539], 2], [[42540, 42559], 3], [42560, 1, "\uA641"], [42561, 2], [42562, 1, "\uA643"], [42563, 2], [42564, 1, "\uA645"], [42565, 2], [42566, 1, "\uA647"], [42567, 2], [42568, 1, "\uA649"], [42569, 2], [42570, 1, "\uA64B"], [42571, 2], [42572, 1, "\uA64D"], [42573, 2], [42574, 1, "\uA64F"], [42575, 2], [42576, 1, "\uA651"], [42577, 2], [42578, 1, "\uA653"], [42579, 2], [42580, 1, "\uA655"], [42581, 2], [42582, 1, "\uA657"], [42583, 2], [42584, 1, "\uA659"], [42585, 2], [42586, 1, "\uA65B"], [42587, 2], [42588, 1, "\uA65D"], [42589, 2], [42590, 1, "\uA65F"], [42591, 2], [42592, 1, "\uA661"], [42593, 2], [42594, 1, "\uA663"], [42595, 2], [42596, 1, "\uA665"], [42597, 2], [42598, 1, "\uA667"], [42599, 2], [42600, 1, "\uA669"], [42601, 2], [42602, 1, "\uA66B"], [42603, 2], [42604, 1, "\uA66D"], [[42605, 42607], 2], [[42608, 42611], 2], [[42612, 42619], 2], [[42620, 42621], 2], [42622, 2], [42623, 2], [42624, 1, "\uA681"], [42625, 2], [42626, 1, "\uA683"], [42627, 2], [42628, 1, "\uA685"], [42629, 2], [42630, 1, "\uA687"], [42631, 2], [42632, 1, "\uA689"], [42633, 2], [42634, 1, "\uA68B"], [42635, 2], [42636, 1, "\uA68D"], [42637, 2], [42638, 1, "\uA68F"], [42639, 2], [42640, 1, "\uA691"], [42641, 2], [42642, 1, "\uA693"], [42643, 2], [42644, 1, "\uA695"], [42645, 2], [42646, 1, "\uA697"], [42647, 2], [42648, 1, "\uA699"], [42649, 2], [42650, 1, "\uA69B"], [42651, 2], [42652, 1, "\u044A"], [42653, 1, "\u044C"], [42654, 2], [42655, 2], [[42656, 42725], 2], [[42726, 42735], 2], [[42736, 42737], 2], [[42738, 42743], 2], [[42744, 42751], 3], [[42752, 42774], 2], [[42775, 42778], 2], [[42779, 42783], 2], [[42784, 42785], 2], [42786, 1, "\uA723"], [42787, 2], [42788, 1, "\uA725"], [42789, 2], [42790, 1, "\uA727"], [42791, 2], [42792, 1, "\uA729"], [42793, 2], [42794, 1, "\uA72B"], [42795, 2], [42796, 1, "\uA72D"], [42797, 2], [42798, 1, "\uA72F"], [[42799, 42801], 2], [42802, 1, "\uA733"], [42803, 2], [42804, 1, "\uA735"], [42805, 2], [42806, 1, "\uA737"], [42807, 2], [42808, 1, "\uA739"], [42809, 2], [42810, 1, "\uA73B"], [42811, 2], [42812, 1, "\uA73D"], [42813, 2], [42814, 1, "\uA73F"], [42815, 2], [42816, 1, "\uA741"], [42817, 2], [42818, 1, "\uA743"], [42819, 2], [42820, 1, "\uA745"], [42821, 2], [42822, 1, "\uA747"], [42823, 2], [42824, 1, "\uA749"], [42825, 2], [42826, 1, "\uA74B"], [42827, 2], [42828, 1, "\uA74D"], [42829, 2], [42830, 1, "\uA74F"], [42831, 2], [42832, 1, "\uA751"], [42833, 2], [42834, 1, "\uA753"], [42835, 2], [42836, 1, "\uA755"], [42837, 2], [42838, 1, "\uA757"], [42839, 2], [42840, 1, "\uA759"], [42841, 2], [42842, 1, "\uA75B"], [42843, 2], [42844, 1, "\uA75D"], [42845, 2], [42846, 1, "\uA75F"], [42847, 2], [42848, 1, "\uA761"], [42849, 2], [42850, 1, "\uA763"], [42851, 2], [42852, 1, "\uA765"], [42853, 2], [42854, 1, "\uA767"], [42855, 2], [42856, 1, "\uA769"], [42857, 2], [42858, 1, "\uA76B"], [42859, 2], [42860, 1, "\uA76D"], [42861, 2], [42862, 1, "\uA76F"], [42863, 2], [42864, 1, "\uA76F"], [[42865, 42872], 2], [42873, 1, "\uA77A"], [42874, 2], [42875, 1, "\uA77C"], [42876, 2], [42877, 1, "\u1D79"], [42878, 1, "\uA77F"], [42879, 2], [42880, 1, "\uA781"], [42881, 2], [42882, 1, "\uA783"], [42883, 2], [42884, 1, "\uA785"], [42885, 2], [42886, 1, "\uA787"], [[42887, 42888], 2], [[42889, 42890], 2], [42891, 1, "\uA78C"], [42892, 2], [42893, 1, "\u0265"], [42894, 2], [42895, 2], [42896, 1, "\uA791"], [42897, 2], [42898, 1, "\uA793"], [42899, 2], [[42900, 42901], 2], [42902, 1, "\uA797"], [42903, 2], [42904, 1, "\uA799"], [42905, 2], [42906, 1, "\uA79B"], [42907, 2], [42908, 1, "\uA79D"], [42909, 2], [42910, 1, "\uA79F"], [42911, 2], [42912, 1, "\uA7A1"], [42913, 2], [42914, 1, "\uA7A3"], [42915, 2], [42916, 1, "\uA7A5"], [42917, 2], [42918, 1, "\uA7A7"], [42919, 2], [42920, 1, "\uA7A9"], [42921, 2], [42922, 1, "\u0266"], [42923, 1, "\u025C"], [42924, 1, "\u0261"], [42925, 1, "\u026C"], [42926, 1, "\u026A"], [42927, 2], [42928, 1, "\u029E"], [42929, 1, "\u0287"], [42930, 1, "\u029D"], [42931, 1, "\uAB53"], [42932, 1, "\uA7B5"], [42933, 2], [42934, 1, "\uA7B7"], [42935, 2], [42936, 1, "\uA7B9"], [42937, 2], [42938, 1, "\uA7BB"], [42939, 2], [42940, 1, "\uA7BD"], [42941, 2], [42942, 1, "\uA7BF"], [42943, 2], [42944, 1, "\uA7C1"], [42945, 2], [42946, 1, "\uA7C3"], [42947, 2], [42948, 1, "\uA794"], [42949, 1, "\u0282"], [42950, 1, "\u1D8E"], [42951, 1, "\uA7C8"], [42952, 2], [42953, 1, "\uA7CA"], [42954, 2], [42955, 1, "\u0264"], [42956, 1, "\uA7CD"], [42957, 2], [[42958, 42959], 3], [42960, 1, "\uA7D1"], [42961, 2], [42962, 3], [42963, 2], [42964, 3], [42965, 2], [42966, 1, "\uA7D7"], [42967, 2], [42968, 1, "\uA7D9"], [42969, 2], [42970, 1, "\uA7DB"], [42971, 2], [42972, 1, "\u019B"], [[42973, 42993], 3], [42994, 1, "c"], [42995, 1, "f"], [42996, 1, "q"], [42997, 1, "\uA7F6"], [42998, 2], [42999, 2], [43e3, 1, "\u0127"], [43001, 1, "\u0153"], [43002, 2], [[43003, 43007], 2], [[43008, 43047], 2], [[43048, 43051], 2], [43052, 2], [[43053, 43055], 3], [[43056, 43065], 2], [[43066, 43071], 3], [[43072, 43123], 2], [[43124, 43127], 2], [[43128, 43135], 3], [[43136, 43204], 2], [43205, 2], [[43206, 43213], 3], [[43214, 43215], 2], [[43216, 43225], 2], [[43226, 43231], 3], [[43232, 43255], 2], [[43256, 43258], 2], [43259, 2], [43260, 2], [43261, 2], [[43262, 43263], 2], [[43264, 43309], 2], [[43310, 43311], 2], [[43312, 43347], 2], [[43348, 43358], 3], [43359, 2], [[43360, 43388], 2], [[43389, 43391], 3], [[43392, 43456], 2], [[43457, 43469], 2], [43470, 3], [[43471, 43481], 2], [[43482, 43485], 3], [[43486, 43487], 2], [[43488, 43518], 2], [43519, 3], [[43520, 43574], 2], [[43575, 43583], 3], [[43584, 43597], 2], [[43598, 43599], 3], [[43600, 43609], 2], [[43610, 43611], 3], [[43612, 43615], 2], [[43616, 43638], 2], [[43639, 43641], 2], [[43642, 43643], 2], [[43644, 43647], 2], [[43648, 43714], 2], [[43715, 43738], 3], [[43739, 43741], 2], [[43742, 43743], 2], [[43744, 43759], 2], [[43760, 43761], 2], [[43762, 43766], 2], [[43767, 43776], 3], [[43777, 43782], 2], [[43783, 43784], 3], [[43785, 43790], 2], [[43791, 43792], 3], [[43793, 43798], 2], [[43799, 43807], 3], [[43808, 43814], 2], [43815, 3], [[43816, 43822], 2], [43823, 3], [[43824, 43866], 2], [43867, 2], [43868, 1, "\uA727"], [43869, 1, "\uAB37"], [43870, 1, "\u026B"], [43871, 1, "\uAB52"], [[43872, 43875], 2], [[43876, 43877], 2], [[43878, 43879], 2], [43880, 2], [43881, 1, "\u028D"], [[43882, 43883], 2], [[43884, 43887], 3], [43888, 1, "\u13A0"], [43889, 1, "\u13A1"], [43890, 1, "\u13A2"], [43891, 1, "\u13A3"], [43892, 1, "\u13A4"], [43893, 1, "\u13A5"], [43894, 1, "\u13A6"], [43895, 1, "\u13A7"], [43896, 1, "\u13A8"], [43897, 1, "\u13A9"], [43898, 1, "\u13AA"], [43899, 1, "\u13AB"], [43900, 1, "\u13AC"], [43901, 1, "\u13AD"], [43902, 1, "\u13AE"], [43903, 1, "\u13AF"], [43904, 1, "\u13B0"], [43905, 1, "\u13B1"], [43906, 1, "\u13B2"], [43907, 1, "\u13B3"], [43908, 1, "\u13B4"], [43909, 1, "\u13B5"], [43910, 1, "\u13B6"], [43911, 1, "\u13B7"], [43912, 1, "\u13B8"], [43913, 1, "\u13B9"], [43914, 1, "\u13BA"], [43915, 1, "\u13BB"], [43916, 1, "\u13BC"], [43917, 1, "\u13BD"], [43918, 1, "\u13BE"], [43919, 1, "\u13BF"], [43920, 1, "\u13C0"], [43921, 1, "\u13C1"], [43922, 1, "\u13C2"], [43923, 1, "\u13C3"], [43924, 1, "\u13C4"], [43925, 1, "\u13C5"], [43926, 1, "\u13C6"], [43927, 1, "\u13C7"], [43928, 1, "\u13C8"], [43929, 1, "\u13C9"], [43930, 1, "\u13CA"], [43931, 1, "\u13CB"], [43932, 1, "\u13CC"], [43933, 1, "\u13CD"], [43934, 1, "\u13CE"], [43935, 1, "\u13CF"], [43936, 1, "\u13D0"], [43937, 1, "\u13D1"], [43938, 1, "\u13D2"], [43939, 1, "\u13D3"], [43940, 1, "\u13D4"], [43941, 1, "\u13D5"], [43942, 1, "\u13D6"], [43943, 1, "\u13D7"], [43944, 1, "\u13D8"], [43945, 1, "\u13D9"], [43946, 1, "\u13DA"], [43947, 1, "\u13DB"], [43948, 1, "\u13DC"], [43949, 1, "\u13DD"], [43950, 1, "\u13DE"], [43951, 1, "\u13DF"], [43952, 1, "\u13E0"], [43953, 1, "\u13E1"], [43954, 1, "\u13E2"], [43955, 1, "\u13E3"], [43956, 1, "\u13E4"], [43957, 1, "\u13E5"], [43958, 1, "\u13E6"], [43959, 1, "\u13E7"], [43960, 1, "\u13E8"], [43961, 1, "\u13E9"], [43962, 1, "\u13EA"], [43963, 1, "\u13EB"], [43964, 1, "\u13EC"], [43965, 1, "\u13ED"], [43966, 1, "\u13EE"], [43967, 1, "\u13EF"], [[43968, 44010], 2], [44011, 2], [[44012, 44013], 2], [[44014, 44015], 3], [[44016, 44025], 2], [[44026, 44031], 3], [[44032, 55203], 2], [[55204, 55215], 3], [[55216, 55238], 2], [[55239, 55242], 3], [[55243, 55291], 2], [[55292, 55295], 3], [[55296, 57343], 3], [[57344, 63743], 3], [63744, 1, "\u8C48"], [63745, 1, "\u66F4"], [63746, 1, "\u8ECA"], [63747, 1, "\u8CC8"], [63748, 1, "\u6ED1"], [63749, 1, "\u4E32"], [63750, 1, "\u53E5"], [[63751, 63752], 1, "\u9F9C"], [63753, 1, "\u5951"], [63754, 1, "\u91D1"], [63755, 1, "\u5587"], [63756, 1, "\u5948"], [63757, 1, "\u61F6"], [63758, 1, "\u7669"], [63759, 1, "\u7F85"], [63760, 1, "\u863F"], [63761, 1, "\u87BA"], [63762, 1, "\u88F8"], [63763, 1, "\u908F"], [63764, 1, "\u6A02"], [63765, 1, "\u6D1B"], [63766, 1, "\u70D9"], [63767, 1, "\u73DE"], [63768, 1, "\u843D"], [63769, 1, "\u916A"], [63770, 1, "\u99F1"], [63771, 1, "\u4E82"], [63772, 1, "\u5375"], [63773, 1, "\u6B04"], [63774, 1, "\u721B"], [63775, 1, "\u862D"], [63776, 1, "\u9E1E"], [63777, 1, "\u5D50"], [63778, 1, "\u6FEB"], [63779, 1, "\u85CD"], [63780, 1, "\u8964"], [63781, 1, "\u62C9"], [63782, 1, "\u81D8"], [63783, 1, "\u881F"], [63784, 1, "\u5ECA"], [63785, 1, "\u6717"], [63786, 1, "\u6D6A"], [63787, 1, "\u72FC"], [63788, 1, "\u90CE"], [63789, 1, "\u4F86"], [63790, 1, "\u51B7"], [63791, 1, "\u52DE"], [63792, 1, "\u64C4"], [63793, 1, "\u6AD3"], [63794, 1, "\u7210"], [63795, 1, "\u76E7"], [63796, 1, "\u8001"], [63797, 1, "\u8606"], [63798, 1, "\u865C"], [63799, 1, "\u8DEF"], [63800, 1, "\u9732"], [63801, 1, "\u9B6F"], [63802, 1, "\u9DFA"], [63803, 1, "\u788C"], [63804, 1, "\u797F"], [63805, 1, "\u7DA0"], [63806, 1, "\u83C9"], [63807, 1, "\u9304"], [63808, 1, "\u9E7F"], [63809, 1, "\u8AD6"], [63810, 1, "\u58DF"], [63811, 1, "\u5F04"], [63812, 1, "\u7C60"], [63813, 1, "\u807E"], [63814, 1, "\u7262"], [63815, 1, "\u78CA"], [63816, 1, "\u8CC2"], [63817, 1, "\u96F7"], [63818, 1, "\u58D8"], [63819, 1, "\u5C62"], [63820, 1, "\u6A13"], [63821, 1, "\u6DDA"], [63822, 1, "\u6F0F"], [63823, 1, "\u7D2F"], [63824, 1, "\u7E37"], [63825, 1, "\u964B"], [63826, 1, "\u52D2"], [63827, 1, "\u808B"], [63828, 1, "\u51DC"], [63829, 1, "\u51CC"], [63830, 1, "\u7A1C"], [63831, 1, "\u7DBE"], [63832, 1, "\u83F1"], [63833, 1, "\u9675"], [63834, 1, "\u8B80"], [63835, 1, "\u62CF"], [63836, 1, "\u6A02"], [63837, 1, "\u8AFE"], [63838, 1, "\u4E39"], [63839, 1, "\u5BE7"], [63840, 1, "\u6012"], [63841, 1, "\u7387"], [63842, 1, "\u7570"], [63843, 1, "\u5317"], [63844, 1, "\u78FB"], [63845, 1, "\u4FBF"], [63846, 1, "\u5FA9"], [63847, 1, "\u4E0D"], [63848, 1, "\u6CCC"], [63849, 1, "\u6578"], [63850, 1, "\u7D22"], [63851, 1, "\u53C3"], [63852, 1, "\u585E"], [63853, 1, "\u7701"], [63854, 1, "\u8449"], [63855, 1, "\u8AAA"], [63856, 1, "\u6BBA"], [63857, 1, "\u8FB0"], [63858, 1, "\u6C88"], [63859, 1, "\u62FE"], [63860, 1, "\u82E5"], [63861, 1, "\u63A0"], [63862, 1, "\u7565"], [63863, 1, "\u4EAE"], [63864, 1, "\u5169"], [63865, 1, "\u51C9"], [63866, 1, "\u6881"], [63867, 1, "\u7CE7"], [63868, 1, "\u826F"], [63869, 1, "\u8AD2"], [63870, 1, "\u91CF"], [63871, 1, "\u52F5"], [63872, 1, "\u5442"], [63873, 1, "\u5973"], [63874, 1, "\u5EEC"], [63875, 1, "\u65C5"], [63876, 1, "\u6FFE"], [63877, 1, "\u792A"], [63878, 1, "\u95AD"], [63879, 1, "\u9A6A"], [63880, 1, "\u9E97"], [63881, 1, "\u9ECE"], [63882, 1, "\u529B"], [63883, 1, "\u66C6"], [63884, 1, "\u6B77"], [63885, 1, "\u8F62"], [63886, 1, "\u5E74"], [63887, 1, "\u6190"], [63888, 1, "\u6200"], [63889, 1, "\u649A"], [63890, 1, "\u6F23"], [63891, 1, "\u7149"], [63892, 1, "\u7489"], [63893, 1, "\u79CA"], [63894, 1, "\u7DF4"], [63895, 1, "\u806F"], [63896, 1, "\u8F26"], [63897, 1, "\u84EE"], [63898, 1, "\u9023"], [63899, 1, "\u934A"], [63900, 1, "\u5217"], [63901, 1, "\u52A3"], [63902, 1, "\u54BD"], [63903, 1, "\u70C8"], [63904, 1, "\u88C2"], [63905, 1, "\u8AAA"], [63906, 1, "\u5EC9"], [63907, 1, "\u5FF5"], [63908, 1, "\u637B"], [63909, 1, "\u6BAE"], [63910, 1, "\u7C3E"], [63911, 1, "\u7375"], [63912, 1, "\u4EE4"], [63913, 1, "\u56F9"], [63914, 1, "\u5BE7"], [63915, 1, "\u5DBA"], [63916, 1, "\u601C"], [63917, 1, "\u73B2"], [63918, 1, "\u7469"], [63919, 1, "\u7F9A"], [63920, 1, "\u8046"], [63921, 1, "\u9234"], [63922, 1, "\u96F6"], [63923, 1, "\u9748"], [63924, 1, "\u9818"], [63925, 1, "\u4F8B"], [63926, 1, "\u79AE"], [63927, 1, "\u91B4"], [63928, 1, "\u96B8"], [63929, 1, "\u60E1"], [63930, 1, "\u4E86"], [63931, 1, "\u50DA"], [63932, 1, "\u5BEE"], [63933, 1, "\u5C3F"], [63934, 1, "\u6599"], [63935, 1, "\u6A02"], [63936, 1, "\u71CE"], [63937, 1, "\u7642"], [63938, 1, "\u84FC"], [63939, 1, "\u907C"], [63940, 1, "\u9F8D"], [63941, 1, "\u6688"], [63942, 1, "\u962E"], [63943, 1, "\u5289"], [63944, 1, "\u677B"], [63945, 1, "\u67F3"], [63946, 1, "\u6D41"], [63947, 1, "\u6E9C"], [63948, 1, "\u7409"], [63949, 1, "\u7559"], [63950, 1, "\u786B"], [63951, 1, "\u7D10"], [63952, 1, "\u985E"], [63953, 1, "\u516D"], [63954, 1, "\u622E"], [63955, 1, "\u9678"], [63956, 1, "\u502B"], [63957, 1, "\u5D19"], [63958, 1, "\u6DEA"], [63959, 1, "\u8F2A"], [63960, 1, "\u5F8B"], [63961, 1, "\u6144"], [63962, 1, "\u6817"], [63963, 1, "\u7387"], [63964, 1, "\u9686"], [63965, 1, "\u5229"], [63966, 1, "\u540F"], [63967, 1, "\u5C65"], [63968, 1, "\u6613"], [63969, 1, "\u674E"], [63970, 1, "\u68A8"], [63971, 1, "\u6CE5"], [63972, 1, "\u7406"], [63973, 1, "\u75E2"], [63974, 1, "\u7F79"], [63975, 1, "\u88CF"], [63976, 1, "\u88E1"], [63977, 1, "\u91CC"], [63978, 1, "\u96E2"], [63979, 1, "\u533F"], [63980, 1, "\u6EBA"], [63981, 1, "\u541D"], [63982, 1, "\u71D0"], [63983, 1, "\u7498"], [63984, 1, "\u85FA"], [63985, 1, "\u96A3"], [63986, 1, "\u9C57"], [63987, 1, "\u9E9F"], [63988, 1, "\u6797"], [63989, 1, "\u6DCB"], [63990, 1, "\u81E8"], [63991, 1, "\u7ACB"], [63992, 1, "\u7B20"], [63993, 1, "\u7C92"], [63994, 1, "\u72C0"], [63995, 1, "\u7099"], [63996, 1, "\u8B58"], [63997, 1, "\u4EC0"], [63998, 1, "\u8336"], [63999, 1, "\u523A"], [64e3, 1, "\u5207"], [64001, 1, "\u5EA6"], [64002, 1, "\u62D3"], [64003, 1, "\u7CD6"], [64004, 1, "\u5B85"], [64005, 1, "\u6D1E"], [64006, 1, "\u66B4"], [64007, 1, "\u8F3B"], [64008, 1, "\u884C"], [64009, 1, "\u964D"], [64010, 1, "\u898B"], [64011, 1, "\u5ED3"], [64012, 1, "\u5140"], [64013, 1, "\u55C0"], [[64014, 64015], 2], [64016, 1, "\u585A"], [64017, 2], [64018, 1, "\u6674"], [[64019, 64020], 2], [64021, 1, "\u51DE"], [64022, 1, "\u732A"], [64023, 1, "\u76CA"], [64024, 1, "\u793C"], [64025, 1, "\u795E"], [64026, 1, "\u7965"], [64027, 1, "\u798F"], [64028, 1, "\u9756"], [64029, 1, "\u7CBE"], [64030, 1, "\u7FBD"], [64031, 2], [64032, 1, "\u8612"], [64033, 2], [64034, 1, "\u8AF8"], [[64035, 64036], 2], [64037, 1, "\u9038"], [64038, 1, "\u90FD"], [[64039, 64041], 2], [64042, 1, "\u98EF"], [64043, 1, "\u98FC"], [64044, 1, "\u9928"], [64045, 1, "\u9DB4"], [64046, 1, "\u90DE"], [64047, 1, "\u96B7"], [64048, 1, "\u4FAE"], [64049, 1, "\u50E7"], [64050, 1, "\u514D"], [64051, 1, "\u52C9"], [64052, 1, "\u52E4"], [64053, 1, "\u5351"], [64054, 1, "\u559D"], [64055, 1, "\u5606"], [64056, 1, "\u5668"], [64057, 1, "\u5840"], [64058, 1, "\u58A8"], [64059, 1, "\u5C64"], [64060, 1, "\u5C6E"], [64061, 1, "\u6094"], [64062, 1, "\u6168"], [64063, 1, "\u618E"], [64064, 1, "\u61F2"], [64065, 1, "\u654F"], [64066, 1, "\u65E2"], [64067, 1, "\u6691"], [64068, 1, "\u6885"], [64069, 1, "\u6D77"], [64070, 1, "\u6E1A"], [64071, 1, "\u6F22"], [64072, 1, "\u716E"], [64073, 1, "\u722B"], [64074, 1, "\u7422"], [64075, 1, "\u7891"], [64076, 1, "\u793E"], [64077, 1, "\u7949"], [64078, 1, "\u7948"], [64079, 1, "\u7950"], [64080, 1, "\u7956"], [64081, 1, "\u795D"], [64082, 1, "\u798D"], [64083, 1, "\u798E"], [64084, 1, "\u7A40"], [64085, 1, "\u7A81"], [64086, 1, "\u7BC0"], [64087, 1, "\u7DF4"], [64088, 1, "\u7E09"], [64089, 1, "\u7E41"], [64090, 1, "\u7F72"], [64091, 1, "\u8005"], [64092, 1, "\u81ED"], [[64093, 64094], 1, "\u8279"], [64095, 1, "\u8457"], [64096, 1, "\u8910"], [64097, 1, "\u8996"], [64098, 1, "\u8B01"], [64099, 1, "\u8B39"], [64100, 1, "\u8CD3"], [64101, 1, "\u8D08"], [64102, 1, "\u8FB6"], [64103, 1, "\u9038"], [64104, 1, "\u96E3"], [64105, 1, "\u97FF"], [64106, 1, "\u983B"], [64107, 1, "\u6075"], [64108, 1, "\u{242EE}"], [64109, 1, "\u8218"], [[64110, 64111], 3], [64112, 1, "\u4E26"], [64113, 1, "\u51B5"], [64114, 1, "\u5168"], [64115, 1, "\u4F80"], [64116, 1, "\u5145"], [64117, 1, "\u5180"], [64118, 1, "\u52C7"], [64119, 1, "\u52FA"], [64120, 1, "\u559D"], [64121, 1, "\u5555"], [64122, 1, "\u5599"], [64123, 1, "\u55E2"], [64124, 1, "\u585A"], [64125, 1, "\u58B3"], [64126, 1, "\u5944"], [64127, 1, "\u5954"], [64128, 1, "\u5A62"], [64129, 1, "\u5B28"], [64130, 1, "\u5ED2"], [64131, 1, "\u5ED9"], [64132, 1, "\u5F69"], [64133, 1, "\u5FAD"], [64134, 1, "\u60D8"], [64135, 1, "\u614E"], [64136, 1, "\u6108"], [64137, 1, "\u618E"], [64138, 1, "\u6160"], [64139, 1, "\u61F2"], [64140, 1, "\u6234"], [64141, 1, "\u63C4"], [64142, 1, "\u641C"], [64143, 1, "\u6452"], [64144, 1, "\u6556"], [64145, 1, "\u6674"], [64146, 1, "\u6717"], [64147, 1, "\u671B"], [64148, 1, "\u6756"], [64149, 1, "\u6B79"], [64150, 1, "\u6BBA"], [64151, 1, "\u6D41"], [64152, 1, "\u6EDB"], [64153, 1, "\u6ECB"], [64154, 1, "\u6F22"], [64155, 1, "\u701E"], [64156, 1, "\u716E"], [64157, 1, "\u77A7"], [64158, 1, "\u7235"], [64159, 1, "\u72AF"], [64160, 1, "\u732A"], [64161, 1, "\u7471"], [64162, 1, "\u7506"], [64163, 1, "\u753B"], [64164, 1, "\u761D"], [64165, 1, "\u761F"], [64166, 1, "\u76CA"], [64167, 1, "\u76DB"], [64168, 1, "\u76F4"], [64169, 1, "\u774A"], [64170, 1, "\u7740"], [64171, 1, "\u78CC"], [64172, 1, "\u7AB1"], [64173, 1, "\u7BC0"], [64174, 1, "\u7C7B"], [64175, 1, "\u7D5B"], [64176, 1, "\u7DF4"], [64177, 1, "\u7F3E"], [64178, 1, "\u8005"], [64179, 1, "\u8352"], [64180, 1, "\u83EF"], [64181, 1, "\u8779"], [64182, 1, "\u8941"], [64183, 1, "\u8986"], [64184, 1, "\u8996"], [64185, 1, "\u8ABF"], [64186, 1, "\u8AF8"], [64187, 1, "\u8ACB"], [64188, 1, "\u8B01"], [64189, 1, "\u8AFE"], [64190, 1, "\u8AED"], [64191, 1, "\u8B39"], [64192, 1, "\u8B8A"], [64193, 1, "\u8D08"], [64194, 1, "\u8F38"], [64195, 1, "\u9072"], [64196, 1, "\u9199"], [64197, 1, "\u9276"], [64198, 1, "\u967C"], [64199, 1, "\u96E3"], [64200, 1, "\u9756"], [64201, 1, "\u97DB"], [64202, 1, "\u97FF"], [64203, 1, "\u980B"], [64204, 1, "\u983B"], [64205, 1, "\u9B12"], [64206, 1, "\u9F9C"], [64207, 1, "\u{2284A}"], [64208, 1, "\u{22844}"], [64209, 1, "\u{233D5}"], [64210, 1, "\u3B9D"], [64211, 1, "\u4018"], [64212, 1, "\u4039"], [64213, 1, "\u{25249}"], [64214, 1, "\u{25CD0}"], [64215, 1, "\u{27ED3}"], [64216, 1, "\u9F43"], [64217, 1, "\u9F8E"], [[64218, 64255], 3], [64256, 1, "ff"], [64257, 1, "fi"], [64258, 1, "fl"], [64259, 1, "ffi"], [64260, 1, "ffl"], [[64261, 64262], 1, "st"], [[64263, 64274], 3], [64275, 1, "\u0574\u0576"], [64276, 1, "\u0574\u0565"], [64277, 1, "\u0574\u056B"], [64278, 1, "\u057E\u0576"], [64279, 1, "\u0574\u056D"], [[64280, 64284], 3], [64285, 1, "\u05D9\u05B4"], [64286, 2], [64287, 1, "\u05F2\u05B7"], [64288, 1, "\u05E2"], [64289, 1, "\u05D0"], [64290, 1, "\u05D3"], [64291, 1, "\u05D4"], [64292, 1, "\u05DB"], [64293, 1, "\u05DC"], [64294, 1, "\u05DD"], [64295, 1, "\u05E8"], [64296, 1, "\u05EA"], [64297, 1, "+"], [64298, 1, "\u05E9\u05C1"], [64299, 1, "\u05E9\u05C2"], [64300, 1, "\u05E9\u05BC\u05C1"], [64301, 1, "\u05E9\u05BC\u05C2"], [64302, 1, "\u05D0\u05B7"], [64303, 1, "\u05D0\u05B8"], [64304, 1, "\u05D0\u05BC"], [64305, 1, "\u05D1\u05BC"], [64306, 1, "\u05D2\u05BC"], [64307, 1, "\u05D3\u05BC"], [64308, 1, "\u05D4\u05BC"], [64309, 1, "\u05D5\u05BC"], [64310, 1, "\u05D6\u05BC"], [64311, 3], [64312, 1, "\u05D8\u05BC"], [64313, 1, "\u05D9\u05BC"], [64314, 1, "\u05DA\u05BC"], [64315, 1, "\u05DB\u05BC"], [64316, 1, "\u05DC\u05BC"], [64317, 3], [64318, 1, "\u05DE\u05BC"], [64319, 3], [64320, 1, "\u05E0\u05BC"], [64321, 1, "\u05E1\u05BC"], [64322, 3], [64323, 1, "\u05E3\u05BC"], [64324, 1, "\u05E4\u05BC"], [64325, 3], [64326, 1, "\u05E6\u05BC"], [64327, 1, "\u05E7\u05BC"], [64328, 1, "\u05E8\u05BC"], [64329, 1, "\u05E9\u05BC"], [64330, 1, "\u05EA\u05BC"], [64331, 1, "\u05D5\u05B9"], [64332, 1, "\u05D1\u05BF"], [64333, 1, "\u05DB\u05BF"], [64334, 1, "\u05E4\u05BF"], [64335, 1, "\u05D0\u05DC"], [[64336, 64337], 1, "\u0671"], [[64338, 64341], 1, "\u067B"], [[64342, 64345], 1, "\u067E"], [[64346, 64349], 1, "\u0680"], [[64350, 64353], 1, "\u067A"], [[64354, 64357], 1, "\u067F"], [[64358, 64361], 1, "\u0679"], [[64362, 64365], 1, "\u06A4"], [[64366, 64369], 1, "\u06A6"], [[64370, 64373], 1, "\u0684"], [[64374, 64377], 1, "\u0683"], [[64378, 64381], 1, "\u0686"], [[64382, 64385], 1, "\u0687"], [[64386, 64387], 1, "\u068D"], [[64388, 64389], 1, "\u068C"], [[64390, 64391], 1, "\u068E"], [[64392, 64393], 1, "\u0688"], [[64394, 64395], 1, "\u0698"], [[64396, 64397], 1, "\u0691"], [[64398, 64401], 1, "\u06A9"], [[64402, 64405], 1, "\u06AF"], [[64406, 64409], 1, "\u06B3"], [[64410, 64413], 1, "\u06B1"], [[64414, 64415], 1, "\u06BA"], [[64416, 64419], 1, "\u06BB"], [[64420, 64421], 1, "\u06C0"], [[64422, 64425], 1, "\u06C1"], [[64426, 64429], 1, "\u06BE"], [[64430, 64431], 1, "\u06D2"], [[64432, 64433], 1, "\u06D3"], [[64434, 64449], 2], [64450, 2], [[64451, 64466], 3], [[64467, 64470], 1, "\u06AD"], [[64471, 64472], 1, "\u06C7"], [[64473, 64474], 1, "\u06C6"], [[64475, 64476], 1, "\u06C8"], [64477, 1, "\u06C7\u0674"], [[64478, 64479], 1, "\u06CB"], [[64480, 64481], 1, "\u06C5"], [[64482, 64483], 1, "\u06C9"], [[64484, 64487], 1, "\u06D0"], [[64488, 64489], 1, "\u0649"], [[64490, 64491], 1, "\u0626\u0627"], [[64492, 64493], 1, "\u0626\u06D5"], [[64494, 64495], 1, "\u0626\u0648"], [[64496, 64497], 1, "\u0626\u06C7"], [[64498, 64499], 1, "\u0626\u06C6"], [[64500, 64501], 1, "\u0626\u06C8"], [[64502, 64504], 1, "\u0626\u06D0"], [[64505, 64507], 1, "\u0626\u0649"], [[64508, 64511], 1, "\u06CC"], [64512, 1, "\u0626\u062C"], [64513, 1, "\u0626\u062D"], [64514, 1, "\u0626\u0645"], [64515, 1, "\u0626\u0649"], [64516, 1, "\u0626\u064A"], [64517, 1, "\u0628\u062C"], [64518, 1, "\u0628\u062D"], [64519, 1, "\u0628\u062E"], [64520, 1, "\u0628\u0645"], [64521, 1, "\u0628\u0649"], [64522, 1, "\u0628\u064A"], [64523, 1, "\u062A\u062C"], [64524, 1, "\u062A\u062D"], [64525, 1, "\u062A\u062E"], [64526, 1, "\u062A\u0645"], [64527, 1, "\u062A\u0649"], [64528, 1, "\u062A\u064A"], [64529, 1, "\u062B\u062C"], [64530, 1, "\u062B\u0645"], [64531, 1, "\u062B\u0649"], [64532, 1, "\u062B\u064A"], [64533, 1, "\u062C\u062D"], [64534, 1, "\u062C\u0645"], [64535, 1, "\u062D\u062C"], [64536, 1, "\u062D\u0645"], [64537, 1, "\u062E\u062C"], [64538, 1, "\u062E\u062D"], [64539, 1, "\u062E\u0645"], [64540, 1, "\u0633\u062C"], [64541, 1, "\u0633\u062D"], [64542, 1, "\u0633\u062E"], [64543, 1, "\u0633\u0645"], [64544, 1, "\u0635\u062D"], [64545, 1, "\u0635\u0645"], [64546, 1, "\u0636\u062C"], [64547, 1, "\u0636\u062D"], [64548, 1, "\u0636\u062E"], [64549, 1, "\u0636\u0645"], [64550, 1, "\u0637\u062D"], [64551, 1, "\u0637\u0645"], [64552, 1, "\u0638\u0645"], [64553, 1, "\u0639\u062C"], [64554, 1, "\u0639\u0645"], [64555, 1, "\u063A\u062C"], [64556, 1, "\u063A\u0645"], [64557, 1, "\u0641\u062C"], [64558, 1, "\u0641\u062D"], [64559, 1, "\u0641\u062E"], [64560, 1, "\u0641\u0645"], [64561, 1, "\u0641\u0649"], [64562, 1, "\u0641\u064A"], [64563, 1, "\u0642\u062D"], [64564, 1, "\u0642\u0645"], [64565, 1, "\u0642\u0649"], [64566, 1, "\u0642\u064A"], [64567, 1, "\u0643\u0627"], [64568, 1, "\u0643\u062C"], [64569, 1, "\u0643\u062D"], [64570, 1, "\u0643\u062E"], [64571, 1, "\u0643\u0644"], [64572, 1, "\u0643\u0645"], [64573, 1, "\u0643\u0649"], [64574, 1, "\u0643\u064A"], [64575, 1, "\u0644\u062C"], [64576, 1, "\u0644\u062D"], [64577, 1, "\u0644\u062E"], [64578, 1, "\u0644\u0645"], [64579, 1, "\u0644\u0649"], [64580, 1, "\u0644\u064A"], [64581, 1, "\u0645\u062C"], [64582, 1, "\u0645\u062D"], [64583, 1, "\u0645\u062E"], [64584, 1, "\u0645\u0645"], [64585, 1, "\u0645\u0649"], [64586, 1, "\u0645\u064A"], [64587, 1, "\u0646\u062C"], [64588, 1, "\u0646\u062D"], [64589, 1, "\u0646\u062E"], [64590, 1, "\u0646\u0645"], [64591, 1, "\u0646\u0649"], [64592, 1, "\u0646\u064A"], [64593, 1, "\u0647\u062C"], [64594, 1, "\u0647\u0645"], [64595, 1, "\u0647\u0649"], [64596, 1, "\u0647\u064A"], [64597, 1, "\u064A\u062C"], [64598, 1, "\u064A\u062D"], [64599, 1, "\u064A\u062E"], [64600, 1, "\u064A\u0645"], [64601, 1, "\u064A\u0649"], [64602, 1, "\u064A\u064A"], [64603, 1, "\u0630\u0670"], [64604, 1, "\u0631\u0670"], [64605, 1, "\u0649\u0670"], [64606, 1, " \u064C\u0651"], [64607, 1, " \u064D\u0651"], [64608, 1, " \u064E\u0651"], [64609, 1, " \u064F\u0651"], [64610, 1, " \u0650\u0651"], [64611, 1, " \u0651\u0670"], [64612, 1, "\u0626\u0631"], [64613, 1, "\u0626\u0632"], [64614, 1, "\u0626\u0645"], [64615, 1, "\u0626\u0646"], [64616, 1, "\u0626\u0649"], [64617, 1, "\u0626\u064A"], [64618, 1, "\u0628\u0631"], [64619, 1, "\u0628\u0632"], [64620, 1, "\u0628\u0645"], [64621, 1, "\u0628\u0646"], [64622, 1, "\u0628\u0649"], [64623, 1, "\u0628\u064A"], [64624, 1, "\u062A\u0631"], [64625, 1, "\u062A\u0632"], [64626, 1, "\u062A\u0645"], [64627, 1, "\u062A\u0646"], [64628, 1, "\u062A\u0649"], [64629, 1, "\u062A\u064A"], [64630, 1, "\u062B\u0631"], [64631, 1, "\u062B\u0632"], [64632, 1, "\u062B\u0645"], [64633, 1, "\u062B\u0646"], [64634, 1, "\u062B\u0649"], [64635, 1, "\u062B\u064A"], [64636, 1, "\u0641\u0649"], [64637, 1, "\u0641\u064A"], [64638, 1, "\u0642\u0649"], [64639, 1, "\u0642\u064A"], [64640, 1, "\u0643\u0627"], [64641, 1, "\u0643\u0644"], [64642, 1, "\u0643\u0645"], [64643, 1, "\u0643\u0649"], [64644, 1, "\u0643\u064A"], [64645, 1, "\u0644\u0645"], [64646, 1, "\u0644\u0649"], [64647, 1, "\u0644\u064A"], [64648, 1, "\u0645\u0627"], [64649, 1, "\u0645\u0645"], [64650, 1, "\u0646\u0631"], [64651, 1, "\u0646\u0632"], [64652, 1, "\u0646\u0645"], [64653, 1, "\u0646\u0646"], [64654, 1, "\u0646\u0649"], [64655, 1, "\u0646\u064A"], [64656, 1, "\u0649\u0670"], [64657, 1, "\u064A\u0631"], [64658, 1, "\u064A\u0632"], [64659, 1, "\u064A\u0645"], [64660, 1, "\u064A\u0646"], [64661, 1, "\u064A\u0649"], [64662, 1, "\u064A\u064A"], [64663, 1, "\u0626\u062C"], [64664, 1, "\u0626\u062D"], [64665, 1, "\u0626\u062E"], [64666, 1, "\u0626\u0645"], [64667, 1, "\u0626\u0647"], [64668, 1, "\u0628\u062C"], [64669, 1, "\u0628\u062D"], [64670, 1, "\u0628\u062E"], [64671, 1, "\u0628\u0645"], [64672, 1, "\u0628\u0647"], [64673, 1, "\u062A\u062C"], [64674, 1, "\u062A\u062D"], [64675, 1, "\u062A\u062E"], [64676, 1, "\u062A\u0645"], [64677, 1, "\u062A\u0647"], [64678, 1, "\u062B\u0645"], [64679, 1, "\u062C\u062D"], [64680, 1, "\u062C\u0645"], [64681, 1, "\u062D\u062C"], [64682, 1, "\u062D\u0645"], [64683, 1, "\u062E\u062C"], [64684, 1, "\u062E\u0645"], [64685, 1, "\u0633\u062C"], [64686, 1, "\u0633\u062D"], [64687, 1, "\u0633\u062E"], [64688, 1, "\u0633\u0645"], [64689, 1, "\u0635\u062D"], [64690, 1, "\u0635\u062E"], [64691, 1, "\u0635\u0645"], [64692, 1, "\u0636\u062C"], [64693, 1, "\u0636\u062D"], [64694, 1, "\u0636\u062E"], [64695, 1, "\u0636\u0645"], [64696, 1, "\u0637\u062D"], [64697, 1, "\u0638\u0645"], [64698, 1, "\u0639\u062C"], [64699, 1, "\u0639\u0645"], [64700, 1, "\u063A\u062C"], [64701, 1, "\u063A\u0645"], [64702, 1, "\u0641\u062C"], [64703, 1, "\u0641\u062D"], [64704, 1, "\u0641\u062E"], [64705, 1, "\u0641\u0645"], [64706, 1, "\u0642\u062D"], [64707, 1, "\u0642\u0645"], [64708, 1, "\u0643\u062C"], [64709, 1, "\u0643\u062D"], [64710, 1, "\u0643\u062E"], [64711, 1, "\u0643\u0644"], [64712, 1, "\u0643\u0645"], [64713, 1, "\u0644\u062C"], [64714, 1, "\u0644\u062D"], [64715, 1, "\u0644\u062E"], [64716, 1, "\u0644\u0645"], [64717, 1, "\u0644\u0647"], [64718, 1, "\u0645\u062C"], [64719, 1, "\u0645\u062D"], [64720, 1, "\u0645\u062E"], [64721, 1, "\u0645\u0645"], [64722, 1, "\u0646\u062C"], [64723, 1, "\u0646\u062D"], [64724, 1, "\u0646\u062E"], [64725, 1, "\u0646\u0645"], [64726, 1, "\u0646\u0647"], [64727, 1, "\u0647\u062C"], [64728, 1, "\u0647\u0645"], [64729, 1, "\u0647\u0670"], [64730, 1, "\u064A\u062C"], [64731, 1, "\u064A\u062D"], [64732, 1, "\u064A\u062E"], [64733, 1, "\u064A\u0645"], [64734, 1, "\u064A\u0647"], [64735, 1, "\u0626\u0645"], [64736, 1, "\u0626\u0647"], [64737, 1, "\u0628\u0645"], [64738, 1, "\u0628\u0647"], [64739, 1, "\u062A\u0645"], [64740, 1, "\u062A\u0647"], [64741, 1, "\u062B\u0645"], [64742, 1, "\u062B\u0647"], [64743, 1, "\u0633\u0645"], [64744, 1, "\u0633\u0647"], [64745, 1, "\u0634\u0645"], [64746, 1, "\u0634\u0647"], [64747, 1, "\u0643\u0644"], [64748, 1, "\u0643\u0645"], [64749, 1, "\u0644\u0645"], [64750, 1, "\u0646\u0645"], [64751, 1, "\u0646\u0647"], [64752, 1, "\u064A\u0645"], [64753, 1, "\u064A\u0647"], [64754, 1, "\u0640\u064E\u0651"], [64755, 1, "\u0640\u064F\u0651"], [64756, 1, "\u0640\u0650\u0651"], [64757, 1, "\u0637\u0649"], [64758, 1, "\u0637\u064A"], [64759, 1, "\u0639\u0649"], [64760, 1, "\u0639\u064A"], [64761, 1, "\u063A\u0649"], [64762, 1, "\u063A\u064A"], [64763, 1, "\u0633\u0649"], [64764, 1, "\u0633\u064A"], [64765, 1, "\u0634\u0649"], [64766, 1, "\u0634\u064A"], [64767, 1, "\u062D\u0649"], [64768, 1, "\u062D\u064A"], [64769, 1, "\u062C\u0649"], [64770, 1, "\u062C\u064A"], [64771, 1, "\u062E\u0649"], [64772, 1, "\u062E\u064A"], [64773, 1, "\u0635\u0649"], [64774, 1, "\u0635\u064A"], [64775, 1, "\u0636\u0649"], [64776, 1, "\u0636\u064A"], [64777, 1, "\u0634\u062C"], [64778, 1, "\u0634\u062D"], [64779, 1, "\u0634\u062E"], [64780, 1, "\u0634\u0645"], [64781, 1, "\u0634\u0631"], [64782, 1, "\u0633\u0631"], [64783, 1, "\u0635\u0631"], [64784, 1, "\u0636\u0631"], [64785, 1, "\u0637\u0649"], [64786, 1, "\u0637\u064A"], [64787, 1, "\u0639\u0649"], [64788, 1, "\u0639\u064A"], [64789, 1, "\u063A\u0649"], [64790, 1, "\u063A\u064A"], [64791, 1, "\u0633\u0649"], [64792, 1, "\u0633\u064A"], [64793, 1, "\u0634\u0649"], [64794, 1, "\u0634\u064A"], [64795, 1, "\u062D\u0649"], [64796, 1, "\u062D\u064A"], [64797, 1, "\u062C\u0649"], [64798, 1, "\u062C\u064A"], [64799, 1, "\u062E\u0649"], [64800, 1, "\u062E\u064A"], [64801, 1, "\u0635\u0649"], [64802, 1, "\u0635\u064A"], [64803, 1, "\u0636\u0649"], [64804, 1, "\u0636\u064A"], [64805, 1, "\u0634\u062C"], [64806, 1, "\u0634\u062D"], [64807, 1, "\u0634\u062E"], [64808, 1, "\u0634\u0645"], [64809, 1, "\u0634\u0631"], [64810, 1, "\u0633\u0631"], [64811, 1, "\u0635\u0631"], [64812, 1, "\u0636\u0631"], [64813, 1, "\u0634\u062C"], [64814, 1, "\u0634\u062D"], [64815, 1, "\u0634\u062E"], [64816, 1, "\u0634\u0645"], [64817, 1, "\u0633\u0647"], [64818, 1, "\u0634\u0647"], [64819, 1, "\u0637\u0645"], [64820, 1, "\u0633\u062C"], [64821, 1, "\u0633\u062D"], [64822, 1, "\u0633\u062E"], [64823, 1, "\u0634\u062C"], [64824, 1, "\u0634\u062D"], [64825, 1, "\u0634\u062E"], [64826, 1, "\u0637\u0645"], [64827, 1, "\u0638\u0645"], [[64828, 64829], 1, "\u0627\u064B"], [[64830, 64831], 2], [[64832, 64847], 2], [64848, 1, "\u062A\u062C\u0645"], [[64849, 64850], 1, "\u062A\u062D\u062C"], [64851, 1, "\u062A\u062D\u0645"], [64852, 1, "\u062A\u062E\u0645"], [64853, 1, "\u062A\u0645\u062C"], [64854, 1, "\u062A\u0645\u062D"], [64855, 1, "\u062A\u0645\u062E"], [[64856, 64857], 1, "\u062C\u0645\u062D"], [64858, 1, "\u062D\u0645\u064A"], [64859, 1, "\u062D\u0645\u0649"], [64860, 1, "\u0633\u062D\u062C"], [64861, 1, "\u0633\u062C\u062D"], [64862, 1, "\u0633\u062C\u0649"], [[64863, 64864], 1, "\u0633\u0645\u062D"], [64865, 1, "\u0633\u0645\u062C"], [[64866, 64867], 1, "\u0633\u0645\u0645"], [[64868, 64869], 1, "\u0635\u062D\u062D"], [64870, 1, "\u0635\u0645\u0645"], [[64871, 64872], 1, "\u0634\u062D\u0645"], [64873, 1, "\u0634\u062C\u064A"], [[64874, 64875], 1, "\u0634\u0645\u062E"], [[64876, 64877], 1, "\u0634\u0645\u0645"], [64878, 1, "\u0636\u062D\u0649"], [[64879, 64880], 1, "\u0636\u062E\u0645"], [[64881, 64882], 1, "\u0637\u0645\u062D"], [64883, 1, "\u0637\u0645\u0645"], [64884, 1, "\u0637\u0645\u064A"], [64885, 1, "\u0639\u062C\u0645"], [[64886, 64887], 1, "\u0639\u0645\u0645"], [64888, 1, "\u0639\u0645\u0649"], [64889, 1, "\u063A\u0645\u0645"], [64890, 1, "\u063A\u0645\u064A"], [64891, 1, "\u063A\u0645\u0649"], [[64892, 64893], 1, "\u0641\u062E\u0645"], [64894, 1, "\u0642\u0645\u062D"], [64895, 1, "\u0642\u0645\u0645"], [64896, 1, "\u0644\u062D\u0645"], [64897, 1, "\u0644\u062D\u064A"], [64898, 1, "\u0644\u062D\u0649"], [[64899, 64900], 1, "\u0644\u062C\u062C"], [[64901, 64902], 1, "\u0644\u062E\u0645"], [[64903, 64904], 1, "\u0644\u0645\u062D"], [64905, 1, "\u0645\u062D\u062C"], [64906, 1, "\u0645\u062D\u0645"], [64907, 1, "\u0645\u062D\u064A"], [64908, 1, "\u0645\u062C\u062D"], [64909, 1, "\u0645\u062C\u0645"], [64910, 1, "\u0645\u062E\u062C"], [64911, 1, "\u0645\u062E\u0645"], [[64912, 64913], 3], [64914, 1, "\u0645\u062C\u062E"], [64915, 1, "\u0647\u0645\u062C"], [64916, 1, "\u0647\u0645\u0645"], [64917, 1, "\u0646\u062D\u0645"], [64918, 1, "\u0646\u062D\u0649"], [[64919, 64920], 1, "\u0646\u062C\u0645"], [64921, 1, "\u0646\u062C\u0649"], [64922, 1, "\u0646\u0645\u064A"], [64923, 1, "\u0646\u0645\u0649"], [[64924, 64925], 1, "\u064A\u0645\u0645"], [64926, 1, "\u0628\u062E\u064A"], [64927, 1, "\u062A\u062C\u064A"], [64928, 1, "\u062A\u062C\u0649"], [64929, 1, "\u062A\u062E\u064A"], [64930, 1, "\u062A\u062E\u0649"], [64931, 1, "\u062A\u0645\u064A"], [64932, 1, "\u062A\u0645\u0649"], [64933, 1, "\u062C\u0645\u064A"], [64934, 1, "\u062C\u062D\u0649"], [64935, 1, "\u062C\u0645\u0649"], [64936, 1, "\u0633\u062E\u0649"], [64937, 1, "\u0635\u062D\u064A"], [64938, 1, "\u0634\u062D\u064A"], [64939, 1, "\u0636\u062D\u064A"], [64940, 1, "\u0644\u062C\u064A"], [64941, 1, "\u0644\u0645\u064A"], [64942, 1, "\u064A\u062D\u064A"], [64943, 1, "\u064A\u062C\u064A"], [64944, 1, "\u064A\u0645\u064A"], [64945, 1, "\u0645\u0645\u064A"], [64946, 1, "\u0642\u0645\u064A"], [64947, 1, "\u0646\u062D\u064A"], [64948, 1, "\u0642\u0645\u062D"], [64949, 1, "\u0644\u062D\u0645"], [64950, 1, "\u0639\u0645\u064A"], [64951, 1, "\u0643\u0645\u064A"], [64952, 1, "\u0646\u062C\u062D"], [64953, 1, "\u0645\u062E\u064A"], [64954, 1, "\u0644\u062C\u0645"], [64955, 1, "\u0643\u0645\u0645"], [64956, 1, "\u0644\u062C\u0645"], [64957, 1, "\u0646\u062C\u062D"], [64958, 1, "\u062C\u062D\u064A"], [64959, 1, "\u062D\u062C\u064A"], [64960, 1, "\u0645\u062C\u064A"], [64961, 1, "\u0641\u0645\u064A"], [64962, 1, "\u0628\u062D\u064A"], [64963, 1, "\u0643\u0645\u0645"], [64964, 1, "\u0639\u062C\u0645"], [64965, 1, "\u0635\u0645\u0645"], [64966, 1, "\u0633\u062E\u064A"], [64967, 1, "\u0646\u062C\u064A"], [[64968, 64974], 3], [64975, 2], [[64976, 65007], 3], [65008, 1, "\u0635\u0644\u06D2"], [65009, 1, "\u0642\u0644\u06D2"], [65010, 1, "\u0627\u0644\u0644\u0647"], [65011, 1, "\u0627\u0643\u0628\u0631"], [65012, 1, "\u0645\u062D\u0645\u062F"], [65013, 1, "\u0635\u0644\u0639\u0645"], [65014, 1, "\u0631\u0633\u0648\u0644"], [65015, 1, "\u0639\u0644\u064A\u0647"], [65016, 1, "\u0648\u0633\u0644\u0645"], [65017, 1, "\u0635\u0644\u0649"], [65018, 1, "\u0635\u0644\u0649 \u0627\u0644\u0644\u0647 \u0639\u0644\u064A\u0647 \u0648\u0633\u0644\u0645"], [65019, 1, "\u062C\u0644 \u062C\u0644\u0627\u0644\u0647"], [65020, 1, "\u0631\u06CC\u0627\u0644"], [65021, 2], [[65022, 65023], 2], [[65024, 65039], 7], [65040, 1, ","], [65041, 1, "\u3001"], [65042, 3], [65043, 1, ":"], [65044, 1, ";"], [65045, 1, "!"], [65046, 1, "?"], [65047, 1, "\u3016"], [65048, 1, "\u3017"], [65049, 3], [[65050, 65055], 3], [[65056, 65059], 2], [[65060, 65062], 2], [[65063, 65069], 2], [[65070, 65071], 2], [65072, 3], [65073, 1, "\u2014"], [65074, 1, "\u2013"], [[65075, 65076], 1, "_"], [65077, 1, "("], [65078, 1, ")"], [65079, 1, "{"], [65080, 1, "}"], [65081, 1, "\u3014"], [65082, 1, "\u3015"], [65083, 1, "\u3010"], [65084, 1, "\u3011"], [65085, 1, "\u300A"], [65086, 1, "\u300B"], [65087, 1, "\u3008"], [65088, 1, "\u3009"], [65089, 1, "\u300C"], [65090, 1, "\u300D"], [65091, 1, "\u300E"], [65092, 1, "\u300F"], [[65093, 65094], 2], [65095, 1, "["], [65096, 1, "]"], [[65097, 65100], 1, " \u0305"], [[65101, 65103], 1, "_"], [65104, 1, ","], [65105, 1, "\u3001"], [65106, 3], [65107, 3], [65108, 1, ";"], [65109, 1, ":"], [65110, 1, "?"], [65111, 1, "!"], [65112, 1, "\u2014"], [65113, 1, "("], [65114, 1, ")"], [65115, 1, "{"], [65116, 1, "}"], [65117, 1, "\u3014"], [65118, 1, "\u3015"], [65119, 1, "#"], [65120, 1, "&"], [65121, 1, "*"], [65122, 1, "+"], [65123, 1, "-"], [65124, 1, "<"], [65125, 1, ">"], [65126, 1, "="], [65127, 3], [65128, 1, "\\"], [65129, 1, "$"], [65130, 1, "%"], [65131, 1, "@"], [[65132, 65135], 3], [65136, 1, " \u064B"], [65137, 1, "\u0640\u064B"], [65138, 1, " \u064C"], [65139, 2], [65140, 1, " \u064D"], [65141, 3], [65142, 1, " \u064E"], [65143, 1, "\u0640\u064E"], [65144, 1, " \u064F"], [65145, 1, "\u0640\u064F"], [65146, 1, " \u0650"], [65147, 1, "\u0640\u0650"], [65148, 1, " \u0651"], [65149, 1, "\u0640\u0651"], [65150, 1, " \u0652"], [65151, 1, "\u0640\u0652"], [65152, 1, "\u0621"], [[65153, 65154], 1, "\u0622"], [[65155, 65156], 1, "\u0623"], [[65157, 65158], 1, "\u0624"], [[65159, 65160], 1, "\u0625"], [[65161, 65164], 1, "\u0626"], [[65165, 65166], 1, "\u0627"], [[65167, 65170], 1, "\u0628"], [[65171, 65172], 1, "\u0629"], [[65173, 65176], 1, "\u062A"], [[65177, 65180], 1, "\u062B"], [[65181, 65184], 1, "\u062C"], [[65185, 65188], 1, "\u062D"], [[65189, 65192], 1, "\u062E"], [[65193, 65194], 1, "\u062F"], [[65195, 65196], 1, "\u0630"], [[65197, 65198], 1, "\u0631"], [[65199, 65200], 1, "\u0632"], [[65201, 65204], 1, "\u0633"], [[65205, 65208], 1, "\u0634"], [[65209, 65212], 1, "\u0635"], [[65213, 65216], 1, "\u0636"], [[65217, 65220], 1, "\u0637"], [[65221, 65224], 1, "\u0638"], [[65225, 65228], 1, "\u0639"], [[65229, 65232], 1, "\u063A"], [[65233, 65236], 1, "\u0641"], [[65237, 65240], 1, "\u0642"], [[65241, 65244], 1, "\u0643"], [[65245, 65248], 1, "\u0644"], [[65249, 65252], 1, "\u0645"], [[65253, 65256], 1, "\u0646"], [[65257, 65260], 1, "\u0647"], [[65261, 65262], 1, "\u0648"], [[65263, 65264], 1, "\u0649"], [[65265, 65268], 1, "\u064A"], [[65269, 65270], 1, "\u0644\u0622"], [[65271, 65272], 1, "\u0644\u0623"], [[65273, 65274], 1, "\u0644\u0625"], [[65275, 65276], 1, "\u0644\u0627"], [[65277, 65278], 3], [65279, 7], [65280, 3], [65281, 1, "!"], [65282, 1, '"'], [65283, 1, "#"], [65284, 1, "$"], [65285, 1, "%"], [65286, 1, "&"], [65287, 1, "'"], [65288, 1, "("], [65289, 1, ")"], [65290, 1, "*"], [65291, 1, "+"], [65292, 1, ","], [65293, 1, "-"], [65294, 1, "."], [65295, 1, "/"], [65296, 1, "0"], [65297, 1, "1"], [65298, 1, "2"], [65299, 1, "3"], [65300, 1, "4"], [65301, 1, "5"], [65302, 1, "6"], [65303, 1, "7"], [65304, 1, "8"], [65305, 1, "9"], [65306, 1, ":"], [65307, 1, ";"], [65308, 1, "<"], [65309, 1, "="], [65310, 1, ">"], [65311, 1, "?"], [65312, 1, "@"], [65313, 1, "a"], [65314, 1, "b"], [65315, 1, "c"], [65316, 1, "d"], [65317, 1, "e"], [65318, 1, "f"], [65319, 1, "g"], [65320, 1, "h"], [65321, 1, "i"], [65322, 1, "j"], [65323, 1, "k"], [65324, 1, "l"], [65325, 1, "m"], [65326, 1, "n"], [65327, 1, "o"], [65328, 1, "p"], [65329, 1, "q"], [65330, 1, "r"], [65331, 1, "s"], [65332, 1, "t"], [65333, 1, "u"], [65334, 1, "v"], [65335, 1, "w"], [65336, 1, "x"], [65337, 1, "y"], [65338, 1, "z"], [65339, 1, "["], [65340, 1, "\\"], [65341, 1, "]"], [65342, 1, "^"], [65343, 1, "_"], [65344, 1, "`"], [65345, 1, "a"], [65346, 1, "b"], [65347, 1, "c"], [65348, 1, "d"], [65349, 1, "e"], [65350, 1, "f"], [65351, 1, "g"], [65352, 1, "h"], [65353, 1, "i"], [65354, 1, "j"], [65355, 1, "k"], [65356, 1, "l"], [65357, 1, "m"], [65358, 1, "n"], [65359, 1, "o"], [65360, 1, "p"], [65361, 1, "q"], [65362, 1, "r"], [65363, 1, "s"], [65364, 1, "t"], [65365, 1, "u"], [65366, 1, "v"], [65367, 1, "w"], [65368, 1, "x"], [65369, 1, "y"], [65370, 1, "z"], [65371, 1, "{"], [65372, 1, "|"], [65373, 1, "}"], [65374, 1, "~"], [65375, 1, "\u2985"], [65376, 1, "\u2986"], [65377, 1, "."], [65378, 1, "\u300C"], [65379, 1, "\u300D"], [65380, 1, "\u3001"], [65381, 1, "\u30FB"], [65382, 1, "\u30F2"], [65383, 1, "\u30A1"], [65384, 1, "\u30A3"], [65385, 1, "\u30A5"], [65386, 1, "\u30A7"], [65387, 1, "\u30A9"], [65388, 1, "\u30E3"], [65389, 1, "\u30E5"], [65390, 1, "\u30E7"], [65391, 1, "\u30C3"], [65392, 1, "\u30FC"], [65393, 1, "\u30A2"], [65394, 1, "\u30A4"], [65395, 1, "\u30A6"], [65396, 1, "\u30A8"], [65397, 1, "\u30AA"], [65398, 1, "\u30AB"], [65399, 1, "\u30AD"], [65400, 1, "\u30AF"], [65401, 1, "\u30B1"], [65402, 1, "\u30B3"], [65403, 1, "\u30B5"], [65404, 1, "\u30B7"], [65405, 1, "\u30B9"], [65406, 1, "\u30BB"], [65407, 1, "\u30BD"], [65408, 1, "\u30BF"], [65409, 1, "\u30C1"], [65410, 1, "\u30C4"], [65411, 1, "\u30C6"], [65412, 1, "\u30C8"], [65413, 1, "\u30CA"], [65414, 1, "\u30CB"], [65415, 1, "\u30CC"], [65416, 1, "\u30CD"], [65417, 1, "\u30CE"], [65418, 1, "\u30CF"], [65419, 1, "\u30D2"], [65420, 1, "\u30D5"], [65421, 1, "\u30D8"], [65422, 1, "\u30DB"], [65423, 1, "\u30DE"], [65424, 1, "\u30DF"], [65425, 1, "\u30E0"], [65426, 1, "\u30E1"], [65427, 1, "\u30E2"], [65428, 1, "\u30E4"], [65429, 1, "\u30E6"], [65430, 1, "\u30E8"], [65431, 1, "\u30E9"], [65432, 1, "\u30EA"], [65433, 1, "\u30EB"], [65434, 1, "\u30EC"], [65435, 1, "\u30ED"], [65436, 1, "\u30EF"], [65437, 1, "\u30F3"], [65438, 1, "\u3099"], [65439, 1, "\u309A"], [65440, 7], [65441, 1, "\u1100"], [65442, 1, "\u1101"], [65443, 1, "\u11AA"], [65444, 1, "\u1102"], [65445, 1, "\u11AC"], [65446, 1, "\u11AD"], [65447, 1, "\u1103"], [65448, 1, "\u1104"], [65449, 1, "\u1105"], [65450, 1, "\u11B0"], [65451, 1, "\u11B1"], [65452, 1, "\u11B2"], [65453, 1, "\u11B3"], [65454, 1, "\u11B4"], [65455, 1, "\u11B5"], [65456, 1, "\u111A"], [65457, 1, "\u1106"], [65458, 1, "\u1107"], [65459, 1, "\u1108"], [65460, 1, "\u1121"], [65461, 1, "\u1109"], [65462, 1, "\u110A"], [65463, 1, "\u110B"], [65464, 1, "\u110C"], [65465, 1, "\u110D"], [65466, 1, "\u110E"], [65467, 1, "\u110F"], [65468, 1, "\u1110"], [65469, 1, "\u1111"], [65470, 1, "\u1112"], [[65471, 65473], 3], [65474, 1, "\u1161"], [65475, 1, "\u1162"], [65476, 1, "\u1163"], [65477, 1, "\u1164"], [65478, 1, "\u1165"], [65479, 1, "\u1166"], [[65480, 65481], 3], [65482, 1, "\u1167"], [65483, 1, "\u1168"], [65484, 1, "\u1169"], [65485, 1, "\u116A"], [65486, 1, "\u116B"], [65487, 1, "\u116C"], [[65488, 65489], 3], [65490, 1, "\u116D"], [65491, 1, "\u116E"], [65492, 1, "\u116F"], [65493, 1, "\u1170"], [65494, 1, "\u1171"], [65495, 1, "\u1172"], [[65496, 65497], 3], [65498, 1, "\u1173"], [65499, 1, "\u1174"], [65500, 1, "\u1175"], [[65501, 65503], 3], [65504, 1, "\xA2"], [65505, 1, "\xA3"], [65506, 1, "\xAC"], [65507, 1, " \u0304"], [65508, 1, "\xA6"], [65509, 1, "\xA5"], [65510, 1, "\u20A9"], [65511, 3], [65512, 1, "\u2502"], [65513, 1, "\u2190"], [65514, 1, "\u2191"], [65515, 1, "\u2192"], [65516, 1, "\u2193"], [65517, 1, "\u25A0"], [65518, 1, "\u25CB"], [[65519, 65528], 3], [[65529, 65531], 3], [65532, 3], [65533, 3], [[65534, 65535], 3], [[65536, 65547], 2], [65548, 3], [[65549, 65574], 2], [65575, 3], [[65576, 65594], 2], [65595, 3], [[65596, 65597], 2], [65598, 3], [[65599, 65613], 2], [[65614, 65615], 3], [[65616, 65629], 2], [[65630, 65663], 3], [[65664, 65786], 2], [[65787, 65791], 3], [[65792, 65794], 2], [[65795, 65798], 3], [[65799, 65843], 2], [[65844, 65846], 3], [[65847, 65855], 2], [[65856, 65930], 2], [[65931, 65932], 2], [[65933, 65934], 2], [65935, 3], [[65936, 65947], 2], [65948, 2], [[65949, 65951], 3], [65952, 2], [[65953, 65999], 3], [[66e3, 66044], 2], [66045, 2], [[66046, 66175], 3], [[66176, 66204], 2], [[66205, 66207], 3], [[66208, 66256], 2], [[66257, 66271], 3], [66272, 2], [[66273, 66299], 2], [[66300, 66303], 3], [[66304, 66334], 2], [66335, 2], [[66336, 66339], 2], [[66340, 66348], 3], [[66349, 66351], 2], [[66352, 66368], 2], [66369, 2], [[66370, 66377], 2], [66378, 2], [[66379, 66383], 3], [[66384, 66426], 2], [[66427, 66431], 3], [[66432, 66461], 2], [66462, 3], [66463, 2], [[66464, 66499], 2], [[66500, 66503], 3], [[66504, 66511], 2], [[66512, 66517], 2], [[66518, 66559], 3], [66560, 1, "\u{10428}"], [66561, 1, "\u{10429}"], [66562, 1, "\u{1042A}"], [66563, 1, "\u{1042B}"], [66564, 1, "\u{1042C}"], [66565, 1, "\u{1042D}"], [66566, 1, "\u{1042E}"], [66567, 1, "\u{1042F}"], [66568, 1, "\u{10430}"], [66569, 1, "\u{10431}"], [66570, 1, "\u{10432}"], [66571, 1, "\u{10433}"], [66572, 1, "\u{10434}"], [66573, 1, "\u{10435}"], [66574, 1, "\u{10436}"], [66575, 1, "\u{10437}"], [66576, 1, "\u{10438}"], [66577, 1, "\u{10439}"], [66578, 1, "\u{1043A}"], [66579, 1, "\u{1043B}"], [66580, 1, "\u{1043C}"], [66581, 1, "\u{1043D}"], [66582, 1, "\u{1043E}"], [66583, 1, "\u{1043F}"], [66584, 1, "\u{10440}"], [66585, 1, "\u{10441}"], [66586, 1, "\u{10442}"], [66587, 1, "\u{10443}"], [66588, 1, "\u{10444}"], [66589, 1, "\u{10445}"], [66590, 1, "\u{10446}"], [66591, 1, "\u{10447}"], [66592, 1, "\u{10448}"], [66593, 1, "\u{10449}"], [66594, 1, "\u{1044A}"], [66595, 1, "\u{1044B}"], [66596, 1, "\u{1044C}"], [66597, 1, "\u{1044D}"], [66598, 1, "\u{1044E}"], [66599, 1, "\u{1044F}"], [[66600, 66637], 2], [[66638, 66717], 2], [[66718, 66719], 3], [[66720, 66729], 2], [[66730, 66735], 3], [66736, 1, "\u{104D8}"], [66737, 1, "\u{104D9}"], [66738, 1, "\u{104DA}"], [66739, 1, "\u{104DB}"], [66740, 1, "\u{104DC}"], [66741, 1, "\u{104DD}"], [66742, 1, "\u{104DE}"], [66743, 1, "\u{104DF}"], [66744, 1, "\u{104E0}"], [66745, 1, "\u{104E1}"], [66746, 1, "\u{104E2}"], [66747, 1, "\u{104E3}"], [66748, 1, "\u{104E4}"], [66749, 1, "\u{104E5}"], [66750, 1, "\u{104E6}"], [66751, 1, "\u{104E7}"], [66752, 1, "\u{104E8}"], [66753, 1, "\u{104E9}"], [66754, 1, "\u{104EA}"], [66755, 1, "\u{104EB}"], [66756, 1, "\u{104EC}"], [66757, 1, "\u{104ED}"], [66758, 1, "\u{104EE}"], [66759, 1, "\u{104EF}"], [66760, 1, "\u{104F0}"], [66761, 1, "\u{104F1}"], [66762, 1, "\u{104F2}"], [66763, 1, "\u{104F3}"], [66764, 1, "\u{104F4}"], [66765, 1, "\u{104F5}"], [66766, 1, "\u{104F6}"], [66767, 1, "\u{104F7}"], [66768, 1, "\u{104F8}"], [66769, 1, "\u{104F9}"], [66770, 1, "\u{104FA}"], [66771, 1, "\u{104FB}"], [[66772, 66775], 3], [[66776, 66811], 2], [[66812, 66815], 3], [[66816, 66855], 2], [[66856, 66863], 3], [[66864, 66915], 2], [[66916, 66926], 3], [66927, 2], [66928, 1, "\u{10597}"], [66929, 1, "\u{10598}"], [66930, 1, "\u{10599}"], [66931, 1, "\u{1059A}"], [66932, 1, "\u{1059B}"], [66933, 1, "\u{1059C}"], [66934, 1, "\u{1059D}"], [66935, 1, "\u{1059E}"], [66936, 1, "\u{1059F}"], [66937, 1, "\u{105A0}"], [66938, 1, "\u{105A1}"], [66939, 3], [66940, 1, "\u{105A3}"], [66941, 1, "\u{105A4}"], [66942, 1, "\u{105A5}"], [66943, 1, "\u{105A6}"], [66944, 1, "\u{105A7}"], [66945, 1, "\u{105A8}"], [66946, 1, "\u{105A9}"], [66947, 1, "\u{105AA}"], [66948, 1, "\u{105AB}"], [66949, 1, "\u{105AC}"], [66950, 1, "\u{105AD}"], [66951, 1, "\u{105AE}"], [66952, 1, "\u{105AF}"], [66953, 1, "\u{105B0}"], [66954, 1, "\u{105B1}"], [66955, 3], [66956, 1, "\u{105B3}"], [66957, 1, "\u{105B4}"], [66958, 1, "\u{105B5}"], [66959, 1, "\u{105B6}"], [66960, 1, "\u{105B7}"], [66961, 1, "\u{105B8}"], [66962, 1, "\u{105B9}"], [66963, 3], [66964, 1, "\u{105BB}"], [66965, 1, "\u{105BC}"], [66966, 3], [[66967, 66977], 2], [66978, 3], [[66979, 66993], 2], [66994, 3], [[66995, 67001], 2], [67002, 3], [[67003, 67004], 2], [[67005, 67007], 3], [[67008, 67059], 2], [[67060, 67071], 3], [[67072, 67382], 2], [[67383, 67391], 3], [[67392, 67413], 2], [[67414, 67423], 3], [[67424, 67431], 2], [[67432, 67455], 3], [67456, 2], [67457, 1, "\u02D0"], [67458, 1, "\u02D1"], [67459, 1, "\xE6"], [67460, 1, "\u0299"], [67461, 1, "\u0253"], [67462, 3], [67463, 1, "\u02A3"], [67464, 1, "\uAB66"], [67465, 1, "\u02A5"], [67466, 1, "\u02A4"], [67467, 1, "\u0256"], [67468, 1, "\u0257"], [67469, 1, "\u1D91"], [67470, 1, "\u0258"], [67471, 1, "\u025E"], [67472, 1, "\u02A9"], [67473, 1, "\u0264"], [67474, 1, "\u0262"], [67475, 1, "\u0260"], [67476, 1, "\u029B"], [67477, 1, "\u0127"], [67478, 1, "\u029C"], [67479, 1, "\u0267"], [67480, 1, "\u0284"], [67481, 1, "\u02AA"], [67482, 1, "\u02AB"], [67483, 1, "\u026C"], [67484, 1, "\u{1DF04}"], [67485, 1, "\uA78E"], [67486, 1, "\u026E"], [67487, 1, "\u{1DF05}"], [67488, 1, "\u028E"], [67489, 1, "\u{1DF06}"], [67490, 1, "\xF8"], [67491, 1, "\u0276"], [67492, 1, "\u0277"], [67493, 1, "q"], [67494, 1, "\u027A"], [67495, 1, "\u{1DF08}"], [67496, 1, "\u027D"], [67497, 1, "\u027E"], [67498, 1, "\u0280"], [67499, 1, "\u02A8"], [67500, 1, "\u02A6"], [67501, 1, "\uAB67"], [67502, 1, "\u02A7"], [67503, 1, "\u0288"], [67504, 1, "\u2C71"], [67505, 3], [67506, 1, "\u028F"], [67507, 1, "\u02A1"], [67508, 1, "\u02A2"], [67509, 1, "\u0298"], [67510, 1, "\u01C0"], [67511, 1, "\u01C1"], [67512, 1, "\u01C2"], [67513, 1, "\u{1DF0A}"], [67514, 1, "\u{1DF1E}"], [[67515, 67583], 3], [[67584, 67589], 2], [[67590, 67591], 3], [67592, 2], [67593, 3], [[67594, 67637], 2], [67638, 3], [[67639, 67640], 2], [[67641, 67643], 3], [67644, 2], [[67645, 67646], 3], [67647, 2], [[67648, 67669], 2], [67670, 3], [[67671, 67679], 2], [[67680, 67702], 2], [[67703, 67711], 2], [[67712, 67742], 2], [[67743, 67750], 3], [[67751, 67759], 2], [[67760, 67807], 3], [[67808, 67826], 2], [67827, 3], [[67828, 67829], 2], [[67830, 67834], 3], [[67835, 67839], 2], [[67840, 67861], 2], [[67862, 67865], 2], [[67866, 67867], 2], [[67868, 67870], 3], [67871, 2], [[67872, 67897], 2], [[67898, 67902], 3], [67903, 2], [[67904, 67967], 3], [[67968, 68023], 2], [[68024, 68027], 3], [[68028, 68029], 2], [[68030, 68031], 2], [[68032, 68047], 2], [[68048, 68049], 3], [[68050, 68095], 2], [[68096, 68099], 2], [68100, 3], [[68101, 68102], 2], [[68103, 68107], 3], [[68108, 68115], 2], [68116, 3], [[68117, 68119], 2], [68120, 3], [[68121, 68147], 2], [[68148, 68149], 2], [[68150, 68151], 3], [[68152, 68154], 2], [[68155, 68158], 3], [68159, 2], [[68160, 68167], 2], [68168, 2], [[68169, 68175], 3], [[68176, 68184], 2], [[68185, 68191], 3], [[68192, 68220], 2], [[68221, 68223], 2], [[68224, 68252], 2], [[68253, 68255], 2], [[68256, 68287], 3], [[68288, 68295], 2], [68296, 2], [[68297, 68326], 2], [[68327, 68330], 3], [[68331, 68342], 2], [[68343, 68351], 3], [[68352, 68405], 2], [[68406, 68408], 3], [[68409, 68415], 2], [[68416, 68437], 2], [[68438, 68439], 3], [[68440, 68447], 2], [[68448, 68466], 2], [[68467, 68471], 3], [[68472, 68479], 2], [[68480, 68497], 2], [[68498, 68504], 3], [[68505, 68508], 2], [[68509, 68520], 3], [[68521, 68527], 2], [[68528, 68607], 3], [[68608, 68680], 2], [[68681, 68735], 3], [68736, 1, "\u{10CC0}"], [68737, 1, "\u{10CC1}"], [68738, 1, "\u{10CC2}"], [68739, 1, "\u{10CC3}"], [68740, 1, "\u{10CC4}"], [68741, 1, "\u{10CC5}"], [68742, 1, "\u{10CC6}"], [68743, 1, "\u{10CC7}"], [68744, 1, "\u{10CC8}"], [68745, 1, "\u{10CC9}"], [68746, 1, "\u{10CCA}"], [68747, 1, "\u{10CCB}"], [68748, 1, "\u{10CCC}"], [68749, 1, "\u{10CCD}"], [68750, 1, "\u{10CCE}"], [68751, 1, "\u{10CCF}"], [68752, 1, "\u{10CD0}"], [68753, 1, "\u{10CD1}"], [68754, 1, "\u{10CD2}"], [68755, 1, "\u{10CD3}"], [68756, 1, "\u{10CD4}"], [68757, 1, "\u{10CD5}"], [68758, 1, "\u{10CD6}"], [68759, 1, "\u{10CD7}"], [68760, 1, "\u{10CD8}"], [68761, 1, "\u{10CD9}"], [68762, 1, "\u{10CDA}"], [68763, 1, "\u{10CDB}"], [68764, 1, "\u{10CDC}"], [68765, 1, "\u{10CDD}"], [68766, 1, "\u{10CDE}"], [68767, 1, "\u{10CDF}"], [68768, 1, "\u{10CE0}"], [68769, 1, "\u{10CE1}"], [68770, 1, "\u{10CE2}"], [68771, 1, "\u{10CE3}"], [68772, 1, "\u{10CE4}"], [68773, 1, "\u{10CE5}"], [68774, 1, "\u{10CE6}"], [68775, 1, "\u{10CE7}"], [68776, 1, "\u{10CE8}"], [68777, 1, "\u{10CE9}"], [68778, 1, "\u{10CEA}"], [68779, 1, "\u{10CEB}"], [68780, 1, "\u{10CEC}"], [68781, 1, "\u{10CED}"], [68782, 1, "\u{10CEE}"], [68783, 1, "\u{10CEF}"], [68784, 1, "\u{10CF0}"], [68785, 1, "\u{10CF1}"], [68786, 1, "\u{10CF2}"], [[68787, 68799], 3], [[68800, 68850], 2], [[68851, 68857], 3], [[68858, 68863], 2], [[68864, 68903], 2], [[68904, 68911], 3], [[68912, 68921], 2], [[68922, 68927], 3], [[68928, 68943], 2], [68944, 1, "\u{10D70}"], [68945, 1, "\u{10D71}"], [68946, 1, "\u{10D72}"], [68947, 1, "\u{10D73}"], [68948, 1, "\u{10D74}"], [68949, 1, "\u{10D75}"], [68950, 1, "\u{10D76}"], [68951, 1, "\u{10D77}"], [68952, 1, "\u{10D78}"], [68953, 1, "\u{10D79}"], [68954, 1, "\u{10D7A}"], [68955, 1, "\u{10D7B}"], [68956, 1, "\u{10D7C}"], [68957, 1, "\u{10D7D}"], [68958, 1, "\u{10D7E}"], [68959, 1, "\u{10D7F}"], [68960, 1, "\u{10D80}"], [68961, 1, "\u{10D81}"], [68962, 1, "\u{10D82}"], [68963, 1, "\u{10D83}"], [68964, 1, "\u{10D84}"], [68965, 1, "\u{10D85}"], [[68966, 68968], 3], [[68969, 68973], 2], [68974, 2], [[68975, 68997], 2], [[68998, 69005], 3], [[69006, 69007], 2], [[69008, 69215], 3], [[69216, 69246], 2], [69247, 3], [[69248, 69289], 2], [69290, 3], [[69291, 69292], 2], [69293, 2], [[69294, 69295], 3], [[69296, 69297], 2], [[69298, 69313], 3], [[69314, 69316], 2], [[69317, 69371], 3], [69372, 2], [[69373, 69375], 2], [[69376, 69404], 2], [[69405, 69414], 2], [69415, 2], [[69416, 69423], 3], [[69424, 69456], 2], [[69457, 69465], 2], [[69466, 69487], 3], [[69488, 69509], 2], [[69510, 69513], 2], [[69514, 69551], 3], [[69552, 69572], 2], [[69573, 69579], 2], [[69580, 69599], 3], [[69600, 69622], 2], [[69623, 69631], 3], [[69632, 69702], 2], [[69703, 69709], 2], [[69710, 69713], 3], [[69714, 69733], 2], [[69734, 69743], 2], [[69744, 69749], 2], [[69750, 69758], 3], [69759, 2], [[69760, 69818], 2], [[69819, 69820], 2], [69821, 3], [[69822, 69825], 2], [69826, 2], [[69827, 69836], 3], [69837, 3], [[69838, 69839], 3], [[69840, 69864], 2], [[69865, 69871], 3], [[69872, 69881], 2], [[69882, 69887], 3], [[69888, 69940], 2], [69941, 3], [[69942, 69951], 2], [[69952, 69955], 2], [[69956, 69958], 2], [69959, 2], [[69960, 69967], 3], [[69968, 70003], 2], [[70004, 70005], 2], [70006, 2], [[70007, 70015], 3], [[70016, 70084], 2], [[70085, 70088], 2], [[70089, 70092], 2], [70093, 2], [[70094, 70095], 2], [[70096, 70105], 2], [70106, 2], [70107, 2], [70108, 2], [[70109, 70111], 2], [70112, 3], [[70113, 70132], 2], [[70133, 70143], 3], [[70144, 70161], 2], [70162, 3], [[70163, 70199], 2], [[70200, 70205], 2], [70206, 2], [[70207, 70209], 2], [[70210, 70271], 3], [[70272, 70278], 2], [70279, 3], [70280, 2], [70281, 3], [[70282, 70285], 2], [70286, 3], [[70287, 70301], 2], [70302, 3], [[70303, 70312], 2], [70313, 2], [[70314, 70319], 3], [[70320, 70378], 2], [[70379, 70383], 3], [[70384, 70393], 2], [[70394, 70399], 3], [70400, 2], [[70401, 70403], 2], [70404, 3], [[70405, 70412], 2], [[70413, 70414], 3], [[70415, 70416], 2], [[70417, 70418], 3], [[70419, 70440], 2], [70441, 3], [[70442, 70448], 2], [70449, 3], [[70450, 70451], 2], [70452, 3], [[70453, 70457], 2], [70458, 3], [70459, 2], [[70460, 70468], 2], [[70469, 70470], 3], [[70471, 70472], 2], [[70473, 70474], 3], [[70475, 70477], 2], [[70478, 70479], 3], [70480, 2], [[70481, 70486], 3], [70487, 2], [[70488, 70492], 3], [[70493, 70499], 2], [[70500, 70501], 3], [[70502, 70508], 2], [[70509, 70511], 3], [[70512, 70516], 2], [[70517, 70527], 3], [[70528, 70537], 2], [70538, 3], [70539, 2], [[70540, 70541], 3], [70542, 2], [70543, 3], [[70544, 70581], 2], [70582, 3], [[70583, 70592], 2], [70593, 3], [70594, 2], [[70595, 70596], 3], [70597, 2], [70598, 3], [[70599, 70602], 2], [70603, 3], [[70604, 70611], 2], [[70612, 70613], 2], [70614, 3], [[70615, 70616], 2], [[70617, 70624], 3], [[70625, 70626], 2], [[70627, 70655], 3], [[70656, 70730], 2], [[70731, 70735], 2], [[70736, 70745], 2], [70746, 2], [70747, 2], [70748, 3], [70749, 2], [70750, 2], [70751, 2], [[70752, 70753], 2], [[70754, 70783], 3], [[70784, 70853], 2], [70854, 2], [70855, 2], [[70856, 70863], 3], [[70864, 70873], 2], [[70874, 71039], 3], [[71040, 71093], 2], [[71094, 71095], 3], [[71096, 71104], 2], [[71105, 71113], 2], [[71114, 71127], 2], [[71128, 71133], 2], [[71134, 71167], 3], [[71168, 71232], 2], [[71233, 71235], 2], [71236, 2], [[71237, 71247], 3], [[71248, 71257], 2], [[71258, 71263], 3], [[71264, 71276], 2], [[71277, 71295], 3], [[71296, 71351], 2], [71352, 2], [71353, 2], [[71354, 71359], 3], [[71360, 71369], 2], [[71370, 71375], 3], [[71376, 71395], 2], [[71396, 71423], 3], [[71424, 71449], 2], [71450, 2], [[71451, 71452], 3], [[71453, 71467], 2], [[71468, 71471], 3], [[71472, 71481], 2], [[71482, 71487], 2], [[71488, 71494], 2], [[71495, 71679], 3], [[71680, 71738], 2], [71739, 2], [[71740, 71839], 3], [71840, 1, "\u{118C0}"], [71841, 1, "\u{118C1}"], [71842, 1, "\u{118C2}"], [71843, 1, "\u{118C3}"], [71844, 1, "\u{118C4}"], [71845, 1, "\u{118C5}"], [71846, 1, "\u{118C6}"], [71847, 1, "\u{118C7}"], [71848, 1, "\u{118C8}"], [71849, 1, "\u{118C9}"], [71850, 1, "\u{118CA}"], [71851, 1, "\u{118CB}"], [71852, 1, "\u{118CC}"], [71853, 1, "\u{118CD}"], [71854, 1, "\u{118CE}"], [71855, 1, "\u{118CF}"], [71856, 1, "\u{118D0}"], [71857, 1, "\u{118D1}"], [71858, 1, "\u{118D2}"], [71859, 1, "\u{118D3}"], [71860, 1, "\u{118D4}"], [71861, 1, "\u{118D5}"], [71862, 1, "\u{118D6}"], [71863, 1, "\u{118D7}"], [71864, 1, "\u{118D8}"], [71865, 1, "\u{118D9}"], [71866, 1, "\u{118DA}"], [71867, 1, "\u{118DB}"], [71868, 1, "\u{118DC}"], [71869, 1, "\u{118DD}"], [71870, 1, "\u{118DE}"], [71871, 1, "\u{118DF}"], [[71872, 71913], 2], [[71914, 71922], 2], [[71923, 71934], 3], [71935, 2], [[71936, 71942], 2], [[71943, 71944], 3], [71945, 2], [[71946, 71947], 3], [[71948, 71955], 2], [71956, 3], [[71957, 71958], 2], [71959, 3], [[71960, 71989], 2], [71990, 3], [[71991, 71992], 2], [[71993, 71994], 3], [[71995, 72003], 2], [[72004, 72006], 2], [[72007, 72015], 3], [[72016, 72025], 2], [[72026, 72095], 3], [[72096, 72103], 2], [[72104, 72105], 3], [[72106, 72151], 2], [[72152, 72153], 3], [[72154, 72161], 2], [72162, 2], [[72163, 72164], 2], [[72165, 72191], 3], [[72192, 72254], 2], [[72255, 72262], 2], [72263, 2], [[72264, 72271], 3], [[72272, 72323], 2], [[72324, 72325], 2], [[72326, 72345], 2], [[72346, 72348], 2], [72349, 2], [[72350, 72354], 2], [[72355, 72367], 3], [[72368, 72383], 2], [[72384, 72440], 2], [[72441, 72447], 3], [[72448, 72457], 2], [[72458, 72639], 3], [[72640, 72672], 2], [72673, 2], [[72674, 72687], 3], [[72688, 72697], 2], [[72698, 72703], 3], [[72704, 72712], 2], [72713, 3], [[72714, 72758], 2], [72759, 3], [[72760, 72768], 2], [[72769, 72773], 2], [[72774, 72783], 3], [[72784, 72793], 2], [[72794, 72812], 2], [[72813, 72815], 3], [[72816, 72817], 2], [[72818, 72847], 2], [[72848, 72849], 3], [[72850, 72871], 2], [72872, 3], [[72873, 72886], 2], [[72887, 72959], 3], [[72960, 72966], 2], [72967, 3], [[72968, 72969], 2], [72970, 3], [[72971, 73014], 2], [[73015, 73017], 3], [73018, 2], [73019, 3], [[73020, 73021], 2], [73022, 3], [[73023, 73031], 2], [[73032, 73039], 3], [[73040, 73049], 2], [[73050, 73055], 3], [[73056, 73061], 2], [73062, 3], [[73063, 73064], 2], [73065, 3], [[73066, 73102], 2], [73103, 3], [[73104, 73105], 2], [73106, 3], [[73107, 73112], 2], [[73113, 73119], 3], [[73120, 73129], 2], [[73130, 73439], 3], [[73440, 73462], 2], [[73463, 73464], 2], [[73465, 73471], 3], [[73472, 73488], 2], [73489, 3], [[73490, 73530], 2], [[73531, 73533], 3], [[73534, 73538], 2], [[73539, 73551], 2], [[73552, 73561], 2], [73562, 2], [[73563, 73647], 3], [73648, 2], [[73649, 73663], 3], [[73664, 73713], 2], [[73714, 73726], 3], [73727, 2], [[73728, 74606], 2], [[74607, 74648], 2], [74649, 2], [[74650, 74751], 3], [[74752, 74850], 2], [[74851, 74862], 2], [74863, 3], [[74864, 74867], 2], [74868, 2], [[74869, 74879], 3], [[74880, 75075], 2], [[75076, 77711], 3], [[77712, 77808], 2], [[77809, 77810], 2], [[77811, 77823], 3], [[77824, 78894], 2], [78895, 2], [[78896, 78904], 3], [[78905, 78911], 3], [[78912, 78933], 2], [[78934, 78943], 3], [[78944, 82938], 2], [[82939, 82943], 3], [[82944, 83526], 2], [[83527, 90367], 3], [[90368, 90425], 2], [[90426, 92159], 3], [[92160, 92728], 2], [[92729, 92735], 3], [[92736, 92766], 2], [92767, 3], [[92768, 92777], 2], [[92778, 92781], 3], [[92782, 92783], 2], [[92784, 92862], 2], [92863, 3], [[92864, 92873], 2], [[92874, 92879], 3], [[92880, 92909], 2], [[92910, 92911], 3], [[92912, 92916], 2], [92917, 2], [[92918, 92927], 3], [[92928, 92982], 2], [[92983, 92991], 2], [[92992, 92995], 2], [[92996, 92997], 2], [[92998, 93007], 3], [[93008, 93017], 2], [93018, 3], [[93019, 93025], 2], [93026, 3], [[93027, 93047], 2], [[93048, 93052], 3], [[93053, 93071], 2], [[93072, 93503], 3], [[93504, 93548], 2], [[93549, 93551], 2], [[93552, 93561], 2], [[93562, 93759], 3], [93760, 1, "\u{16E60}"], [93761, 1, "\u{16E61}"], [93762, 1, "\u{16E62}"], [93763, 1, "\u{16E63}"], [93764, 1, "\u{16E64}"], [93765, 1, "\u{16E65}"], [93766, 1, "\u{16E66}"], [93767, 1, "\u{16E67}"], [93768, 1, "\u{16E68}"], [93769, 1, "\u{16E69}"], [93770, 1, "\u{16E6A}"], [93771, 1, "\u{16E6B}"], [93772, 1, "\u{16E6C}"], [93773, 1, "\u{16E6D}"], [93774, 1, "\u{16E6E}"], [93775, 1, "\u{16E6F}"], [93776, 1, "\u{16E70}"], [93777, 1, "\u{16E71}"], [93778, 1, "\u{16E72}"], [93779, 1, "\u{16E73}"], [93780, 1, "\u{16E74}"], [93781, 1, "\u{16E75}"], [93782, 1, "\u{16E76}"], [93783, 1, "\u{16E77}"], [93784, 1, "\u{16E78}"], [93785, 1, "\u{16E79}"], [93786, 1, "\u{16E7A}"], [93787, 1, "\u{16E7B}"], [93788, 1, "\u{16E7C}"], [93789, 1, "\u{16E7D}"], [93790, 1, "\u{16E7E}"], [93791, 1, "\u{16E7F}"], [[93792, 93823], 2], [[93824, 93850], 2], [[93851, 93951], 3], [[93952, 94020], 2], [[94021, 94026], 2], [[94027, 94030], 3], [94031, 2], [[94032, 94078], 2], [[94079, 94087], 2], [[94088, 94094], 3], [[94095, 94111], 2], [[94112, 94175], 3], [94176, 2], [94177, 2], [94178, 2], [94179, 2], [94180, 2], [[94181, 94191], 3], [[94192, 94193], 2], [[94194, 94207], 3], [[94208, 100332], 2], [[100333, 100337], 2], [[100338, 100343], 2], [[100344, 100351], 3], [[100352, 101106], 2], [[101107, 101589], 2], [[101590, 101630], 3], [101631, 2], [[101632, 101640], 2], [[101641, 110575], 3], [[110576, 110579], 2], [110580, 3], [[110581, 110587], 2], [110588, 3], [[110589, 110590], 2], [110591, 3], [[110592, 110593], 2], [[110594, 110878], 2], [[110879, 110882], 2], [[110883, 110897], 3], [110898, 2], [[110899, 110927], 3], [[110928, 110930], 2], [[110931, 110932], 3], [110933, 2], [[110934, 110947], 3], [[110948, 110951], 2], [[110952, 110959], 3], [[110960, 111355], 2], [[111356, 113663], 3], [[113664, 113770], 2], [[113771, 113775], 3], [[113776, 113788], 2], [[113789, 113791], 3], [[113792, 113800], 2], [[113801, 113807], 3], [[113808, 113817], 2], [[113818, 113819], 3], [113820, 2], [[113821, 113822], 2], [113823, 2], [[113824, 113827], 7], [[113828, 117759], 3], [[117760, 117973], 2], [117974, 1, "a"], [117975, 1, "b"], [117976, 1, "c"], [117977, 1, "d"], [117978, 1, "e"], [117979, 1, "f"], [117980, 1, "g"], [117981, 1, "h"], [117982, 1, "i"], [117983, 1, "j"], [117984, 1, "k"], [117985, 1, "l"], [117986, 1, "m"], [117987, 1, "n"], [117988, 1, "o"], [117989, 1, "p"], [117990, 1, "q"], [117991, 1, "r"], [117992, 1, "s"], [117993, 1, "t"], [117994, 1, "u"], [117995, 1, "v"], [117996, 1, "w"], [117997, 1, "x"], [117998, 1, "y"], [117999, 1, "z"], [118e3, 1, "0"], [118001, 1, "1"], [118002, 1, "2"], [118003, 1, "3"], [118004, 1, "4"], [118005, 1, "5"], [118006, 1, "6"], [118007, 1, "7"], [118008, 1, "8"], [118009, 1, "9"], [[118010, 118015], 3], [[118016, 118451], 2], [[118452, 118527], 3], [[118528, 118573], 2], [[118574, 118575], 3], [[118576, 118598], 2], [[118599, 118607], 3], [[118608, 118723], 2], [[118724, 118783], 3], [[118784, 119029], 2], [[119030, 119039], 3], [[119040, 119078], 2], [[119079, 119080], 3], [119081, 2], [[119082, 119133], 2], [119134, 1, "\u{1D157}\u{1D165}"], [119135, 1, "\u{1D158}\u{1D165}"], [119136, 1, "\u{1D158}\u{1D165}\u{1D16E}"], [119137, 1, "\u{1D158}\u{1D165}\u{1D16F}"], [119138, 1, "\u{1D158}\u{1D165}\u{1D170}"], [119139, 1, "\u{1D158}\u{1D165}\u{1D171}"], [119140, 1, "\u{1D158}\u{1D165}\u{1D172}"], [[119141, 119154], 2], [[119155, 119162], 7], [[119163, 119226], 2], [119227, 1, "\u{1D1B9}\u{1D165}"], [119228, 1, "\u{1D1BA}\u{1D165}"], [119229, 1, "\u{1D1B9}\u{1D165}\u{1D16E}"], [119230, 1, "\u{1D1BA}\u{1D165}\u{1D16E}"], [119231, 1, "\u{1D1B9}\u{1D165}\u{1D16F}"], [119232, 1, "\u{1D1BA}\u{1D165}\u{1D16F}"], [[119233, 119261], 2], [[119262, 119272], 2], [[119273, 119274], 2], [[119275, 119295], 3], [[119296, 119365], 2], [[119366, 119487], 3], [[119488, 119507], 2], [[119508, 119519], 3], [[119520, 119539], 2], [[119540, 119551], 3], [[119552, 119638], 2], [[119639, 119647], 3], [[119648, 119665], 2], [[119666, 119672], 2], [[119673, 119807], 3], [119808, 1, "a"], [119809, 1, "b"], [119810, 1, "c"], [119811, 1, "d"], [119812, 1, "e"], [119813, 1, "f"], [119814, 1, "g"], [119815, 1, "h"], [119816, 1, "i"], [119817, 1, "j"], [119818, 1, "k"], [119819, 1, "l"], [119820, 1, "m"], [119821, 1, "n"], [119822, 1, "o"], [119823, 1, "p"], [119824, 1, "q"], [119825, 1, "r"], [119826, 1, "s"], [119827, 1, "t"], [119828, 1, "u"], [119829, 1, "v"], [119830, 1, "w"], [119831, 1, "x"], [119832, 1, "y"], [119833, 1, "z"], [119834, 1, "a"], [119835, 1, "b"], [119836, 1, "c"], [119837, 1, "d"], [119838, 1, "e"], [119839, 1, "f"], [119840, 1, "g"], [119841, 1, "h"], [119842, 1, "i"], [119843, 1, "j"], [119844, 1, "k"], [119845, 1, "l"], [119846, 1, "m"], [119847, 1, "n"], [119848, 1, "o"], [119849, 1, "p"], [119850, 1, "q"], [119851, 1, "r"], [119852, 1, "s"], [119853, 1, "t"], [119854, 1, "u"], [119855, 1, "v"], [119856, 1, "w"], [119857, 1, "x"], [119858, 1, "y"], [119859, 1, "z"], [119860, 1, "a"], [119861, 1, "b"], [119862, 1, "c"], [119863, 1, "d"], [119864, 1, "e"], [119865, 1, "f"], [119866, 1, "g"], [119867, 1, "h"], [119868, 1, "i"], [119869, 1, "j"], [119870, 1, "k"], [119871, 1, "l"], [119872, 1, "m"], [119873, 1, "n"], [119874, 1, "o"], [119875, 1, "p"], [119876, 1, "q"], [119877, 1, "r"], [119878, 1, "s"], [119879, 1, "t"], [119880, 1, "u"], [119881, 1, "v"], [119882, 1, "w"], [119883, 1, "x"], [119884, 1, "y"], [119885, 1, "z"], [119886, 1, "a"], [119887, 1, "b"], [119888, 1, "c"], [119889, 1, "d"], [119890, 1, "e"], [119891, 1, "f"], [119892, 1, "g"], [119893, 3], [119894, 1, "i"], [119895, 1, "j"], [119896, 1, "k"], [119897, 1, "l"], [119898, 1, "m"], [119899, 1, "n"], [119900, 1, "o"], [119901, 1, "p"], [119902, 1, "q"], [119903, 1, "r"], [119904, 1, "s"], [119905, 1, "t"], [119906, 1, "u"], [119907, 1, "v"], [119908, 1, "w"], [119909, 1, "x"], [119910, 1, "y"], [119911, 1, "z"], [119912, 1, "a"], [119913, 1, "b"], [119914, 1, "c"], [119915, 1, "d"], [119916, 1, "e"], [119917, 1, "f"], [119918, 1, "g"], [119919, 1, "h"], [119920, 1, "i"], [119921, 1, "j"], [119922, 1, "k"], [119923, 1, "l"], [119924, 1, "m"], [119925, 1, "n"], [119926, 1, "o"], [119927, 1, "p"], [119928, 1, "q"], [119929, 1, "r"], [119930, 1, "s"], [119931, 1, "t"], [119932, 1, "u"], [119933, 1, "v"], [119934, 1, "w"], [119935, 1, "x"], [119936, 1, "y"], [119937, 1, "z"], [119938, 1, "a"], [119939, 1, "b"], [119940, 1, "c"], [119941, 1, "d"], [119942, 1, "e"], [119943, 1, "f"], [119944, 1, "g"], [119945, 1, "h"], [119946, 1, "i"], [119947, 1, "j"], [119948, 1, "k"], [119949, 1, "l"], [119950, 1, "m"], [119951, 1, "n"], [119952, 1, "o"], [119953, 1, "p"], [119954, 1, "q"], [119955, 1, "r"], [119956, 1, "s"], [119957, 1, "t"], [119958, 1, "u"], [119959, 1, "v"], [119960, 1, "w"], [119961, 1, "x"], [119962, 1, "y"], [119963, 1, "z"], [119964, 1, "a"], [119965, 3], [119966, 1, "c"], [119967, 1, "d"], [[119968, 119969], 3], [119970, 1, "g"], [[119971, 119972], 3], [119973, 1, "j"], [119974, 1, "k"], [[119975, 119976], 3], [119977, 1, "n"], [119978, 1, "o"], [119979, 1, "p"], [119980, 1, "q"], [119981, 3], [119982, 1, "s"], [119983, 1, "t"], [119984, 1, "u"], [119985, 1, "v"], [119986, 1, "w"], [119987, 1, "x"], [119988, 1, "y"], [119989, 1, "z"], [119990, 1, "a"], [119991, 1, "b"], [119992, 1, "c"], [119993, 1, "d"], [119994, 3], [119995, 1, "f"], [119996, 3], [119997, 1, "h"], [119998, 1, "i"], [119999, 1, "j"], [12e4, 1, "k"], [120001, 1, "l"], [120002, 1, "m"], [120003, 1, "n"], [120004, 3], [120005, 1, "p"], [120006, 1, "q"], [120007, 1, "r"], [120008, 1, "s"], [120009, 1, "t"], [120010, 1, "u"], [120011, 1, "v"], [120012, 1, "w"], [120013, 1, "x"], [120014, 1, "y"], [120015, 1, "z"], [120016, 1, "a"], [120017, 1, "b"], [120018, 1, "c"], [120019, 1, "d"], [120020, 1, "e"], [120021, 1, "f"], [120022, 1, "g"], [120023, 1, "h"], [120024, 1, "i"], [120025, 1, "j"], [120026, 1, "k"], [120027, 1, "l"], [120028, 1, "m"], [120029, 1, "n"], [120030, 1, "o"], [120031, 1, "p"], [120032, 1, "q"], [120033, 1, "r"], [120034, 1, "s"], [120035, 1, "t"], [120036, 1, "u"], [120037, 1, "v"], [120038, 1, "w"], [120039, 1, "x"], [120040, 1, "y"], [120041, 1, "z"], [120042, 1, "a"], [120043, 1, "b"], [120044, 1, "c"], [120045, 1, "d"], [120046, 1, "e"], [120047, 1, "f"], [120048, 1, "g"], [120049, 1, "h"], [120050, 1, "i"], [120051, 1, "j"], [120052, 1, "k"], [120053, 1, "l"], [120054, 1, "m"], [120055, 1, "n"], [120056, 1, "o"], [120057, 1, "p"], [120058, 1, "q"], [120059, 1, "r"], [120060, 1, "s"], [120061, 1, "t"], [120062, 1, "u"], [120063, 1, "v"], [120064, 1, "w"], [120065, 1, "x"], [120066, 1, "y"], [120067, 1, "z"], [120068, 1, "a"], [120069, 1, "b"], [120070, 3], [120071, 1, "d"], [120072, 1, "e"], [120073, 1, "f"], [120074, 1, "g"], [[120075, 120076], 3], [120077, 1, "j"], [120078, 1, "k"], [120079, 1, "l"], [120080, 1, "m"], [120081, 1, "n"], [120082, 1, "o"], [120083, 1, "p"], [120084, 1, "q"], [120085, 3], [120086, 1, "s"], [120087, 1, "t"], [120088, 1, "u"], [120089, 1, "v"], [120090, 1, "w"], [120091, 1, "x"], [120092, 1, "y"], [120093, 3], [120094, 1, "a"], [120095, 1, "b"], [120096, 1, "c"], [120097, 1, "d"], [120098, 1, "e"], [120099, 1, "f"], [120100, 1, "g"], [120101, 1, "h"], [120102, 1, "i"], [120103, 1, "j"], [120104, 1, "k"], [120105, 1, "l"], [120106, 1, "m"], [120107, 1, "n"], [120108, 1, "o"], [120109, 1, "p"], [120110, 1, "q"], [120111, 1, "r"], [120112, 1, "s"], [120113, 1, "t"], [120114, 1, "u"], [120115, 1, "v"], [120116, 1, "w"], [120117, 1, "x"], [120118, 1, "y"], [120119, 1, "z"], [120120, 1, "a"], [120121, 1, "b"], [120122, 3], [120123, 1, "d"], [120124, 1, "e"], [120125, 1, "f"], [120126, 1, "g"], [120127, 3], [120128, 1, "i"], [120129, 1, "j"], [120130, 1, "k"], [120131, 1, "l"], [120132, 1, "m"], [120133, 3], [120134, 1, "o"], [[120135, 120137], 3], [120138, 1, "s"], [120139, 1, "t"], [120140, 1, "u"], [120141, 1, "v"], [120142, 1, "w"], [120143, 1, "x"], [120144, 1, "y"], [120145, 3], [120146, 1, "a"], [120147, 1, "b"], [120148, 1, "c"], [120149, 1, "d"], [120150, 1, "e"], [120151, 1, "f"], [120152, 1, "g"], [120153, 1, "h"], [120154, 1, "i"], [120155, 1, "j"], [120156, 1, "k"], [120157, 1, "l"], [120158, 1, "m"], [120159, 1, "n"], [120160, 1, "o"], [120161, 1, "p"], [120162, 1, "q"], [120163, 1, "r"], [120164, 1, "s"], [120165, 1, "t"], [120166, 1, "u"], [120167, 1, "v"], [120168, 1, "w"], [120169, 1, "x"], [120170, 1, "y"], [120171, 1, "z"], [120172, 1, "a"], [120173, 1, "b"], [120174, 1, "c"], [120175, 1, "d"], [120176, 1, "e"], [120177, 1, "f"], [120178, 1, "g"], [120179, 1, "h"], [120180, 1, "i"], [120181, 1, "j"], [120182, 1, "k"], [120183, 1, "l"], [120184, 1, "m"], [120185, 1, "n"], [120186, 1, "o"], [120187, 1, "p"], [120188, 1, "q"], [120189, 1, "r"], [120190, 1, "s"], [120191, 1, "t"], [120192, 1, "u"], [120193, 1, "v"], [120194, 1, "w"], [120195, 1, "x"], [120196, 1, "y"], [120197, 1, "z"], [120198, 1, "a"], [120199, 1, "b"], [120200, 1, "c"], [120201, 1, "d"], [120202, 1, "e"], [120203, 1, "f"], [120204, 1, "g"], [120205, 1, "h"], [120206, 1, "i"], [120207, 1, "j"], [120208, 1, "k"], [120209, 1, "l"], [120210, 1, "m"], [120211, 1, "n"], [120212, 1, "o"], [120213, 1, "p"], [120214, 1, "q"], [120215, 1, "r"], [120216, 1, "s"], [120217, 1, "t"], [120218, 1, "u"], [120219, 1, "v"], [120220, 1, "w"], [120221, 1, "x"], [120222, 1, "y"], [120223, 1, "z"], [120224, 1, "a"], [120225, 1, "b"], [120226, 1, "c"], [120227, 1, "d"], [120228, 1, "e"], [120229, 1, "f"], [120230, 1, "g"], [120231, 1, "h"], [120232, 1, "i"], [120233, 1, "j"], [120234, 1, "k"], [120235, 1, "l"], [120236, 1, "m"], [120237, 1, "n"], [120238, 1, "o"], [120239, 1, "p"], [120240, 1, "q"], [120241, 1, "r"], [120242, 1, "s"], [120243, 1, "t"], [120244, 1, "u"], [120245, 1, "v"], [120246, 1, "w"], [120247, 1, "x"], [120248, 1, "y"], [120249, 1, "z"], [120250, 1, "a"], [120251, 1, "b"], [120252, 1, "c"], [120253, 1, "d"], [120254, 1, "e"], [120255, 1, "f"], [120256, 1, "g"], [120257, 1, "h"], [120258, 1, "i"], [120259, 1, "j"], [120260, 1, "k"], [120261, 1, "l"], [120262, 1, "m"], [120263, 1, "n"], [120264, 1, "o"], [120265, 1, "p"], [120266, 1, "q"], [120267, 1, "r"], [120268, 1, "s"], [120269, 1, "t"], [120270, 1, "u"], [120271, 1, "v"], [120272, 1, "w"], [120273, 1, "x"], [120274, 1, "y"], [120275, 1, "z"], [120276, 1, "a"], [120277, 1, "b"], [120278, 1, "c"], [120279, 1, "d"], [120280, 1, "e"], [120281, 1, "f"], [120282, 1, "g"], [120283, 1, "h"], [120284, 1, "i"], [120285, 1, "j"], [120286, 1, "k"], [120287, 1, "l"], [120288, 1, "m"], [120289, 1, "n"], [120290, 1, "o"], [120291, 1, "p"], [120292, 1, "q"], [120293, 1, "r"], [120294, 1, "s"], [120295, 1, "t"], [120296, 1, "u"], [120297, 1, "v"], [120298, 1, "w"], [120299, 1, "x"], [120300, 1, "y"], [120301, 1, "z"], [120302, 1, "a"], [120303, 1, "b"], [120304, 1, "c"], [120305, 1, "d"], [120306, 1, "e"], [120307, 1, "f"], [120308, 1, "g"], [120309, 1, "h"], [120310, 1, "i"], [120311, 1, "j"], [120312, 1, "k"], [120313, 1, "l"], [120314, 1, "m"], [120315, 1, "n"], [120316, 1, "o"], [120317, 1, "p"], [120318, 1, "q"], [120319, 1, "r"], [120320, 1, "s"], [120321, 1, "t"], [120322, 1, "u"], [120323, 1, "v"], [120324, 1, "w"], [120325, 1, "x"], [120326, 1, "y"], [120327, 1, "z"], [120328, 1, "a"], [120329, 1, "b"], [120330, 1, "c"], [120331, 1, "d"], [120332, 1, "e"], [120333, 1, "f"], [120334, 1, "g"], [120335, 1, "h"], [120336, 1, "i"], [120337, 1, "j"], [120338, 1, "k"], [120339, 1, "l"], [120340, 1, "m"], [120341, 1, "n"], [120342, 1, "o"], [120343, 1, "p"], [120344, 1, "q"], [120345, 1, "r"], [120346, 1, "s"], [120347, 1, "t"], [120348, 1, "u"], [120349, 1, "v"], [120350, 1, "w"], [120351, 1, "x"], [120352, 1, "y"], [120353, 1, "z"], [120354, 1, "a"], [120355, 1, "b"], [120356, 1, "c"], [120357, 1, "d"], [120358, 1, "e"], [120359, 1, "f"], [120360, 1, "g"], [120361, 1, "h"], [120362, 1, "i"], [120363, 1, "j"], [120364, 1, "k"], [120365, 1, "l"], [120366, 1, "m"], [120367, 1, "n"], [120368, 1, "o"], [120369, 1, "p"], [120370, 1, "q"], [120371, 1, "r"], [120372, 1, "s"], [120373, 1, "t"], [120374, 1, "u"], [120375, 1, "v"], [120376, 1, "w"], [120377, 1, "x"], [120378, 1, "y"], [120379, 1, "z"], [120380, 1, "a"], [120381, 1, "b"], [120382, 1, "c"], [120383, 1, "d"], [120384, 1, "e"], [120385, 1, "f"], [120386, 1, "g"], [120387, 1, "h"], [120388, 1, "i"], [120389, 1, "j"], [120390, 1, "k"], [120391, 1, "l"], [120392, 1, "m"], [120393, 1, "n"], [120394, 1, "o"], [120395, 1, "p"], [120396, 1, "q"], [120397, 1, "r"], [120398, 1, "s"], [120399, 1, "t"], [120400, 1, "u"], [120401, 1, "v"], [120402, 1, "w"], [120403, 1, "x"], [120404, 1, "y"], [120405, 1, "z"], [120406, 1, "a"], [120407, 1, "b"], [120408, 1, "c"], [120409, 1, "d"], [120410, 1, "e"], [120411, 1, "f"], [120412, 1, "g"], [120413, 1, "h"], [120414, 1, "i"], [120415, 1, "j"], [120416, 1, "k"], [120417, 1, "l"], [120418, 1, "m"], [120419, 1, "n"], [120420, 1, "o"], [120421, 1, "p"], [120422, 1, "q"], [120423, 1, "r"], [120424, 1, "s"], [120425, 1, "t"], [120426, 1, "u"], [120427, 1, "v"], [120428, 1, "w"], [120429, 1, "x"], [120430, 1, "y"], [120431, 1, "z"], [120432, 1, "a"], [120433, 1, "b"], [120434, 1, "c"], [120435, 1, "d"], [120436, 1, "e"], [120437, 1, "f"], [120438, 1, "g"], [120439, 1, "h"], [120440, 1, "i"], [120441, 1, "j"], [120442, 1, "k"], [120443, 1, "l"], [120444, 1, "m"], [120445, 1, "n"], [120446, 1, "o"], [120447, 1, "p"], [120448, 1, "q"], [120449, 1, "r"], [120450, 1, "s"], [120451, 1, "t"], [120452, 1, "u"], [120453, 1, "v"], [120454, 1, "w"], [120455, 1, "x"], [120456, 1, "y"], [120457, 1, "z"], [120458, 1, "a"], [120459, 1, "b"], [120460, 1, "c"], [120461, 1, "d"], [120462, 1, "e"], [120463, 1, "f"], [120464, 1, "g"], [120465, 1, "h"], [120466, 1, "i"], [120467, 1, "j"], [120468, 1, "k"], [120469, 1, "l"], [120470, 1, "m"], [120471, 1, "n"], [120472, 1, "o"], [120473, 1, "p"], [120474, 1, "q"], [120475, 1, "r"], [120476, 1, "s"], [120477, 1, "t"], [120478, 1, "u"], [120479, 1, "v"], [120480, 1, "w"], [120481, 1, "x"], [120482, 1, "y"], [120483, 1, "z"], [120484, 1, "\u0131"], [120485, 1, "\u0237"], [[120486, 120487], 3], [120488, 1, "\u03B1"], [120489, 1, "\u03B2"], [120490, 1, "\u03B3"], [120491, 1, "\u03B4"], [120492, 1, "\u03B5"], [120493, 1, "\u03B6"], [120494, 1, "\u03B7"], [120495, 1, "\u03B8"], [120496, 1, "\u03B9"], [120497, 1, "\u03BA"], [120498, 1, "\u03BB"], [120499, 1, "\u03BC"], [120500, 1, "\u03BD"], [120501, 1, "\u03BE"], [120502, 1, "\u03BF"], [120503, 1, "\u03C0"], [120504, 1, "\u03C1"], [120505, 1, "\u03B8"], [120506, 1, "\u03C3"], [120507, 1, "\u03C4"], [120508, 1, "\u03C5"], [120509, 1, "\u03C6"], [120510, 1, "\u03C7"], [120511, 1, "\u03C8"], [120512, 1, "\u03C9"], [120513, 1, "\u2207"], [120514, 1, "\u03B1"], [120515, 1, "\u03B2"], [120516, 1, "\u03B3"], [120517, 1, "\u03B4"], [120518, 1, "\u03B5"], [120519, 1, "\u03B6"], [120520, 1, "\u03B7"], [120521, 1, "\u03B8"], [120522, 1, "\u03B9"], [120523, 1, "\u03BA"], [120524, 1, "\u03BB"], [120525, 1, "\u03BC"], [120526, 1, "\u03BD"], [120527, 1, "\u03BE"], [120528, 1, "\u03BF"], [120529, 1, "\u03C0"], [120530, 1, "\u03C1"], [[120531, 120532], 1, "\u03C3"], [120533, 1, "\u03C4"], [120534, 1, "\u03C5"], [120535, 1, "\u03C6"], [120536, 1, "\u03C7"], [120537, 1, "\u03C8"], [120538, 1, "\u03C9"], [120539, 1, "\u2202"], [120540, 1, "\u03B5"], [120541, 1, "\u03B8"], [120542, 1, "\u03BA"], [120543, 1, "\u03C6"], [120544, 1, "\u03C1"], [120545, 1, "\u03C0"], [120546, 1, "\u03B1"], [120547, 1, "\u03B2"], [120548, 1, "\u03B3"], [120549, 1, "\u03B4"], [120550, 1, "\u03B5"], [120551, 1, "\u03B6"], [120552, 1, "\u03B7"], [120553, 1, "\u03B8"], [120554, 1, "\u03B9"], [120555, 1, "\u03BA"], [120556, 1, "\u03BB"], [120557, 1, "\u03BC"], [120558, 1, "\u03BD"], [120559, 1, "\u03BE"], [120560, 1, "\u03BF"], [120561, 1, "\u03C0"], [120562, 1, "\u03C1"], [120563, 1, "\u03B8"], [120564, 1, "\u03C3"], [120565, 1, "\u03C4"], [120566, 1, "\u03C5"], [120567, 1, "\u03C6"], [120568, 1, "\u03C7"], [120569, 1, "\u03C8"], [120570, 1, "\u03C9"], [120571, 1, "\u2207"], [120572, 1, "\u03B1"], [120573, 1, "\u03B2"], [120574, 1, "\u03B3"], [120575, 1, "\u03B4"], [120576, 1, "\u03B5"], [120577, 1, "\u03B6"], [120578, 1, "\u03B7"], [120579, 1, "\u03B8"], [120580, 1, "\u03B9"], [120581, 1, "\u03BA"], [120582, 1, "\u03BB"], [120583, 1, "\u03BC"], [120584, 1, "\u03BD"], [120585, 1, "\u03BE"], [120586, 1, "\u03BF"], [120587, 1, "\u03C0"], [120588, 1, "\u03C1"], [[120589, 120590], 1, "\u03C3"], [120591, 1, "\u03C4"], [120592, 1, "\u03C5"], [120593, 1, "\u03C6"], [120594, 1, "\u03C7"], [120595, 1, "\u03C8"], [120596, 1, "\u03C9"], [120597, 1, "\u2202"], [120598, 1, "\u03B5"], [120599, 1, "\u03B8"], [120600, 1, "\u03BA"], [120601, 1, "\u03C6"], [120602, 1, "\u03C1"], [120603, 1, "\u03C0"], [120604, 1, "\u03B1"], [120605, 1, "\u03B2"], [120606, 1, "\u03B3"], [120607, 1, "\u03B4"], [120608, 1, "\u03B5"], [120609, 1, "\u03B6"], [120610, 1, "\u03B7"], [120611, 1, "\u03B8"], [120612, 1, "\u03B9"], [120613, 1, "\u03BA"], [120614, 1, "\u03BB"], [120615, 1, "\u03BC"], [120616, 1, "\u03BD"], [120617, 1, "\u03BE"], [120618, 1, "\u03BF"], [120619, 1, "\u03C0"], [120620, 1, "\u03C1"], [120621, 1, "\u03B8"], [120622, 1, "\u03C3"], [120623, 1, "\u03C4"], [120624, 1, "\u03C5"], [120625, 1, "\u03C6"], [120626, 1, "\u03C7"], [120627, 1, "\u03C8"], [120628, 1, "\u03C9"], [120629, 1, "\u2207"], [120630, 1, "\u03B1"], [120631, 1, "\u03B2"], [120632, 1, "\u03B3"], [120633, 1, "\u03B4"], [120634, 1, "\u03B5"], [120635, 1, "\u03B6"], [120636, 1, "\u03B7"], [120637, 1, "\u03B8"], [120638, 1, "\u03B9"], [120639, 1, "\u03BA"], [120640, 1, "\u03BB"], [120641, 1, "\u03BC"], [120642, 1, "\u03BD"], [120643, 1, "\u03BE"], [120644, 1, "\u03BF"], [120645, 1, "\u03C0"], [120646, 1, "\u03C1"], [[120647, 120648], 1, "\u03C3"], [120649, 1, "\u03C4"], [120650, 1, "\u03C5"], [120651, 1, "\u03C6"], [120652, 1, "\u03C7"], [120653, 1, "\u03C8"], [120654, 1, "\u03C9"], [120655, 1, "\u2202"], [120656, 1, "\u03B5"], [120657, 1, "\u03B8"], [120658, 1, "\u03BA"], [120659, 1, "\u03C6"], [120660, 1, "\u03C1"], [120661, 1, "\u03C0"], [120662, 1, "\u03B1"], [120663, 1, "\u03B2"], [120664, 1, "\u03B3"], [120665, 1, "\u03B4"], [120666, 1, "\u03B5"], [120667, 1, "\u03B6"], [120668, 1, "\u03B7"], [120669, 1, "\u03B8"], [120670, 1, "\u03B9"], [120671, 1, "\u03BA"], [120672, 1, "\u03BB"], [120673, 1, "\u03BC"], [120674, 1, "\u03BD"], [120675, 1, "\u03BE"], [120676, 1, "\u03BF"], [120677, 1, "\u03C0"], [120678, 1, "\u03C1"], [120679, 1, "\u03B8"], [120680, 1, "\u03C3"], [120681, 1, "\u03C4"], [120682, 1, "\u03C5"], [120683, 1, "\u03C6"], [120684, 1, "\u03C7"], [120685, 1, "\u03C8"], [120686, 1, "\u03C9"], [120687, 1, "\u2207"], [120688, 1, "\u03B1"], [120689, 1, "\u03B2"], [120690, 1, "\u03B3"], [120691, 1, "\u03B4"], [120692, 1, "\u03B5"], [120693, 1, "\u03B6"], [120694, 1, "\u03B7"], [120695, 1, "\u03B8"], [120696, 1, "\u03B9"], [120697, 1, "\u03BA"], [120698, 1, "\u03BB"], [120699, 1, "\u03BC"], [120700, 1, "\u03BD"], [120701, 1, "\u03BE"], [120702, 1, "\u03BF"], [120703, 1, "\u03C0"], [120704, 1, "\u03C1"], [[120705, 120706], 1, "\u03C3"], [120707, 1, "\u03C4"], [120708, 1, "\u03C5"], [120709, 1, "\u03C6"], [120710, 1, "\u03C7"], [120711, 1, "\u03C8"], [120712, 1, "\u03C9"], [120713, 1, "\u2202"], [120714, 1, "\u03B5"], [120715, 1, "\u03B8"], [120716, 1, "\u03BA"], [120717, 1, "\u03C6"], [120718, 1, "\u03C1"], [120719, 1, "\u03C0"], [120720, 1, "\u03B1"], [120721, 1, "\u03B2"], [120722, 1, "\u03B3"], [120723, 1, "\u03B4"], [120724, 1, "\u03B5"], [120725, 1, "\u03B6"], [120726, 1, "\u03B7"], [120727, 1, "\u03B8"], [120728, 1, "\u03B9"], [120729, 1, "\u03BA"], [120730, 1, "\u03BB"], [120731, 1, "\u03BC"], [120732, 1, "\u03BD"], [120733, 1, "\u03BE"], [120734, 1, "\u03BF"], [120735, 1, "\u03C0"], [120736, 1, "\u03C1"], [120737, 1, "\u03B8"], [120738, 1, "\u03C3"], [120739, 1, "\u03C4"], [120740, 1, "\u03C5"], [120741, 1, "\u03C6"], [120742, 1, "\u03C7"], [120743, 1, "\u03C8"], [120744, 1, "\u03C9"], [120745, 1, "\u2207"], [120746, 1, "\u03B1"], [120747, 1, "\u03B2"], [120748, 1, "\u03B3"], [120749, 1, "\u03B4"], [120750, 1, "\u03B5"], [120751, 1, "\u03B6"], [120752, 1, "\u03B7"], [120753, 1, "\u03B8"], [120754, 1, "\u03B9"], [120755, 1, "\u03BA"], [120756, 1, "\u03BB"], [120757, 1, "\u03BC"], [120758, 1, "\u03BD"], [120759, 1, "\u03BE"], [120760, 1, "\u03BF"], [120761, 1, "\u03C0"], [120762, 1, "\u03C1"], [[120763, 120764], 1, "\u03C3"], [120765, 1, "\u03C4"], [120766, 1, "\u03C5"], [120767, 1, "\u03C6"], [120768, 1, "\u03C7"], [120769, 1, "\u03C8"], [120770, 1, "\u03C9"], [120771, 1, "\u2202"], [120772, 1, "\u03B5"], [120773, 1, "\u03B8"], [120774, 1, "\u03BA"], [120775, 1, "\u03C6"], [120776, 1, "\u03C1"], [120777, 1, "\u03C0"], [[120778, 120779], 1, "\u03DD"], [[120780, 120781], 3], [120782, 1, "0"], [120783, 1, "1"], [120784, 1, "2"], [120785, 1, "3"], [120786, 1, "4"], [120787, 1, "5"], [120788, 1, "6"], [120789, 1, "7"], [120790, 1, "8"], [120791, 1, "9"], [120792, 1, "0"], [120793, 1, "1"], [120794, 1, "2"], [120795, 1, "3"], [120796, 1, "4"], [120797, 1, "5"], [120798, 1, "6"], [120799, 1, "7"], [120800, 1, "8"], [120801, 1, "9"], [120802, 1, "0"], [120803, 1, "1"], [120804, 1, "2"], [120805, 1, "3"], [120806, 1, "4"], [120807, 1, "5"], [120808, 1, "6"], [120809, 1, "7"], [120810, 1, "8"], [120811, 1, "9"], [120812, 1, "0"], [120813, 1, "1"], [120814, 1, "2"], [120815, 1, "3"], [120816, 1, "4"], [120817, 1, "5"], [120818, 1, "6"], [120819, 1, "7"], [120820, 1, "8"], [120821, 1, "9"], [120822, 1, "0"], [120823, 1, "1"], [120824, 1, "2"], [120825, 1, "3"], [120826, 1, "4"], [120827, 1, "5"], [120828, 1, "6"], [120829, 1, "7"], [120830, 1, "8"], [120831, 1, "9"], [[120832, 121343], 2], [[121344, 121398], 2], [[121399, 121402], 2], [[121403, 121452], 2], [[121453, 121460], 2], [121461, 2], [[121462, 121475], 2], [121476, 2], [[121477, 121483], 2], [[121484, 121498], 3], [[121499, 121503], 2], [121504, 3], [[121505, 121519], 2], [[121520, 122623], 3], [[122624, 122654], 2], [[122655, 122660], 3], [[122661, 122666], 2], [[122667, 122879], 3], [[122880, 122886], 2], [122887, 3], [[122888, 122904], 2], [[122905, 122906], 3], [[122907, 122913], 2], [122914, 3], [[122915, 122916], 2], [122917, 3], [[122918, 122922], 2], [[122923, 122927], 3], [122928, 1, "\u0430"], [122929, 1, "\u0431"], [122930, 1, "\u0432"], [122931, 1, "\u0433"], [122932, 1, "\u0434"], [122933, 1, "\u0435"], [122934, 1, "\u0436"], [122935, 1, "\u0437"], [122936, 1, "\u0438"], [122937, 1, "\u043A"], [122938, 1, "\u043B"], [122939, 1, "\u043C"], [122940, 1, "\u043E"], [122941, 1, "\u043F"], [122942, 1, "\u0440"], [122943, 1, "\u0441"], [122944, 1, "\u0442"], [122945, 1, "\u0443"], [122946, 1, "\u0444"], [122947, 1, "\u0445"], [122948, 1, "\u0446"], [122949, 1, "\u0447"], [122950, 1, "\u0448"], [122951, 1, "\u044B"], [122952, 1, "\u044D"], [122953, 1, "\u044E"], [122954, 1, "\uA689"], [122955, 1, "\u04D9"], [122956, 1, "\u0456"], [122957, 1, "\u0458"], [122958, 1, "\u04E9"], [122959, 1, "\u04AF"], [122960, 1, "\u04CF"], [122961, 1, "\u0430"], [122962, 1, "\u0431"], [122963, 1, "\u0432"], [122964, 1, "\u0433"], [122965, 1, "\u0434"], [122966, 1, "\u0435"], [122967, 1, "\u0436"], [122968, 1, "\u0437"], [122969, 1, "\u0438"], [122970, 1, "\u043A"], [122971, 1, "\u043B"], [122972, 1, "\u043E"], [122973, 1, "\u043F"], [122974, 1, "\u0441"], [122975, 1, "\u0443"], [122976, 1, "\u0444"], [122977, 1, "\u0445"], [122978, 1, "\u0446"], [122979, 1, "\u0447"], [122980, 1, "\u0448"], [122981, 1, "\u044A"], [122982, 1, "\u044B"], [122983, 1, "\u0491"], [122984, 1, "\u0456"], [122985, 1, "\u0455"], [122986, 1, "\u045F"], [122987, 1, "\u04AB"], [122988, 1, "\uA651"], [122989, 1, "\u04B1"], [[122990, 123022], 3], [123023, 2], [[123024, 123135], 3], [[123136, 123180], 2], [[123181, 123183], 3], [[123184, 123197], 2], [[123198, 123199], 3], [[123200, 123209], 2], [[123210, 123213], 3], [123214, 2], [123215, 2], [[123216, 123535], 3], [[123536, 123566], 2], [[123567, 123583], 3], [[123584, 123641], 2], [[123642, 123646], 3], [123647, 2], [[123648, 124111], 3], [[124112, 124153], 2], [[124154, 124367], 3], [[124368, 124410], 2], [[124411, 124414], 3], [124415, 2], [[124416, 124895], 3], [[124896, 124902], 2], [124903, 3], [[124904, 124907], 2], [124908, 3], [[124909, 124910], 2], [124911, 3], [[124912, 124926], 2], [124927, 3], [[124928, 125124], 2], [[125125, 125126], 3], [[125127, 125135], 2], [[125136, 125142], 2], [[125143, 125183], 3], [125184, 1, "\u{1E922}"], [125185, 1, "\u{1E923}"], [125186, 1, "\u{1E924}"], [125187, 1, "\u{1E925}"], [125188, 1, "\u{1E926}"], [125189, 1, "\u{1E927}"], [125190, 1, "\u{1E928}"], [125191, 1, "\u{1E929}"], [125192, 1, "\u{1E92A}"], [125193, 1, "\u{1E92B}"], [125194, 1, "\u{1E92C}"], [125195, 1, "\u{1E92D}"], [125196, 1, "\u{1E92E}"], [125197, 1, "\u{1E92F}"], [125198, 1, "\u{1E930}"], [125199, 1, "\u{1E931}"], [125200, 1, "\u{1E932}"], [125201, 1, "\u{1E933}"], [125202, 1, "\u{1E934}"], [125203, 1, "\u{1E935}"], [125204, 1, "\u{1E936}"], [125205, 1, "\u{1E937}"], [125206, 1, "\u{1E938}"], [125207, 1, "\u{1E939}"], [125208, 1, "\u{1E93A}"], [125209, 1, "\u{1E93B}"], [125210, 1, "\u{1E93C}"], [125211, 1, "\u{1E93D}"], [125212, 1, "\u{1E93E}"], [125213, 1, "\u{1E93F}"], [125214, 1, "\u{1E940}"], [125215, 1, "\u{1E941}"], [125216, 1, "\u{1E942}"], [125217, 1, "\u{1E943}"], [[125218, 125258], 2], [125259, 2], [[125260, 125263], 3], [[125264, 125273], 2], [[125274, 125277], 3], [[125278, 125279], 2], [[125280, 126064], 3], [[126065, 126132], 2], [[126133, 126208], 3], [[126209, 126269], 2], [[126270, 126463], 3], [126464, 1, "\u0627"], [126465, 1, "\u0628"], [126466, 1, "\u062C"], [126467, 1, "\u062F"], [126468, 3], [126469, 1, "\u0648"], [126470, 1, "\u0632"], [126471, 1, "\u062D"], [126472, 1, "\u0637"], [126473, 1, "\u064A"], [126474, 1, "\u0643"], [126475, 1, "\u0644"], [126476, 1, "\u0645"], [126477, 1, "\u0646"], [126478, 1, "\u0633"], [126479, 1, "\u0639"], [126480, 1, "\u0641"], [126481, 1, "\u0635"], [126482, 1, "\u0642"], [126483, 1, "\u0631"], [126484, 1, "\u0634"], [126485, 1, "\u062A"], [126486, 1, "\u062B"], [126487, 1, "\u062E"], [126488, 1, "\u0630"], [126489, 1, "\u0636"], [126490, 1, "\u0638"], [126491, 1, "\u063A"], [126492, 1, "\u066E"], [126493, 1, "\u06BA"], [126494, 1, "\u06A1"], [126495, 1, "\u066F"], [126496, 3], [126497, 1, "\u0628"], [126498, 1, "\u062C"], [126499, 3], [126500, 1, "\u0647"], [[126501, 126502], 3], [126503, 1, "\u062D"], [126504, 3], [126505, 1, "\u064A"], [126506, 1, "\u0643"], [126507, 1, "\u0644"], [126508, 1, "\u0645"], [126509, 1, "\u0646"], [126510, 1, "\u0633"], [126511, 1, "\u0639"], [126512, 1, "\u0641"], [126513, 1, "\u0635"], [126514, 1, "\u0642"], [126515, 3], [126516, 1, "\u0634"], [126517, 1, "\u062A"], [126518, 1, "\u062B"], [126519, 1, "\u062E"], [126520, 3], [126521, 1, "\u0636"], [126522, 3], [126523, 1, "\u063A"], [[126524, 126529], 3], [126530, 1, "\u062C"], [[126531, 126534], 3], [126535, 1, "\u062D"], [126536, 3], [126537, 1, "\u064A"], [126538, 3], [126539, 1, "\u0644"], [126540, 3], [126541, 1, "\u0646"], [126542, 1, "\u0633"], [126543, 1, "\u0639"], [126544, 3], [126545, 1, "\u0635"], [126546, 1, "\u0642"], [126547, 3], [126548, 1, "\u0634"], [[126549, 126550], 3], [126551, 1, "\u062E"], [126552, 3], [126553, 1, "\u0636"], [126554, 3], [126555, 1, "\u063A"], [126556, 3], [126557, 1, "\u06BA"], [126558, 3], [126559, 1, "\u066F"], [126560, 3], [126561, 1, "\u0628"], [126562, 1, "\u062C"], [126563, 3], [126564, 1, "\u0647"], [[126565, 126566], 3], [126567, 1, "\u062D"], [126568, 1, "\u0637"], [126569, 1, "\u064A"], [126570, 1, "\u0643"], [126571, 3], [126572, 1, "\u0645"], [126573, 1, "\u0646"], [126574, 1, "\u0633"], [126575, 1, "\u0639"], [126576, 1, "\u0641"], [126577, 1, "\u0635"], [126578, 1, "\u0642"], [126579, 3], [126580, 1, "\u0634"], [126581, 1, "\u062A"], [126582, 1, "\u062B"], [126583, 1, "\u062E"], [126584, 3], [126585, 1, "\u0636"], [126586, 1, "\u0638"], [126587, 1, "\u063A"], [126588, 1, "\u066E"], [126589, 3], [126590, 1, "\u06A1"], [126591, 3], [126592, 1, "\u0627"], [126593, 1, "\u0628"], [126594, 1, "\u062C"], [126595, 1, "\u062F"], [126596, 1, "\u0647"], [126597, 1, "\u0648"], [126598, 1, "\u0632"], [126599, 1, "\u062D"], [126600, 1, "\u0637"], [126601, 1, "\u064A"], [126602, 3], [126603, 1, "\u0644"], [126604, 1, "\u0645"], [126605, 1, "\u0646"], [126606, 1, "\u0633"], [126607, 1, "\u0639"], [126608, 1, "\u0641"], [126609, 1, "\u0635"], [126610, 1, "\u0642"], [126611, 1, "\u0631"], [126612, 1, "\u0634"], [126613, 1, "\u062A"], [126614, 1, "\u062B"], [126615, 1, "\u062E"], [126616, 1, "\u0630"], [126617, 1, "\u0636"], [126618, 1, "\u0638"], [126619, 1, "\u063A"], [[126620, 126624], 3], [126625, 1, "\u0628"], [126626, 1, "\u062C"], [126627, 1, "\u062F"], [126628, 3], [126629, 1, "\u0648"], [126630, 1, "\u0632"], [126631, 1, "\u062D"], [126632, 1, "\u0637"], [126633, 1, "\u064A"], [126634, 3], [126635, 1, "\u0644"], [126636, 1, "\u0645"], [126637, 1, "\u0646"], [126638, 1, "\u0633"], [126639, 1, "\u0639"], [126640, 1, "\u0641"], [126641, 1, "\u0635"], [126642, 1, "\u0642"], [126643, 1, "\u0631"], [126644, 1, "\u0634"], [126645, 1, "\u062A"], [126646, 1, "\u062B"], [126647, 1, "\u062E"], [126648, 1, "\u0630"], [126649, 1, "\u0636"], [126650, 1, "\u0638"], [126651, 1, "\u063A"], [[126652, 126703], 3], [[126704, 126705], 2], [[126706, 126975], 3], [[126976, 127019], 2], [[127020, 127023], 3], [[127024, 127123], 2], [[127124, 127135], 3], [[127136, 127150], 2], [[127151, 127152], 3], [[127153, 127166], 2], [127167, 2], [127168, 3], [[127169, 127183], 2], [127184, 3], [[127185, 127199], 2], [[127200, 127221], 2], [[127222, 127231], 3], [127232, 3], [127233, 1, "0,"], [127234, 1, "1,"], [127235, 1, "2,"], [127236, 1, "3,"], [127237, 1, "4,"], [127238, 1, "5,"], [127239, 1, "6,"], [127240, 1, "7,"], [127241, 1, "8,"], [127242, 1, "9,"], [[127243, 127244], 2], [[127245, 127247], 2], [127248, 1, "(a)"], [127249, 1, "(b)"], [127250, 1, "(c)"], [127251, 1, "(d)"], [127252, 1, "(e)"], [127253, 1, "(f)"], [127254, 1, "(g)"], [127255, 1, "(h)"], [127256, 1, "(i)"], [127257, 1, "(j)"], [127258, 1, "(k)"], [127259, 1, "(l)"], [127260, 1, "(m)"], [127261, 1, "(n)"], [127262, 1, "(o)"], [127263, 1, "(p)"], [127264, 1, "(q)"], [127265, 1, "(r)"], [127266, 1, "(s)"], [127267, 1, "(t)"], [127268, 1, "(u)"], [127269, 1, "(v)"], [127270, 1, "(w)"], [127271, 1, "(x)"], [127272, 1, "(y)"], [127273, 1, "(z)"], [127274, 1, "\u3014s\u3015"], [127275, 1, "c"], [127276, 1, "r"], [127277, 1, "cd"], [127278, 1, "wz"], [127279, 2], [127280, 1, "a"], [127281, 1, "b"], [127282, 1, "c"], [127283, 1, "d"], [127284, 1, "e"], [127285, 1, "f"], [127286, 1, "g"], [127287, 1, "h"], [127288, 1, "i"], [127289, 1, "j"], [127290, 1, "k"], [127291, 1, "l"], [127292, 1, "m"], [127293, 1, "n"], [127294, 1, "o"], [127295, 1, "p"], [127296, 1, "q"], [127297, 1, "r"], [127298, 1, "s"], [127299, 1, "t"], [127300, 1, "u"], [127301, 1, "v"], [127302, 1, "w"], [127303, 1, "x"], [127304, 1, "y"], [127305, 1, "z"], [127306, 1, "hv"], [127307, 1, "mv"], [127308, 1, "sd"], [127309, 1, "ss"], [127310, 1, "ppv"], [127311, 1, "wc"], [[127312, 127318], 2], [127319, 2], [[127320, 127326], 2], [127327, 2], [[127328, 127337], 2], [127338, 1, "mc"], [127339, 1, "md"], [127340, 1, "mr"], [[127341, 127343], 2], [[127344, 127352], 2], [127353, 2], [127354, 2], [[127355, 127356], 2], [[127357, 127358], 2], [127359, 2], [[127360, 127369], 2], [[127370, 127373], 2], [[127374, 127375], 2], [127376, 1, "dj"], [[127377, 127386], 2], [[127387, 127404], 2], [127405, 2], [[127406, 127461], 3], [[127462, 127487], 2], [127488, 1, "\u307B\u304B"], [127489, 1, "\u30B3\u30B3"], [127490, 1, "\u30B5"], [[127491, 127503], 3], [127504, 1, "\u624B"], [127505, 1, "\u5B57"], [127506, 1, "\u53CC"], [127507, 1, "\u30C7"], [127508, 1, "\u4E8C"], [127509, 1, "\u591A"], [127510, 1, "\u89E3"], [127511, 1, "\u5929"], [127512, 1, "\u4EA4"], [127513, 1, "\u6620"], [127514, 1, "\u7121"], [127515, 1, "\u6599"], [127516, 1, "\u524D"], [127517, 1, "\u5F8C"], [127518, 1, "\u518D"], [127519, 1, "\u65B0"], [127520, 1, "\u521D"], [127521, 1, "\u7D42"], [127522, 1, "\u751F"], [127523, 1, "\u8CA9"], [127524, 1, "\u58F0"], [127525, 1, "\u5439"], [127526, 1, "\u6F14"], [127527, 1, "\u6295"], [127528, 1, "\u6355"], [127529, 1, "\u4E00"], [127530, 1, "\u4E09"], [127531, 1, "\u904A"], [127532, 1, "\u5DE6"], [127533, 1, "\u4E2D"], [127534, 1, "\u53F3"], [127535, 1, "\u6307"], [127536, 1, "\u8D70"], [127537, 1, "\u6253"], [127538, 1, "\u7981"], [127539, 1, "\u7A7A"], [127540, 1, "\u5408"], [127541, 1, "\u6E80"], [127542, 1, "\u6709"], [127543, 1, "\u6708"], [127544, 1, "\u7533"], [127545, 1, "\u5272"], [127546, 1, "\u55B6"], [127547, 1, "\u914D"], [[127548, 127551], 3], [127552, 1, "\u3014\u672C\u3015"], [127553, 1, "\u3014\u4E09\u3015"], [127554, 1, "\u3014\u4E8C\u3015"], [127555, 1, "\u3014\u5B89\u3015"], [127556, 1, "\u3014\u70B9\u3015"], [127557, 1, "\u3014\u6253\u3015"], [127558, 1, "\u3014\u76D7\u3015"], [127559, 1, "\u3014\u52DD\u3015"], [127560, 1, "\u3014\u6557\u3015"], [[127561, 127567], 3], [127568, 1, "\u5F97"], [127569, 1, "\u53EF"], [[127570, 127583], 3], [[127584, 127589], 2], [[127590, 127743], 3], [[127744, 127776], 2], [[127777, 127788], 2], [[127789, 127791], 2], [[127792, 127797], 2], [127798, 2], [[127799, 127868], 2], [127869, 2], [[127870, 127871], 2], [[127872, 127891], 2], [[127892, 127903], 2], [[127904, 127940], 2], [127941, 2], [[127942, 127946], 2], [[127947, 127950], 2], [[127951, 127955], 2], [[127956, 127967], 2], [[127968, 127984], 2], [[127985, 127991], 2], [[127992, 127999], 2], [[128e3, 128062], 2], [128063, 2], [128064, 2], [128065, 2], [[128066, 128247], 2], [128248, 2], [[128249, 128252], 2], [[128253, 128254], 2], [128255, 2], [[128256, 128317], 2], [[128318, 128319], 2], [[128320, 128323], 2], [[128324, 128330], 2], [[128331, 128335], 2], [[128336, 128359], 2], [[128360, 128377], 2], [128378, 2], [[128379, 128419], 2], [128420, 2], [[128421, 128506], 2], [[128507, 128511], 2], [128512, 2], [[128513, 128528], 2], [128529, 2], [[128530, 128532], 2], [128533, 2], [128534, 2], [128535, 2], [128536, 2], [128537, 2], [128538, 2], [128539, 2], [[128540, 128542], 2], [128543, 2], [[128544, 128549], 2], [[128550, 128551], 2], [[128552, 128555], 2], [128556, 2], [128557, 2], [[128558, 128559], 2], [[128560, 128563], 2], [128564, 2], [[128565, 128576], 2], [[128577, 128578], 2], [[128579, 128580], 2], [[128581, 128591], 2], [[128592, 128639], 2], [[128640, 128709], 2], [[128710, 128719], 2], [128720, 2], [[128721, 128722], 2], [[128723, 128724], 2], [128725, 2], [[128726, 128727], 2], [[128728, 128731], 3], [128732, 2], [[128733, 128735], 2], [[128736, 128748], 2], [[128749, 128751], 3], [[128752, 128755], 2], [[128756, 128758], 2], [[128759, 128760], 2], [128761, 2], [128762, 2], [[128763, 128764], 2], [[128765, 128767], 3], [[128768, 128883], 2], [[128884, 128886], 2], [[128887, 128890], 3], [[128891, 128895], 2], [[128896, 128980], 2], [[128981, 128984], 2], [128985, 2], [[128986, 128991], 3], [[128992, 129003], 2], [[129004, 129007], 3], [129008, 2], [[129009, 129023], 3], [[129024, 129035], 2], [[129036, 129039], 3], [[129040, 129095], 2], [[129096, 129103], 3], [[129104, 129113], 2], [[129114, 129119], 3], [[129120, 129159], 2], [[129160, 129167], 3], [[129168, 129197], 2], [[129198, 129199], 3], [[129200, 129201], 2], [[129202, 129211], 2], [[129212, 129215], 3], [[129216, 129217], 2], [[129218, 129279], 3], [[129280, 129291], 2], [129292, 2], [[129293, 129295], 2], [[129296, 129304], 2], [[129305, 129310], 2], [129311, 2], [[129312, 129319], 2], [[129320, 129327], 2], [129328, 2], [[129329, 129330], 2], [[129331, 129342], 2], [129343, 2], [[129344, 129355], 2], [129356, 2], [[129357, 129359], 2], [[129360, 129374], 2], [[129375, 129387], 2], [[129388, 129392], 2], [129393, 2], [129394, 2], [[129395, 129398], 2], [[129399, 129400], 2], [129401, 2], [129402, 2], [129403, 2], [[129404, 129407], 2], [[129408, 129412], 2], [[129413, 129425], 2], [[129426, 129431], 2], [[129432, 129442], 2], [[129443, 129444], 2], [[129445, 129450], 2], [[129451, 129453], 2], [[129454, 129455], 2], [[129456, 129465], 2], [[129466, 129471], 2], [129472, 2], [[129473, 129474], 2], [[129475, 129482], 2], [129483, 2], [129484, 2], [[129485, 129487], 2], [[129488, 129510], 2], [[129511, 129535], 2], [[129536, 129619], 2], [[129620, 129631], 3], [[129632, 129645], 2], [[129646, 129647], 3], [[129648, 129651], 2], [129652, 2], [[129653, 129655], 2], [[129656, 129658], 2], [[129659, 129660], 2], [[129661, 129663], 3], [[129664, 129666], 2], [[129667, 129670], 2], [[129671, 129672], 2], [129673, 2], [[129674, 129678], 3], [129679, 2], [[129680, 129685], 2], [[129686, 129704], 2], [[129705, 129708], 2], [[129709, 129711], 2], [[129712, 129718], 2], [[129719, 129722], 2], [[129723, 129725], 2], [129726, 2], [129727, 2], [[129728, 129730], 2], [[129731, 129733], 2], [129734, 2], [[129735, 129741], 3], [[129742, 129743], 2], [[129744, 129750], 2], [[129751, 129753], 2], [[129754, 129755], 2], [129756, 2], [[129757, 129758], 3], [129759, 2], [[129760, 129767], 2], [129768, 2], [129769, 2], [[129770, 129775], 3], [[129776, 129782], 2], [[129783, 129784], 2], [[129785, 129791], 3], [[129792, 129938], 2], [129939, 3], [[129940, 129994], 2], [[129995, 130031], 2], [130032, 1, "0"], [130033, 1, "1"], [130034, 1, "2"], [130035, 1, "3"], [130036, 1, "4"], [130037, 1, "5"], [130038, 1, "6"], [130039, 1, "7"], [130040, 1, "8"], [130041, 1, "9"], [[130042, 131069], 3], [[131070, 131071], 3], [[131072, 173782], 2], [[173783, 173789], 2], [[173790, 173791], 2], [[173792, 173823], 3], [[173824, 177972], 2], [[177973, 177976], 2], [177977, 2], [[177978, 177983], 3], [[177984, 178205], 2], [[178206, 178207], 3], [[178208, 183969], 2], [[183970, 183983], 3], [[183984, 191456], 2], [[191457, 191471], 3], [[191472, 192093], 2], [[192094, 194559], 3], [194560, 1, "\u4E3D"], [194561, 1, "\u4E38"], [194562, 1, "\u4E41"], [194563, 1, "\u{20122}"], [194564, 1, "\u4F60"], [194565, 1, "\u4FAE"], [194566, 1, "\u4FBB"], [194567, 1, "\u5002"], [194568, 1, "\u507A"], [194569, 1, "\u5099"], [194570, 1, "\u50E7"], [194571, 1, "\u50CF"], [194572, 1, "\u349E"], [194573, 1, "\u{2063A}"], [194574, 1, "\u514D"], [194575, 1, "\u5154"], [194576, 1, "\u5164"], [194577, 1, "\u5177"], [194578, 1, "\u{2051C}"], [194579, 1, "\u34B9"], [194580, 1, "\u5167"], [194581, 1, "\u518D"], [194582, 1, "\u{2054B}"], [194583, 1, "\u5197"], [194584, 1, "\u51A4"], [194585, 1, "\u4ECC"], [194586, 1, "\u51AC"], [194587, 1, "\u51B5"], [194588, 1, "\u{291DF}"], [194589, 1, "\u51F5"], [194590, 1, "\u5203"], [194591, 1, "\u34DF"], [194592, 1, "\u523B"], [194593, 1, "\u5246"], [194594, 1, "\u5272"], [194595, 1, "\u5277"], [194596, 1, "\u3515"], [194597, 1, "\u52C7"], [194598, 1, "\u52C9"], [194599, 1, "\u52E4"], [194600, 1, "\u52FA"], [194601, 1, "\u5305"], [194602, 1, "\u5306"], [194603, 1, "\u5317"], [194604, 1, "\u5349"], [194605, 1, "\u5351"], [194606, 1, "\u535A"], [194607, 1, "\u5373"], [194608, 1, "\u537D"], [[194609, 194611], 1, "\u537F"], [194612, 1, "\u{20A2C}"], [194613, 1, "\u7070"], [194614, 1, "\u53CA"], [194615, 1, "\u53DF"], [194616, 1, "\u{20B63}"], [194617, 1, "\u53EB"], [194618, 1, "\u53F1"], [194619, 1, "\u5406"], [194620, 1, "\u549E"], [194621, 1, "\u5438"], [194622, 1, "\u5448"], [194623, 1, "\u5468"], [194624, 1, "\u54A2"], [194625, 1, "\u54F6"], [194626, 1, "\u5510"], [194627, 1, "\u5553"], [194628, 1, "\u5563"], [[194629, 194630], 1, "\u5584"], [194631, 1, "\u5599"], [194632, 1, "\u55AB"], [194633, 1, "\u55B3"], [194634, 1, "\u55C2"], [194635, 1, "\u5716"], [194636, 1, "\u5606"], [194637, 1, "\u5717"], [194638, 1, "\u5651"], [194639, 1, "\u5674"], [194640, 1, "\u5207"], [194641, 1, "\u58EE"], [194642, 1, "\u57CE"], [194643, 1, "\u57F4"], [194644, 1, "\u580D"], [194645, 1, "\u578B"], [194646, 1, "\u5832"], [194647, 1, "\u5831"], [194648, 1, "\u58AC"], [194649, 1, "\u{214E4}"], [194650, 1, "\u58F2"], [194651, 1, "\u58F7"], [194652, 1, "\u5906"], [194653, 1, "\u591A"], [194654, 1, "\u5922"], [194655, 1, "\u5962"], [194656, 1, "\u{216A8}"], [194657, 1, "\u{216EA}"], [194658, 1, "\u59EC"], [194659, 1, "\u5A1B"], [194660, 1, "\u5A27"], [194661, 1, "\u59D8"], [194662, 1, "\u5A66"], [194663, 1, "\u36EE"], [194664, 1, "\u36FC"], [194665, 1, "\u5B08"], [[194666, 194667], 1, "\u5B3E"], [194668, 1, "\u{219C8}"], [194669, 1, "\u5BC3"], [194670, 1, "\u5BD8"], [194671, 1, "\u5BE7"], [194672, 1, "\u5BF3"], [194673, 1, "\u{21B18}"], [194674, 1, "\u5BFF"], [194675, 1, "\u5C06"], [194676, 1, "\u5F53"], [194677, 1, "\u5C22"], [194678, 1, "\u3781"], [194679, 1, "\u5C60"], [194680, 1, "\u5C6E"], [194681, 1, "\u5CC0"], [194682, 1, "\u5C8D"], [194683, 1, "\u{21DE4}"], [194684, 1, "\u5D43"], [194685, 1, "\u{21DE6}"], [194686, 1, "\u5D6E"], [194687, 1, "\u5D6B"], [194688, 1, "\u5D7C"], [194689, 1, "\u5DE1"], [194690, 1, "\u5DE2"], [194691, 1, "\u382F"], [194692, 1, "\u5DFD"], [194693, 1, "\u5E28"], [194694, 1, "\u5E3D"], [194695, 1, "\u5E69"], [194696, 1, "\u3862"], [194697, 1, "\u{22183}"], [194698, 1, "\u387C"], [194699, 1, "\u5EB0"], [194700, 1, "\u5EB3"], [194701, 1, "\u5EB6"], [194702, 1, "\u5ECA"], [194703, 1, "\u{2A392}"], [194704, 1, "\u5EFE"], [[194705, 194706], 1, "\u{22331}"], [194707, 1, "\u8201"], [[194708, 194709], 1, "\u5F22"], [194710, 1, "\u38C7"], [194711, 1, "\u{232B8}"], [194712, 1, "\u{261DA}"], [194713, 1, "\u5F62"], [194714, 1, "\u5F6B"], [194715, 1, "\u38E3"], [194716, 1, "\u5F9A"], [194717, 1, "\u5FCD"], [194718, 1, "\u5FD7"], [194719, 1, "\u5FF9"], [194720, 1, "\u6081"], [194721, 1, "\u393A"], [194722, 1, "\u391C"], [194723, 1, "\u6094"], [194724, 1, "\u{226D4}"], [194725, 1, "\u60C7"], [194726, 1, "\u6148"], [194727, 1, "\u614C"], [194728, 1, "\u614E"], [194729, 1, "\u614C"], [194730, 1, "\u617A"], [194731, 1, "\u618E"], [194732, 1, "\u61B2"], [194733, 1, "\u61A4"], [194734, 1, "\u61AF"], [194735, 1, "\u61DE"], [194736, 1, "\u61F2"], [194737, 1, "\u61F6"], [194738, 1, "\u6210"], [194739, 1, "\u621B"], [194740, 1, "\u625D"], [194741, 1, "\u62B1"], [194742, 1, "\u62D4"], [194743, 1, "\u6350"], [194744, 1, "\u{22B0C}"], [194745, 1, "\u633D"], [194746, 1, "\u62FC"], [194747, 1, "\u6368"], [194748, 1, "\u6383"], [194749, 1, "\u63E4"], [194750, 1, "\u{22BF1}"], [194751, 1, "\u6422"], [194752, 1, "\u63C5"], [194753, 1, "\u63A9"], [194754, 1, "\u3A2E"], [194755, 1, "\u6469"], [194756, 1, "\u647E"], [194757, 1, "\u649D"], [194758, 1, "\u6477"], [194759, 1, "\u3A6C"], [194760, 1, "\u654F"], [194761, 1, "\u656C"], [194762, 1, "\u{2300A}"], [194763, 1, "\u65E3"], [194764, 1, "\u66F8"], [194765, 1, "\u6649"], [194766, 1, "\u3B19"], [194767, 1, "\u6691"], [194768, 1, "\u3B08"], [194769, 1, "\u3AE4"], [194770, 1, "\u5192"], [194771, 1, "\u5195"], [194772, 1, "\u6700"], [194773, 1, "\u669C"], [194774, 1, "\u80AD"], [194775, 1, "\u43D9"], [194776, 1, "\u6717"], [194777, 1, "\u671B"], [194778, 1, "\u6721"], [194779, 1, "\u675E"], [194780, 1, "\u6753"], [194781, 1, "\u{233C3}"], [194782, 1, "\u3B49"], [194783, 1, "\u67FA"], [194784, 1, "\u6785"], [194785, 1, "\u6852"], [194786, 1, "\u6885"], [194787, 1, "\u{2346D}"], [194788, 1, "\u688E"], [194789, 1, "\u681F"], [194790, 1, "\u6914"], [194791, 1, "\u3B9D"], [194792, 1, "\u6942"], [194793, 1, "\u69A3"], [194794, 1, "\u69EA"], [194795, 1, "\u6AA8"], [194796, 1, "\u{236A3}"], [194797, 1, "\u6ADB"], [194798, 1, "\u3C18"], [194799, 1, "\u6B21"], [194800, 1, "\u{238A7}"], [194801, 1, "\u6B54"], [194802, 1, "\u3C4E"], [194803, 1, "\u6B72"], [194804, 1, "\u6B9F"], [194805, 1, "\u6BBA"], [194806, 1, "\u6BBB"], [194807, 1, "\u{23A8D}"], [194808, 1, "\u{21D0B}"], [194809, 1, "\u{23AFA}"], [194810, 1, "\u6C4E"], [194811, 1, "\u{23CBC}"], [194812, 1, "\u6CBF"], [194813, 1, "\u6CCD"], [194814, 1, "\u6C67"], [194815, 1, "\u6D16"], [194816, 1, "\u6D3E"], [194817, 1, "\u6D77"], [194818, 1, "\u6D41"], [194819, 1, "\u6D69"], [194820, 1, "\u6D78"], [194821, 1, "\u6D85"], [194822, 1, "\u{23D1E}"], [194823, 1, "\u6D34"], [194824, 1, "\u6E2F"], [194825, 1, "\u6E6E"], [194826, 1, "\u3D33"], [194827, 1, "\u6ECB"], [194828, 1, "\u6EC7"], [194829, 1, "\u{23ED1}"], [194830, 1, "\u6DF9"], [194831, 1, "\u6F6E"], [194832, 1, "\u{23F5E}"], [194833, 1, "\u{23F8E}"], [194834, 1, "\u6FC6"], [194835, 1, "\u7039"], [194836, 1, "\u701E"], [194837, 1, "\u701B"], [194838, 1, "\u3D96"], [194839, 1, "\u704A"], [194840, 1, "\u707D"], [194841, 1, "\u7077"], [194842, 1, "\u70AD"], [194843, 1, "\u{20525}"], [194844, 1, "\u7145"], [194845, 1, "\u{24263}"], [194846, 1, "\u719C"], [194847, 1, "\u{243AB}"], [194848, 1, "\u7228"], [194849, 1, "\u7235"], [194850, 1, "\u7250"], [194851, 1, "\u{24608}"], [194852, 1, "\u7280"], [194853, 1, "\u7295"], [194854, 1, "\u{24735}"], [194855, 1, "\u{24814}"], [194856, 1, "\u737A"], [194857, 1, "\u738B"], [194858, 1, "\u3EAC"], [194859, 1, "\u73A5"], [[194860, 194861], 1, "\u3EB8"], [194862, 1, "\u7447"], [194863, 1, "\u745C"], [194864, 1, "\u7471"], [194865, 1, "\u7485"], [194866, 1, "\u74CA"], [194867, 1, "\u3F1B"], [194868, 1, "\u7524"], [194869, 1, "\u{24C36}"], [194870, 1, "\u753E"], [194871, 1, "\u{24C92}"], [194872, 1, "\u7570"], [194873, 1, "\u{2219F}"], [194874, 1, "\u7610"], [194875, 1, "\u{24FA1}"], [194876, 1, "\u{24FB8}"], [194877, 1, "\u{25044}"], [194878, 1, "\u3FFC"], [194879, 1, "\u4008"], [194880, 1, "\u76F4"], [194881, 1, "\u{250F3}"], [194882, 1, "\u{250F2}"], [194883, 1, "\u{25119}"], [194884, 1, "\u{25133}"], [194885, 1, "\u771E"], [[194886, 194887], 1, "\u771F"], [194888, 1, "\u774A"], [194889, 1, "\u4039"], [194890, 1, "\u778B"], [194891, 1, "\u4046"], [194892, 1, "\u4096"], [194893, 1, "\u{2541D}"], [194894, 1, "\u784E"], [194895, 1, "\u788C"], [194896, 1, "\u78CC"], [194897, 1, "\u40E3"], [194898, 1, "\u{25626}"], [194899, 1, "\u7956"], [194900, 1, "\u{2569A}"], [194901, 1, "\u{256C5}"], [194902, 1, "\u798F"], [194903, 1, "\u79EB"], [194904, 1, "\u412F"], [194905, 1, "\u7A40"], [194906, 1, "\u7A4A"], [194907, 1, "\u7A4F"], [194908, 1, "\u{2597C}"], [[194909, 194910], 1, "\u{25AA7}"], [194911, 1, "\u7AEE"], [194912, 1, "\u4202"], [194913, 1, "\u{25BAB}"], [194914, 1, "\u7BC6"], [194915, 1, "\u7BC9"], [194916, 1, "\u4227"], [194917, 1, "\u{25C80}"], [194918, 1, "\u7CD2"], [194919, 1, "\u42A0"], [194920, 1, "\u7CE8"], [194921, 1, "\u7CE3"], [194922, 1, "\u7D00"], [194923, 1, "\u{25F86}"], [194924, 1, "\u7D63"], [194925, 1, "\u4301"], [194926, 1, "\u7DC7"], [194927, 1, "\u7E02"], [194928, 1, "\u7E45"], [194929, 1, "\u4334"], [194930, 1, "\u{26228}"], [194931, 1, "\u{26247}"], [194932, 1, "\u4359"], [194933, 1, "\u{262D9}"], [194934, 1, "\u7F7A"], [194935, 1, "\u{2633E}"], [194936, 1, "\u7F95"], [194937, 1, "\u7FFA"], [194938, 1, "\u8005"], [194939, 1, "\u{264DA}"], [194940, 1, "\u{26523}"], [194941, 1, "\u8060"], [194942, 1, "\u{265A8}"], [194943, 1, "\u8070"], [194944, 1, "\u{2335F}"], [194945, 1, "\u43D5"], [194946, 1, "\u80B2"], [194947, 1, "\u8103"], [194948, 1, "\u440B"], [194949, 1, "\u813E"], [194950, 1, "\u5AB5"], [194951, 1, "\u{267A7}"], [194952, 1, "\u{267B5}"], [194953, 1, "\u{23393}"], [194954, 1, "\u{2339C}"], [194955, 1, "\u8201"], [194956, 1, "\u8204"], [194957, 1, "\u8F9E"], [194958, 1, "\u446B"], [194959, 1, "\u8291"], [194960, 1, "\u828B"], [194961, 1, "\u829D"], [194962, 1, "\u52B3"], [194963, 1, "\u82B1"], [194964, 1, "\u82B3"], [194965, 1, "\u82BD"], [194966, 1, "\u82E6"], [194967, 1, "\u{26B3C}"], [194968, 1, "\u82E5"], [194969, 1, "\u831D"], [194970, 1, "\u8363"], [194971, 1, "\u83AD"], [194972, 1, "\u8323"], [194973, 1, "\u83BD"], [194974, 1, "\u83E7"], [194975, 1, "\u8457"], [194976, 1, "\u8353"], [194977, 1, "\u83CA"], [194978, 1, "\u83CC"], [194979, 1, "\u83DC"], [194980, 1, "\u{26C36}"], [194981, 1, "\u{26D6B}"], [194982, 1, "\u{26CD5}"], [194983, 1, "\u452B"], [194984, 1, "\u84F1"], [194985, 1, "\u84F3"], [194986, 1, "\u8516"], [194987, 1, "\u{273CA}"], [194988, 1, "\u8564"], [194989, 1, "\u{26F2C}"], [194990, 1, "\u455D"], [194991, 1, "\u4561"], [194992, 1, "\u{26FB1}"], [194993, 1, "\u{270D2}"], [194994, 1, "\u456B"], [194995, 1, "\u8650"], [194996, 1, "\u865C"], [194997, 1, "\u8667"], [194998, 1, "\u8669"], [194999, 1, "\u86A9"], [195e3, 1, "\u8688"], [195001, 1, "\u870E"], [195002, 1, "\u86E2"], [195003, 1, "\u8779"], [195004, 1, "\u8728"], [195005, 1, "\u876B"], [195006, 1, "\u8786"], [195007, 1, "\u45D7"], [195008, 1, "\u87E1"], [195009, 1, "\u8801"], [195010, 1, "\u45F9"], [195011, 1, "\u8860"], [195012, 1, "\u8863"], [195013, 1, "\u{27667}"], [195014, 1, "\u88D7"], [195015, 1, "\u88DE"], [195016, 1, "\u4635"], [195017, 1, "\u88FA"], [195018, 1, "\u34BB"], [195019, 1, "\u{278AE}"], [195020, 1, "\u{27966}"], [195021, 1, "\u46BE"], [195022, 1, "\u46C7"], [195023, 1, "\u8AA0"], [195024, 1, "\u8AED"], [195025, 1, "\u8B8A"], [195026, 1, "\u8C55"], [195027, 1, "\u{27CA8}"], [195028, 1, "\u8CAB"], [195029, 1, "\u8CC1"], [195030, 1, "\u8D1B"], [195031, 1, "\u8D77"], [195032, 1, "\u{27F2F}"], [195033, 1, "\u{20804}"], [195034, 1, "\u8DCB"], [195035, 1, "\u8DBC"], [195036, 1, "\u8DF0"], [195037, 1, "\u{208DE}"], [195038, 1, "\u8ED4"], [195039, 1, "\u8F38"], [195040, 1, "\u{285D2}"], [195041, 1, "\u{285ED}"], [195042, 1, "\u9094"], [195043, 1, "\u90F1"], [195044, 1, "\u9111"], [195045, 1, "\u{2872E}"], [195046, 1, "\u911B"], [195047, 1, "\u9238"], [195048, 1, "\u92D7"], [195049, 1, "\u92D8"], [195050, 1, "\u927C"], [195051, 1, "\u93F9"], [195052, 1, "\u9415"], [195053, 1, "\u{28BFA}"], [195054, 1, "\u958B"], [195055, 1, "\u4995"], [195056, 1, "\u95B7"], [195057, 1, "\u{28D77}"], [195058, 1, "\u49E6"], [195059, 1, "\u96C3"], [195060, 1, "\u5DB2"], [195061, 1, "\u9723"], [195062, 1, "\u{29145}"], [195063, 1, "\u{2921A}"], [195064, 1, "\u4A6E"], [195065, 1, "\u4A76"], [195066, 1, "\u97E0"], [195067, 1, "\u{2940A}"], [195068, 1, "\u4AB2"], [195069, 1, "\u{29496}"], [[195070, 195071], 1, "\u980B"], [195072, 1, "\u9829"], [195073, 1, "\u{295B6}"], [195074, 1, "\u98E2"], [195075, 1, "\u4B33"], [195076, 1, "\u9929"], [195077, 1, "\u99A7"], [195078, 1, "\u99C2"], [195079, 1, "\u99FE"], [195080, 1, "\u4BCE"], [195081, 1, "\u{29B30}"], [195082, 1, "\u9B12"], [195083, 1, "\u9C40"], [195084, 1, "\u9CFD"], [195085, 1, "\u4CCE"], [195086, 1, "\u4CED"], [195087, 1, "\u9D67"], [195088, 1, "\u{2A0CE}"], [195089, 1, "\u4CF8"], [195090, 1, "\u{2A105}"], [195091, 1, "\u{2A20E}"], [195092, 1, "\u{2A291}"], [195093, 1, "\u9EBB"], [195094, 1, "\u4D56"], [195095, 1, "\u9EF9"], [195096, 1, "\u9EFE"], [195097, 1, "\u9F05"], [195098, 1, "\u9F0F"], [195099, 1, "\u9F16"], [195100, 1, "\u9F3B"], [195101, 1, "\u{2A600}"], [[195102, 196605], 3], [[196606, 196607], 3], [[196608, 201546], 2], [[201547, 201551], 3], [[201552, 205743], 2], [[205744, 262141], 3], [[262142, 262143], 3], [[262144, 327677], 3], [[327678, 327679], 3], [[327680, 393213], 3], [[393214, 393215], 3], [[393216, 458749], 3], [[458750, 458751], 3], [[458752, 524285], 3], [[524286, 524287], 3], [[524288, 589821], 3], [[589822, 589823], 3], [[589824, 655357], 3], [[655358, 655359], 3], [[655360, 720893], 3], [[720894, 720895], 3], [[720896, 786429], 3], [[786430, 786431], 3], [[786432, 851965], 3], [[851966, 851967], 3], [[851968, 917501], 3], [[917502, 917503], 3], [917504, 3], [917505, 3], [[917506, 917535], 3], [[917536, 917631], 3], [[917632, 917759], 3], [[917760, 917999], 7], [[918e3, 983037], 3], [[983038, 983039], 3], [[983040, 1048573], 3], [[1048574, 1048575], 3], [[1048576, 1114109], 3], [[1114110, 1114111], 3]];
   }
 });
 
-// node_modules/tr46/lib/statusMapping.js
+// artifacts/api-server/node_modules/tr46/lib/statusMapping.js
 var require_statusMapping = __commonJS({
-  "node_modules/tr46/lib/statusMapping.js"(exports, module) {
+  "artifacts/api-server/node_modules/tr46/lib/statusMapping.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports.STATUS_MAPPING = {
       mapped: 1,
       valid: 2,
@@ -71139,10 +72253,11 @@ var require_statusMapping = __commonJS({
   }
 });
 
-// node_modules/tr46/index.js
+// artifacts/api-server/node_modules/tr46/index.js
 var require_tr46 = __commonJS({
-  "node_modules/tr46/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/tr46/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var punycode = require_punycode();
     var regexes = require_regexes();
     var mappingTable = require_mappingTable();
@@ -71417,10 +72532,11 @@ var require_tr46 = __commonJS({
   }
 });
 
-// node_modules/whatwg-url/lib/infra.js
+// artifacts/api-server/node_modules/whatwg-url/lib/infra.js
 var require_infra = __commonJS({
-  "node_modules/whatwg-url/lib/infra.js"(exports, module) {
+  "artifacts/api-server/node_modules/whatwg-url/lib/infra.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function isASCIIDigit(c) {
       return c >= 48 && c <= 57;
     }
@@ -71442,10 +72558,11 @@ var require_infra = __commonJS({
   }
 });
 
-// node_modules/whatwg-url/lib/encoding.js
+// artifacts/api-server/node_modules/whatwg-url/lib/encoding.js
 var require_encoding2 = __commonJS({
-  "node_modules/whatwg-url/lib/encoding.js"(exports, module) {
+  "artifacts/api-server/node_modules/whatwg-url/lib/encoding.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var utf8Encoder = new TextEncoder();
     var utf8Decoder = new TextDecoder("utf-8", { ignoreBOM: true });
     function utf8Encode(string) {
@@ -71461,10 +72578,11 @@ var require_encoding2 = __commonJS({
   }
 });
 
-// node_modules/whatwg-url/lib/percent-encoding.js
+// artifacts/api-server/node_modules/whatwg-url/lib/percent-encoding.js
 var require_percent_encoding = __commonJS({
-  "node_modules/whatwg-url/lib/percent-encoding.js"(exports, module) {
+  "artifacts/api-server/node_modules/whatwg-url/lib/percent-encoding.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { isASCIIHex } = require_infra();
     var { utf8Encode } = require_encoding2();
     function p(char) {
@@ -71570,10 +72688,11 @@ var require_percent_encoding = __commonJS({
   }
 });
 
-// node_modules/whatwg-url/lib/url-state-machine.js
+// artifacts/api-server/node_modules/whatwg-url/lib/url-state-machine.js
 var require_url_state_machine = __commonJS({
-  "node_modules/whatwg-url/lib/url-state-machine.js"(exports, module) {
+  "artifacts/api-server/node_modules/whatwg-url/lib/url-state-machine.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var tr46 = require_tr46();
     var infra = require_infra();
     var { utf8DecodeWithoutBOM } = require_encoding2();
@@ -72621,10 +73740,11 @@ var require_url_state_machine = __commonJS({
   }
 });
 
-// node_modules/whatwg-url/lib/urlencoded.js
+// artifacts/api-server/node_modules/whatwg-url/lib/urlencoded.js
 var require_urlencoded2 = __commonJS({
-  "node_modules/whatwg-url/lib/urlencoded.js"(exports, module) {
+  "artifacts/api-server/node_modules/whatwg-url/lib/urlencoded.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { utf8Encode, utf8DecodeWithoutBOM } = require_encoding2();
     var { percentDecodeBytes, utf8PercentEncodeString, isURLEncodedPercentEncode } = require_percent_encoding();
     function p(char) {
@@ -72698,10 +73818,11 @@ var require_urlencoded2 = __commonJS({
   }
 });
 
-// node_modules/whatwg-url/lib/Function.js
+// artifacts/api-server/node_modules/whatwg-url/lib/Function.js
 var require_Function = __commonJS({
-  "node_modules/whatwg-url/lib/Function.js"(exports) {
+  "artifacts/api-server/node_modules/whatwg-url/lib/Function.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var conversions = require_lib4();
     var utils = require_utils5();
     exports.convert = (globalObject, value, { context = "The provided value" } = {}) => {
@@ -72733,10 +73854,11 @@ var require_Function = __commonJS({
   }
 });
 
-// node_modules/whatwg-url/lib/URLSearchParams-impl.js
+// artifacts/api-server/node_modules/whatwg-url/lib/URLSearchParams-impl.js
 var require_URLSearchParams_impl = __commonJS({
-  "node_modules/whatwg-url/lib/URLSearchParams-impl.js"(exports) {
+  "artifacts/api-server/node_modules/whatwg-url/lib/URLSearchParams-impl.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var urlencoded = require_urlencoded2();
     exports.implementation = class URLSearchParamsImpl {
       constructor(globalObject, constructorArgs, { doNotStripQMark = false }) {
@@ -72857,10 +73979,11 @@ var require_URLSearchParams_impl = __commonJS({
   }
 });
 
-// node_modules/whatwg-url/lib/URLSearchParams.js
+// artifacts/api-server/node_modules/whatwg-url/lib/URLSearchParams.js
 var require_URLSearchParams = __commonJS({
-  "node_modules/whatwg-url/lib/URLSearchParams.js"(exports) {
+  "artifacts/api-server/node_modules/whatwg-url/lib/URLSearchParams.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var conversions = require_lib4();
     var utils = require_utils5();
     var Function2 = require_Function();
@@ -73308,10 +74431,11 @@ var require_URLSearchParams = __commonJS({
   }
 });
 
-// node_modules/whatwg-url/lib/URL-impl.js
+// artifacts/api-server/node_modules/whatwg-url/lib/URL-impl.js
 var require_URL_impl = __commonJS({
-  "node_modules/whatwg-url/lib/URL-impl.js"(exports) {
+  "artifacts/api-server/node_modules/whatwg-url/lib/URL-impl.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var usm = require_url_state_machine();
     var urlencoded = require_urlencoded2();
     var URLSearchParams2 = require_URLSearchParams();
@@ -73495,10 +74619,11 @@ var require_URL_impl = __commonJS({
   }
 });
 
-// node_modules/whatwg-url/lib/URL.js
+// artifacts/api-server/node_modules/whatwg-url/lib/URL.js
 var require_URL = __commonJS({
-  "node_modules/whatwg-url/lib/URL.js"(exports) {
+  "artifacts/api-server/node_modules/whatwg-url/lib/URL.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var conversions = require_lib4();
     var utils = require_utils5();
     var implSymbol = utils.implSymbol;
@@ -73897,10 +75022,11 @@ var require_URL = __commonJS({
   }
 });
 
-// node_modules/whatwg-url/webidl2js-wrapper.js
+// artifacts/api-server/node_modules/whatwg-url/webidl2js-wrapper.js
 var require_webidl2js_wrapper = __commonJS({
-  "node_modules/whatwg-url/webidl2js-wrapper.js"(exports) {
+  "artifacts/api-server/node_modules/whatwg-url/webidl2js-wrapper.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var URL2 = require_URL();
     var URLSearchParams2 = require_URLSearchParams();
     exports.URL = URL2;
@@ -73908,10 +75034,11 @@ var require_webidl2js_wrapper = __commonJS({
   }
 });
 
-// node_modules/whatwg-url/index.js
+// artifacts/api-server/node_modules/whatwg-url/index.js
 var require_whatwg_url = __commonJS({
-  "node_modules/whatwg-url/index.js"(exports) {
+  "artifacts/api-server/node_modules/whatwg-url/index.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { URL: URL2, URLSearchParams: URLSearchParams2 } = require_webidl2js_wrapper();
     var urlStateMachine = require_url_state_machine();
     var percentEncoding = require_percent_encoding();
@@ -73936,10 +75063,11 @@ var require_whatwg_url = __commonJS({
   }
 });
 
-// node_modules/mongodb-connection-string-url/lib/redact.js
+// artifacts/api-server/node_modules/mongodb-connection-string-url/lib/redact.js
 var require_redact = __commonJS({
-  "node_modules/mongodb-connection-string-url/lib/redact.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb-connection-string-url/lib/redact.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var __createBinding = exports && exports.__createBinding || (Object.create ? (function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m, k);
@@ -74009,38 +75137,39 @@ var require_redact = __commonJS({
       }
       return url;
     }
-    function redactConnectionString(uri2, options) {
+    function redactConnectionString(uri, options) {
       const replacementString = options?.replacementString ?? "<credentials>";
       const redactUsernames = options?.redactUsernames ?? true;
-      let parsed2;
+      let parsed;
       try {
-        parsed2 = new index_1.default(uri2);
+        parsed = new index_1.default(uri);
       } catch {
       }
-      if (parsed2) {
+      if (parsed) {
         options = { ...options, replacementString: "___credentials___" };
-        return parsed2.redact(options).toString().replace(/___credentials___/g, replacementString);
+        return parsed.redact(options).toString().replace(/___credentials___/g, replacementString);
       }
       const R = replacementString;
       const replacements = [
-        (uri3) => uri3.replace(redactUsernames ? /(\/\/)(.*)(@)/g : /(\/\/[^@]*:)(.*)(@)/g, `$1${R}$3`),
-        (uri3) => uri3.replace(/(AWS_SESSION_TOKEN(:|%3A))([^,&]+)/gi, `$1${R}`),
-        (uri3) => uri3.replace(/(tlsCertificateKeyFilePassword=)([^&]+)/gi, `$1${R}`),
-        (uri3) => redactUsernames ? uri3.replace(/(proxyUsername=)([^&]+)/gi, `$1${R}`) : uri3,
-        (uri3) => uri3.replace(/(proxyPassword=)([^&]+)/gi, `$1${R}`)
+        (uri2) => uri2.replace(redactUsernames ? /(\/\/)(.*)(@)/g : /(\/\/[^@]*:)(.*)(@)/g, `$1${R}$3`),
+        (uri2) => uri2.replace(/(AWS_SESSION_TOKEN(:|%3A))([^,&]+)/gi, `$1${R}`),
+        (uri2) => uri2.replace(/(tlsCertificateKeyFilePassword=)([^&]+)/gi, `$1${R}`),
+        (uri2) => redactUsernames ? uri2.replace(/(proxyUsername=)([^&]+)/gi, `$1${R}`) : uri2,
+        (uri2) => uri2.replace(/(proxyPassword=)([^&]+)/gi, `$1${R}`)
       ];
       for (const replacer of replacements) {
-        uri2 = replacer(uri2);
+        uri = replacer(uri);
       }
-      return uri2;
+      return uri;
     }
   }
 });
 
-// node_modules/mongodb-connection-string-url/lib/index.js
+// artifacts/api-server/node_modules/mongodb-connection-string-url/lib/index.js
 var require_lib5 = __commonJS({
-  "node_modules/mongodb-connection-string-url/lib/index.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb-connection-string-url/lib/index.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CommaAndColonSeparatedRecord = exports.ConnectionString = exports.redactConnectionString = void 0;
     var whatwg_url_1 = require_whatwg_url();
@@ -74123,12 +75252,12 @@ var require_lib5 = __commonJS({
     };
     var ConnectionString = class _ConnectionString extends URLWithoutHost {
       _hosts;
-      constructor(uri2, options = {}) {
+      constructor(uri, options = {}) {
         const { looseValidation } = options;
-        if (!looseValidation && !connectionStringHasValidScheme(uri2)) {
+        if (!looseValidation && !connectionStringHasValidScheme(uri)) {
           throw new MongoParseError('Invalid scheme, expected connection string to start with "mongodb://" or "mongodb+srv://"');
         }
-        const match = uri2.match(HOSTS_REGEX);
+        const match = uri.match(HOSTS_REGEX);
         if (!match) {
           throw new MongoParseError("Invalid connection string");
         }
@@ -74148,7 +75277,7 @@ var require_lib5 = __commonJS({
             throw new MongoParseError(`Username contains unescaped characters ${username}`);
           }
           if (!username || !password) {
-            const uriWithoutProtocol = uri2.replace(`${protocol}://`, "");
+            const uriWithoutProtocol = uri.replace(`${protocol}://`, "");
             if (uriWithoutProtocol.startsWith("@") || uriWithoutProtocol.startsWith(":")) {
               throw new MongoParseError("URI contained empty userinfo section");
             }
@@ -74171,7 +75300,7 @@ var require_lib5 = __commonJS({
           super(`${protocol.toLowerCase()}://${authString}${DUMMY_HOSTNAME}${rest}`);
         } catch (err) {
           if (looseValidation) {
-            new _ConnectionString(uri2, {
+            new _ConnectionString(uri, {
               ...options,
               looseValidation: false
             });
@@ -74243,7 +75372,7 @@ var require_lib5 = __commonJS({
         return this.searchParams;
       }
       [/* @__PURE__ */ Symbol.for("nodejs.util.inspect.custom")]() {
-        const { href, origin, protocol, username, password, hosts, pathname, search, searchParams, hash } = this;
+        const { href, origin, protocol, username, password, hosts, pathname, search, searchParams, hash: hash2 } = this;
         return {
           href,
           origin,
@@ -74254,7 +75383,7 @@ var require_lib5 = __commonJS({
           pathname,
           search,
           searchParams,
-          hash
+          hash: hash2
         };
       }
     };
@@ -74282,10 +75411,11 @@ var require_lib5 = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/client-side-encryption/errors.js
+// artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/errors.js
 var require_errors = __commonJS({
-  "node_modules/mongodb/lib/client-side-encryption/errors.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/errors.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoCryptKMSRequestNetworkTimeoutError = exports.MongoCryptAzureKMSRequestError = exports.MongoCryptCreateEncryptedCollectionError = exports.MongoCryptCreateDataKeyError = exports.MongoCryptInvalidArgumentError = exports.defaultErrorWrapper = exports.MongoCryptError = void 0;
     var error_1 = require_error();
@@ -74403,10 +75533,11 @@ var require_errors = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/aws_temporary_credentials.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/aws_temporary_credentials.js
 var require_aws_temporary_credentials = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/aws_temporary_credentials.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/aws_temporary_credentials.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AWSSDKCredentialProvider = void 0;
     var process2 = __require("process");
@@ -74483,10 +75614,11 @@ var require_aws_temporary_credentials = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/client-side-encryption/providers/aws.js
+// artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/providers/aws.js
 var require_aws = __commonJS({
-  "node_modules/mongodb/lib/client-side-encryption/providers/aws.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/providers/aws.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.loadAWSCredentials = loadAWSCredentials;
     var aws_temporary_credentials_1 = require_aws_temporary_credentials();
@@ -74503,10 +75635,11 @@ var require_aws = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/client-side-encryption/providers/azure.js
+// artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/providers/azure.js
 var require_azure = __commonJS({
-  "node_modules/mongodb/lib/client-side-encryption/providers/azure.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/providers/azure.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.tokenCache = exports.AzureCredentialCache = exports.AZURE_BASE_URL = void 0;
     exports.addAzureParams = addAzureParams;
@@ -74607,10 +75740,11 @@ var require_azure = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/client-side-encryption/providers/gcp.js
+// artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/providers/gcp.js
 var require_gcp = __commonJS({
-  "node_modules/mongodb/lib/client-side-encryption/providers/gcp.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/providers/gcp.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.loadGCPCredentials = loadGCPCredentials;
     var deps_1 = require_deps();
@@ -74627,10 +75761,11 @@ var require_gcp = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/client-side-encryption/providers/index.js
+// artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/providers/index.js
 var require_providers2 = __commonJS({
-  "node_modules/mongodb/lib/client-side-encryption/providers/index.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/providers/index.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.isEmptyCredentials = isEmptyCredentials;
     exports.refreshKMSCredentials = refreshKMSCredentials;
@@ -74660,10 +75795,11 @@ var require_providers2 = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/client-side-encryption/state_machine.js
+// artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/state_machine.js
 var require_state_machine = __commonJS({
-  "node_modules/mongodb/lib/client-side-encryption/state_machine.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/state_machine.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.StateMachine = void 0;
     var fs5 = __require("fs/promises");
@@ -75009,9 +76145,9 @@ var require_state_machine = __commonJS({
        * @param filter - A filter for the listCollections command
        * @param callback - Invoked with the info of the requested collection, or with an error
        */
-      fetchCollectionInfo(client2, ns, filter, options) {
-        const { db: db2 } = utils_1.MongoDBCollectionNamespace.fromString(ns);
-        const cursor = client2.db(db2).listCollections(filter, {
+      fetchCollectionInfo(client, ns, filter, options) {
+        const { db } = utils_1.MongoDBCollectionNamespace.fromString(ns);
+        const cursor = client.db(db).listCollections(filter, {
           promoteLongs: false,
           promoteValues: false,
           timeoutContext: options?.timeoutContext && new abstract_cursor_1.CursorTimeoutContext(options?.timeoutContext, /* @__PURE__ */ Symbol()),
@@ -75028,8 +76164,8 @@ var require_state_machine = __commonJS({
        * @param command - The command to execute.
        * @param callback - Invoked with the serialized and marked bson command, or with an error
        */
-      async markCommand(client2, ns, command, options) {
-        const { db: db2 } = utils_1.MongoDBCollectionNamespace.fromString(ns);
+      async markCommand(client, ns, command, options) {
+        const { db } = utils_1.MongoDBCollectionNamespace.fromString(ns);
         const bsonOptions = { promoteLongs: false, promoteValues: false };
         const rawCommand = (0, bson_1.deserialize)(command, bsonOptions);
         const commandOptions = {
@@ -75042,7 +76178,7 @@ var require_state_machine = __commonJS({
         if (options?.signal) {
           commandOptions.signal = options.signal;
         }
-        const response = await client2.db(db2).command(rawCommand, {
+        const response = await client.db(db).command(rawCommand, {
           ...bsonOptions,
           ...commandOptions
         });
@@ -75056,7 +76192,7 @@ var require_state_machine = __commonJS({
        * @param filter - The filter for the find query against the keyVault Collection
        * @param callback - Invoked with the found keys, or with an error
        */
-      fetchKeys(client2, keyVaultNamespace, filter, options) {
+      fetchKeys(client, keyVaultNamespace, filter, options) {
         const { db: dbName, collection: collectionName } = utils_1.MongoDBCollectionNamespace.fromString(keyVaultNamespace);
         const commandOptions = {
           timeoutContext: void 0,
@@ -75068,17 +76204,18 @@ var require_state_machine = __commonJS({
         if (options?.signal != null) {
           commandOptions.signal = options.signal;
         }
-        return client2.db(dbName).collection(collectionName, { readConcern: { level: "majority" } }).find((0, bson_1.deserialize)(filter), commandOptions).toArray();
+        return client.db(dbName).collection(collectionName, { readConcern: { level: "majority" } }).find((0, bson_1.deserialize)(filter), commandOptions).toArray();
       }
     };
     exports.StateMachine = StateMachine;
   }
 });
 
-// node_modules/mongodb/lib/client-side-encryption/client_encryption.js
+// artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/client_encryption.js
 var require_client_encryption = __commonJS({
-  "node_modules/mongodb/lib/client-side-encryption/client_encryption.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/client_encryption.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ClientEncryption = void 0;
     exports.autoSelectSocketOptions = autoSelectSocketOptions;
@@ -75126,8 +76263,8 @@ var require_client_encryption = __commonJS({
        * });
        * ```
        */
-      constructor(client2, options) {
-        this._client = client2;
+      constructor(client, options) {
+        this._client = client;
         this._proxyOptions = options.proxyOptions ?? {};
         if (this._proxyOptions.proxyHost && options.kmsConnectCallback) {
           throw new errors_1.MongoCryptInvalidArgumentError("Cannot set both proxyOptions and kmsConnectCallback");
@@ -75135,7 +76272,7 @@ var require_client_encryption = __commonJS({
         this._tlsOptions = options.tlsOptions ?? {};
         this._kmsConnectCallback = options.kmsConnectCallback;
         this._kmsProviders = options.kmsProviders || {};
-        const { timeoutMS } = (0, utils_1.resolveTimeoutOptions)(client2, options);
+        const { timeoutMS } = (0, utils_1.resolveTimeoutOptions)(client, options);
         this._timeoutMS = timeoutMS;
         this._credentialProviders = options.credentialProviders;
         if (options.credentialProviders?.aws && !(0, index_1.isEmptyCredentials)("aws", this._kmsProviders)) {
@@ -75150,7 +76287,7 @@ var require_client_encryption = __commonJS({
           errorWrapper: errors_1.defaultErrorWrapper
         };
         this._keyVaultNamespace = options.keyVaultNamespace;
-        this._keyVaultClient = options.keyVaultClient || client2;
+        this._keyVaultClient = options.keyVaultClient || client;
         const MongoCrypt = _ClientEncryption.getMongoCrypt();
         this._mongoCrypt = new MongoCrypt(mongoCryptOptions);
       }
@@ -75458,7 +76595,7 @@ var require_client_encryption = __commonJS({
        * @throws MongoCryptCreateDataKeyError - If part way through the process a createDataKey invocation fails, an error will be rejected that has the partial `encryptedFields` that were created.
        * @throws MongoCryptCreateEncryptedCollectionError - If creating the collection fails, an error will be rejected that has the entire `encryptedFields` that were created.
        */
-      async createEncryptedCollection(db2, name2, options) {
+      async createEncryptedCollection(db, name2, options) {
         const { provider, masterKey, createCollectionOptions: { encryptedFields: { ...encryptedFields }, ...createCollectionOptions } } = options;
         const timeoutContext = this._timeoutMS != null ? timeout_1.TimeoutContext.create((0, utils_1.resolveTimeoutOptions)(this._client, { timeoutMS: this._timeoutMS })) : void 0;
         if (Array.isArray(encryptedFields.fields)) {
@@ -75479,12 +76616,12 @@ var require_client_encryption = __commonJS({
           }
         }
         try {
-          const collection6 = await db2.createCollection(name2, {
+          const collection = await db.createCollection(name2, {
             ...createCollectionOptions,
             encryptedFields,
             timeoutMS: timeoutContext?.csotEnabled() ? timeoutContext?.getRemainingTimeMSOrThrow() : void 0
           });
-          return { collection: collection6, encryptedFields };
+          return { collection, encryptedFields };
         } catch (cause) {
           throw new errors_1.MongoCryptCreateEncryptedCollectionError(encryptedFields, { cause });
         }
@@ -75649,10 +76786,11 @@ var require_client_encryption = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/client-side-encryption/mongocryptd_manager.js
+// artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/mongocryptd_manager.js
 var require_mongocryptd_manager = __commonJS({
-  "node_modules/mongodb/lib/client-side-encryption/mongocryptd_manager.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/mongocryptd_manager.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongocryptdManager = void 0;
     var error_1 = require_error();
@@ -75712,10 +76850,11 @@ var require_mongocryptd_manager = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/client-side-encryption/auto_encrypter.js
+// artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/auto_encrypter.js
 var require_auto_encrypter = __commonJS({
-  "node_modules/mongodb/lib/client-side-encryption/auto_encrypter.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/client-side-encryption/auto_encrypter.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var _a;
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AutoEncrypter = exports.AutoEncryptionLoggerLevel = void 0;
@@ -75798,13 +76937,13 @@ var require_auto_encrypter = __commonJS({
        * await client.connect();
        * // From here on, the client will be encrypting / decrypting automatically
        */
-      constructor(client2, options) {
+      constructor(client, options) {
         this[_a] = false;
-        this._client = client2;
+        this._client = client;
         this._bypassEncryption = options.bypassAutoEncryption === true;
         this._keyVaultNamespace = options.keyVaultNamespace || "admin.datakeys";
-        this._keyVaultClient = options.keyVaultClient || client2;
-        this._metaDataClient = options.metadataClient || client2;
+        this._keyVaultClient = options.keyVaultClient || client;
+        this._metaDataClient = options.metadataClient || client;
         this._proxyOptions = options.proxyOptions || {};
         if (this._proxyOptions.proxyHost && options.kmsConnectCallback) {
           throw new errors_1.MongoCryptInvalidArgumentError("Cannot set both proxyOptions and kmsConnectCallback");
@@ -75895,8 +77034,8 @@ var require_auto_encrypter = __commonJS({
           await this._mongocryptdManager.spawn();
         }
         try {
-          const client2 = await this._mongocryptdClient.connect();
-          return client2;
+          const client = await this._mongocryptdClient.connect();
+          return client;
         } catch (error2) {
           throw new error_1.MongoRuntimeError("Unable to connect to `mongocryptd`, please make sure it is running or in your PATH for auto-spawn", { cause: error2 });
         }
@@ -75975,10 +77114,11 @@ var require_auto_encrypter = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/encrypter.js
+// artifacts/api-server/node_modules/mongodb/lib/encrypter.js
 var require_encrypter = __commonJS({
-  "node_modules/mongodb/lib/encrypter.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/encrypter.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Encrypter = void 0;
     var auto_encrypter_1 = require_auto_encrypter();
@@ -75987,7 +77127,7 @@ var require_encrypter = __commonJS({
     var error_1 = require_error();
     var mongo_client_1 = require_mongo_client();
     var Encrypter = class {
-      constructor(client2, uri2, options) {
+      constructor(client, uri, options) {
         if (typeof options.autoEncryption !== "object") {
           throw new error_1.MongoInvalidArgumentError('Option "autoEncryption" must be specified');
         }
@@ -75995,16 +77135,16 @@ var require_encrypter = __commonJS({
         this.bypassAutoEncryption = !!options.autoEncryption.bypassAutoEncryption;
         this.needsConnecting = false;
         if (options.maxPoolSize === 0 && options.autoEncryption.keyVaultClient == null) {
-          options.autoEncryption.keyVaultClient = client2;
+          options.autoEncryption.keyVaultClient = client;
         } else if (options.autoEncryption.keyVaultClient == null) {
-          options.autoEncryption.keyVaultClient = this.getInternalClient(client2, uri2, options);
+          options.autoEncryption.keyVaultClient = this.getInternalClient(client, uri, options);
         }
         if (this.bypassAutoEncryption) {
           options.autoEncryption.metadataClient = void 0;
         } else if (options.maxPoolSize === 0) {
-          options.autoEncryption.metadataClient = client2;
+          options.autoEncryption.metadataClient = client;
         } else {
-          options.autoEncryption.metadataClient = this.getInternalClient(client2, uri2, options);
+          options.autoEncryption.metadataClient = this.getInternalClient(client, uri, options);
         }
         if (options.proxyHost) {
           options.autoEncryption.proxyOptions = {
@@ -76014,9 +77154,9 @@ var require_encrypter = __commonJS({
             proxyPassword: options.proxyPassword
           };
         }
-        this.autoEncrypter = new auto_encrypter_1.AutoEncrypter(client2, options.autoEncryption);
+        this.autoEncrypter = new auto_encrypter_1.AutoEncrypter(client, options.autoEncryption);
       }
-      getInternalClient(client2, uri2, options) {
+      getInternalClient(client, uri, options) {
         let internalClient = this.internalClient;
         if (internalClient == null) {
           const clonedOptions = {};
@@ -76029,14 +77169,14 @@ var require_encrypter = __commonJS({
             Reflect.set(clonedOptions, key, Reflect.get(options, key));
           }
           clonedOptions.minPoolSize = 0;
-          internalClient = new mongo_client_1.MongoClient(uri2, clonedOptions);
+          internalClient = new mongo_client_1.MongoClient(uri, clonedOptions);
           this.internalClient = internalClient;
           for (const eventName of constants_1.MONGO_CLIENT_EVENTS) {
-            for (const listener of client2.listeners(eventName)) {
+            for (const listener of client.listeners(eventName)) {
               internalClient.on(eventName, listener);
             }
           }
-          client2.on("newListener", (eventName, listener) => {
+          client.on("newListener", (eventName, listener) => {
             internalClient?.on(eventName, listener);
           });
           this.needsConnecting = true;
@@ -76050,7 +77190,7 @@ var require_encrypter = __commonJS({
           await internalClient.connect();
         }
       }
-      async close(client2) {
+      async close(client) {
         let error2;
         try {
           await this.autoEncrypter.close();
@@ -76058,7 +77198,7 @@ var require_encrypter = __commonJS({
           error2 = autoEncrypterError;
         }
         const internalClient = this.internalClient;
-        if (internalClient != null && client2 !== internalClient) {
+        if (internalClient != null && client !== internalClient) {
           return await internalClient.close();
         }
         if (error2 != null) {
@@ -76079,10 +77219,11 @@ var require_encrypter = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/runtime_adapters.js
+// artifacts/api-server/node_modules/mongodb/lib/runtime_adapters.js
 var require_runtime_adapters = __commonJS({
-  "node_modules/mongodb/lib/runtime_adapters.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/runtime_adapters.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ALLOWED_DRIVER_REQUIRE_PROPERTY_NAME = void 0;
     exports.resolveRuntimeAdapters = resolveRuntimeAdapters;
@@ -76095,10 +77236,11 @@ var require_runtime_adapters = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/command_monitoring_events.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/command_monitoring_events.js
 var require_command_monitoring_events = __commonJS({
-  "node_modules/mongodb/lib/cmap/command_monitoring_events.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/command_monitoring_events.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.SENSITIVE_COMMANDS = exports.CommandFailedEvent = exports.CommandSucceededEvent = exports.CommandStartedEvent = void 0;
     var constants_1 = require_constants2();
@@ -76289,10 +77431,11 @@ var require_command_monitoring_events = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/sdam/server_description.js
+// artifacts/api-server/node_modules/mongodb/lib/sdam/server_description.js
 var require_server_description = __commonJS({
-  "node_modules/mongodb/lib/sdam/server_description.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/sdam/server_description.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ServerDescription = void 0;
     exports.parseServerType = parseServerType;
@@ -76437,10 +77580,11 @@ var require_server_description = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/stream_description.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/stream_description.js
 var require_stream_description = __commonJS({
-  "node_modules/mongodb/lib/cmap/stream_description.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/stream_description.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.StreamDescription = void 0;
     var bson_1 = require_bson2();
@@ -76504,10 +77648,11 @@ var require_stream_description = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/wire_protocol/on_data.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/on_data.js
 var require_on_data = __commonJS({
-  "node_modules/mongodb/lib/cmap/wire_protocol/on_data.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/on_data.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.onData = onData;
     var utils_1 = require_utils4();
@@ -76588,10 +77733,11 @@ var require_on_data = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/sdam/topology_description.js
+// artifacts/api-server/node_modules/mongodb/lib/sdam/topology_description.js
 var require_topology_description = __commonJS({
-  "node_modules/mongodb/lib/sdam/topology_description.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/sdam/topology_description.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.TopologyDescription = void 0;
     var bson_1 = require_bson2();
@@ -76914,10 +78060,11 @@ var require_topology_description = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/wire_protocol/shared.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/shared.js
 var require_shared = __commonJS({
-  "node_modules/mongodb/lib/cmap/wire_protocol/shared.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/wire_protocol/shared.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.getReadPreference = getReadPreference;
     exports.isSharded = isSharded;
@@ -76951,10 +78098,11 @@ var require_shared = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/connection.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/connection.js
 var require_connection = __commonJS({
-  "node_modules/mongodb/lib/cmap/connection.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/connection.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CryptoConnection = exports.SizedMessageTransform = exports.Connection = void 0;
     exports.hasSessionSupport = hasSessionSupport;
@@ -77118,7 +78266,7 @@ var require_connection = __commonJS({
         this.closed = true;
         this.emit(_Connection.CLOSE);
       }
-      prepareCommand(db2, command, options) {
+      prepareCommand(db, command, options) {
         let cmd = { ...command };
         const readPreference = (0, shared_1.getReadPreference)(options);
         const session = options?.session;
@@ -77165,7 +78313,7 @@ var require_connection = __commonJS({
           ...options
         };
         options.timeoutContext?.addMaxTimeMSToCommand(cmd, options);
-        const message = this.supportsOpMsg ? new commands_1.OpMsgRequest(db2, cmd, commandOptions) : new commands_1.OpQueryRequest(db2, cmd, commandOptions);
+        const message = this.supportsOpMsg ? new commands_1.OpMsgRequest(db, cmd, commandOptions) : new commands_1.OpQueryRequest(db, cmd, commandOptions);
         return message;
       }
       async *sendWire(message, options, responseType) {
@@ -77455,10 +78603,11 @@ var require_connection = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/connect.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/connect.js
 var require_connect = __commonJS({
-  "node_modules/mongodb/lib/cmap/connect.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/connect.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.LEGAL_TCP_SOCKET_OPTIONS = exports.LEGAL_TLS_SOCKET_OPTIONS = exports.DEFAULT_KEEP_ALIVE_INITIAL_DELAY_MS = void 0;
     exports.connect = connect;
@@ -77797,10 +78946,11 @@ var require_connect = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/sdam/events.js
+// artifacts/api-server/node_modules/mongodb/lib/sdam/events.js
 var require_events = __commonJS({
-  "node_modules/mongodb/lib/sdam/events.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/sdam/events.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ServerHeartbeatFailedEvent = exports.ServerHeartbeatSucceededEvent = exports.ServerHeartbeatStartedEvent = exports.TopologyClosedEvent = exports.TopologyOpeningEvent = exports.TopologyDescriptionChangedEvent = exports.ServerClosedEvent = exports.ServerOpeningEvent = exports.ServerDescriptionChangedEvent = void 0;
     var constants_1 = require_constants2();
@@ -77893,10 +79043,11 @@ var require_events = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/connection_pool_events.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/connection_pool_events.js
 var require_connection_pool_events = __commonJS({
-  "node_modules/mongodb/lib/cmap/connection_pool_events.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/connection_pool_events.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ConnectionPoolClearedEvent = exports.ConnectionCheckedInEvent = exports.ConnectionCheckedOutEvent = exports.ConnectionCheckOutFailedEvent = exports.ConnectionCheckOutStartedEvent = exports.ConnectionClosedEvent = exports.ConnectionReadyEvent = exports.ConnectionCreatedEvent = exports.ConnectionPoolClosedEvent = exports.ConnectionPoolReadyEvent = exports.ConnectionPoolCreatedEvent = exports.ConnectionPoolMonitoringEvent = void 0;
     var constants_1 = require_constants2();
@@ -78017,10 +79168,11 @@ var require_connection_pool_events = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/errors.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/errors.js
 var require_errors2 = __commonJS({
-  "node_modules/mongodb/lib/cmap/errors.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/errors.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.WaitQueueTimeoutError = exports.PoolClearedOnNetworkError = exports.PoolClearedError = exports.PoolClosedError = void 0;
     var error_1 = require_error();
@@ -78112,10 +79264,11 @@ var require_errors2 = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/connection_pool.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/connection_pool.js
 var require_connection_pool = __commonJS({
-  "node_modules/mongodb/lib/cmap/connection_pool.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/connection_pool.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ConnectionPool = exports.PoolState = void 0;
     var timers_1 = __require("timers");
@@ -78625,10 +79778,11 @@ var require_connection_pool = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/sdam/server.js
+// artifacts/api-server/node_modules/mongodb/lib/sdam/server.js
 var require_server = __commonJS({
-  "node_modules/mongodb/lib/sdam/server.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/sdam/server.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Server = void 0;
     var connection_1 = require_connection();
@@ -78990,10 +80144,11 @@ var require_server = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/sdam/monitor.js
+// artifacts/api-server/node_modules/mongodb/lib/sdam/monitor.js
 var require_monitor = __commonJS({
-  "node_modules/mongodb/lib/sdam/monitor.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/sdam/monitor.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.RTTSampler = exports.MonitorInterval = exports.RTTPinger = exports.Monitor = exports.ServerMonitoringMode = void 0;
     var timers_1 = __require("timers");
@@ -79485,10 +80640,11 @@ var require_monitor = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/connection_string.js
+// artifacts/api-server/node_modules/mongodb/lib/connection_string.js
 var require_connection_string = __commonJS({
-  "node_modules/mongodb/lib/connection_string.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/connection_string.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.DEFAULT_OPTIONS = exports.OPTIONS = void 0;
     exports.resolveSRVRecord = resolveSRVRecord;
@@ -79674,7 +80830,7 @@ var require_connection_string = __commonJS({
         return super.delete(k.toLowerCase());
       }
     };
-    function parseOptions(uri2, mongoClient = void 0, options = {}) {
+    function parseOptions(uri, mongoClient = void 0, options = {}) {
       if (mongoClient != null && !(mongoClient instanceof mongo_client_1.MongoClient)) {
         options = mongoClient;
         mongoClient = void 0;
@@ -79685,7 +80841,7 @@ var require_connection_string = __commonJS({
       if (options.useBigInt64 && typeof options.promoteValues === "boolean" && !options.promoteValues) {
         throw new error_1.MongoAPIError("Must request either bigint or Long for int64 deserialization");
       }
-      const url = new mongodb_connection_string_url_1.default(uri2);
+      const url = new mongodb_connection_string_url_1.default(uri);
       const { hosts, isSRV } = url;
       const mongoOptions = /* @__PURE__ */ Object.create(null);
       mongoOptions.hosts = isSRV ? [] : hosts.map(utils_1.HostAddress.fromString);
@@ -79811,7 +80967,7 @@ var require_connection_string = __commonJS({
       validateLoadBalancedOptions(hosts, mongoOptions, isSRV);
       if (mongoClient && mongoOptions.autoEncryption) {
         encrypter_1.Encrypter.checkForMongoCrypt();
-        mongoOptions.encrypter = new encrypter_1.Encrypter(mongoClient, uri2, options);
+        mongoOptions.encrypter = new encrypter_1.Encrypter(mongoClient, uri, options);
         mongoOptions.autoEncrypter = mongoOptions.encrypter.autoEncrypter;
       }
       mongoOptions.userSpecifiedAuthSource = objectOptions.has("authSource") || urlOptions.has("authSource");
@@ -80581,10 +81737,11 @@ var require_connection_string = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/aws4.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/aws4.js
 var require_aws4 = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/aws4.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/aws4.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.aws4Sign = aws4Sign;
     var bson_1 = require_bson2();
@@ -80668,10 +81825,11 @@ var require_aws4 = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/mongodb_aws.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_aws.js
 var require_mongodb_aws = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/mongodb_aws.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_aws.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoDBAWS = void 0;
     var bson_1 = require_bson2();
@@ -80707,14 +81865,14 @@ var require_mongodb_aws = __commonJS({
         const secretAccessKey = credentials.password;
         const sessionToken = credentials.mechanismProperties.AWS_SESSION_TOKEN;
         const awsCredentials = sessionToken ? { accessKeyId, secretAccessKey, sessionToken } : { accessKeyId, secretAccessKey };
-        const db2 = credentials.source;
+        const db = credentials.source;
         const nonce = await (0, utils_1.randomBytes)(32);
         const saslStart = {
           saslStart: 1,
           mechanism: "MONGODB-AWS",
           payload: BSON.serialize({ r: nonce, p: ASCII_N }, bsonOptions)
         };
-        const saslStartResponse = await connection.command((0, utils_1.ns)(`${db2}.$cmd`), saslStart, void 0);
+        const saslStartResponse = await connection.command((0, utils_1.ns)(`${db}.$cmd`), saslStart, void 0);
         const serverResponse = BSON.deserialize(saslStartResponse.payload.buffer, bsonOptions);
         const host = serverResponse.h;
         const serverNonce = serverResponse.s.buffer;
@@ -80755,7 +81913,7 @@ var require_mongodb_aws = __commonJS({
           conversationId: saslStartResponse.conversationId,
           payload: BSON.serialize(payload, bsonOptions)
         };
-        await connection.command((0, utils_1.ns)(`${db2}.$cmd`), saslContinue, void 0);
+        await connection.command((0, utils_1.ns)(`${db}.$cmd`), saslContinue, void 0);
       }
     };
     exports.MongoDBAWS = MongoDBAWS;
@@ -80787,10 +81945,11 @@ var require_mongodb_aws = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/mongodb_oidc/command_builders.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/command_builders.js
 var require_command_builders = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/mongodb_oidc/command_builders.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/command_builders.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.finishCommandDocument = finishCommandDocument;
     exports.startCommandDocument = startCommandDocument;
@@ -80825,10 +81984,11 @@ var require_command_builders = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/mongodb_oidc/callback_workflow.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/callback_workflow.js
 var require_callback_workflow = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/mongodb_oidc/callback_workflow.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/callback_workflow.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.CallbackWorkflow = exports.AUTOMATED_TIMEOUT_MS = exports.HUMAN_TIMEOUT_MS = void 0;
     var promises_1 = __require("timers/promises");
@@ -80940,10 +82100,11 @@ var require_callback_workflow = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/mongodb_oidc/automated_callback_workflow.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/automated_callback_workflow.js
 var require_automated_callback_workflow = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/mongodb_oidc/automated_callback_workflow.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/automated_callback_workflow.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.AutomatedCallbackWorkflow = void 0;
     var error_1 = require_error();
@@ -81015,10 +82176,11 @@ var require_automated_callback_workflow = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/mongodb_oidc/azure_machine_workflow.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/azure_machine_workflow.js
 var require_azure_machine_workflow = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/mongodb_oidc/azure_machine_workflow.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/azure_machine_workflow.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.azureCallback = void 0;
     var azure_1 = require_azure();
@@ -81063,10 +82225,11 @@ var require_azure_machine_workflow = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/mongodb_oidc/gcp_machine_workflow.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/gcp_machine_workflow.js
 var require_gcp_machine_workflow = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/mongodb_oidc/gcp_machine_workflow.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/gcp_machine_workflow.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.gcpCallback = void 0;
     var error_1 = require_error();
@@ -81096,10 +82259,11 @@ var require_gcp_machine_workflow = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/mongodb_oidc/k8s_machine_workflow.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/k8s_machine_workflow.js
 var require_k8s_machine_workflow = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/mongodb_oidc/k8s_machine_workflow.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/k8s_machine_workflow.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.k8sCallback = void 0;
     var promises_1 = __require("fs/promises");
@@ -81123,10 +82287,11 @@ var require_k8s_machine_workflow = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/mongodb_oidc/token_cache.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/token_cache.js
 var require_token_cache = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/mongodb_oidc/token_cache.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/token_cache.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.TokenCache = void 0;
     var error_1 = require_error();
@@ -81179,10 +82344,11 @@ var require_token_cache = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/mongodb_oidc/token_machine_workflow.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/token_machine_workflow.js
 var require_token_machine_workflow = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/mongodb_oidc/token_machine_workflow.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/token_machine_workflow.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.tokenMachineCallback = void 0;
     var fs5 = __require("fs");
@@ -81201,10 +82367,11 @@ var require_token_machine_workflow = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/mongodb_oidc.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc.js
 var require_mongodb_oidc = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/mongodb_oidc.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoDBOIDC = exports.OIDC_WORKFLOWS = exports.OIDC_VERSION = void 0;
     var error_1 = require_error();
@@ -81269,10 +82436,11 @@ var require_mongodb_oidc = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/mongodb_oidc/human_callback_workflow.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/human_callback_workflow.js
 var require_human_callback_workflow = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/mongodb_oidc/human_callback_workflow.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/mongodb_oidc/human_callback_workflow.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.HumanCallbackWorkflow = void 0;
     var bson_1 = require_bson2();
@@ -81365,10 +82533,11 @@ var require_human_callback_workflow = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/plain.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/plain.js
 var require_plain = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/plain.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/plain.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Plain = void 0;
     var bson_1 = require_bson2();
@@ -81396,10 +82565,11 @@ var require_plain = __commonJS({
   }
 });
 
-// node_modules/@mongodb-js/saslprep/dist/index.js
+// artifacts/api-server/node_modules/@mongodb-js/saslprep/dist/index.js
 var require_dist5 = __commonJS({
-  "node_modules/@mongodb-js/saslprep/dist/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/@mongodb-js/saslprep/dist/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getCodePoint = (character) => character.codePointAt(0);
     var first = (x) => x[0];
     var last = (x) => x[x.length - 1];
@@ -81460,9 +82630,10 @@ var require_dist5 = __commonJS({
   }
 });
 
-// node_modules/memory-pager/index.js
+// artifacts/api-server/node_modules/memory-pager/index.js
 var require_memory_pager = __commonJS({
-  "node_modules/memory-pager/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/memory-pager/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Pager;
     function Pager(pageSize, opts) {
       if (!(this instanceof Pager)) return new Pager(pageSize, opts);
@@ -81596,9 +82767,10 @@ var require_memory_pager = __commonJS({
   }
 });
 
-// node_modules/sparse-bitfield/index.js
+// artifacts/api-server/node_modules/sparse-bitfield/index.js
 var require_sparse_bitfield = __commonJS({
-  "node_modules/sparse-bitfield/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/sparse-bitfield/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var pager = require_memory_pager();
     module.exports = Bitfield;
     function Bitfield(opts) {
@@ -81673,10 +82845,11 @@ var require_sparse_bitfield = __commonJS({
   }
 });
 
-// node_modules/@mongodb-js/saslprep/dist/memory-code-points.js
+// artifacts/api-server/node_modules/@mongodb-js/saslprep/dist/memory-code-points.js
 var require_memory_code_points = __commonJS({
-  "node_modules/@mongodb-js/saslprep/dist/memory-code-points.js"(exports) {
+  "artifacts/api-server/node_modules/@mongodb-js/saslprep/dist/memory-code-points.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var __importDefault = exports && exports.__importDefault || function(mod) {
       return mod && mod.__esModule ? mod : { "default": mod };
     };
@@ -81710,20 +82883,22 @@ var require_memory_code_points = __commonJS({
   }
 });
 
-// node_modules/@mongodb-js/saslprep/dist/code-points-data.js
+// artifacts/api-server/node_modules/@mongodb-js/saslprep/dist/code-points-data.js
 var require_code_points_data = __commonJS({
-  "node_modules/@mongodb-js/saslprep/dist/code-points-data.js"(exports) {
+  "artifacts/api-server/node_modules/@mongodb-js/saslprep/dist/code-points-data.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     var zlib_1 = __require("zlib");
     exports.default = (0, zlib_1.gunzipSync)(Buffer.from("H4sIAAAAAAACA+3dTYgcaRkA4LemO9Mhxm0FITnE9Cwr4jHgwgZ22B6YywqCJ0HQg5CL4sGTuOjCtGSF4CkHEW856MlTQHD3EJnWkU0Owh5VxE3LHlYQdNxd2U6mU59UV/d09fw4M2EySSXPAzNdP1/9fX/99bzVNZEN4jisRDulVFnQmLxm1aXF9Id/2/xMxNJ4XZlg576yuYlGt9gupV6xoFf8jhu9YvulVrFlp5XSx+lfvYhORGPXvqIRWSxERKtIm8bKFd10WNfKDS5Fo9jJWrq2+M2IlW+8uHgl/+BsROfPF4v5L7148Ur68Sha6dqZpYiVVy8tvLCWXo80Sf/lS89dGX2wHGvpzoXVn75/YWH5wmqe8uika82ViJXTy83Ve2k5Urozm38wm4/ls6t5uT6yfsTSJ7J3T0VKt8c5ExEXI8aFkH729c3eT+7EC6ca8cVULZUiYacX0R5PNWNxlh9L1y90q5kyzrpyy+9WcvOV6URntqw7La9sNVstXyczWVaWYbaaTYqzOHpr7pyiNT3/YzKuT63Z/FqKZlFTiuXtFM2vVOtIq7jiyKJbWZaOWD0euz0yoV2Z7kY0xq2x0YhfzVpmM5px9nTEH7JZ0ot5u39p0ma75Z472/s/H+2yr2inYyuq7fMvJivH2rM72N/Z3lyL31F2b1ya1P0zn816k2KP6JU9UzseucdQH5YqVeH/lFajSN2udg+TLJ9rksNxlvV2lki19rXKI43TPLejFu4ov7k3nMbhyhfY3Xb37f8BAGCf0eMTOH5szf154KmnNgKcnLb+Fzi2AfXktbN7fJelwTAiO/W5uQ2KINXRYu+znqo/WTAdLadURHmy3qciazd3bra4T3w16/f7t7Ms9U5gfJu10955sx1r3vmhBAAAAAAAgId20J1iZbDowNvIjuH427Gr5l/eiC+8OplZON8sVjx/qr9y+Pj+YRItT+NqAM+kkZs3AAAAAID6yfx1FwCAI97/dCh1/ub6SA0AAAAAAAAAgNoT/wcAAAAAAACA+hP/BwAAAAAAAID6E/8HAAAAAAAAgPoT/wcAAAAAAACA+hP/BwAAAAAAAID6E/8HAAAAAAAAgPoT/wcAAAAAAACA+hP/BwAAAAAAAID6E/8HAAAAAAAAgPoT/wcAAAAAAACA+hutp5SiQpYAAAAAAAAAQO2MIpZiT804flnAE2fhwjOeAZXr76kOAAAAAAAA8FjNf4N/l0NE3U/vuVQskLpSd4/Yh2xu9xTu0tFeeNYsLI2f/VMdNxTzj6Je9E/+6pp6Nn3awW3A54goe4Bss6v+PGsjQGMAAAAAAOBp5XEgwH6e7J7rwEQHRb/XvAMAAAAAAAA8yzoDeQDwVGjIAgAAAAAAAACoPfF/AAAAAAAAAKg/8X8AAAAAAAAAqD/xfwAAAAAAAACoP/F/AAAAAAAAAKg/8X8AAAAAAAAAqD/xfwAAAAAAAACoP/F/AAAAAAAAAKg/8X8AAAAAAAAAqD/xfwAAAAAAAACoP/F/AAAAAAAAAKg/8X8AAAAAAAAAqL/GSkSkClkCAAAAAAAAALXTSAAAAAAAAABA3Y1kAQAAAAAAAADUX8RSXZ9dsHC9+M8Fg2Ex/em1lAZpEBGttcrVjZqLEa+k0XpKw9mG4zWx4ukPUMhkAQAAAAAAABzBqbSe3//rXOS9HxGdo4TqR2XkutCdBu+LaPZw/lBbO7cbHnh2C7N7AIo4evEznllqLqWUp/LnYOtpM2bnOH66wI1+9GO4sOuISwv/TOlumu56FDv3NZhc4mR9v7zYIrafr40j/Cccvj9Xns3t3mu99E7qxUv3bqS0/ouNH/08++RGemfQ+nsx/5uNXsQPGulynPvv3ZTW37zd+1ovrqaYpP/122X6Xpx779Z3zr/3YOPKW1lkaRDf31pPaf3j/msRsVGkL+d/f+/m4sJsPm1cfSsr16e8m9Ldj/KsnyIuR3nXw83Is3EhxLd/2V773ks3m/cj/THKUummdP9qKhIOImuOU0Xjwb3y+oqt735rpTetVbF9n8R4x9crRfO77TKqVOZpDclv5bfK18lMnk+q0K18UpxF/RrGXE0Zxtqx3tWSj+vxbL4XaasfKb0dRbtLW73JsfPGg177H+OmGKlfvS1msllt7JEJm9XOJqXR+Fkfo1H66uy5H1v3Xx5+uJmGLw9jro2u7Loj4PnuR6+f+e3d261+eazNhzrL7X83MohoHpS4PddV8ki1it61//pw1g7z6p1U/26Nm2llST57B5rUvuG0XqSU/rPd7jYrqWcbd+beJQ77BgPMDwn37/8BAGCf0eMTOH4cPlufv9VGgJOzqf8Fjm1APXkd7B7f5dF57GPMaWy/MTvjvNvtXj6h8W2+GXvnzXaseeeHEgAAAAAAAB7aQXeKlcGiadBoEOeLb2dtpGOL2MyOtf391a3P/zD96c3JzIP3t4oV797vrh8+vn+YRL5bBuj/AQAAAABqJvfHXQAAHkX82zfXAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACeAgkAAAAAAAAAqLuRLAAAAAAAAACA2hv9D1iu/VAYaAYA", "base64"));
   }
 });
 
-// node_modules/@mongodb-js/saslprep/dist/node.js
+// artifacts/api-server/node_modules/@mongodb-js/saslprep/dist/node.js
 var require_node2 = __commonJS({
-  "node_modules/@mongodb-js/saslprep/dist/node.js"(exports, module) {
+  "artifacts/api-server/node_modules/@mongodb-js/saslprep/dist/node.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var __importDefault = exports && exports.__importDefault || function(mod) {
       return mod && mod.__esModule ? mod : { "default": mod };
     };
@@ -81740,10 +82915,11 @@ var require_node2 = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/scram.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/scram.js
 var require_scram = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/scram.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/scram.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ScramSHA256 = exports.ScramSHA1 = void 0;
     var saslprep_1 = require_node2();
@@ -81813,9 +82989,9 @@ var require_scram = __commonJS({
         throw new error_1.MongoInvalidArgumentError("AuthContext must contain a valid nonce property");
       }
       const nonce = authContext.nonce;
-      const db2 = credentials.source;
+      const db = credentials.source;
       const saslStartCmd = makeFirstMessage(cryptoMethod, credentials, nonce);
-      const response = await connection.command((0, utils_1.ns)(`${db2}.$cmd`), saslStartCmd, void 0);
+      const response = await connection.command((0, utils_1.ns)(`${db}.$cmd`), saslStartCmd, void 0);
       await continueScramConversation(cryptoMethod, response, authContext);
     }
     async function continueScramConversation(cryptoMethod, response, authContext) {
@@ -81828,7 +83004,7 @@ var require_scram = __commonJS({
         throw new error_1.MongoInvalidArgumentError("Unable to continue SCRAM without valid nonce");
       }
       const nonce = authContext.nonce;
-      const db2 = credentials.source;
+      const db = credentials.source;
       const username = cleanUsername(credentials.username);
       const password = credentials.password;
       const processedPassword = cryptoMethod === "sha256" ? (0, saslprep_1.saslprep)(password) : passwordDigest(username, password);
@@ -81861,7 +83037,7 @@ var require_scram = __commonJS({
         conversationId: response.conversationId,
         payload: new bson_1.Binary(bson_1.ByteUtils.fromUTF8(clientFinal))
       };
-      const r = await connection.command((0, utils_1.ns)(`${db2}.$cmd`), saslContinueCmd, void 0);
+      const r = await connection.command((0, utils_1.ns)(`${db}.$cmd`), saslContinueCmd, void 0);
       const parsedResponse = parsePayload(r.payload);
       if (!compareDigest(bson_1.ByteUtils.fromBase64(parsedResponse.v), serverSignature)) {
         throw new error_1.MongoRuntimeError("Server returned an invalid signature");
@@ -81874,7 +83050,7 @@ var require_scram = __commonJS({
         conversationId: r.conversationId,
         payload: bson_1.ByteUtils.allocate(0)
       };
-      await connection.command((0, utils_1.ns)(`${db2}.$cmd`), retrySaslContinueCmd, void 0);
+      await connection.command((0, utils_1.ns)(`${db}.$cmd`), retrySaslContinueCmd, void 0);
     }
     function parsePayload(payload) {
       const payloadStr = bson_1.ByteUtils.toUTF8(payload.buffer, 0, payload.position, false);
@@ -81896,20 +83072,20 @@ var require_scram = __commonJS({
       if (password.length === 0) {
         throw new error_1.MongoInvalidArgumentError("Password cannot be empty");
       }
-      let nodeCrypto;
+      let nodeCrypto2;
       try {
-        nodeCrypto = __require("crypto");
+        nodeCrypto2 = __require("crypto");
       } catch (e) {
         throw new error_1.MongoRuntimeError("Node.js crypto module is required for SCRAM-SHA-1 authentication", {
           cause: e
         });
       }
       try {
-        const md5 = nodeCrypto.createHash("md5");
+        const md5 = nodeCrypto2.createHash("md5");
         md5.update(`${username}:mongo:${password}`, "utf8");
         return md5.digest("hex");
       } catch (err) {
-        if (nodeCrypto.getFips()) {
+        if (nodeCrypto2.getFips()) {
           throw new Error("Auth mechanism SCRAM-SHA-1 is not supported in FIPS mode");
         }
         throw err;
@@ -81991,10 +83167,11 @@ var require_scram = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cmap/auth/x509.js
+// artifacts/api-server/node_modules/mongodb/lib/cmap/auth/x509.js
 var require_x509 = __commonJS({
-  "node_modules/mongodb/lib/cmap/auth/x509.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cmap/auth/x509.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.X509 = void 0;
     var error_1 = require_error();
@@ -82032,10 +83209,11 @@ var require_x509 = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/mongo_client_auth_providers.js
+// artifacts/api-server/node_modules/mongodb/lib/mongo_client_auth_providers.js
 var require_mongo_client_auth_providers = __commonJS({
-  "node_modules/mongodb/lib/mongo_client_auth_providers.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/mongo_client_auth_providers.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoClientAuthProviders = void 0;
     var gssapi_1 = require_gssapi();
@@ -82106,10 +83284,11 @@ var require_mongo_client_auth_providers = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/client_bulk_write/client_bulk_write.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/client_bulk_write/client_bulk_write.js
 var require_client_bulk_write = __commonJS({
-  "node_modules/mongodb/lib/operations/client_bulk_write/client_bulk_write.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/client_bulk_write/client_bulk_write.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ClientBulkWriteOperation = void 0;
     var responses_1 = require_responses();
@@ -82156,10 +83335,11 @@ var require_client_bulk_write = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/cursor/client_bulk_write_cursor.js
+// artifacts/api-server/node_modules/mongodb/lib/cursor/client_bulk_write_cursor.js
 var require_client_bulk_write_cursor = __commonJS({
-  "node_modules/mongodb/lib/cursor/client_bulk_write_cursor.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/cursor/client_bulk_write_cursor.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ClientBulkWriteCursor = void 0;
     var client_bulk_write_1 = require_client_bulk_write();
@@ -82168,8 +83348,8 @@ var require_client_bulk_write_cursor = __commonJS({
     var abstract_cursor_1 = require_abstract_cursor();
     var ClientBulkWriteCursor = class _ClientBulkWriteCursor extends abstract_cursor_1.AbstractCursor {
       /** @internal */
-      constructor(client2, commandBuilder, options = {}) {
-        super(client2, new utils_1.MongoDBNamespace("admin", "$cmd"), options);
+      constructor(client, commandBuilder, options = {}) {
+        super(client, new utils_1.MongoDBNamespace("admin", "$cmd"), options);
         this.commandBuilder = commandBuilder;
         this.clientBulkWriteOptions = options;
       }
@@ -82208,10 +83388,11 @@ var require_client_bulk_write_cursor = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/client_bulk_write/command_builder.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/client_bulk_write/command_builder.js
 var require_command_builder = __commonJS({
-  "node_modules/mongodb/lib/operations/client_bulk_write/command_builder.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/client_bulk_write/command_builder.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.buildReplaceOneOperation = exports.buildUpdateManyOperation = exports.buildUpdateOneOperation = exports.buildDeleteManyOperation = exports.buildDeleteOneOperation = exports.buildInsertOneOperation = exports.ClientBulkWriteCommandBuilder = void 0;
     exports.buildOperation = buildOperation;
@@ -82460,10 +83641,11 @@ var require_command_builder = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/client_bulk_write/results_merger.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/client_bulk_write/results_merger.js
 var require_results_merger = __commonJS({
-  "node_modules/mongodb/lib/operations/client_bulk_write/results_merger.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/client_bulk_write/results_merger.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ClientBulkWriteResultsMerger = void 0;
     var __1 = require_lib6();
@@ -82646,10 +83828,11 @@ var require_results_merger = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/client_bulk_write/executor.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/client_bulk_write/executor.js
 var require_executor = __commonJS({
-  "node_modules/mongodb/lib/operations/client_bulk_write/executor.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/client_bulk_write/executor.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ClientBulkWriteExecutor = void 0;
     var abstract_cursor_1 = require_abstract_cursor();
@@ -82669,11 +83852,11 @@ var require_executor = __commonJS({
        * @param operations - The user supplied bulk write models.
        * @param options - The bulk write options.
        */
-      constructor(client2, operations, options) {
+      constructor(client, operations, options) {
         if (operations.length === 0) {
           throw new error_1.MongoClientBulkWriteExecutionError("No client bulk write models were provided.");
         }
-        this.client = client2;
+        this.client = client;
         this.operations = operations;
         this.options = {
           ordered: true,
@@ -82751,10 +83934,11 @@ var require_executor = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/operations/end_sessions.js
+// artifacts/api-server/node_modules/mongodb/lib/operations/end_sessions.js
 var require_end_sessions = __commonJS({
-  "node_modules/mongodb/lib/operations/end_sessions.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/operations/end_sessions.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.EndSessionsOperation = void 0;
     var responses_1 = require_responses();
@@ -82790,10 +83974,11 @@ var require_end_sessions = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/sdam/server_selection_events.js
+// artifacts/api-server/node_modules/mongodb/lib/sdam/server_selection_events.js
 var require_server_selection_events = __commonJS({
-  "node_modules/mongodb/lib/sdam/server_selection_events.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/sdam/server_selection_events.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.WaitingForSuitableServerEvent = exports.ServerSelectionSucceededEvent = exports.ServerSelectionFailedEvent = exports.ServerSelectionStartedEvent = exports.ServerSelectionEvent = void 0;
     var utils_1 = require_utils4();
@@ -82851,10 +84036,11 @@ var require_server_selection_events = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/sdam/srv_polling.js
+// artifacts/api-server/node_modules/mongodb/lib/sdam/srv_polling.js
 var require_srv_polling = __commonJS({
-  "node_modules/mongodb/lib/sdam/srv_polling.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/sdam/srv_polling.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.SrvPoller = exports.SrvPollingEvent = void 0;
     var dns3 = __require("dns");
@@ -82961,10 +84147,11 @@ var require_srv_polling = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/sdam/topology.js
+// artifacts/api-server/node_modules/mongodb/lib/sdam/topology.js
 var require_topology = __commonJS({
-  "node_modules/mongodb/lib/sdam/topology.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/sdam/topology.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.Topology = void 0;
     var connection_string_1 = require_connection_string();
@@ -83027,10 +84214,10 @@ var require_topology = __commonJS({
       /**
        * @param seedlist - a list of HostAddress instances to connect to
        */
-      constructor(client2, seeds, options) {
+      constructor(client, seeds, options) {
         super();
         this.on("error", utils_1.noop);
-        this.client = client2;
+        this.client = client;
         options = options ?? {
           hosts: [utils_1.HostAddress.fromString("localhost:27017")],
           ...Object.fromEntries(connection_string_1.DEFAULT_OPTIONS.entries())
@@ -83079,7 +84266,7 @@ var require_topology = __commonJS({
           detectShardedTopology: (ev) => this.detectShardedTopology(ev),
           detectSrvRecords: (ev) => this.detectSrvRecords(ev)
         };
-        this.mongoLogger = client2.mongoLogger;
+        this.mongoLogger = client.mongoLogger;
         this.component = "topology";
         if (options.srvHost && !options.loadBalanced) {
           this.s.srvPoller = options.srvPoller ?? new srv_polling_1.SrvPoller({
@@ -83558,10 +84745,11 @@ var require_topology = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/mongo_client.js
+// artifacts/api-server/node_modules/mongodb/lib/mongo_client.js
 var require_mongo_client = __commonJS({
-  "node_modules/mongodb/lib/mongo_client.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/mongo_client.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoClient = exports.ServerApiVersion = void 0;
     var fs_1 = __require("fs");
@@ -83598,7 +84786,7 @@ var require_mongo_client = __commonJS({
         this.appendMetadata(this.options.driverInfo);
         const shouldSetLogger = Object.values(this.options.mongoLoggerOptions.componentSeverities).some((value) => value !== mongo_logger_1.SeverityLevel.OFF);
         this.mongoLogger = shouldSetLogger ? new mongo_logger_1.MongoLogger(this.options.mongoLoggerOptions) : void 0;
-        const client2 = this;
+        const client = this;
         this.s = {
           url,
           bsonOptions: (0, bson_1.resolveBSONOptions)(this.options),
@@ -83609,16 +84797,16 @@ var require_mongo_client = __commonJS({
           activeCursors: /* @__PURE__ */ new Set(),
           authProviders: new mongo_client_auth_providers_1.MongoClientAuthProviders(),
           get options() {
-            return client2.options;
+            return client.options;
           },
           get readConcern() {
-            return client2.options.readConcern;
+            return client.options.readConcern;
           },
           get writeConcern() {
-            return client2.options.writeConcern;
+            return client.options.writeConcern;
           },
           get readPreference() {
-            return client2.options.readPreference;
+            return client.options.readPreference;
           },
           get isMongoClient() {
             return true;
@@ -83871,15 +85059,15 @@ var require_mongo_client = __commonJS({
         if (encrypter) {
           await encrypter.close(this);
         }
-        async function endSessions(client2, { description: topologyDescription }) {
+        async function endSessions(client, { description: topologyDescription }) {
           const selector = (0, server_selection_1.readPreferenceServerSelector)(read_preference_1.ReadPreference.primaryPreferred);
           const serverDescriptions = Array.from(topologyDescription.servers.values());
           const servers = selector(topologyDescription, serverDescriptions, new server_selection_1.DeprioritizedServers());
           if (servers.length !== 0) {
-            const endSessions2 = Array.from(client2.s.sessionPool.sessions, ({ id }) => id);
+            const endSessions2 = Array.from(client.s.sessionPool.sessions, ({ id }) => id);
             if (endSessions2.length !== 0) {
               try {
-                await (0, execute_operation_1.executeOperation)(client2, new end_sessions_1.EndSessionsOperation(endSessions2));
+                await (0, execute_operation_1.executeOperation)(client, new end_sessions_1.EndSessionsOperation(endSessions2));
               } catch (error2) {
                 (0, utils_1.squashError)(error2);
               }
@@ -83899,8 +85087,8 @@ var require_mongo_client = __commonJS({
           dbName = this.s.options.dbName;
         }
         const finalOptions = Object.assign({}, this.options, options);
-        const db2 = new db_1.Db(this, dbName, finalOptions);
-        return db2;
+        const db = new db_1.Db(this, dbName, finalOptions);
+        return db;
       }
       /**
        * Creates a new MongoClient instance and immediately connects it to MongoDB.
@@ -83930,8 +85118,8 @@ var require_mongo_client = __commonJS({
        * @see https://www.mongodb.com/docs/manual/reference/connection-string/
        */
       static async connect(url, options) {
-        const client2 = new this(url, options);
-        return await client2.connect();
+        const client = new this(url, options);
+        return await client.connect();
       }
       /**
        * Creates a new ClientSession. When using the returned session in an operation
@@ -83997,10 +85185,11 @@ var require_mongo_client = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/change_stream.js
+// artifacts/api-server/node_modules/mongodb/lib/change_stream.js
 var require_change_stream = __commonJS({
-  "node_modules/mongodb/lib/change_stream.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/change_stream.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.ChangeStream = void 0;
     exports.filterOutOptions = filterOutOptions;
@@ -84272,11 +85461,11 @@ var require_change_stream = __commonJS({
           changeStreamStageOptions.allChangesForCluster = true;
         }
         const pipeline3 = [{ $changeStream: changeStreamStageOptions }, ...this.pipeline];
-        const client2 = this.type === CHANGE_DOMAIN_TYPES.CLUSTER ? this.parent : this.type === CHANGE_DOMAIN_TYPES.DATABASE ? this.parent.client : this.type === CHANGE_DOMAIN_TYPES.COLLECTION ? this.parent.client : null;
-        if (client2 == null) {
+        const client = this.type === CHANGE_DOMAIN_TYPES.CLUSTER ? this.parent : this.type === CHANGE_DOMAIN_TYPES.DATABASE ? this.parent.client : this.type === CHANGE_DOMAIN_TYPES.COLLECTION ? this.parent.client : null;
+        if (client == null) {
           throw new error_1.MongoRuntimeError(`Changestream type should only be one of cluster, database, collection. Found ${this.type.toString()}`);
         }
-        const changeStreamCursor = new change_stream_cursor_1.ChangeStreamCursor(client2, this.namespace, pipeline3, {
+        const changeStreamCursor = new change_stream_cursor_1.ChangeStreamCursor(client, this.namespace, pipeline3, {
           ...options,
           timeoutContext: this.timeoutContext ? new abstract_cursor_1.CursorTimeoutContext(this.timeoutContext, this.contextOwner) : void 0
         });
@@ -84433,10 +85622,11 @@ var require_change_stream = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/gridfs/download.js
+// artifacts/api-server/node_modules/mongodb/lib/gridfs/download.js
 var require_download = __commonJS({
-  "node_modules/mongodb/lib/gridfs/download.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/gridfs/download.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.GridFSBucketReadStream = void 0;
     var stream_1 = __require("stream");
@@ -84712,10 +85902,11 @@ var require_download = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/gridfs/upload.js
+// artifacts/api-server/node_modules/mongodb/lib/gridfs/upload.js
 var require_upload = __commonJS({
-  "node_modules/mongodb/lib/gridfs/upload.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/gridfs/upload.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.GridFSBucketWriteStream = void 0;
     exports.checkChunksIndex = checkChunksIndex;
@@ -85015,10 +86206,11 @@ var require_upload = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/gridfs/index.js
+// artifacts/api-server/node_modules/mongodb/lib/gridfs/index.js
 var require_gridfs = __commonJS({
-  "node_modules/mongodb/lib/gridfs/index.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/gridfs/index.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.GridFSBucket = void 0;
     var error_1 = require_error();
@@ -85036,20 +86228,20 @@ var require_gridfs = __commonJS({
       static {
         this.INDEX = "index";
       }
-      constructor(db2, options) {
+      constructor(db, options) {
         super();
         this.on("error", utils_1.noop);
         this.setMaxListeners(0);
-        const privateOptions = (0, utils_1.resolveOptions)(db2, {
+        const privateOptions = (0, utils_1.resolveOptions)(db, {
           ...DEFAULT_GRIDFS_BUCKET_OPTIONS,
           ...options,
           writeConcern: write_concern_1.WriteConcern.fromOptions(options)
         });
         this.s = {
-          db: db2,
+          db,
           options: privateOptions,
-          _chunksCollection: db2.collection(privateOptions.bucketName + ".chunks"),
-          _filesCollection: db2.collection(privateOptions.bucketName + ".files"),
+          _chunksCollection: db.collection(privateOptions.bucketName + ".chunks"),
+          _filesCollection: db.collection(privateOptions.bucketName + ".files"),
           checkedIndexes: false,
           calledOpenUploadStream: false
         };
@@ -85169,10 +86361,11 @@ var require_gridfs = __commonJS({
   }
 });
 
-// node_modules/mongodb/lib/index.js
+// artifacts/api-server/node_modules/mongodb/lib/index.js
 var require_lib6 = __commonJS({
-  "node_modules/mongodb/lib/index.js"(exports) {
+  "artifacts/api-server/node_modules/mongodb/lib/index.js"(exports) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.MongoRuntimeError = exports.MongoParseError = exports.MongoOperationTimeoutError = exports.MongoOIDCError = exports.MongoNotConnectedError = exports.MongoNetworkTimeoutError = exports.MongoNetworkError = exports.MongoMissingDependencyError = exports.MongoMissingCredentialsError = exports.MongoKerberosError = exports.MongoInvalidArgumentError = exports.MongoGridFSStreamError = exports.MongoGridFSChunkError = exports.MongoGCPError = exports.MongoExpiredSessionError = exports.MongoError = exports.MongoDriverError = exports.MongoDecompressionError = exports.MongoCursorInUseError = exports.MongoCursorExhaustedError = exports.MongoCompatibilityError = exports.MongoClientClosedError = exports.MongoClientBulkWriteExecutionError = exports.MongoClientBulkWriteError = exports.MongoClientBulkWriteCursorError = exports.MongoChangeStreamError = exports.MongoBatchReExecutionError = exports.MongoAzureError = exports.MongoAWSError = exports.MongoAPIError = exports.ExplainableCursor = exports.ChangeStreamCursor = exports.ClientEncryption = exports.MongoBulkWriteError = exports.UUID = exports.Timestamp = exports.ObjectId = exports.MinKey = exports.MaxKey = exports.Long = exports.Int32 = exports.Double = exports.Decimal128 = exports.DBRef = exports.Code = exports.BSONType = exports.BSONSymbol = exports.BSONRegExp = exports.Binary = exports.BSON = void 0;
     exports.CommandStartedEvent = exports.CommandFailedEvent = exports.WriteConcern = exports.ReadPreference = exports.ReadConcern = exports.TopologyType = exports.ServerType = exports.ReadPreferenceMode = exports.ReadConcernLevel = exports.ProfilingLevel = exports.ReturnDocument = exports.SeverityLevel = exports.MongoLoggableComponent = exports.ServerApiVersion = exports.ExplainVerbosity = exports.MongoErrorLabel = exports.CursorTimeoutMode = exports.CURSOR_FLAGS = exports.Compressor = exports.AuthMechanism = exports.GSSAPICanonicalizationValue = exports.AutoEncryptionLoggerLevel = exports.BatchType = exports.UnorderedBulkOperation = exports.OrderedBulkOperation = exports.MongoClient = exports.ListIndexesCursor = exports.ListCollectionsCursor = exports.GridFSBucketWriteStream = exports.GridFSBucketReadStream = exports.GridFSBucket = exports.FindCursor = exports.Db = exports.Collection = exports.ClientSession = exports.ChangeStream = exports.CancellationToken = exports.AggregationCursor = exports.Admin = exports.AbstractCursor = exports.MongoWriteConcernError = exports.MongoUnexpectedServerResponseError = exports.MongoTransactionError = exports.MongoTopologyClosedError = exports.MongoTailableCursorError = exports.MongoSystemError = exports.MongoStalePrimaryError = exports.MongoServerSelectionError = exports.MongoServerError = exports.MongoServerClosedError = void 0;
@@ -85634,9 +86827,10 @@ var require_lib6 = __commonJS({
   }
 });
 
-// node_modules/lodash/lodash.js
+// artifacts/api-server/node_modules/lodash/lodash.js
 var require_lodash = __commonJS({
-  "node_modules/lodash/lodash.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/lodash.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     (function() {
       var undefined2;
       var VERSION = "4.18.1";
@@ -86100,10 +87294,10 @@ var require_lodash = __commonJS({
       function asciiWords(string) {
         return string.match(reAsciiWord) || [];
       }
-      function baseFindKey(collection6, predicate, eachFunc) {
+      function baseFindKey(collection, predicate, eachFunc) {
         var result;
-        eachFunc(collection6, function(value, key, collection7) {
-          if (predicate(value, key, collection7)) {
+        eachFunc(collection, function(value, key, collection2) {
+          if (predicate(value, key, collection2)) {
             result = key;
             return false;
           }
@@ -86148,9 +87342,9 @@ var require_lodash = __commonJS({
           return object == null ? undefined2 : object[key];
         };
       }
-      function baseReduce(collection6, iteratee, accumulator, initAccum, eachFunc) {
-        eachFunc(collection6, function(value, index, collection7) {
-          accumulator = initAccum ? (initAccum = false, value) : iteratee(accumulator, value, index, collection7);
+      function baseReduce(collection, iteratee, accumulator, initAccum, eachFunc) {
+        eachFunc(collection, function(value, index, collection2) {
+          accumulator = initAccum ? (initAccum = false, value) : iteratee(accumulator, value, index, collection2);
         });
         return accumulator;
       }
@@ -86724,9 +87918,9 @@ var require_lodash = __commonJS({
           }
           return -1;
         }
-        function baseAggregator(collection6, setter, iteratee2, accumulator) {
-          baseEach(collection6, function(value, key, collection7) {
-            setter(accumulator, value, iteratee2(value), collection7);
+        function baseAggregator(collection, setter, iteratee2, accumulator) {
+          baseEach(collection, function(value, key, collection2) {
+            setter(accumulator, value, iteratee2(value), collection2);
           });
           return accumulator;
         }
@@ -86890,10 +88084,10 @@ var require_lodash = __commonJS({
         }
         var baseEach = createBaseEach(baseForOwn);
         var baseEachRight = createBaseEach(baseForOwnRight, true);
-        function baseEvery(collection6, predicate) {
+        function baseEvery(collection, predicate) {
           var result2 = true;
-          baseEach(collection6, function(value, index, collection7) {
-            result2 = !!predicate(value, index, collection7);
+          baseEach(collection, function(value, index, collection2) {
+            result2 = !!predicate(value, index, collection2);
             return result2;
           });
           return result2;
@@ -86924,10 +88118,10 @@ var require_lodash = __commonJS({
           }
           return array;
         }
-        function baseFilter(collection6, predicate) {
+        function baseFilter(collection, predicate) {
           var result2 = [];
-          baseEach(collection6, function(value, index, collection7) {
-            if (predicate(value, index, collection7)) {
+          baseEach(collection, function(value, index, collection2) {
+            if (predicate(value, index, collection2)) {
               result2.push(value);
             }
           });
@@ -87175,10 +88369,10 @@ var require_lodash = __commonJS({
         function baseLt(value, other) {
           return value < other;
         }
-        function baseMap(collection6, iteratee2) {
-          var index = -1, result2 = isArrayLike(collection6) ? Array2(collection6.length) : [];
-          baseEach(collection6, function(value, key, collection7) {
-            result2[++index] = iteratee2(value, key, collection7);
+        function baseMap(collection, iteratee2) {
+          var index = -1, result2 = isArrayLike(collection) ? Array2(collection.length) : [];
+          baseEach(collection, function(value, key, collection2) {
+            result2[++index] = iteratee2(value, key, collection2);
           });
           return result2;
         }
@@ -87268,7 +88462,7 @@ var require_lodash = __commonJS({
           n += n < 0 ? length : 0;
           return isIndex(n, length) ? array[n] : undefined2;
         }
-        function baseOrderBy(collection6, iteratees, orders) {
+        function baseOrderBy(collection, iteratees, orders) {
           if (iteratees.length) {
             iteratees = arrayMap(iteratees, function(iteratee2) {
               if (isArray(iteratee2)) {
@@ -87283,7 +88477,7 @@ var require_lodash = __commonJS({
           }
           var index = -1;
           iteratees = arrayMap(iteratees, baseUnary(getIteratee()));
-          var result2 = baseMap(collection6, function(value, key, collection7) {
+          var result2 = baseMap(collection, function(value, key, collection2) {
             var criteria = arrayMap(iteratees, function(iteratee2) {
               return iteratee2(value);
             });
@@ -87377,11 +88571,11 @@ var require_lodash = __commonJS({
         function baseRest(func, start) {
           return setToString(overRest(func, start, identity), func + "");
         }
-        function baseSample(collection6) {
-          return arraySample(values(collection6));
+        function baseSample(collection) {
+          return arraySample(values(collection));
         }
-        function baseSampleSize(collection6, n) {
-          var array = values(collection6);
+        function baseSampleSize(collection, n) {
+          var array = values(collection);
           return shuffleSelf(array, baseClamp(n, 0, array.length));
         }
         function baseSet(object, path4, value, customizer) {
@@ -87419,8 +88613,8 @@ var require_lodash = __commonJS({
             "writable": true
           });
         };
-        function baseShuffle(collection6) {
-          return shuffleSelf(values(collection6));
+        function baseShuffle(collection) {
+          return shuffleSelf(values(collection));
         }
         function baseSlice(array, start, end) {
           var index = -1, length = array.length;
@@ -87439,10 +88633,10 @@ var require_lodash = __commonJS({
           }
           return result2;
         }
-        function baseSome(collection6, predicate) {
+        function baseSome(collection, predicate) {
           var result2;
-          baseEach(collection6, function(value, index, collection7) {
-            result2 = predicate(value, index, collection7);
+          baseEach(collection, function(value, index, collection2) {
+            result2 = predicate(value, index, collection2);
             return !result2;
           });
           return !!result2;
@@ -87766,9 +88960,9 @@ var require_lodash = __commonJS({
           return copyObject(source, getSymbolsIn(source), object);
         }
         function createAggregator(setter, initializer) {
-          return function(collection6, iteratee2) {
-            var func = isArray(collection6) ? arrayAggregator : baseAggregator, accumulator = initializer ? initializer() : {};
-            return func(collection6, setter, getIteratee(iteratee2, 2), accumulator);
+          return function(collection, iteratee2) {
+            var func = isArray(collection) ? arrayAggregator : baseAggregator, accumulator = initializer ? initializer() : {};
+            return func(collection, setter, getIteratee(iteratee2, 2), accumulator);
           };
         }
         function createAssigner(assigner) {
@@ -87790,20 +88984,20 @@ var require_lodash = __commonJS({
           });
         }
         function createBaseEach(eachFunc, fromRight) {
-          return function(collection6, iteratee2) {
-            if (collection6 == null) {
-              return collection6;
+          return function(collection, iteratee2) {
+            if (collection == null) {
+              return collection;
             }
-            if (!isArrayLike(collection6)) {
-              return eachFunc(collection6, iteratee2);
+            if (!isArrayLike(collection)) {
+              return eachFunc(collection, iteratee2);
             }
-            var length = collection6.length, index = fromRight ? length : -1, iterable = Object2(collection6);
+            var length = collection.length, index = fromRight ? length : -1, iterable = Object2(collection);
             while (fromRight ? index-- : ++index < length) {
               if (iteratee2(iterable[index], index, iterable) === false) {
                 break;
               }
             }
-            return collection6;
+            return collection;
           };
         }
         function createBaseFor(fromRight) {
@@ -87894,17 +89088,17 @@ var require_lodash = __commonJS({
           return wrapper;
         }
         function createFind(findIndexFunc) {
-          return function(collection6, predicate, fromIndex) {
-            var iterable = Object2(collection6);
-            if (!isArrayLike(collection6)) {
+          return function(collection, predicate, fromIndex) {
+            var iterable = Object2(collection);
+            if (!isArrayLike(collection)) {
               var iteratee2 = getIteratee(predicate, 3);
-              collection6 = keys(collection6);
+              collection = keys(collection);
               predicate = function(key) {
                 return iteratee2(iterable[key], key, iterable);
               };
             }
-            var index = findIndexFunc(collection6, predicate, fromIndex);
-            return index > -1 ? iterable[iteratee2 ? collection6[index] : index] : undefined2;
+            var index = findIndexFunc(collection, predicate, fromIndex);
+            return index > -1 ? iterable[iteratee2 ? collection[index] : index] : undefined2;
           };
         }
         function createFlow(fromRight) {
@@ -89262,36 +90456,36 @@ var require_lodash = __commonJS({
             baseAssignValue(result2, key, 1);
           }
         });
-        function every(collection6, predicate, guard) {
-          var func = isArray(collection6) ? arrayEvery : baseEvery;
-          if (guard && isIterateeCall(collection6, predicate, guard)) {
+        function every(collection, predicate, guard) {
+          var func = isArray(collection) ? arrayEvery : baseEvery;
+          if (guard && isIterateeCall(collection, predicate, guard)) {
             predicate = undefined2;
           }
-          return func(collection6, getIteratee(predicate, 3));
+          return func(collection, getIteratee(predicate, 3));
         }
-        function filter(collection6, predicate) {
-          var func = isArray(collection6) ? arrayFilter : baseFilter;
-          return func(collection6, getIteratee(predicate, 3));
+        function filter(collection, predicate) {
+          var func = isArray(collection) ? arrayFilter : baseFilter;
+          return func(collection, getIteratee(predicate, 3));
         }
         var find = createFind(findIndex);
         var findLast = createFind(findLastIndex);
-        function flatMap(collection6, iteratee2) {
-          return baseFlatten(map2(collection6, iteratee2), 1);
+        function flatMap(collection, iteratee2) {
+          return baseFlatten(map2(collection, iteratee2), 1);
         }
-        function flatMapDeep(collection6, iteratee2) {
-          return baseFlatten(map2(collection6, iteratee2), INFINITY);
+        function flatMapDeep(collection, iteratee2) {
+          return baseFlatten(map2(collection, iteratee2), INFINITY);
         }
-        function flatMapDepth(collection6, iteratee2, depth) {
+        function flatMapDepth(collection, iteratee2, depth) {
           depth = depth === undefined2 ? 1 : toInteger(depth);
-          return baseFlatten(map2(collection6, iteratee2), depth);
+          return baseFlatten(map2(collection, iteratee2), depth);
         }
-        function forEach(collection6, iteratee2) {
-          var func = isArray(collection6) ? arrayEach : baseEach;
-          return func(collection6, getIteratee(iteratee2, 3));
+        function forEach(collection, iteratee2) {
+          var func = isArray(collection) ? arrayEach : baseEach;
+          return func(collection, getIteratee(iteratee2, 3));
         }
-        function forEachRight(collection6, iteratee2) {
-          var func = isArray(collection6) ? arrayEachRight : baseEachRight;
-          return func(collection6, getIteratee(iteratee2, 3));
+        function forEachRight(collection, iteratee2) {
+          var func = isArray(collection) ? arrayEachRight : baseEachRight;
+          return func(collection, getIteratee(iteratee2, 3));
         }
         var groupBy = createAggregator(function(result2, value, key) {
           if (hasOwnProperty.call(result2, key)) {
@@ -89300,18 +90494,18 @@ var require_lodash = __commonJS({
             baseAssignValue(result2, key, [value]);
           }
         });
-        function includes(collection6, value, fromIndex, guard) {
-          collection6 = isArrayLike(collection6) ? collection6 : values(collection6);
+        function includes(collection, value, fromIndex, guard) {
+          collection = isArrayLike(collection) ? collection : values(collection);
           fromIndex = fromIndex && !guard ? toInteger(fromIndex) : 0;
-          var length = collection6.length;
+          var length = collection.length;
           if (fromIndex < 0) {
             fromIndex = nativeMax(length + fromIndex, 0);
           }
-          return isString(collection6) ? fromIndex <= length && collection6.indexOf(value, fromIndex) > -1 : !!length && baseIndexOf(collection6, value, fromIndex) > -1;
+          return isString(collection) ? fromIndex <= length && collection.indexOf(value, fromIndex) > -1 : !!length && baseIndexOf(collection, value, fromIndex) > -1;
         }
-        var invokeMap = baseRest(function(collection6, path4, args) {
-          var index = -1, isFunc = typeof path4 == "function", result2 = isArrayLike(collection6) ? Array2(collection6.length) : [];
-          baseEach(collection6, function(value) {
+        var invokeMap = baseRest(function(collection, path4, args) {
+          var index = -1, isFunc = typeof path4 == "function", result2 = isArrayLike(collection) ? Array2(collection.length) : [];
+          baseEach(collection, function(value) {
             result2[++index] = isFunc ? apply(path4, value, args) : baseInvoke(value, path4, args);
           });
           return result2;
@@ -89319,12 +90513,12 @@ var require_lodash = __commonJS({
         var keyBy = createAggregator(function(result2, value, key) {
           baseAssignValue(result2, key, value);
         });
-        function map2(collection6, iteratee2) {
-          var func = isArray(collection6) ? arrayMap : baseMap;
-          return func(collection6, getIteratee(iteratee2, 3));
+        function map2(collection, iteratee2) {
+          var func = isArray(collection) ? arrayMap : baseMap;
+          return func(collection, getIteratee(iteratee2, 3));
         }
-        function orderBy(collection6, iteratees, orders, guard) {
-          if (collection6 == null) {
+        function orderBy(collection, iteratees, orders, guard) {
+          if (collection == null) {
             return [];
           }
           if (!isArray(iteratees)) {
@@ -89334,73 +90528,73 @@ var require_lodash = __commonJS({
           if (!isArray(orders)) {
             orders = orders == null ? [] : [orders];
           }
-          return baseOrderBy(collection6, iteratees, orders);
+          return baseOrderBy(collection, iteratees, orders);
         }
         var partition = createAggregator(function(result2, value, key) {
           result2[key ? 0 : 1].push(value);
         }, function() {
           return [[], []];
         });
-        function reduce(collection6, iteratee2, accumulator) {
-          var func = isArray(collection6) ? arrayReduce : baseReduce, initAccum = arguments.length < 3;
-          return func(collection6, getIteratee(iteratee2, 4), accumulator, initAccum, baseEach);
+        function reduce(collection, iteratee2, accumulator) {
+          var func = isArray(collection) ? arrayReduce : baseReduce, initAccum = arguments.length < 3;
+          return func(collection, getIteratee(iteratee2, 4), accumulator, initAccum, baseEach);
         }
-        function reduceRight(collection6, iteratee2, accumulator) {
-          var func = isArray(collection6) ? arrayReduceRight : baseReduce, initAccum = arguments.length < 3;
-          return func(collection6, getIteratee(iteratee2, 4), accumulator, initAccum, baseEachRight);
+        function reduceRight(collection, iteratee2, accumulator) {
+          var func = isArray(collection) ? arrayReduceRight : baseReduce, initAccum = arguments.length < 3;
+          return func(collection, getIteratee(iteratee2, 4), accumulator, initAccum, baseEachRight);
         }
-        function reject(collection6, predicate) {
-          var func = isArray(collection6) ? arrayFilter : baseFilter;
-          return func(collection6, negate(getIteratee(predicate, 3)));
+        function reject(collection, predicate) {
+          var func = isArray(collection) ? arrayFilter : baseFilter;
+          return func(collection, negate(getIteratee(predicate, 3)));
         }
-        function sample(collection6) {
-          var func = isArray(collection6) ? arraySample : baseSample;
-          return func(collection6);
+        function sample(collection) {
+          var func = isArray(collection) ? arraySample : baseSample;
+          return func(collection);
         }
-        function sampleSize(collection6, n, guard) {
-          if (guard ? isIterateeCall(collection6, n, guard) : n === undefined2) {
+        function sampleSize(collection, n, guard) {
+          if (guard ? isIterateeCall(collection, n, guard) : n === undefined2) {
             n = 1;
           } else {
             n = toInteger(n);
           }
-          var func = isArray(collection6) ? arraySampleSize : baseSampleSize;
-          return func(collection6, n);
+          var func = isArray(collection) ? arraySampleSize : baseSampleSize;
+          return func(collection, n);
         }
-        function shuffle2(collection6) {
-          var func = isArray(collection6) ? arrayShuffle : baseShuffle;
-          return func(collection6);
+        function shuffle2(collection) {
+          var func = isArray(collection) ? arrayShuffle : baseShuffle;
+          return func(collection);
         }
-        function size(collection6) {
-          if (collection6 == null) {
+        function size(collection) {
+          if (collection == null) {
             return 0;
           }
-          if (isArrayLike(collection6)) {
-            return isString(collection6) ? stringSize(collection6) : collection6.length;
+          if (isArrayLike(collection)) {
+            return isString(collection) ? stringSize(collection) : collection.length;
           }
-          var tag = getTag(collection6);
+          var tag = getTag(collection);
           if (tag == mapTag || tag == setTag) {
-            return collection6.size;
+            return collection.size;
           }
-          return baseKeys(collection6).length;
+          return baseKeys(collection).length;
         }
-        function some(collection6, predicate, guard) {
-          var func = isArray(collection6) ? arraySome : baseSome;
-          if (guard && isIterateeCall(collection6, predicate, guard)) {
+        function some(collection, predicate, guard) {
+          var func = isArray(collection) ? arraySome : baseSome;
+          if (guard && isIterateeCall(collection, predicate, guard)) {
             predicate = undefined2;
           }
-          return func(collection6, getIteratee(predicate, 3));
+          return func(collection, getIteratee(predicate, 3));
         }
-        var sortBy = baseRest(function(collection6, iteratees) {
-          if (collection6 == null) {
+        var sortBy = baseRest(function(collection, iteratees) {
+          if (collection == null) {
             return [];
           }
           var length = iteratees.length;
-          if (length > 1 && isIterateeCall(collection6, iteratees[0], iteratees[1])) {
+          if (length > 1 && isIterateeCall(collection, iteratees[0], iteratees[1])) {
             iteratees = [];
           } else if (length > 2 && isIterateeCall(iteratees[0], iteratees[1], iteratees[2])) {
             iteratees = [iteratees[0]];
           }
-          return baseOrderBy(collection6, baseFlatten(iteratees, 1), []);
+          return baseOrderBy(collection, baseFlatten(iteratees, 1), []);
         });
         var now = ctxNow || function() {
           return root.Date.now();
@@ -91132,17 +92326,19 @@ var require_lodash = __commonJS({
   }
 });
 
-// node_modules/lodash/_freeGlobal.js
+// artifacts/api-server/node_modules/lodash/_freeGlobal.js
 var require_freeGlobal = __commonJS({
-  "node_modules/lodash/_freeGlobal.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_freeGlobal.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var freeGlobal = typeof global == "object" && global && global.Object === Object && global;
     module.exports = freeGlobal;
   }
 });
 
-// node_modules/lodash/_root.js
+// artifacts/api-server/node_modules/lodash/_root.js
 var require_root = __commonJS({
-  "node_modules/lodash/_root.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_root.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var freeGlobal = require_freeGlobal();
     var freeSelf = typeof self == "object" && self && self.Object === Object && self;
     var root = freeGlobal || freeSelf || Function("return this")();
@@ -91150,18 +92346,20 @@ var require_root = __commonJS({
   }
 });
 
-// node_modules/lodash/_Symbol.js
+// artifacts/api-server/node_modules/lodash/_Symbol.js
 var require_Symbol = __commonJS({
-  "node_modules/lodash/_Symbol.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_Symbol.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var root = require_root();
     var Symbol2 = root.Symbol;
     module.exports = Symbol2;
   }
 });
 
-// node_modules/lodash/_getRawTag.js
+// artifacts/api-server/node_modules/lodash/_getRawTag.js
 var require_getRawTag = __commonJS({
-  "node_modules/lodash/_getRawTag.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_getRawTag.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Symbol2 = require_Symbol();
     var objectProto = Object.prototype;
     var hasOwnProperty = objectProto.hasOwnProperty;
@@ -91188,9 +92386,10 @@ var require_getRawTag = __commonJS({
   }
 });
 
-// node_modules/lodash/_objectToString.js
+// artifacts/api-server/node_modules/lodash/_objectToString.js
 var require_objectToString = __commonJS({
-  "node_modules/lodash/_objectToString.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_objectToString.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var objectProto = Object.prototype;
     var nativeObjectToString = objectProto.toString;
     function objectToString(value) {
@@ -91200,9 +92399,10 @@ var require_objectToString = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseGetTag.js
+// artifacts/api-server/node_modules/lodash/_baseGetTag.js
 var require_baseGetTag = __commonJS({
-  "node_modules/lodash/_baseGetTag.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseGetTag.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Symbol2 = require_Symbol();
     var getRawTag = require_getRawTag();
     var objectToString = require_objectToString();
@@ -91219,9 +92419,10 @@ var require_baseGetTag = __commonJS({
   }
 });
 
-// node_modules/lodash/isObject.js
+// artifacts/api-server/node_modules/lodash/isObject.js
 var require_isObject = __commonJS({
-  "node_modules/lodash/isObject.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isObject.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function isObject(value) {
       var type = typeof value;
       return value != null && (type == "object" || type == "function");
@@ -91230,9 +92431,10 @@ var require_isObject = __commonJS({
   }
 });
 
-// node_modules/lodash/isFunction.js
+// artifacts/api-server/node_modules/lodash/isFunction.js
 var require_isFunction = __commonJS({
-  "node_modules/lodash/isFunction.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isFunction.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetTag = require_baseGetTag();
     var isObject = require_isObject();
     var asyncTag = "[object AsyncFunction]";
@@ -91250,18 +92452,20 @@ var require_isFunction = __commonJS({
   }
 });
 
-// node_modules/lodash/_coreJsData.js
+// artifacts/api-server/node_modules/lodash/_coreJsData.js
 var require_coreJsData = __commonJS({
-  "node_modules/lodash/_coreJsData.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_coreJsData.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var root = require_root();
     var coreJsData = root["__core-js_shared__"];
     module.exports = coreJsData;
   }
 });
 
-// node_modules/lodash/_isMasked.js
+// artifacts/api-server/node_modules/lodash/_isMasked.js
 var require_isMasked = __commonJS({
-  "node_modules/lodash/_isMasked.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_isMasked.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var coreJsData = require_coreJsData();
     var maskSrcKey = (function() {
       var uid = /[^.]+$/.exec(coreJsData && coreJsData.keys && coreJsData.keys.IE_PROTO || "");
@@ -91274,9 +92478,10 @@ var require_isMasked = __commonJS({
   }
 });
 
-// node_modules/lodash/_toSource.js
+// artifacts/api-server/node_modules/lodash/_toSource.js
 var require_toSource = __commonJS({
-  "node_modules/lodash/_toSource.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_toSource.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var funcProto = Function.prototype;
     var funcToString = funcProto.toString;
     function toSource(func) {
@@ -91296,9 +92501,10 @@ var require_toSource = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseIsNative.js
+// artifacts/api-server/node_modules/lodash/_baseIsNative.js
 var require_baseIsNative = __commonJS({
-  "node_modules/lodash/_baseIsNative.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseIsNative.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isFunction = require_isFunction();
     var isMasked = require_isMasked();
     var isObject = require_isObject();
@@ -91323,9 +92529,10 @@ var require_baseIsNative = __commonJS({
   }
 });
 
-// node_modules/lodash/_getValue.js
+// artifacts/api-server/node_modules/lodash/_getValue.js
 var require_getValue = __commonJS({
-  "node_modules/lodash/_getValue.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_getValue.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function getValue(object, key) {
       return object == null ? void 0 : object[key];
     }
@@ -91333,9 +92540,10 @@ var require_getValue = __commonJS({
   }
 });
 
-// node_modules/lodash/_getNative.js
+// artifacts/api-server/node_modules/lodash/_getNative.js
 var require_getNative = __commonJS({
-  "node_modules/lodash/_getNative.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_getNative.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsNative = require_baseIsNative();
     var getValue = require_getValue();
     function getNative(object, key) {
@@ -91346,9 +92554,10 @@ var require_getNative = __commonJS({
   }
 });
 
-// node_modules/lodash/_defineProperty.js
+// artifacts/api-server/node_modules/lodash/_defineProperty.js
 var require_defineProperty = __commonJS({
-  "node_modules/lodash/_defineProperty.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_defineProperty.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getNative = require_getNative();
     var defineProperty = (function() {
       try {
@@ -91362,9 +92571,10 @@ var require_defineProperty = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseAssignValue.js
+// artifacts/api-server/node_modules/lodash/_baseAssignValue.js
 var require_baseAssignValue = __commonJS({
-  "node_modules/lodash/_baseAssignValue.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseAssignValue.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var defineProperty = require_defineProperty();
     function baseAssignValue(object, key, value) {
       if (key == "__proto__" && defineProperty) {
@@ -91382,9 +92592,10 @@ var require_baseAssignValue = __commonJS({
   }
 });
 
-// node_modules/lodash/eq.js
+// artifacts/api-server/node_modules/lodash/eq.js
 var require_eq = __commonJS({
-  "node_modules/lodash/eq.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/eq.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function eq(value, other) {
       return value === other || value !== value && other !== other;
     }
@@ -91392,9 +92603,10 @@ var require_eq = __commonJS({
   }
 });
 
-// node_modules/lodash/_assignValue.js
+// artifacts/api-server/node_modules/lodash/_assignValue.js
 var require_assignValue = __commonJS({
-  "node_modules/lodash/_assignValue.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_assignValue.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseAssignValue = require_baseAssignValue();
     var eq = require_eq();
     var objectProto = Object.prototype;
@@ -91409,9 +92621,10 @@ var require_assignValue = __commonJS({
   }
 });
 
-// node_modules/lodash/_copyObject.js
+// artifacts/api-server/node_modules/lodash/_copyObject.js
 var require_copyObject = __commonJS({
-  "node_modules/lodash/_copyObject.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_copyObject.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var assignValue = require_assignValue();
     var baseAssignValue = require_baseAssignValue();
     function copyObject(source, props, object, customizer) {
@@ -91436,9 +92649,10 @@ var require_copyObject = __commonJS({
   }
 });
 
-// node_modules/lodash/identity.js
+// artifacts/api-server/node_modules/lodash/identity.js
 var require_identity = __commonJS({
-  "node_modules/lodash/identity.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/identity.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function identity(value) {
       return value;
     }
@@ -91446,9 +92660,10 @@ var require_identity = __commonJS({
   }
 });
 
-// node_modules/lodash/_apply.js
+// artifacts/api-server/node_modules/lodash/_apply.js
 var require_apply = __commonJS({
-  "node_modules/lodash/_apply.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_apply.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function apply(func, thisArg, args) {
       switch (args.length) {
         case 0:
@@ -91466,9 +92681,10 @@ var require_apply = __commonJS({
   }
 });
 
-// node_modules/lodash/_overRest.js
+// artifacts/api-server/node_modules/lodash/_overRest.js
 var require_overRest = __commonJS({
-  "node_modules/lodash/_overRest.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_overRest.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var apply = require_apply();
     var nativeMax = Math.max;
     function overRest(func, start, transform) {
@@ -91491,9 +92707,10 @@ var require_overRest = __commonJS({
   }
 });
 
-// node_modules/lodash/constant.js
+// artifacts/api-server/node_modules/lodash/constant.js
 var require_constant = __commonJS({
-  "node_modules/lodash/constant.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/constant.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function constant(value) {
       return function() {
         return value;
@@ -91503,9 +92720,10 @@ var require_constant = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseSetToString.js
+// artifacts/api-server/node_modules/lodash/_baseSetToString.js
 var require_baseSetToString = __commonJS({
-  "node_modules/lodash/_baseSetToString.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseSetToString.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var constant = require_constant();
     var defineProperty = require_defineProperty();
     var identity = require_identity();
@@ -91521,9 +92739,10 @@ var require_baseSetToString = __commonJS({
   }
 });
 
-// node_modules/lodash/_shortOut.js
+// artifacts/api-server/node_modules/lodash/_shortOut.js
 var require_shortOut = __commonJS({
-  "node_modules/lodash/_shortOut.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_shortOut.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var HOT_COUNT = 800;
     var HOT_SPAN = 16;
     var nativeNow = Date.now;
@@ -91546,9 +92765,10 @@ var require_shortOut = __commonJS({
   }
 });
 
-// node_modules/lodash/_setToString.js
+// artifacts/api-server/node_modules/lodash/_setToString.js
 var require_setToString = __commonJS({
-  "node_modules/lodash/_setToString.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_setToString.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseSetToString = require_baseSetToString();
     var shortOut = require_shortOut();
     var setToString = shortOut(baseSetToString);
@@ -91556,9 +92776,10 @@ var require_setToString = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseRest.js
+// artifacts/api-server/node_modules/lodash/_baseRest.js
 var require_baseRest = __commonJS({
-  "node_modules/lodash/_baseRest.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseRest.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var identity = require_identity();
     var overRest = require_overRest();
     var setToString = require_setToString();
@@ -91569,9 +92790,10 @@ var require_baseRest = __commonJS({
   }
 });
 
-// node_modules/lodash/isLength.js
+// artifacts/api-server/node_modules/lodash/isLength.js
 var require_isLength = __commonJS({
-  "node_modules/lodash/isLength.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isLength.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var MAX_SAFE_INTEGER = 9007199254740991;
     function isLength(value) {
       return typeof value == "number" && value > -1 && value % 1 == 0 && value <= MAX_SAFE_INTEGER;
@@ -91580,9 +92802,10 @@ var require_isLength = __commonJS({
   }
 });
 
-// node_modules/lodash/isArrayLike.js
+// artifacts/api-server/node_modules/lodash/isArrayLike.js
 var require_isArrayLike = __commonJS({
-  "node_modules/lodash/isArrayLike.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isArrayLike.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isFunction = require_isFunction();
     var isLength = require_isLength();
     function isArrayLike(value) {
@@ -91592,9 +92815,10 @@ var require_isArrayLike = __commonJS({
   }
 });
 
-// node_modules/lodash/_isIndex.js
+// artifacts/api-server/node_modules/lodash/_isIndex.js
 var require_isIndex = __commonJS({
-  "node_modules/lodash/_isIndex.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_isIndex.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var MAX_SAFE_INTEGER = 9007199254740991;
     var reIsUint = /^(?:0|[1-9]\d*)$/;
     function isIndex(value, length) {
@@ -91606,9 +92830,10 @@ var require_isIndex = __commonJS({
   }
 });
 
-// node_modules/lodash/_isIterateeCall.js
+// artifacts/api-server/node_modules/lodash/_isIterateeCall.js
 var require_isIterateeCall = __commonJS({
-  "node_modules/lodash/_isIterateeCall.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_isIterateeCall.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var eq = require_eq();
     var isArrayLike = require_isArrayLike();
     var isIndex = require_isIndex();
@@ -91627,9 +92852,10 @@ var require_isIterateeCall = __commonJS({
   }
 });
 
-// node_modules/lodash/_createAssigner.js
+// artifacts/api-server/node_modules/lodash/_createAssigner.js
 var require_createAssigner = __commonJS({
-  "node_modules/lodash/_createAssigner.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_createAssigner.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseRest = require_baseRest();
     var isIterateeCall = require_isIterateeCall();
     function createAssigner(assigner) {
@@ -91654,9 +92880,10 @@ var require_createAssigner = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseTimes.js
+// artifacts/api-server/node_modules/lodash/_baseTimes.js
 var require_baseTimes = __commonJS({
-  "node_modules/lodash/_baseTimes.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseTimes.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function baseTimes(n, iteratee) {
       var index = -1, result = Array(n);
       while (++index < n) {
@@ -91668,9 +92895,10 @@ var require_baseTimes = __commonJS({
   }
 });
 
-// node_modules/lodash/isObjectLike.js
+// artifacts/api-server/node_modules/lodash/isObjectLike.js
 var require_isObjectLike = __commonJS({
-  "node_modules/lodash/isObjectLike.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isObjectLike.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function isObjectLike(value) {
       return value != null && typeof value == "object";
     }
@@ -91678,9 +92906,10 @@ var require_isObjectLike = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseIsArguments.js
+// artifacts/api-server/node_modules/lodash/_baseIsArguments.js
 var require_baseIsArguments = __commonJS({
-  "node_modules/lodash/_baseIsArguments.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseIsArguments.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetTag = require_baseGetTag();
     var isObjectLike = require_isObjectLike();
     var argsTag = "[object Arguments]";
@@ -91691,9 +92920,10 @@ var require_baseIsArguments = __commonJS({
   }
 });
 
-// node_modules/lodash/isArguments.js
+// artifacts/api-server/node_modules/lodash/isArguments.js
 var require_isArguments = __commonJS({
-  "node_modules/lodash/isArguments.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isArguments.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsArguments = require_baseIsArguments();
     var isObjectLike = require_isObjectLike();
     var objectProto = Object.prototype;
@@ -91708,17 +92938,19 @@ var require_isArguments = __commonJS({
   }
 });
 
-// node_modules/lodash/isArray.js
+// artifacts/api-server/node_modules/lodash/isArray.js
 var require_isArray = __commonJS({
-  "node_modules/lodash/isArray.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isArray.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isArray = Array.isArray;
     module.exports = isArray;
   }
 });
 
-// node_modules/lodash/stubFalse.js
+// artifacts/api-server/node_modules/lodash/stubFalse.js
 var require_stubFalse = __commonJS({
-  "node_modules/lodash/stubFalse.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/stubFalse.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function stubFalse() {
       return false;
     }
@@ -91726,9 +92958,10 @@ var require_stubFalse = __commonJS({
   }
 });
 
-// node_modules/lodash/isBuffer.js
+// artifacts/api-server/node_modules/lodash/isBuffer.js
 var require_isBuffer = __commonJS({
-  "node_modules/lodash/isBuffer.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isBuffer.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var root = require_root();
     var stubFalse = require_stubFalse();
     var freeExports = typeof exports == "object" && exports && !exports.nodeType && exports;
@@ -91741,9 +92974,10 @@ var require_isBuffer = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseIsTypedArray.js
+// artifacts/api-server/node_modules/lodash/_baseIsTypedArray.js
 var require_baseIsTypedArray = __commonJS({
-  "node_modules/lodash/_baseIsTypedArray.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseIsTypedArray.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetTag = require_baseGetTag();
     var isLength = require_isLength();
     var isObjectLike = require_isObjectLike();
@@ -91781,9 +93015,10 @@ var require_baseIsTypedArray = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseUnary.js
+// artifacts/api-server/node_modules/lodash/_baseUnary.js
 var require_baseUnary = __commonJS({
-  "node_modules/lodash/_baseUnary.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseUnary.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function baseUnary(func) {
       return function(value) {
         return func(value);
@@ -91793,9 +93028,10 @@ var require_baseUnary = __commonJS({
   }
 });
 
-// node_modules/lodash/_nodeUtil.js
+// artifacts/api-server/node_modules/lodash/_nodeUtil.js
 var require_nodeUtil = __commonJS({
-  "node_modules/lodash/_nodeUtil.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_nodeUtil.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var freeGlobal = require_freeGlobal();
     var freeExports = typeof exports == "object" && exports && !exports.nodeType && exports;
     var freeModule = freeExports && typeof module == "object" && module && !module.nodeType && module;
@@ -91815,9 +93051,10 @@ var require_nodeUtil = __commonJS({
   }
 });
 
-// node_modules/lodash/isTypedArray.js
+// artifacts/api-server/node_modules/lodash/isTypedArray.js
 var require_isTypedArray = __commonJS({
-  "node_modules/lodash/isTypedArray.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isTypedArray.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsTypedArray = require_baseIsTypedArray();
     var baseUnary = require_baseUnary();
     var nodeUtil = require_nodeUtil();
@@ -91827,9 +93064,10 @@ var require_isTypedArray = __commonJS({
   }
 });
 
-// node_modules/lodash/_arrayLikeKeys.js
+// artifacts/api-server/node_modules/lodash/_arrayLikeKeys.js
 var require_arrayLikeKeys = __commonJS({
-  "node_modules/lodash/_arrayLikeKeys.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_arrayLikeKeys.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseTimes = require_baseTimes();
     var isArguments = require_isArguments();
     var isArray = require_isArray();
@@ -91855,9 +93093,10 @@ var require_arrayLikeKeys = __commonJS({
   }
 });
 
-// node_modules/lodash/_isPrototype.js
+// artifacts/api-server/node_modules/lodash/_isPrototype.js
 var require_isPrototype = __commonJS({
-  "node_modules/lodash/_isPrototype.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_isPrototype.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var objectProto = Object.prototype;
     function isPrototype(value) {
       var Ctor = value && value.constructor, proto = typeof Ctor == "function" && Ctor.prototype || objectProto;
@@ -91867,9 +93106,10 @@ var require_isPrototype = __commonJS({
   }
 });
 
-// node_modules/lodash/_nativeKeysIn.js
+// artifacts/api-server/node_modules/lodash/_nativeKeysIn.js
 var require_nativeKeysIn = __commonJS({
-  "node_modules/lodash/_nativeKeysIn.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_nativeKeysIn.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function nativeKeysIn(object) {
       var result = [];
       if (object != null) {
@@ -91883,9 +93123,10 @@ var require_nativeKeysIn = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseKeysIn.js
+// artifacts/api-server/node_modules/lodash/_baseKeysIn.js
 var require_baseKeysIn = __commonJS({
-  "node_modules/lodash/_baseKeysIn.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseKeysIn.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isObject = require_isObject();
     var isPrototype = require_isPrototype();
     var nativeKeysIn = require_nativeKeysIn();
@@ -91907,9 +93148,10 @@ var require_baseKeysIn = __commonJS({
   }
 });
 
-// node_modules/lodash/keysIn.js
+// artifacts/api-server/node_modules/lodash/keysIn.js
 var require_keysIn = __commonJS({
-  "node_modules/lodash/keysIn.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/keysIn.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayLikeKeys = require_arrayLikeKeys();
     var baseKeysIn = require_baseKeysIn();
     var isArrayLike = require_isArrayLike();
@@ -91920,9 +93162,10 @@ var require_keysIn = __commonJS({
   }
 });
 
-// node_modules/lodash/assignIn.js
+// artifacts/api-server/node_modules/lodash/assignIn.js
 var require_assignIn = __commonJS({
-  "node_modules/lodash/assignIn.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/assignIn.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var copyObject = require_copyObject();
     var createAssigner = require_createAssigner();
     var keysIn = require_keysIn();
@@ -91933,16 +93176,18 @@ var require_assignIn = __commonJS({
   }
 });
 
-// node_modules/lodash/extend.js
+// artifacts/api-server/node_modules/lodash/extend.js
 var require_extend = __commonJS({
-  "node_modules/lodash/extend.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/extend.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_assignIn();
   }
 });
 
-// node_modules/lodash/isString.js
+// artifacts/api-server/node_modules/lodash/isString.js
 var require_isString = __commonJS({
-  "node_modules/lodash/isString.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isString.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetTag = require_baseGetTag();
     var isArray = require_isArray();
     var isObjectLike = require_isObjectLike();
@@ -91954,9 +93199,10 @@ var require_isString = __commonJS({
   }
 });
 
-// node_modules/lodash/isUndefined.js
+// artifacts/api-server/node_modules/lodash/isUndefined.js
 var require_isUndefined = __commonJS({
-  "node_modules/lodash/isUndefined.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isUndefined.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function isUndefined(value) {
       return value === void 0;
     }
@@ -91964,9 +93210,10 @@ var require_isUndefined = __commonJS({
   }
 });
 
-// node_modules/lodash/_overArg.js
+// artifacts/api-server/node_modules/lodash/_overArg.js
 var require_overArg = __commonJS({
-  "node_modules/lodash/_overArg.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_overArg.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function overArg(func, transform) {
       return function(arg) {
         return func(transform(arg));
@@ -91976,18 +93223,20 @@ var require_overArg = __commonJS({
   }
 });
 
-// node_modules/lodash/_nativeKeys.js
+// artifacts/api-server/node_modules/lodash/_nativeKeys.js
 var require_nativeKeys = __commonJS({
-  "node_modules/lodash/_nativeKeys.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_nativeKeys.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var overArg = require_overArg();
     var nativeKeys = overArg(Object.keys, Object);
     module.exports = nativeKeys;
   }
 });
 
-// node_modules/lodash/_baseKeys.js
+// artifacts/api-server/node_modules/lodash/_baseKeys.js
 var require_baseKeys = __commonJS({
-  "node_modules/lodash/_baseKeys.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseKeys.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isPrototype = require_isPrototype();
     var nativeKeys = require_nativeKeys();
     var objectProto = Object.prototype;
@@ -92008,9 +93257,10 @@ var require_baseKeys = __commonJS({
   }
 });
 
-// node_modules/lodash/_DataView.js
+// artifacts/api-server/node_modules/lodash/_DataView.js
 var require_DataView = __commonJS({
-  "node_modules/lodash/_DataView.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_DataView.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getNative = require_getNative();
     var root = require_root();
     var DataView2 = getNative(root, "DataView");
@@ -92018,9 +93268,10 @@ var require_DataView = __commonJS({
   }
 });
 
-// node_modules/lodash/_Map.js
+// artifacts/api-server/node_modules/lodash/_Map.js
 var require_Map = __commonJS({
-  "node_modules/lodash/_Map.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_Map.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getNative = require_getNative();
     var root = require_root();
     var Map2 = getNative(root, "Map");
@@ -92028,9 +93279,10 @@ var require_Map = __commonJS({
   }
 });
 
-// node_modules/lodash/_Promise.js
+// artifacts/api-server/node_modules/lodash/_Promise.js
 var require_Promise = __commonJS({
-  "node_modules/lodash/_Promise.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_Promise.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getNative = require_getNative();
     var root = require_root();
     var Promise2 = getNative(root, "Promise");
@@ -92038,9 +93290,10 @@ var require_Promise = __commonJS({
   }
 });
 
-// node_modules/lodash/_Set.js
+// artifacts/api-server/node_modules/lodash/_Set.js
 var require_Set = __commonJS({
-  "node_modules/lodash/_Set.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_Set.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getNative = require_getNative();
     var root = require_root();
     var Set2 = getNative(root, "Set");
@@ -92048,9 +93301,10 @@ var require_Set = __commonJS({
   }
 });
 
-// node_modules/lodash/_WeakMap.js
+// artifacts/api-server/node_modules/lodash/_WeakMap.js
 var require_WeakMap = __commonJS({
-  "node_modules/lodash/_WeakMap.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_WeakMap.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getNative = require_getNative();
     var root = require_root();
     var WeakMap2 = getNative(root, "WeakMap");
@@ -92058,9 +93312,10 @@ var require_WeakMap = __commonJS({
   }
 });
 
-// node_modules/lodash/_getTag.js
+// artifacts/api-server/node_modules/lodash/_getTag.js
 var require_getTag = __commonJS({
-  "node_modules/lodash/_getTag.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_getTag.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var DataView2 = require_DataView();
     var Map2 = require_Map();
     var Promise2 = require_Promise();
@@ -92104,9 +93359,10 @@ var require_getTag = __commonJS({
   }
 });
 
-// node_modules/lodash/isEmpty.js
+// artifacts/api-server/node_modules/lodash/isEmpty.js
 var require_isEmpty = __commonJS({
-  "node_modules/lodash/isEmpty.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isEmpty.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseKeys = require_baseKeys();
     var getTag = require_getTag();
     var isArguments = require_isArguments();
@@ -92144,9 +93400,10 @@ var require_isEmpty = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/entries.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/entries.js
 var require_entries = __commonJS({
-  "node_modules/cloudinary/lib/utils/entries.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/entries.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = Object.entries ? Object.entries : function(obj) {
       let ownProps = Object.keys(obj), i = ownProps.length, resArray = new Array(i);
       while (i--) {
@@ -92157,9 +93414,10 @@ var require_entries = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/config.js
+// artifacts/api-server/node_modules/cloudinary/lib/config.js
 var require_config = __commonJS({
-  "node_modules/cloudinary/lib/config.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/config.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var extend = require_extend();
     var isObject = require_isObject();
     var isString = require_isString();
@@ -92186,21 +93444,21 @@ var require_config = __commonJS({
     }
     function parseCloudinaryConfigFromEnvURL(ENV_STR) {
       let conf = {};
-      const uri2 = new URL2(ENV_STR);
-      const auth = uri2.username && uri2.password ? `${uri2.username}:${uri2.password}` : uri2.username || null;
-      if (uri2.protocol === "cloudinary:") {
+      const uri = new URL2(ENV_STR);
+      const auth = uri.username && uri.password ? `${uri.username}:${uri.password}` : uri.username || null;
+      if (uri.protocol === "cloudinary:") {
         conf = Object.assign({}, conf, {
-          cloud_name: uri2.hostname,
-          api_key: uri2.username || auth && auth.split(":")[0],
-          api_secret: uri2.password || auth && auth.split(":")[1],
-          private_cdn: uri2.pathname != null && uri2.pathname !== "" && uri2.pathname !== "/",
-          secure_distribution: uri2.pathname && uri2.pathname !== "/" ? uri2.pathname.substring(1) : void 0
+          cloud_name: uri.hostname,
+          api_key: uri.username || auth && auth.split(":")[0],
+          api_secret: uri.password || auth && auth.split(":")[1],
+          private_cdn: uri.pathname != null && uri.pathname !== "" && uri.pathname !== "/",
+          secure_distribution: uri.pathname && uri.pathname !== "/" ? uri.pathname.substring(1) : void 0
         });
-      } else if (uri2.protocol === "account:") {
+      } else if (uri.protocol === "account:") {
         conf = Object.assign({}, conf, {
-          account_id: uri2.hostname,
-          provisioning_api_key: uri2.username || auth && auth.split(":")[0],
-          provisioning_api_secret: uri2.password || auth && auth.split(":")[1]
+          account_id: uri.hostname,
+          provisioning_api_key: uri.username || auth && auth.split(":")[0],
+          provisioning_api_secret: uri.password || auth && auth.split(":")[1]
         });
       }
       return conf;
@@ -92262,9 +93520,10 @@ var require_config = __commonJS({
   }
 });
 
-// node_modules/lodash/compact.js
+// artifacts/api-server/node_modules/lodash/compact.js
 var require_compact = __commonJS({
-  "node_modules/lodash/compact.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/compact.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function compact(array) {
       var index = -1, length = array == null ? 0 : array.length, resIndex = 0, result = [];
       while (++index < length) {
@@ -92279,9 +93538,10 @@ var require_compact = __commonJS({
   }
 });
 
-// node_modules/lodash/head.js
+// artifacts/api-server/node_modules/lodash/head.js
 var require_head = __commonJS({
-  "node_modules/lodash/head.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/head.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function head(array) {
       return array && array.length ? array[0] : void 0;
     }
@@ -92289,25 +93549,28 @@ var require_head = __commonJS({
   }
 });
 
-// node_modules/lodash/first.js
+// artifacts/api-server/node_modules/lodash/first.js
 var require_first = __commonJS({
-  "node_modules/lodash/first.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/first.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_head();
   }
 });
 
-// node_modules/lodash/_getPrototype.js
+// artifacts/api-server/node_modules/lodash/_getPrototype.js
 var require_getPrototype = __commonJS({
-  "node_modules/lodash/_getPrototype.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_getPrototype.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var overArg = require_overArg();
     var getPrototype = overArg(Object.getPrototypeOf, Object);
     module.exports = getPrototype;
   }
 });
 
-// node_modules/lodash/isPlainObject.js
+// artifacts/api-server/node_modules/lodash/isPlainObject.js
 var require_isPlainObject = __commonJS({
-  "node_modules/lodash/isPlainObject.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isPlainObject.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetTag = require_baseGetTag();
     var getPrototype = require_getPrototype();
     var isObjectLike = require_isObjectLike();
@@ -92332,9 +93595,10 @@ var require_isPlainObject = __commonJS({
   }
 });
 
-// node_modules/lodash/last.js
+// artifacts/api-server/node_modules/lodash/last.js
 var require_last = __commonJS({
-  "node_modules/lodash/last.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/last.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function last(array) {
       var length = array == null ? 0 : array.length;
       return length ? array[length - 1] : void 0;
@@ -92343,9 +93607,10 @@ var require_last = __commonJS({
   }
 });
 
-// node_modules/lodash/_arrayMap.js
+// artifacts/api-server/node_modules/lodash/_arrayMap.js
 var require_arrayMap = __commonJS({
-  "node_modules/lodash/_arrayMap.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_arrayMap.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function arrayMap(array, iteratee) {
       var index = -1, length = array == null ? 0 : array.length, result = Array(length);
       while (++index < length) {
@@ -92357,9 +93622,10 @@ var require_arrayMap = __commonJS({
   }
 });
 
-// node_modules/lodash/_listCacheClear.js
+// artifacts/api-server/node_modules/lodash/_listCacheClear.js
 var require_listCacheClear = __commonJS({
-  "node_modules/lodash/_listCacheClear.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_listCacheClear.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function listCacheClear() {
       this.__data__ = [];
       this.size = 0;
@@ -92368,9 +93634,10 @@ var require_listCacheClear = __commonJS({
   }
 });
 
-// node_modules/lodash/_assocIndexOf.js
+// artifacts/api-server/node_modules/lodash/_assocIndexOf.js
 var require_assocIndexOf = __commonJS({
-  "node_modules/lodash/_assocIndexOf.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_assocIndexOf.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var eq = require_eq();
     function assocIndexOf(array, key) {
       var length = array.length;
@@ -92385,9 +93652,10 @@ var require_assocIndexOf = __commonJS({
   }
 });
 
-// node_modules/lodash/_listCacheDelete.js
+// artifacts/api-server/node_modules/lodash/_listCacheDelete.js
 var require_listCacheDelete = __commonJS({
-  "node_modules/lodash/_listCacheDelete.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_listCacheDelete.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var assocIndexOf = require_assocIndexOf();
     var arrayProto = Array.prototype;
     var splice = arrayProto.splice;
@@ -92409,9 +93677,10 @@ var require_listCacheDelete = __commonJS({
   }
 });
 
-// node_modules/lodash/_listCacheGet.js
+// artifacts/api-server/node_modules/lodash/_listCacheGet.js
 var require_listCacheGet = __commonJS({
-  "node_modules/lodash/_listCacheGet.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_listCacheGet.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var assocIndexOf = require_assocIndexOf();
     function listCacheGet(key) {
       var data = this.__data__, index = assocIndexOf(data, key);
@@ -92421,9 +93690,10 @@ var require_listCacheGet = __commonJS({
   }
 });
 
-// node_modules/lodash/_listCacheHas.js
+// artifacts/api-server/node_modules/lodash/_listCacheHas.js
 var require_listCacheHas = __commonJS({
-  "node_modules/lodash/_listCacheHas.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_listCacheHas.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var assocIndexOf = require_assocIndexOf();
     function listCacheHas(key) {
       return assocIndexOf(this.__data__, key) > -1;
@@ -92432,9 +93702,10 @@ var require_listCacheHas = __commonJS({
   }
 });
 
-// node_modules/lodash/_listCacheSet.js
+// artifacts/api-server/node_modules/lodash/_listCacheSet.js
 var require_listCacheSet = __commonJS({
-  "node_modules/lodash/_listCacheSet.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_listCacheSet.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var assocIndexOf = require_assocIndexOf();
     function listCacheSet(key, value) {
       var data = this.__data__, index = assocIndexOf(data, key);
@@ -92450,9 +93721,10 @@ var require_listCacheSet = __commonJS({
   }
 });
 
-// node_modules/lodash/_ListCache.js
+// artifacts/api-server/node_modules/lodash/_ListCache.js
 var require_ListCache = __commonJS({
-  "node_modules/lodash/_ListCache.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_ListCache.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var listCacheClear = require_listCacheClear();
     var listCacheDelete = require_listCacheDelete();
     var listCacheGet = require_listCacheGet();
@@ -92475,9 +93747,10 @@ var require_ListCache = __commonJS({
   }
 });
 
-// node_modules/lodash/_stackClear.js
+// artifacts/api-server/node_modules/lodash/_stackClear.js
 var require_stackClear = __commonJS({
-  "node_modules/lodash/_stackClear.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_stackClear.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var ListCache = require_ListCache();
     function stackClear() {
       this.__data__ = new ListCache();
@@ -92487,9 +93760,10 @@ var require_stackClear = __commonJS({
   }
 });
 
-// node_modules/lodash/_stackDelete.js
+// artifacts/api-server/node_modules/lodash/_stackDelete.js
 var require_stackDelete = __commonJS({
-  "node_modules/lodash/_stackDelete.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_stackDelete.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function stackDelete(key) {
       var data = this.__data__, result = data["delete"](key);
       this.size = data.size;
@@ -92499,9 +93773,10 @@ var require_stackDelete = __commonJS({
   }
 });
 
-// node_modules/lodash/_stackGet.js
+// artifacts/api-server/node_modules/lodash/_stackGet.js
 var require_stackGet = __commonJS({
-  "node_modules/lodash/_stackGet.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_stackGet.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function stackGet(key) {
       return this.__data__.get(key);
     }
@@ -92509,9 +93784,10 @@ var require_stackGet = __commonJS({
   }
 });
 
-// node_modules/lodash/_stackHas.js
+// artifacts/api-server/node_modules/lodash/_stackHas.js
 var require_stackHas = __commonJS({
-  "node_modules/lodash/_stackHas.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_stackHas.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function stackHas(key) {
       return this.__data__.has(key);
     }
@@ -92519,18 +93795,20 @@ var require_stackHas = __commonJS({
   }
 });
 
-// node_modules/lodash/_nativeCreate.js
+// artifacts/api-server/node_modules/lodash/_nativeCreate.js
 var require_nativeCreate = __commonJS({
-  "node_modules/lodash/_nativeCreate.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_nativeCreate.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getNative = require_getNative();
     var nativeCreate = getNative(Object, "create");
     module.exports = nativeCreate;
   }
 });
 
-// node_modules/lodash/_hashClear.js
+// artifacts/api-server/node_modules/lodash/_hashClear.js
 var require_hashClear = __commonJS({
-  "node_modules/lodash/_hashClear.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_hashClear.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var nativeCreate = require_nativeCreate();
     function hashClear() {
       this.__data__ = nativeCreate ? nativeCreate(null) : {};
@@ -92540,9 +93818,10 @@ var require_hashClear = __commonJS({
   }
 });
 
-// node_modules/lodash/_hashDelete.js
+// artifacts/api-server/node_modules/lodash/_hashDelete.js
 var require_hashDelete = __commonJS({
-  "node_modules/lodash/_hashDelete.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_hashDelete.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function hashDelete(key) {
       var result = this.has(key) && delete this.__data__[key];
       this.size -= result ? 1 : 0;
@@ -92552,9 +93831,10 @@ var require_hashDelete = __commonJS({
   }
 });
 
-// node_modules/lodash/_hashGet.js
+// artifacts/api-server/node_modules/lodash/_hashGet.js
 var require_hashGet = __commonJS({
-  "node_modules/lodash/_hashGet.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_hashGet.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var nativeCreate = require_nativeCreate();
     var HASH_UNDEFINED = "__lodash_hash_undefined__";
     var objectProto = Object.prototype;
@@ -92571,9 +93851,10 @@ var require_hashGet = __commonJS({
   }
 });
 
-// node_modules/lodash/_hashHas.js
+// artifacts/api-server/node_modules/lodash/_hashHas.js
 var require_hashHas = __commonJS({
-  "node_modules/lodash/_hashHas.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_hashHas.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var nativeCreate = require_nativeCreate();
     var objectProto = Object.prototype;
     var hasOwnProperty = objectProto.hasOwnProperty;
@@ -92585,9 +93866,10 @@ var require_hashHas = __commonJS({
   }
 });
 
-// node_modules/lodash/_hashSet.js
+// artifacts/api-server/node_modules/lodash/_hashSet.js
 var require_hashSet = __commonJS({
-  "node_modules/lodash/_hashSet.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_hashSet.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var nativeCreate = require_nativeCreate();
     var HASH_UNDEFINED = "__lodash_hash_undefined__";
     function hashSet(key, value) {
@@ -92600,9 +93882,10 @@ var require_hashSet = __commonJS({
   }
 });
 
-// node_modules/lodash/_Hash.js
+// artifacts/api-server/node_modules/lodash/_Hash.js
 var require_Hash = __commonJS({
-  "node_modules/lodash/_Hash.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_Hash.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var hashClear = require_hashClear();
     var hashDelete = require_hashDelete();
     var hashGet = require_hashGet();
@@ -92625,9 +93908,10 @@ var require_Hash = __commonJS({
   }
 });
 
-// node_modules/lodash/_mapCacheClear.js
+// artifacts/api-server/node_modules/lodash/_mapCacheClear.js
 var require_mapCacheClear = __commonJS({
-  "node_modules/lodash/_mapCacheClear.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_mapCacheClear.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Hash = require_Hash();
     var ListCache = require_ListCache();
     var Map2 = require_Map();
@@ -92643,9 +93927,10 @@ var require_mapCacheClear = __commonJS({
   }
 });
 
-// node_modules/lodash/_isKeyable.js
+// artifacts/api-server/node_modules/lodash/_isKeyable.js
 var require_isKeyable = __commonJS({
-  "node_modules/lodash/_isKeyable.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_isKeyable.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function isKeyable(value) {
       var type = typeof value;
       return type == "string" || type == "number" || type == "symbol" || type == "boolean" ? value !== "__proto__" : value === null;
@@ -92654,9 +93939,10 @@ var require_isKeyable = __commonJS({
   }
 });
 
-// node_modules/lodash/_getMapData.js
+// artifacts/api-server/node_modules/lodash/_getMapData.js
 var require_getMapData = __commonJS({
-  "node_modules/lodash/_getMapData.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_getMapData.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isKeyable = require_isKeyable();
     function getMapData(map2, key) {
       var data = map2.__data__;
@@ -92666,9 +93952,10 @@ var require_getMapData = __commonJS({
   }
 });
 
-// node_modules/lodash/_mapCacheDelete.js
+// artifacts/api-server/node_modules/lodash/_mapCacheDelete.js
 var require_mapCacheDelete = __commonJS({
-  "node_modules/lodash/_mapCacheDelete.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_mapCacheDelete.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getMapData = require_getMapData();
     function mapCacheDelete(key) {
       var result = getMapData(this, key)["delete"](key);
@@ -92679,9 +93966,10 @@ var require_mapCacheDelete = __commonJS({
   }
 });
 
-// node_modules/lodash/_mapCacheGet.js
+// artifacts/api-server/node_modules/lodash/_mapCacheGet.js
 var require_mapCacheGet = __commonJS({
-  "node_modules/lodash/_mapCacheGet.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_mapCacheGet.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getMapData = require_getMapData();
     function mapCacheGet(key) {
       return getMapData(this, key).get(key);
@@ -92690,9 +93978,10 @@ var require_mapCacheGet = __commonJS({
   }
 });
 
-// node_modules/lodash/_mapCacheHas.js
+// artifacts/api-server/node_modules/lodash/_mapCacheHas.js
 var require_mapCacheHas = __commonJS({
-  "node_modules/lodash/_mapCacheHas.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_mapCacheHas.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getMapData = require_getMapData();
     function mapCacheHas(key) {
       return getMapData(this, key).has(key);
@@ -92701,9 +93990,10 @@ var require_mapCacheHas = __commonJS({
   }
 });
 
-// node_modules/lodash/_mapCacheSet.js
+// artifacts/api-server/node_modules/lodash/_mapCacheSet.js
 var require_mapCacheSet = __commonJS({
-  "node_modules/lodash/_mapCacheSet.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_mapCacheSet.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getMapData = require_getMapData();
     function mapCacheSet(key, value) {
       var data = getMapData(this, key), size = data.size;
@@ -92715,9 +94005,10 @@ var require_mapCacheSet = __commonJS({
   }
 });
 
-// node_modules/lodash/_MapCache.js
+// artifacts/api-server/node_modules/lodash/_MapCache.js
 var require_MapCache = __commonJS({
-  "node_modules/lodash/_MapCache.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_MapCache.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var mapCacheClear = require_mapCacheClear();
     var mapCacheDelete = require_mapCacheDelete();
     var mapCacheGet = require_mapCacheGet();
@@ -92740,9 +94031,10 @@ var require_MapCache = __commonJS({
   }
 });
 
-// node_modules/lodash/_stackSet.js
+// artifacts/api-server/node_modules/lodash/_stackSet.js
 var require_stackSet = __commonJS({
-  "node_modules/lodash/_stackSet.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_stackSet.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var ListCache = require_ListCache();
     var Map2 = require_Map();
     var MapCache = require_MapCache();
@@ -92766,9 +94058,10 @@ var require_stackSet = __commonJS({
   }
 });
 
-// node_modules/lodash/_Stack.js
+// artifacts/api-server/node_modules/lodash/_Stack.js
 var require_Stack = __commonJS({
-  "node_modules/lodash/_Stack.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_Stack.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var ListCache = require_ListCache();
     var stackClear = require_stackClear();
     var stackDelete = require_stackDelete();
@@ -92788,9 +94081,10 @@ var require_Stack = __commonJS({
   }
 });
 
-// node_modules/lodash/_setCacheAdd.js
+// artifacts/api-server/node_modules/lodash/_setCacheAdd.js
 var require_setCacheAdd = __commonJS({
-  "node_modules/lodash/_setCacheAdd.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_setCacheAdd.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var HASH_UNDEFINED = "__lodash_hash_undefined__";
     function setCacheAdd(value) {
       this.__data__.set(value, HASH_UNDEFINED);
@@ -92800,9 +94094,10 @@ var require_setCacheAdd = __commonJS({
   }
 });
 
-// node_modules/lodash/_setCacheHas.js
+// artifacts/api-server/node_modules/lodash/_setCacheHas.js
 var require_setCacheHas = __commonJS({
-  "node_modules/lodash/_setCacheHas.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_setCacheHas.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function setCacheHas(value) {
       return this.__data__.has(value);
     }
@@ -92810,9 +94105,10 @@ var require_setCacheHas = __commonJS({
   }
 });
 
-// node_modules/lodash/_SetCache.js
+// artifacts/api-server/node_modules/lodash/_SetCache.js
 var require_SetCache = __commonJS({
-  "node_modules/lodash/_SetCache.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_SetCache.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var MapCache = require_MapCache();
     var setCacheAdd = require_setCacheAdd();
     var setCacheHas = require_setCacheHas();
@@ -92829,9 +94125,10 @@ var require_SetCache = __commonJS({
   }
 });
 
-// node_modules/lodash/_arraySome.js
+// artifacts/api-server/node_modules/lodash/_arraySome.js
 var require_arraySome = __commonJS({
-  "node_modules/lodash/_arraySome.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_arraySome.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function arraySome(array, predicate) {
       var index = -1, length = array == null ? 0 : array.length;
       while (++index < length) {
@@ -92845,9 +94142,10 @@ var require_arraySome = __commonJS({
   }
 });
 
-// node_modules/lodash/_cacheHas.js
+// artifacts/api-server/node_modules/lodash/_cacheHas.js
 var require_cacheHas = __commonJS({
-  "node_modules/lodash/_cacheHas.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_cacheHas.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function cacheHas(cache, key) {
       return cache.has(key);
     }
@@ -92855,9 +94153,10 @@ var require_cacheHas = __commonJS({
   }
 });
 
-// node_modules/lodash/_equalArrays.js
+// artifacts/api-server/node_modules/lodash/_equalArrays.js
 var require_equalArrays = __commonJS({
-  "node_modules/lodash/_equalArrays.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_equalArrays.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SetCache = require_SetCache();
     var arraySome = require_arraySome();
     var cacheHas = require_cacheHas();
@@ -92910,18 +94209,20 @@ var require_equalArrays = __commonJS({
   }
 });
 
-// node_modules/lodash/_Uint8Array.js
+// artifacts/api-server/node_modules/lodash/_Uint8Array.js
 var require_Uint8Array = __commonJS({
-  "node_modules/lodash/_Uint8Array.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_Uint8Array.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var root = require_root();
     var Uint8Array2 = root.Uint8Array;
     module.exports = Uint8Array2;
   }
 });
 
-// node_modules/lodash/_mapToArray.js
+// artifacts/api-server/node_modules/lodash/_mapToArray.js
 var require_mapToArray = __commonJS({
-  "node_modules/lodash/_mapToArray.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_mapToArray.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function mapToArray(map2) {
       var index = -1, result = Array(map2.size);
       map2.forEach(function(value, key) {
@@ -92933,9 +94234,10 @@ var require_mapToArray = __commonJS({
   }
 });
 
-// node_modules/lodash/_setToArray.js
+// artifacts/api-server/node_modules/lodash/_setToArray.js
 var require_setToArray = __commonJS({
-  "node_modules/lodash/_setToArray.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_setToArray.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function setToArray(set) {
       var index = -1, result = Array(set.size);
       set.forEach(function(value) {
@@ -92947,9 +94249,10 @@ var require_setToArray = __commonJS({
   }
 });
 
-// node_modules/lodash/_equalByTag.js
+// artifacts/api-server/node_modules/lodash/_equalByTag.js
 var require_equalByTag = __commonJS({
-  "node_modules/lodash/_equalByTag.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_equalByTag.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Symbol2 = require_Symbol();
     var Uint8Array2 = require_Uint8Array();
     var eq = require_eq();
@@ -93021,9 +94324,10 @@ var require_equalByTag = __commonJS({
   }
 });
 
-// node_modules/lodash/_arrayPush.js
+// artifacts/api-server/node_modules/lodash/_arrayPush.js
 var require_arrayPush = __commonJS({
-  "node_modules/lodash/_arrayPush.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_arrayPush.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function arrayPush(array, values) {
       var index = -1, length = values.length, offset = array.length;
       while (++index < length) {
@@ -93035,9 +94339,10 @@ var require_arrayPush = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseGetAllKeys.js
+// artifacts/api-server/node_modules/lodash/_baseGetAllKeys.js
 var require_baseGetAllKeys = __commonJS({
-  "node_modules/lodash/_baseGetAllKeys.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseGetAllKeys.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayPush = require_arrayPush();
     var isArray = require_isArray();
     function baseGetAllKeys(object, keysFunc, symbolsFunc) {
@@ -93048,9 +94353,10 @@ var require_baseGetAllKeys = __commonJS({
   }
 });
 
-// node_modules/lodash/_arrayFilter.js
+// artifacts/api-server/node_modules/lodash/_arrayFilter.js
 var require_arrayFilter = __commonJS({
-  "node_modules/lodash/_arrayFilter.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_arrayFilter.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function arrayFilter(array, predicate) {
       var index = -1, length = array == null ? 0 : array.length, resIndex = 0, result = [];
       while (++index < length) {
@@ -93065,9 +94371,10 @@ var require_arrayFilter = __commonJS({
   }
 });
 
-// node_modules/lodash/stubArray.js
+// artifacts/api-server/node_modules/lodash/stubArray.js
 var require_stubArray = __commonJS({
-  "node_modules/lodash/stubArray.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/stubArray.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function stubArray() {
       return [];
     }
@@ -93075,9 +94382,10 @@ var require_stubArray = __commonJS({
   }
 });
 
-// node_modules/lodash/_getSymbols.js
+// artifacts/api-server/node_modules/lodash/_getSymbols.js
 var require_getSymbols = __commonJS({
-  "node_modules/lodash/_getSymbols.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_getSymbols.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayFilter = require_arrayFilter();
     var stubArray = require_stubArray();
     var objectProto = Object.prototype;
@@ -93096,9 +94404,10 @@ var require_getSymbols = __commonJS({
   }
 });
 
-// node_modules/lodash/keys.js
+// artifacts/api-server/node_modules/lodash/keys.js
 var require_keys = __commonJS({
-  "node_modules/lodash/keys.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/keys.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayLikeKeys = require_arrayLikeKeys();
     var baseKeys = require_baseKeys();
     var isArrayLike = require_isArrayLike();
@@ -93109,9 +94418,10 @@ var require_keys = __commonJS({
   }
 });
 
-// node_modules/lodash/_getAllKeys.js
+// artifacts/api-server/node_modules/lodash/_getAllKeys.js
 var require_getAllKeys = __commonJS({
-  "node_modules/lodash/_getAllKeys.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_getAllKeys.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetAllKeys = require_baseGetAllKeys();
     var getSymbols = require_getSymbols();
     var keys = require_keys();
@@ -93122,9 +94432,10 @@ var require_getAllKeys = __commonJS({
   }
 });
 
-// node_modules/lodash/_equalObjects.js
+// artifacts/api-server/node_modules/lodash/_equalObjects.js
 var require_equalObjects = __commonJS({
-  "node_modules/lodash/_equalObjects.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_equalObjects.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getAllKeys = require_getAllKeys();
     var COMPARE_PARTIAL_FLAG = 1;
     var objectProto = Object.prototype;
@@ -93176,9 +94487,10 @@ var require_equalObjects = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseIsEqualDeep.js
+// artifacts/api-server/node_modules/lodash/_baseIsEqualDeep.js
 var require_baseIsEqualDeep = __commonJS({
-  "node_modules/lodash/_baseIsEqualDeep.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseIsEqualDeep.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Stack = require_Stack();
     var equalArrays = require_equalArrays();
     var equalByTag = require_equalByTag();
@@ -93227,9 +94539,10 @@ var require_baseIsEqualDeep = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseIsEqual.js
+// artifacts/api-server/node_modules/lodash/_baseIsEqual.js
 var require_baseIsEqual = __commonJS({
-  "node_modules/lodash/_baseIsEqual.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseIsEqual.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsEqualDeep = require_baseIsEqualDeep();
     var isObjectLike = require_isObjectLike();
     function baseIsEqual(value, other, bitmask, customizer, stack) {
@@ -93245,9 +94558,10 @@ var require_baseIsEqual = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseIsMatch.js
+// artifacts/api-server/node_modules/lodash/_baseIsMatch.js
 var require_baseIsMatch = __commonJS({
-  "node_modules/lodash/_baseIsMatch.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseIsMatch.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Stack = require_Stack();
     var baseIsEqual = require_baseIsEqual();
     var COMPARE_PARTIAL_FLAG = 1;
@@ -93287,9 +94601,10 @@ var require_baseIsMatch = __commonJS({
   }
 });
 
-// node_modules/lodash/_isStrictComparable.js
+// artifacts/api-server/node_modules/lodash/_isStrictComparable.js
 var require_isStrictComparable = __commonJS({
-  "node_modules/lodash/_isStrictComparable.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_isStrictComparable.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isObject = require_isObject();
     function isStrictComparable(value) {
       return value === value && !isObject(value);
@@ -93298,9 +94613,10 @@ var require_isStrictComparable = __commonJS({
   }
 });
 
-// node_modules/lodash/_getMatchData.js
+// artifacts/api-server/node_modules/lodash/_getMatchData.js
 var require_getMatchData = __commonJS({
-  "node_modules/lodash/_getMatchData.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_getMatchData.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isStrictComparable = require_isStrictComparable();
     var keys = require_keys();
     function getMatchData(object) {
@@ -93315,9 +94631,10 @@ var require_getMatchData = __commonJS({
   }
 });
 
-// node_modules/lodash/_matchesStrictComparable.js
+// artifacts/api-server/node_modules/lodash/_matchesStrictComparable.js
 var require_matchesStrictComparable = __commonJS({
-  "node_modules/lodash/_matchesStrictComparable.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_matchesStrictComparable.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function matchesStrictComparable(key, srcValue) {
       return function(object) {
         if (object == null) {
@@ -93330,9 +94647,10 @@ var require_matchesStrictComparable = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseMatches.js
+// artifacts/api-server/node_modules/lodash/_baseMatches.js
 var require_baseMatches = __commonJS({
-  "node_modules/lodash/_baseMatches.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseMatches.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsMatch = require_baseIsMatch();
     var getMatchData = require_getMatchData();
     var matchesStrictComparable = require_matchesStrictComparable();
@@ -93349,9 +94667,10 @@ var require_baseMatches = __commonJS({
   }
 });
 
-// node_modules/lodash/isSymbol.js
+// artifacts/api-server/node_modules/lodash/isSymbol.js
 var require_isSymbol = __commonJS({
-  "node_modules/lodash/isSymbol.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isSymbol.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetTag = require_baseGetTag();
     var isObjectLike = require_isObjectLike();
     var symbolTag = "[object Symbol]";
@@ -93362,9 +94681,10 @@ var require_isSymbol = __commonJS({
   }
 });
 
-// node_modules/lodash/_isKey.js
+// artifacts/api-server/node_modules/lodash/_isKey.js
 var require_isKey = __commonJS({
-  "node_modules/lodash/_isKey.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_isKey.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isArray = require_isArray();
     var isSymbol = require_isSymbol();
     var reIsDeepProp = /\.|\[(?:[^[\]]*|(["'])(?:(?!\1)[^\\]|\\.)*?\1)\]/;
@@ -93383,9 +94703,10 @@ var require_isKey = __commonJS({
   }
 });
 
-// node_modules/lodash/memoize.js
+// artifacts/api-server/node_modules/lodash/memoize.js
 var require_memoize = __commonJS({
-  "node_modules/lodash/memoize.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/memoize.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var MapCache = require_MapCache();
     var FUNC_ERROR_TEXT = "Expected a function";
     function memoize(func, resolver) {
@@ -93409,9 +94730,10 @@ var require_memoize = __commonJS({
   }
 });
 
-// node_modules/lodash/_memoizeCapped.js
+// artifacts/api-server/node_modules/lodash/_memoizeCapped.js
 var require_memoizeCapped = __commonJS({
-  "node_modules/lodash/_memoizeCapped.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_memoizeCapped.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var memoize = require_memoize();
     var MAX_MEMOIZE_SIZE = 500;
     function memoizeCapped(func) {
@@ -93428,9 +94750,10 @@ var require_memoizeCapped = __commonJS({
   }
 });
 
-// node_modules/lodash/_stringToPath.js
+// artifacts/api-server/node_modules/lodash/_stringToPath.js
 var require_stringToPath = __commonJS({
-  "node_modules/lodash/_stringToPath.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_stringToPath.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var memoizeCapped = require_memoizeCapped();
     var rePropName = /[^.[\]]+|\[(?:(-?\d+(?:\.\d+)?)|(["'])((?:(?!\2)[^\\]|\\.)*?)\2)\]|(?=(?:\.|\[\])(?:\.|\[\]|$))/g;
     var reEscapeChar = /\\(\\)?/g;
@@ -93448,9 +94771,10 @@ var require_stringToPath = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseToString.js
+// artifacts/api-server/node_modules/lodash/_baseToString.js
 var require_baseToString = __commonJS({
-  "node_modules/lodash/_baseToString.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseToString.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Symbol2 = require_Symbol();
     var arrayMap = require_arrayMap();
     var isArray = require_isArray();
@@ -93475,9 +94799,10 @@ var require_baseToString = __commonJS({
   }
 });
 
-// node_modules/lodash/toString.js
+// artifacts/api-server/node_modules/lodash/toString.js
 var require_toString = __commonJS({
-  "node_modules/lodash/toString.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/toString.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseToString = require_baseToString();
     function toString(value) {
       return value == null ? "" : baseToString(value);
@@ -93486,9 +94811,10 @@ var require_toString = __commonJS({
   }
 });
 
-// node_modules/lodash/_castPath.js
+// artifacts/api-server/node_modules/lodash/_castPath.js
 var require_castPath = __commonJS({
-  "node_modules/lodash/_castPath.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_castPath.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isArray = require_isArray();
     var isKey = require_isKey();
     var stringToPath = require_stringToPath();
@@ -93503,9 +94829,10 @@ var require_castPath = __commonJS({
   }
 });
 
-// node_modules/lodash/_toKey.js
+// artifacts/api-server/node_modules/lodash/_toKey.js
 var require_toKey = __commonJS({
-  "node_modules/lodash/_toKey.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_toKey.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isSymbol = require_isSymbol();
     var INFINITY = 1 / 0;
     function toKey(value) {
@@ -93519,9 +94846,10 @@ var require_toKey = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseGet.js
+// artifacts/api-server/node_modules/lodash/_baseGet.js
 var require_baseGet = __commonJS({
-  "node_modules/lodash/_baseGet.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseGet.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var castPath = require_castPath();
     var toKey = require_toKey();
     function baseGet(object, path4) {
@@ -93536,9 +94864,10 @@ var require_baseGet = __commonJS({
   }
 });
 
-// node_modules/lodash/get.js
+// artifacts/api-server/node_modules/lodash/get.js
 var require_get2 = __commonJS({
-  "node_modules/lodash/get.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/get.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGet = require_baseGet();
     function get(object, path4, defaultValue) {
       var result = object == null ? void 0 : baseGet(object, path4);
@@ -93548,9 +94877,10 @@ var require_get2 = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseHasIn.js
+// artifacts/api-server/node_modules/lodash/_baseHasIn.js
 var require_baseHasIn = __commonJS({
-  "node_modules/lodash/_baseHasIn.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseHasIn.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function baseHasIn(object, key) {
       return object != null && key in Object(object);
     }
@@ -93558,9 +94888,10 @@ var require_baseHasIn = __commonJS({
   }
 });
 
-// node_modules/lodash/_hasPath.js
+// artifacts/api-server/node_modules/lodash/_hasPath.js
 var require_hasPath = __commonJS({
-  "node_modules/lodash/_hasPath.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_hasPath.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var castPath = require_castPath();
     var isArguments = require_isArguments();
     var isArray = require_isArray();
@@ -93587,9 +94918,10 @@ var require_hasPath = __commonJS({
   }
 });
 
-// node_modules/lodash/hasIn.js
+// artifacts/api-server/node_modules/lodash/hasIn.js
 var require_hasIn = __commonJS({
-  "node_modules/lodash/hasIn.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/hasIn.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseHasIn = require_baseHasIn();
     var hasPath = require_hasPath();
     function hasIn(object, path4) {
@@ -93599,9 +94931,10 @@ var require_hasIn = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseMatchesProperty.js
+// artifacts/api-server/node_modules/lodash/_baseMatchesProperty.js
 var require_baseMatchesProperty = __commonJS({
-  "node_modules/lodash/_baseMatchesProperty.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseMatchesProperty.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsEqual = require_baseIsEqual();
     var get = require_get2();
     var hasIn = require_hasIn();
@@ -93624,9 +94957,10 @@ var require_baseMatchesProperty = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseProperty.js
+// artifacts/api-server/node_modules/lodash/_baseProperty.js
 var require_baseProperty = __commonJS({
-  "node_modules/lodash/_baseProperty.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseProperty.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function baseProperty(key) {
       return function(object) {
         return object == null ? void 0 : object[key];
@@ -93636,9 +94970,10 @@ var require_baseProperty = __commonJS({
   }
 });
 
-// node_modules/lodash/_basePropertyDeep.js
+// artifacts/api-server/node_modules/lodash/_basePropertyDeep.js
 var require_basePropertyDeep = __commonJS({
-  "node_modules/lodash/_basePropertyDeep.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_basePropertyDeep.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGet = require_baseGet();
     function basePropertyDeep(path4) {
       return function(object) {
@@ -93649,9 +94984,10 @@ var require_basePropertyDeep = __commonJS({
   }
 });
 
-// node_modules/lodash/property.js
+// artifacts/api-server/node_modules/lodash/property.js
 var require_property = __commonJS({
-  "node_modules/lodash/property.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/property.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseProperty = require_baseProperty();
     var basePropertyDeep = require_basePropertyDeep();
     var isKey = require_isKey();
@@ -93663,9 +94999,10 @@ var require_property = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseIteratee.js
+// artifacts/api-server/node_modules/lodash/_baseIteratee.js
 var require_baseIteratee = __commonJS({
-  "node_modules/lodash/_baseIteratee.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseIteratee.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseMatches = require_baseMatches();
     var baseMatchesProperty = require_baseMatchesProperty();
     var identity = require_identity();
@@ -93687,9 +95024,10 @@ var require_baseIteratee = __commonJS({
   }
 });
 
-// node_modules/lodash/_createBaseFor.js
+// artifacts/api-server/node_modules/lodash/_createBaseFor.js
 var require_createBaseFor = __commonJS({
-  "node_modules/lodash/_createBaseFor.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_createBaseFor.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function createBaseFor(fromRight) {
       return function(object, iteratee, keysFunc) {
         var index = -1, iterable = Object(object), props = keysFunc(object), length = props.length;
@@ -93706,18 +95044,20 @@ var require_createBaseFor = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseFor.js
+// artifacts/api-server/node_modules/lodash/_baseFor.js
 var require_baseFor = __commonJS({
-  "node_modules/lodash/_baseFor.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseFor.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var createBaseFor = require_createBaseFor();
     var baseFor = createBaseFor();
     module.exports = baseFor;
   }
 });
 
-// node_modules/lodash/_baseForOwn.js
+// artifacts/api-server/node_modules/lodash/_baseForOwn.js
 var require_baseForOwn = __commonJS({
-  "node_modules/lodash/_baseForOwn.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseForOwn.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseFor = require_baseFor();
     var keys = require_keys();
     function baseForOwn(object, iteratee) {
@@ -93727,34 +95067,36 @@ var require_baseForOwn = __commonJS({
   }
 });
 
-// node_modules/lodash/_createBaseEach.js
+// artifacts/api-server/node_modules/lodash/_createBaseEach.js
 var require_createBaseEach = __commonJS({
-  "node_modules/lodash/_createBaseEach.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_createBaseEach.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isArrayLike = require_isArrayLike();
     function createBaseEach(eachFunc, fromRight) {
-      return function(collection6, iteratee) {
-        if (collection6 == null) {
-          return collection6;
+      return function(collection, iteratee) {
+        if (collection == null) {
+          return collection;
         }
-        if (!isArrayLike(collection6)) {
-          return eachFunc(collection6, iteratee);
+        if (!isArrayLike(collection)) {
+          return eachFunc(collection, iteratee);
         }
-        var length = collection6.length, index = fromRight ? length : -1, iterable = Object(collection6);
+        var length = collection.length, index = fromRight ? length : -1, iterable = Object(collection);
         while (fromRight ? index-- : ++index < length) {
           if (iteratee(iterable[index], index, iterable) === false) {
             break;
           }
         }
-        return collection6;
+        return collection;
       };
     }
     module.exports = createBaseEach;
   }
 });
 
-// node_modules/lodash/_baseEach.js
+// artifacts/api-server/node_modules/lodash/_baseEach.js
 var require_baseEach = __commonJS({
-  "node_modules/lodash/_baseEach.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseEach.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseForOwn = require_baseForOwn();
     var createBaseEach = require_createBaseEach();
     var baseEach = createBaseEach(baseForOwn);
@@ -93762,15 +95104,16 @@ var require_baseEach = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseMap.js
+// artifacts/api-server/node_modules/lodash/_baseMap.js
 var require_baseMap = __commonJS({
-  "node_modules/lodash/_baseMap.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseMap.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseEach = require_baseEach();
     var isArrayLike = require_isArrayLike();
-    function baseMap(collection6, iteratee) {
-      var index = -1, result = isArrayLike(collection6) ? Array(collection6.length) : [];
-      baseEach(collection6, function(value, key, collection7) {
-        result[++index] = iteratee(value, key, collection7);
+    function baseMap(collection, iteratee) {
+      var index = -1, result = isArrayLike(collection) ? Array(collection.length) : [];
+      baseEach(collection, function(value, key, collection2) {
+        result[++index] = iteratee(value, key, collection2);
       });
       return result;
     }
@@ -93778,24 +95121,26 @@ var require_baseMap = __commonJS({
   }
 });
 
-// node_modules/lodash/map.js
+// artifacts/api-server/node_modules/lodash/map.js
 var require_map = __commonJS({
-  "node_modules/lodash/map.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/map.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayMap = require_arrayMap();
     var baseIteratee = require_baseIteratee();
     var baseMap = require_baseMap();
     var isArray = require_isArray();
-    function map2(collection6, iteratee) {
-      var func = isArray(collection6) ? arrayMap : baseMap;
-      return func(collection6, baseIteratee(iteratee, 3));
+    function map2(collection, iteratee) {
+      var func = isArray(collection) ? arrayMap : baseMap;
+      return func(collection, baseIteratee(iteratee, 3));
     }
     module.exports = map2;
   }
 });
 
-// node_modules/lodash/_baseSlice.js
+// artifacts/api-server/node_modules/lodash/_baseSlice.js
 var require_baseSlice = __commonJS({
-  "node_modules/lodash/_baseSlice.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseSlice.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function baseSlice(array, start, end) {
       var index = -1, length = array.length;
       if (start < 0) {
@@ -93817,9 +95162,10 @@ var require_baseSlice = __commonJS({
   }
 });
 
-// node_modules/lodash/_trimmedEndIndex.js
+// artifacts/api-server/node_modules/lodash/_trimmedEndIndex.js
 var require_trimmedEndIndex = __commonJS({
-  "node_modules/lodash/_trimmedEndIndex.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_trimmedEndIndex.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var reWhitespace = /\s/;
     function trimmedEndIndex(string) {
       var index = string.length;
@@ -93831,9 +95177,10 @@ var require_trimmedEndIndex = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseTrim.js
+// artifacts/api-server/node_modules/lodash/_baseTrim.js
 var require_baseTrim = __commonJS({
-  "node_modules/lodash/_baseTrim.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseTrim.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var trimmedEndIndex = require_trimmedEndIndex();
     var reTrimStart = /^\s+/;
     function baseTrim(string) {
@@ -93843,9 +95190,10 @@ var require_baseTrim = __commonJS({
   }
 });
 
-// node_modules/lodash/toNumber.js
+// artifacts/api-server/node_modules/lodash/toNumber.js
 var require_toNumber = __commonJS({
-  "node_modules/lodash/toNumber.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/toNumber.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseTrim = require_baseTrim();
     var isObject = require_isObject();
     var isSymbol = require_isSymbol();
@@ -93876,9 +95224,10 @@ var require_toNumber = __commonJS({
   }
 });
 
-// node_modules/lodash/toFinite.js
+// artifacts/api-server/node_modules/lodash/toFinite.js
 var require_toFinite = __commonJS({
-  "node_modules/lodash/toFinite.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/toFinite.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var toNumber = require_toNumber();
     var INFINITY = 1 / 0;
     var MAX_INTEGER = 17976931348623157e292;
@@ -93897,9 +95246,10 @@ var require_toFinite = __commonJS({
   }
 });
 
-// node_modules/lodash/toInteger.js
+// artifacts/api-server/node_modules/lodash/toInteger.js
 var require_toInteger = __commonJS({
-  "node_modules/lodash/toInteger.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/toInteger.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var toFinite = require_toFinite();
     function toInteger(value) {
       var result = toFinite(value), remainder = result % 1;
@@ -93909,9 +95259,10 @@ var require_toInteger = __commonJS({
   }
 });
 
-// node_modules/lodash/take.js
+// artifacts/api-server/node_modules/lodash/take.js
 var require_take = __commonJS({
-  "node_modules/lodash/take.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/take.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseSlice = require_baseSlice();
     var toInteger = require_toInteger();
     function take(array, n, guard) {
@@ -93925,9 +95276,10 @@ var require_take = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseAt.js
+// artifacts/api-server/node_modules/lodash/_baseAt.js
 var require_baseAt = __commonJS({
-  "node_modules/lodash/_baseAt.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseAt.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var get = require_get2();
     function baseAt(object, paths) {
       var index = -1, length = paths.length, result = Array(length), skip = object == null;
@@ -93940,9 +95292,10 @@ var require_baseAt = __commonJS({
   }
 });
 
-// node_modules/lodash/_isFlattenable.js
+// artifacts/api-server/node_modules/lodash/_isFlattenable.js
 var require_isFlattenable = __commonJS({
-  "node_modules/lodash/_isFlattenable.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_isFlattenable.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Symbol2 = require_Symbol();
     var isArguments = require_isArguments();
     var isArray = require_isArray();
@@ -93954,9 +95307,10 @@ var require_isFlattenable = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseFlatten.js
+// artifacts/api-server/node_modules/lodash/_baseFlatten.js
 var require_baseFlatten = __commonJS({
-  "node_modules/lodash/_baseFlatten.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseFlatten.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayPush = require_arrayPush();
     var isFlattenable = require_isFlattenable();
     function baseFlatten(array, depth, predicate, isStrict, result) {
@@ -93981,9 +95335,10 @@ var require_baseFlatten = __commonJS({
   }
 });
 
-// node_modules/lodash/flatten.js
+// artifacts/api-server/node_modules/lodash/flatten.js
 var require_flatten = __commonJS({
-  "node_modules/lodash/flatten.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/flatten.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseFlatten = require_baseFlatten();
     function flatten(array) {
       var length = array == null ? 0 : array.length;
@@ -93993,9 +95348,10 @@ var require_flatten = __commonJS({
   }
 });
 
-// node_modules/lodash/_flatRest.js
+// artifacts/api-server/node_modules/lodash/_flatRest.js
 var require_flatRest = __commonJS({
-  "node_modules/lodash/_flatRest.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_flatRest.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var flatten = require_flatten();
     var overRest = require_overRest();
     var setToString = require_setToString();
@@ -94006,9 +95362,10 @@ var require_flatRest = __commonJS({
   }
 });
 
-// node_modules/lodash/at.js
+// artifacts/api-server/node_modules/lodash/at.js
 var require_at = __commonJS({
-  "node_modules/lodash/at.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/at.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseAt = require_baseAt();
     var flatRest = require_flatRest();
     var at = flatRest(baseAt);
@@ -94016,9 +95373,10 @@ var require_at = __commonJS({
   }
 });
 
-// node_modules/lodash/_arrayEach.js
+// artifacts/api-server/node_modules/lodash/_arrayEach.js
 var require_arrayEach = __commonJS({
-  "node_modules/lodash/_arrayEach.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_arrayEach.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function arrayEach(array, iteratee) {
       var index = -1, length = array == null ? 0 : array.length;
       while (++index < length) {
@@ -94032,9 +95390,10 @@ var require_arrayEach = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseAssign.js
+// artifacts/api-server/node_modules/lodash/_baseAssign.js
 var require_baseAssign = __commonJS({
-  "node_modules/lodash/_baseAssign.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseAssign.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var copyObject = require_copyObject();
     var keys = require_keys();
     function baseAssign(object, source) {
@@ -94044,9 +95403,10 @@ var require_baseAssign = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseAssignIn.js
+// artifacts/api-server/node_modules/lodash/_baseAssignIn.js
 var require_baseAssignIn = __commonJS({
-  "node_modules/lodash/_baseAssignIn.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseAssignIn.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var copyObject = require_copyObject();
     var keysIn = require_keysIn();
     function baseAssignIn(object, source) {
@@ -94056,9 +95416,10 @@ var require_baseAssignIn = __commonJS({
   }
 });
 
-// node_modules/lodash/_cloneBuffer.js
+// artifacts/api-server/node_modules/lodash/_cloneBuffer.js
 var require_cloneBuffer = __commonJS({
-  "node_modules/lodash/_cloneBuffer.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_cloneBuffer.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var root = require_root();
     var freeExports = typeof exports == "object" && exports && !exports.nodeType && exports;
     var freeModule = freeExports && typeof module == "object" && module && !module.nodeType && module;
@@ -94077,9 +95438,10 @@ var require_cloneBuffer = __commonJS({
   }
 });
 
-// node_modules/lodash/_copyArray.js
+// artifacts/api-server/node_modules/lodash/_copyArray.js
 var require_copyArray = __commonJS({
-  "node_modules/lodash/_copyArray.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_copyArray.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function copyArray(source, array) {
       var index = -1, length = source.length;
       array || (array = Array(length));
@@ -94092,9 +95454,10 @@ var require_copyArray = __commonJS({
   }
 });
 
-// node_modules/lodash/_copySymbols.js
+// artifacts/api-server/node_modules/lodash/_copySymbols.js
 var require_copySymbols = __commonJS({
-  "node_modules/lodash/_copySymbols.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_copySymbols.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var copyObject = require_copyObject();
     var getSymbols = require_getSymbols();
     function copySymbols(source, object) {
@@ -94104,9 +95467,10 @@ var require_copySymbols = __commonJS({
   }
 });
 
-// node_modules/lodash/_getSymbolsIn.js
+// artifacts/api-server/node_modules/lodash/_getSymbolsIn.js
 var require_getSymbolsIn = __commonJS({
-  "node_modules/lodash/_getSymbolsIn.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_getSymbolsIn.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayPush = require_arrayPush();
     var getPrototype = require_getPrototype();
     var getSymbols = require_getSymbols();
@@ -94124,9 +95488,10 @@ var require_getSymbolsIn = __commonJS({
   }
 });
 
-// node_modules/lodash/_copySymbolsIn.js
+// artifacts/api-server/node_modules/lodash/_copySymbolsIn.js
 var require_copySymbolsIn = __commonJS({
-  "node_modules/lodash/_copySymbolsIn.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_copySymbolsIn.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var copyObject = require_copyObject();
     var getSymbolsIn = require_getSymbolsIn();
     function copySymbolsIn(source, object) {
@@ -94136,9 +95501,10 @@ var require_copySymbolsIn = __commonJS({
   }
 });
 
-// node_modules/lodash/_getAllKeysIn.js
+// artifacts/api-server/node_modules/lodash/_getAllKeysIn.js
 var require_getAllKeysIn = __commonJS({
-  "node_modules/lodash/_getAllKeysIn.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_getAllKeysIn.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetAllKeys = require_baseGetAllKeys();
     var getSymbolsIn = require_getSymbolsIn();
     var keysIn = require_keysIn();
@@ -94149,9 +95515,10 @@ var require_getAllKeysIn = __commonJS({
   }
 });
 
-// node_modules/lodash/_initCloneArray.js
+// artifacts/api-server/node_modules/lodash/_initCloneArray.js
 var require_initCloneArray = __commonJS({
-  "node_modules/lodash/_initCloneArray.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_initCloneArray.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var objectProto = Object.prototype;
     var hasOwnProperty = objectProto.hasOwnProperty;
     function initCloneArray(array) {
@@ -94166,9 +95533,10 @@ var require_initCloneArray = __commonJS({
   }
 });
 
-// node_modules/lodash/_cloneArrayBuffer.js
+// artifacts/api-server/node_modules/lodash/_cloneArrayBuffer.js
 var require_cloneArrayBuffer = __commonJS({
-  "node_modules/lodash/_cloneArrayBuffer.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_cloneArrayBuffer.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Uint8Array2 = require_Uint8Array();
     function cloneArrayBuffer(arrayBuffer) {
       var result = new arrayBuffer.constructor(arrayBuffer.byteLength);
@@ -94179,9 +95547,10 @@ var require_cloneArrayBuffer = __commonJS({
   }
 });
 
-// node_modules/lodash/_cloneDataView.js
+// artifacts/api-server/node_modules/lodash/_cloneDataView.js
 var require_cloneDataView = __commonJS({
-  "node_modules/lodash/_cloneDataView.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_cloneDataView.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var cloneArrayBuffer = require_cloneArrayBuffer();
     function cloneDataView(dataView, isDeep) {
       var buffer = isDeep ? cloneArrayBuffer(dataView.buffer) : dataView.buffer;
@@ -94191,9 +95560,10 @@ var require_cloneDataView = __commonJS({
   }
 });
 
-// node_modules/lodash/_cloneRegExp.js
+// artifacts/api-server/node_modules/lodash/_cloneRegExp.js
 var require_cloneRegExp = __commonJS({
-  "node_modules/lodash/_cloneRegExp.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_cloneRegExp.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var reFlags = /\w*$/;
     function cloneRegExp(regexp) {
       var result = new regexp.constructor(regexp.source, reFlags.exec(regexp));
@@ -94204,9 +95574,10 @@ var require_cloneRegExp = __commonJS({
   }
 });
 
-// node_modules/lodash/_cloneSymbol.js
+// artifacts/api-server/node_modules/lodash/_cloneSymbol.js
 var require_cloneSymbol = __commonJS({
-  "node_modules/lodash/_cloneSymbol.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_cloneSymbol.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Symbol2 = require_Symbol();
     var symbolProto = Symbol2 ? Symbol2.prototype : void 0;
     var symbolValueOf = symbolProto ? symbolProto.valueOf : void 0;
@@ -94217,9 +95588,10 @@ var require_cloneSymbol = __commonJS({
   }
 });
 
-// node_modules/lodash/_cloneTypedArray.js
+// artifacts/api-server/node_modules/lodash/_cloneTypedArray.js
 var require_cloneTypedArray = __commonJS({
-  "node_modules/lodash/_cloneTypedArray.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_cloneTypedArray.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var cloneArrayBuffer = require_cloneArrayBuffer();
     function cloneTypedArray(typedArray, isDeep) {
       var buffer = isDeep ? cloneArrayBuffer(typedArray.buffer) : typedArray.buffer;
@@ -94229,9 +95601,10 @@ var require_cloneTypedArray = __commonJS({
   }
 });
 
-// node_modules/lodash/_initCloneByTag.js
+// artifacts/api-server/node_modules/lodash/_initCloneByTag.js
 var require_initCloneByTag = __commonJS({
-  "node_modules/lodash/_initCloneByTag.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_initCloneByTag.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var cloneArrayBuffer = require_cloneArrayBuffer();
     var cloneDataView = require_cloneDataView();
     var cloneRegExp = require_cloneRegExp();
@@ -94293,9 +95666,10 @@ var require_initCloneByTag = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseCreate.js
+// artifacts/api-server/node_modules/lodash/_baseCreate.js
 var require_baseCreate = __commonJS({
-  "node_modules/lodash/_baseCreate.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseCreate.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isObject = require_isObject();
     var objectCreate = Object.create;
     var baseCreate = /* @__PURE__ */ (function() {
@@ -94318,9 +95692,10 @@ var require_baseCreate = __commonJS({
   }
 });
 
-// node_modules/lodash/_initCloneObject.js
+// artifacts/api-server/node_modules/lodash/_initCloneObject.js
 var require_initCloneObject = __commonJS({
-  "node_modules/lodash/_initCloneObject.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_initCloneObject.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseCreate = require_baseCreate();
     var getPrototype = require_getPrototype();
     var isPrototype = require_isPrototype();
@@ -94331,9 +95706,10 @@ var require_initCloneObject = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseIsMap.js
+// artifacts/api-server/node_modules/lodash/_baseIsMap.js
 var require_baseIsMap = __commonJS({
-  "node_modules/lodash/_baseIsMap.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseIsMap.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getTag = require_getTag();
     var isObjectLike = require_isObjectLike();
     var mapTag = "[object Map]";
@@ -94344,9 +95720,10 @@ var require_baseIsMap = __commonJS({
   }
 });
 
-// node_modules/lodash/isMap.js
+// artifacts/api-server/node_modules/lodash/isMap.js
 var require_isMap = __commonJS({
-  "node_modules/lodash/isMap.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isMap.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsMap = require_baseIsMap();
     var baseUnary = require_baseUnary();
     var nodeUtil = require_nodeUtil();
@@ -94356,9 +95733,10 @@ var require_isMap = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseIsSet.js
+// artifacts/api-server/node_modules/lodash/_baseIsSet.js
 var require_baseIsSet = __commonJS({
-  "node_modules/lodash/_baseIsSet.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseIsSet.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var getTag = require_getTag();
     var isObjectLike = require_isObjectLike();
     var setTag = "[object Set]";
@@ -94369,9 +95747,10 @@ var require_baseIsSet = __commonJS({
   }
 });
 
-// node_modules/lodash/isSet.js
+// artifacts/api-server/node_modules/lodash/isSet.js
 var require_isSet = __commonJS({
-  "node_modules/lodash/isSet.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isSet.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIsSet = require_baseIsSet();
     var baseUnary = require_baseUnary();
     var nodeUtil = require_nodeUtil();
@@ -94381,9 +95760,10 @@ var require_isSet = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseClone.js
+// artifacts/api-server/node_modules/lodash/_baseClone.js
 var require_baseClone = __commonJS({
-  "node_modules/lodash/_baseClone.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseClone.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Stack = require_Stack();
     var arrayEach = require_arrayEach();
     var assignValue = require_assignValue();
@@ -94502,9 +95882,10 @@ var require_baseClone = __commonJS({
   }
 });
 
-// node_modules/lodash/clone.js
+// artifacts/api-server/node_modules/lodash/clone.js
 var require_clone = __commonJS({
-  "node_modules/lodash/clone.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/clone.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseClone = require_baseClone();
     var CLONE_SYMBOLS_FLAG = 4;
     function clone(value) {
@@ -94514,14 +95895,15 @@ var require_clone = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseFilter.js
+// artifacts/api-server/node_modules/lodash/_baseFilter.js
 var require_baseFilter = __commonJS({
-  "node_modules/lodash/_baseFilter.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseFilter.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseEach = require_baseEach();
-    function baseFilter(collection6, predicate) {
+    function baseFilter(collection, predicate) {
       var result = [];
-      baseEach(collection6, function(value, index, collection7) {
-        if (predicate(value, index, collection7)) {
+      baseEach(collection, function(value, index, collection2) {
+        if (predicate(value, index, collection2)) {
           result.push(value);
         }
       });
@@ -94531,24 +95913,26 @@ var require_baseFilter = __commonJS({
   }
 });
 
-// node_modules/lodash/filter.js
+// artifacts/api-server/node_modules/lodash/filter.js
 var require_filter = __commonJS({
-  "node_modules/lodash/filter.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/filter.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayFilter = require_arrayFilter();
     var baseFilter = require_baseFilter();
     var baseIteratee = require_baseIteratee();
     var isArray = require_isArray();
-    function filter(collection6, predicate) {
-      var func = isArray(collection6) ? arrayFilter : baseFilter;
-      return func(collection6, baseIteratee(predicate, 3));
+    function filter(collection, predicate) {
+      var func = isArray(collection) ? arrayFilter : baseFilter;
+      return func(collection, baseIteratee(predicate, 3));
     }
     module.exports = filter;
   }
 });
 
-// node_modules/lodash/_baseFindIndex.js
+// artifacts/api-server/node_modules/lodash/_baseFindIndex.js
 var require_baseFindIndex = __commonJS({
-  "node_modules/lodash/_baseFindIndex.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseFindIndex.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function baseFindIndex(array, predicate, fromIndex, fromRight) {
       var length = array.length, index = fromIndex + (fromRight ? 1 : -1);
       while (fromRight ? index-- : ++index < length) {
@@ -94562,9 +95946,10 @@ var require_baseFindIndex = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseIsNaN.js
+// artifacts/api-server/node_modules/lodash/_baseIsNaN.js
 var require_baseIsNaN = __commonJS({
-  "node_modules/lodash/_baseIsNaN.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseIsNaN.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function baseIsNaN(value) {
       return value !== value;
     }
@@ -94572,9 +95957,10 @@ var require_baseIsNaN = __commonJS({
   }
 });
 
-// node_modules/lodash/_strictIndexOf.js
+// artifacts/api-server/node_modules/lodash/_strictIndexOf.js
 var require_strictIndexOf = __commonJS({
-  "node_modules/lodash/_strictIndexOf.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_strictIndexOf.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function strictIndexOf(array, value, fromIndex) {
       var index = fromIndex - 1, length = array.length;
       while (++index < length) {
@@ -94588,9 +95974,10 @@ var require_strictIndexOf = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseIndexOf.js
+// artifacts/api-server/node_modules/lodash/_baseIndexOf.js
 var require_baseIndexOf = __commonJS({
-  "node_modules/lodash/_baseIndexOf.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseIndexOf.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseFindIndex = require_baseFindIndex();
     var baseIsNaN = require_baseIsNaN();
     var strictIndexOf = require_strictIndexOf();
@@ -94601,9 +95988,10 @@ var require_baseIndexOf = __commonJS({
   }
 });
 
-// node_modules/lodash/_baseValues.js
+// artifacts/api-server/node_modules/lodash/_baseValues.js
 var require_baseValues = __commonJS({
-  "node_modules/lodash/_baseValues.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/_baseValues.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var arrayMap = require_arrayMap();
     function baseValues(object, props) {
       return arrayMap(props, function(key) {
@@ -94614,9 +96002,10 @@ var require_baseValues = __commonJS({
   }
 });
 
-// node_modules/lodash/values.js
+// artifacts/api-server/node_modules/lodash/values.js
 var require_values = __commonJS({
-  "node_modules/lodash/values.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/values.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseValues = require_baseValues();
     var keys = require_keys();
     function values(object) {
@@ -94626,31 +96015,33 @@ var require_values = __commonJS({
   }
 });
 
-// node_modules/lodash/includes.js
+// artifacts/api-server/node_modules/lodash/includes.js
 var require_includes = __commonJS({
-  "node_modules/lodash/includes.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/includes.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseIndexOf = require_baseIndexOf();
     var isArrayLike = require_isArrayLike();
     var isString = require_isString();
     var toInteger = require_toInteger();
     var values = require_values();
     var nativeMax = Math.max;
-    function includes(collection6, value, fromIndex, guard) {
-      collection6 = isArrayLike(collection6) ? collection6 : values(collection6);
+    function includes(collection, value, fromIndex, guard) {
+      collection = isArrayLike(collection) ? collection : values(collection);
       fromIndex = fromIndex && !guard ? toInteger(fromIndex) : 0;
-      var length = collection6.length;
+      var length = collection.length;
       if (fromIndex < 0) {
         fromIndex = nativeMax(length + fromIndex, 0);
       }
-      return isString(collection6) ? fromIndex <= length && collection6.indexOf(value, fromIndex) > -1 : !!length && baseIndexOf(collection6, value, fromIndex) > -1;
+      return isString(collection) ? fromIndex <= length && collection.indexOf(value, fromIndex) > -1 : !!length && baseIndexOf(collection, value, fromIndex) > -1;
     }
     module.exports = includes;
   }
 });
 
-// node_modules/lodash/isNumber.js
+// artifacts/api-server/node_modules/lodash/isNumber.js
 var require_isNumber = __commonJS({
-  "node_modules/lodash/isNumber.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash/isNumber.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var baseGetTag = require_baseGetTag();
     var isObjectLike = require_isObjectLike();
     var numberTag = "[object Number]";
@@ -94661,9 +96052,10 @@ var require_isNumber = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/encoding/smart_escape.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/smart_escape.js
 var require_smart_escape = __commonJS({
-  "node_modules/cloudinary/lib/utils/encoding/smart_escape.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/smart_escape.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function smart_escape(string, unsafe = /([^a-zA-Z0-9_.\-\/:]+)/g) {
       return string.replace(unsafe, function(match) {
         return match.split("").map(function(c) {
@@ -94675,9 +96067,10 @@ var require_smart_escape = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/parsing/consumeOption.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/parsing/consumeOption.js
 var require_consumeOption = __commonJS({
-  "node_modules/cloudinary/lib/utils/parsing/consumeOption.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/parsing/consumeOption.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function consumeOption(options, option_name, default_value) {
       let result = options[option_name];
       delete options[option_name];
@@ -94687,9 +96080,10 @@ var require_consumeOption = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/parsing/toArray.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/parsing/toArray.js
 var require_toArray = __commonJS({
-  "node_modules/cloudinary/lib/utils/parsing/toArray.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/parsing/toArray.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isArray = require_isArray();
     function toArray(arg) {
       switch (true) {
@@ -94705,9 +96099,10 @@ var require_toArray = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/encoding/base64Encode.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/base64Encode.js
 var require_base64Encode = __commonJS({
-  "node_modules/cloudinary/lib/utils/encoding/base64Encode.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/base64Encode.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function base64Encode(input) {
       if (!(input instanceof Buffer)) {
         input = Buffer.from(String(input), "binary");
@@ -94718,9 +96113,10 @@ var require_base64Encode = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/encoding/base64EncodeURL.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/base64EncodeURL.js
 var require_base64EncodeURL = __commonJS({
-  "node_modules/cloudinary/lib/utils/encoding/base64EncodeURL.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/base64EncodeURL.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { base64Encode } = require_base64Encode();
     function base64EncodeURL(sourceUrl) {
       try {
@@ -94734,9 +96130,10 @@ var require_base64EncodeURL = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/encoding/encodeDoubleArray.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/encodeDoubleArray.js
 var require_encodeDoubleArray = __commonJS({
-  "node_modules/cloudinary/lib/utils/encoding/encodeDoubleArray.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/encodeDoubleArray.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isArray = require_isArray();
     var toArray = require_toArray();
     function encodeDoubleArray(array) {
@@ -94750,9 +96147,10 @@ var require_encodeDoubleArray = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/auth_token.js
+// artifacts/api-server/node_modules/cloudinary/lib/auth_token.js
 var require_auth_token = __commonJS({
-  "node_modules/cloudinary/lib/auth_token.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/auth_token.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var crypto9 = __require("crypto");
     var smart_escape = require_smart_escape();
     var unsafe = /([ "#%&'/:;<=>?@[\]^`{|}~]+)/g;
@@ -94805,9 +96203,10 @@ var require_auth_token = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/utf8_encode.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/utf8_encode.js
 var require_utf8_encode = __commonJS({
-  "node_modules/cloudinary/lib/utils/utf8_encode.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/utf8_encode.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = function utf8_encode(argString) {
       let c1, enc, n;
       if (argString == null) {
@@ -94847,9 +96246,10 @@ var require_utf8_encode = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/crc32.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/crc32.js
 var require_crc32 = __commonJS({
-  "node_modules/cloudinary/lib/utils/crc32.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/crc32.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var utf8_encode = require_utf8_encode();
     function crc32(str) {
       let crc, i, iTop, table, x, y;
@@ -94877,9 +96277,10 @@ var require_crc32 = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/ensurePresenceOf.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/ensurePresenceOf.js
 var require_ensurePresenceOf = __commonJS({
-  "node_modules/cloudinary/lib/utils/ensurePresenceOf.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/ensurePresenceOf.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function ensurePresenceOf(parameters) {
       let missing = Object.keys(parameters).filter((key) => parameters[key] === void 0);
       if (missing.length) {
@@ -94890,9 +96291,10 @@ var require_ensurePresenceOf = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/ensureOption.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/ensureOption.js
 var require_ensureOption = __commonJS({
-  "node_modules/cloudinary/lib/utils/ensureOption.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/ensureOption.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function defaults(defaultOptions) {
       return function ensureOption(options, name2, defaultValue) {
         let value;
@@ -94913,9 +96315,10 @@ var require_ensureOption = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/isRemoteUrl.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/isRemoteUrl.js
 var require_isRemoteUrl = __commonJS({
-  "node_modules/cloudinary/lib/utils/isRemoteUrl.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/isRemoteUrl.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var isString = require_isString();
     function isRemoteUrl(url) {
       const SUBSTRING_LENGTH = 120;
@@ -94926,9 +96329,10 @@ var require_isRemoteUrl = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/handleFileParameter.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/handleFileParameter.js
 var require_handleFileParameter = __commonJS({
-  "node_modules/cloudinary/lib/utils/handleFileParameter.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/handleFileParameter.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var fs5 = __require("fs");
     var path4 = __require("path");
     var isRemoteUrl = require_isRemoteUrl();
@@ -94948,9 +96352,10 @@ var require_handleFileParameter = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/analytics/getSDKVersions.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/getSDKVersions.js
 var require_getSDKVersions = __commonJS({
-  "node_modules/cloudinary/lib/utils/analytics/getSDKVersions.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/getSDKVersions.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var fs5 = __require("fs");
     var path4 = __require("path");
     var sdkCode = "M";
@@ -94982,9 +96387,10 @@ var require_getSDKVersions = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/analytics/removePatchFromSemver.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/removePatchFromSemver.js
 var require_removePatchFromSemver = __commonJS({
-  "node_modules/cloudinary/lib/utils/analytics/removePatchFromSemver.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/removePatchFromSemver.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = (semVerStr) => {
       let parts = semVerStr.split(".");
       return `${parts[0]}.${parts[1]}`;
@@ -94992,9 +96398,10 @@ var require_removePatchFromSemver = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/analytics/stringPad.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/stringPad.js
 var require_stringPad = __commonJS({
-  "node_modules/cloudinary/lib/utils/analytics/stringPad.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/stringPad.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function repeatStringNumTimes(string, times) {
       let repeatedString = "";
       while (times > 0) {
@@ -95019,9 +96426,10 @@ var require_stringPad = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/analytics/reverseVersion.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/reverseVersion.js
 var require_reverseVersion = __commonJS({
-  "node_modules/cloudinary/lib/utils/analytics/reverseVersion.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/reverseVersion.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var stringPad = require_stringPad();
     module.exports = (semVer) => {
       if (semVer.split(".").length < 2) {
@@ -95034,9 +96442,10 @@ var require_reverseVersion = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/encoding/base64Map.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/base64Map.js
 var require_base64Map = __commonJS({
-  "node_modules/cloudinary/lib/utils/encoding/base64Map.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/encoding/base64Map.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var stringPad = require_stringPad();
     var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
     var num = 0;
@@ -95051,9 +96460,10 @@ var require_base64Map = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/analytics/encodeVersion.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/encodeVersion.js
 var require_encodeVersion = __commonJS({
-  "node_modules/cloudinary/lib/utils/analytics/encodeVersion.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/encodeVersion.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var reverseVersion = require_reverseVersion();
     var stringPad = require_stringPad();
     var base64Map = require_base64Map();
@@ -95076,9 +96486,10 @@ var require_encodeVersion = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/analytics/index.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/index.js
 var require_analytics = __commonJS({
-  "node_modules/cloudinary/lib/utils/analytics/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/analytics/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var removePatchFromSemver = require_removePatchFromSemver();
     var encodeVersion = require_encodeVersion();
     function getSDKAnalyticsSignature(analyticsOptions = {}) {
@@ -95128,9 +96539,9 @@ var require_analytics = __commonJS({
   }
 });
 
-// node_modules/cloudinary/package.json
+// artifacts/api-server/node_modules/cloudinary/package.json
 var require_package2 = __commonJS({
-  "node_modules/cloudinary/package.json"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/package.json"(exports, module) {
     module.exports = {
       author: "Cloudinary <info@cloudinary.com>",
       name: "cloudinary",
@@ -95198,9 +96609,10 @@ var require_package2 = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/consts.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/consts.js
 var require_consts = __commonJS({
-  "node_modules/cloudinary/lib/utils/consts.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/consts.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var DEFAULT_RESPONSIVE_WIDTH_TRANSFORMATION = {
       width: "auto",
       crop: "limit"
@@ -95344,9 +96756,10 @@ var require_consts = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/qPolyfill.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/qPolyfill.js
 var require_qPolyfill = __commonJS({
-  "node_modules/cloudinary/lib/utils/qPolyfill.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/qPolyfill.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var scheduleCompatCallback = typeof setImmediate === "function" ? (fn) => setImmediate(fn) : (fn) => setTimeout(fn, 0);
     function qFinally(onFinally) {
       const handler = typeof onFinally === "function" ? onFinally : () => onFinally;
@@ -95453,9 +96866,10 @@ var require_qPolyfill = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/index.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/index.js
 var require_utils6 = __commonJS({
-  "node_modules/cloudinary/lib/utils/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var crypto9 = __require("crypto");
     var querystring = __require("querystring");
     var { URL: URL2 } = __require("url");
@@ -96332,12 +97746,12 @@ var require_utils6 = __commonJS({
       if (!SUPPORTED_SIGNATURE_ALGORITHMS.includes(signature_algorithm)) {
         throw new Error(`Signature algorithm ${signature_algorithm} is not supported. Supported algorithms: ${SUPPORTED_SIGNATURE_ALGORITHMS.join(", ")}`);
       }
-      const hash = crypto9.createHash(signature_algorithm).update(input).digest();
-      return Buffer.from(hash).toString(encoding);
+      const hash2 = crypto9.createHash(signature_algorithm).update(input).digest();
+      return Buffer.from(hash2).toString(encoding);
     }
-    function clear_blank(hash) {
+    function clear_blank(hash2) {
       let filtered_hash = {};
-      entries(hash).filter(([k, v]) => utils.present(v)).forEach(([k, v]) => {
+      entries(hash2).filter(([k, v]) => utils.present(v)).forEach(([k, v]) => {
         filtered_hash[k] = v.filter ? v.filter((x) => x) : v;
       });
       return filtered_hash;
@@ -96626,8 +98040,8 @@ $.cloudinary.config(${JSON.stringify(params)});
       }
       return params;
     }
-    function hashToParameters(hash) {
-      return entries(hash).reduce((parameters, [key, value]) => {
+    function hashToParameters(hash2) {
+      return entries(hash2).reduce((parameters, [key, value]) => {
         if (isArray(value)) {
           key = key.endsWith("[]") ? key : key + "[]";
           const items = value.map((v) => [key, v]);
@@ -96638,8 +98052,8 @@ $.cloudinary.config(${JSON.stringify(params)});
         return parameters;
       }, []);
     }
-    function hashToQuery(hash) {
-      return hashToParameters(hash).map(([key, value]) => `${querystring.escape(key)}=${querystring.escape(value)}`).join("&");
+    function hashToQuery(hash2) {
+      return hashToParameters(hash2).map(([key, value]) => `${querystring.escape(key)}=${querystring.escape(value)}`).join("&");
     }
     function present(value) {
       return value != null && ("" + value).length > 0;
@@ -96779,9 +98193,10 @@ $.cloudinary.config(${JSON.stringify(params)});
   }
 });
 
-// node_modules/cloudinary/lib/cache.js
+// artifacts/api-server/node_modules/cloudinary/lib/cache.js
 var require_cache = __commonJS({
-  "node_modules/cloudinary/lib/cache.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/cache.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var CACHE = /* @__PURE__ */ Symbol.for("com.cloudinary.cache");
     var CACHE_ADAPTER = /* @__PURE__ */ Symbol.for("com.cloudinary.cacheAdapter");
     var { ensurePresenceOf, generate_transformation_string } = require_utils6();
@@ -96920,9 +98335,10 @@ var require_cache = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/upload_stream.js
+// artifacts/api-server/node_modules/cloudinary/lib/upload_stream.js
 var require_upload_stream = __commonJS({
-  "node_modules/cloudinary/lib/upload_stream.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/upload_stream.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Transform9 = __require("stream").Transform;
     var UploadStream = class extends Transform9 {
       constructor(options) {
@@ -96944,9 +98360,10 @@ var require_upload_stream = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/uploader.js
+// artifacts/api-server/node_modules/cloudinary/lib/uploader.js
 var require_uploader = __commonJS({
-  "node_modules/cloudinary/lib/uploader.js"(exports) {
+  "artifacts/api-server/node_modules/cloudinary/lib/uploader.js"(exports) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var fs5 = __require("fs");
     var {
       extname,
@@ -97514,9 +98931,10 @@ var require_uploader = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/api_client/execute_request.js
+// artifacts/api-server/node_modules/cloudinary/lib/api_client/execute_request.js
 var require_execute_request = __commonJS({
-  "node_modules/cloudinary/lib/api_client/execute_request.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/api_client/execute_request.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var config = require_config();
     var https2 = /^http:/.test(config().upload_prefix) ? __require("http") : __require("https");
     var querystring = __require("querystring");
@@ -97742,17 +99160,18 @@ var require_execute_request = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/api_client/call_api.js
+// artifacts/api-server/node_modules/cloudinary/lib/api_client/call_api.js
 var require_call_api = __commonJS({
-  "node_modules/cloudinary/lib/api_client/call_api.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/api_client/call_api.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var config = require_config();
     var utils = require_utils6();
     var ensureOption = require_ensureOption().defaults(config());
     var execute_request = require_execute_request();
     var { ensurePresenceOf } = utils;
-    function call_api(method, uri2, params, callback, options) {
-      ensurePresenceOf({ method, uri: uri2 });
-      const api_url = utils.base_api_url_v1()(uri2, options);
+    function call_api(method, uri, params, callback, options) {
+      ensurePresenceOf({ method, uri });
+      const api_url = utils.base_api_url_v1()(uri, options);
       let auth = {};
       if (options.oauth_token || config().oauth_token) {
         auth = {
@@ -97770,9 +99189,10 @@ var require_call_api = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/api.js
+// artifacts/api-server/node_modules/cloudinary/lib/api.js
 var require_api = __commonJS({
-  "node_modules/cloudinary/lib/api.js"(exports) {
+  "artifacts/api-server/node_modules/cloudinary/lib/api.js"(exports) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var utils = require_utils6();
     var call_api = require_call_api();
     var {
@@ -97790,105 +99210,105 @@ var require_api = __commonJS({
       return call_api("get", ["ping"], {}, callback, options);
     };
     exports.usage = function usage(callback, options = {}) {
-      const uri2 = ["usage"];
+      const uri = ["usage"];
       if (options.date) {
-        uri2.push(options.date);
+        uri.push(options.date);
       }
-      return call_api("get", uri2, {}, callback, options);
+      return call_api("get", uri, {}, callback, options);
     };
     exports.resource_types = function resource_types(callback, options = {}) {
       return call_api("get", ["resources"], {}, callback, options);
     };
     exports.resources = function resources(callback, options = {}) {
-      let resource_type, type, uri2;
+      let resource_type, type, uri;
       resource_type = options.resource_type || "image";
       type = options.type;
-      uri2 = ["resources", resource_type];
+      uri = ["resources", resource_type];
       if (type != null) {
-        uri2.push(type);
+        uri.push(type);
       }
       if (options.start_at != null && Object.prototype.toString.call(options.start_at) === "[object Date]") {
         options.start_at = options.start_at.toUTCString();
       }
-      return call_api("get", uri2, pickOnlyExistingValues(options, "next_cursor", "max_results", "prefix", "tags", "context", "direction", "moderations", "start_at", "metadata", "fields"), callback, options);
+      return call_api("get", uri, pickOnlyExistingValues(options, "next_cursor", "max_results", "prefix", "tags", "context", "direction", "moderations", "start_at", "metadata", "fields"), callback, options);
     };
     exports.resources_by_tag = function resources_by_tag(tag, callback, options = {}) {
-      let resource_type, uri2;
+      let resource_type, uri;
       resource_type = options.resource_type || "image";
-      uri2 = ["resources", resource_type, "tags", tag];
-      return call_api("get", uri2, pickOnlyExistingValues(options, "next_cursor", "max_results", "tags", "context", "direction", "moderations", "metadata", "fields"), callback, options);
+      uri = ["resources", resource_type, "tags", tag];
+      return call_api("get", uri, pickOnlyExistingValues(options, "next_cursor", "max_results", "tags", "context", "direction", "moderations", "metadata", "fields"), callback, options);
     };
     exports.resources_by_context = function resources_by_context(key, value, callback, options = {}) {
-      let params, resource_type, uri2;
+      let params, resource_type, uri;
       resource_type = options.resource_type || "image";
-      uri2 = ["resources", resource_type, "context"];
+      uri = ["resources", resource_type, "context"];
       params = pickOnlyExistingValues(options, "next_cursor", "max_results", "tags", "context", "direction", "moderations", "metadata", "fields");
       params.key = key;
       if (value != null) {
         params.value = value;
       }
-      return call_api("get", uri2, params, callback, options);
+      return call_api("get", uri, params, callback, options);
     };
     exports.resources_by_moderation = function resources_by_moderation(kind, status, callback, options = {}) {
-      let resource_type, uri2;
+      let resource_type, uri;
       resource_type = options.resource_type || "image";
-      uri2 = ["resources", resource_type, "moderations", kind, status];
-      return call_api("get", uri2, pickOnlyExistingValues(options, "next_cursor", "max_results", "tags", "context", "direction", "moderations", "metadata", "fields"), callback, options);
+      uri = ["resources", resource_type, "moderations", kind, status];
+      return call_api("get", uri, pickOnlyExistingValues(options, "next_cursor", "max_results", "tags", "context", "direction", "moderations", "metadata", "fields"), callback, options);
     };
     exports.resource_by_asset_id = function resource_by_asset_id(asset_id, callback, options = {}) {
-      const uri2 = ["resources", asset_id];
-      return call_api("get", uri2, getResourceParams(options), callback, options);
+      const uri = ["resources", asset_id];
+      return call_api("get", uri, getResourceParams(options), callback, options);
     };
     exports.resources_by_asset_folder = function resources_by_asset_folder(asset_folder, callback, options = {}) {
-      let params, uri2;
-      uri2 = ["resources", "by_asset_folder"];
+      let params, uri;
+      uri = ["resources", "by_asset_folder"];
       params = pickOnlyExistingValues(options, "next_cursor", "max_results", "tags", "context", "moderations", "fields");
       params.asset_folder = asset_folder;
-      return call_api("get", uri2, params, callback, options);
+      return call_api("get", uri, params, callback, options);
     };
     exports.resources_by_asset_ids = function resources_by_asset_ids(asset_ids, callback, options = {}) {
-      let params, uri2;
-      uri2 = ["resources", "by_asset_ids"];
+      let params, uri;
+      uri = ["resources", "by_asset_ids"];
       params = pickOnlyExistingValues(options, "tags", "context", "moderations", "fields");
       params["asset_ids[]"] = asset_ids;
-      return call_api("get", uri2, params, callback, options);
+      return call_api("get", uri, params, callback, options);
     };
     exports.resources_by_ids = function resources_by_ids(public_ids, callback, options = {}) {
-      let params, resource_type, type, uri2;
+      let params, resource_type, type, uri;
       resource_type = options.resource_type || "image";
       type = options.type || "upload";
-      uri2 = ["resources", resource_type, type];
+      uri = ["resources", resource_type, type];
       params = pickOnlyExistingValues(options, "tags", "context", "moderations", "fields");
       params["public_ids[]"] = public_ids;
-      return call_api("get", uri2, params, callback, options);
+      return call_api("get", uri, params, callback, options);
     };
     exports.resource = function resource(public_id, callback, options = {}) {
-      let resource_type, type, uri2;
+      let resource_type, type, uri;
       resource_type = options.resource_type || "image";
       type = options.type || "upload";
-      uri2 = ["resources", resource_type, type, public_id];
-      return call_api("get", uri2, getResourceParams(options), callback, options);
+      uri = ["resources", resource_type, type, public_id];
+      return call_api("get", uri, getResourceParams(options), callback, options);
     };
     exports.restore = function restore(public_ids, callback, options = {}) {
       options.content_type = "json";
-      let resource_type, type, uri2;
+      let resource_type, type, uri;
       resource_type = options.resource_type || "image";
       type = options.type || "upload";
-      uri2 = ["resources", resource_type, type, "restore"];
-      return call_api("post", uri2, {
+      uri = ["resources", resource_type, type, "restore"];
+      return call_api("post", uri, {
         public_ids,
         versions: options.versions
       }, callback, options);
     };
     exports.restore_by_asset_ids = function restore_by_asset_ids(asset_ids, callback, options = {}) {
       options.content_type = "json";
-      let uri2 = ["resources", "restore"];
+      let uri = ["resources", "restore"];
       if (!Array.isArray(asset_ids)) {
         asset_ids = [asset_ids];
       }
       return call_api(
         "post",
-        uri2,
+        uri,
         {
           asset_ids,
           versions: options.versions
@@ -97898,10 +99318,10 @@ var require_api = __commonJS({
       );
     };
     exports.update = function update(public_id, callback, options = {}) {
-      let params, resource_type, type, uri2;
+      let params, resource_type, type, uri;
       resource_type = options.resource_type || "image";
       type = options.type || "upload";
-      uri2 = ["resources", resource_type, type, public_id];
+      uri = ["resources", resource_type, type, public_id];
       params = utils.updateable_resource_params(options);
       if (options.moderation_status != null) {
         params.moderation_status = options.moderation_status;
@@ -97909,44 +99329,44 @@ var require_api = __commonJS({
       if (options.clear_invalid != null) {
         params.clear_invalid = options.clear_invalid;
       }
-      return call_api("post", uri2, params, callback, options);
+      return call_api("post", uri, params, callback, options);
     };
     exports.delete_resources = function delete_resources(public_ids, callback, options = {}) {
-      let resource_type, type, uri2;
+      let resource_type, type, uri;
       resource_type = options.resource_type || "image";
       type = options.type || "upload";
-      uri2 = ["resources", resource_type, type];
-      return call_api("delete", uri2, deleteResourcesParams(options, {
+      uri = ["resources", resource_type, type];
+      return call_api("delete", uri, deleteResourcesParams(options, {
         "public_ids[]": public_ids
       }), callback, options);
     };
     exports.delete_resources_by_asset_ids = function delete_resources_by_asset_ids(asset_ids, callback, options = {}) {
-      let uri2 = ["resources"];
-      return call_api("delete", uri2, deleteResourcesParams(options, {
+      let uri = ["resources"];
+      return call_api("delete", uri, deleteResourcesParams(options, {
         "asset_ids[]": asset_ids
       }), callback, options);
     };
     exports.delete_resources_by_prefix = function delete_resources_by_prefix(prefix, callback, options = {}) {
-      let resource_type, type, uri2;
+      let resource_type, type, uri;
       resource_type = options.resource_type || "image";
       type = options.type || "upload";
-      uri2 = ["resources", resource_type, type];
-      return call_api("delete", uri2, deleteResourcesParams(options, {
+      uri = ["resources", resource_type, type];
+      return call_api("delete", uri, deleteResourcesParams(options, {
         prefix
       }), callback, options);
     };
     exports.delete_resources_by_tag = function delete_resources_by_tag(tag, callback, options = {}) {
-      let resource_type, uri2;
+      let resource_type, uri;
       resource_type = options.resource_type || "image";
-      uri2 = ["resources", resource_type, "tags", tag];
-      return call_api("delete", uri2, deleteResourcesParams(options), callback, options);
+      uri = ["resources", resource_type, "tags", tag];
+      return call_api("delete", uri, deleteResourcesParams(options), callback, options);
     };
     exports.delete_all_resources = function delete_all_resources(callback, options = {}) {
-      let resource_type, type, uri2;
+      let resource_type, type, uri;
       resource_type = options.resource_type || "image";
       type = options.type || "upload";
-      uri2 = ["resources", resource_type, type];
-      return call_api("delete", uri2, deleteResourcesParams(options, {
+      uri = ["resources", resource_type, type];
+      return call_api("delete", uri, deleteResourcesParams(options, {
         all: true
       }), callback, options);
     };
@@ -97994,29 +99414,29 @@ var require_api = __commonJS({
       return call_api("delete", ["resources", "related_assets", assetId], params, callback, options);
     };
     exports.delete_derived_resources = function delete_derived_resources(derived_resource_ids, callback, options = {}) {
-      let uri2;
-      uri2 = ["derived_resources"];
-      return call_api("delete", uri2, {
+      let uri;
+      uri = ["derived_resources"];
+      return call_api("delete", uri, {
         "derived_resource_ids[]": derived_resource_ids
       }, callback, options);
     };
     exports.delete_derived_by_transformation = function delete_derived_by_transformation(public_ids, transformations, callback, options = {}) {
-      let params, resource_type, type, uri2;
+      let params, resource_type, type, uri;
       resource_type = options.resource_type || "image";
       type = options.type || "upload";
-      uri2 = "resources/" + resource_type + "/" + type;
+      uri = "resources/" + resource_type + "/" + type;
       params = extend({
         "public_ids[]": public_ids
       }, pickOnlyExistingValues(options, "invalidate"));
       params.keep_original = true;
       params.transformations = utils.build_eager(transformations);
-      return call_api("delete", uri2, params, callback, options);
+      return call_api("delete", uri, params, callback, options);
     };
     exports.tags = function tags(callback, options = {}) {
-      let resource_type, uri2;
+      let resource_type, uri;
       resource_type = options.resource_type || "image";
-      uri2 = ["tags", resource_type];
-      return call_api("get", uri2, pickOnlyExistingValues(options, "next_cursor", "max_results", "prefix"), callback, options);
+      uri = ["tags", resource_type];
+      return call_api("get", uri, pickOnlyExistingValues(options, "next_cursor", "max_results", "prefix"), callback, options);
     };
     exports.transformations = function transformations(callback, options = {}) {
       const params = pickOnlyExistingValues(options, "next_cursor", "max_results", "named");
@@ -98049,57 +99469,57 @@ var require_api = __commonJS({
       return call_api("get", ["upload_presets"], pickOnlyExistingValues(options, "next_cursor", "max_results"), callback, options);
     };
     exports.upload_preset = function upload_preset(name2, callback, options = {}) {
-      let uri2;
-      uri2 = ["upload_presets", name2];
-      return call_api("get", uri2, {}, callback, options);
+      let uri;
+      uri = ["upload_presets", name2];
+      return call_api("get", uri, {}, callback, options);
     };
     exports.delete_upload_preset = function delete_upload_preset(name2, callback, options = {}) {
-      let uri2;
-      uri2 = ["upload_presets", name2];
-      return call_api("delete", uri2, {}, callback, options);
+      let uri;
+      uri = ["upload_presets", name2];
+      return call_api("delete", uri, {}, callback, options);
     };
     exports.update_upload_preset = function update_upload_preset(name2, callback, options = {}) {
-      let params, uri2;
-      uri2 = ["upload_presets", name2];
+      let params, uri;
+      uri = ["upload_presets", name2];
       params = utils.merge(utils.clear_blank(utils.build_upload_params(options)), pickOnlyExistingValues(options, "unsigned", "disallow_public_id", "live"));
-      return call_api("put", uri2, params, callback, options);
+      return call_api("put", uri, params, callback, options);
     };
     exports.create_upload_preset = function create_upload_preset(callback, options = {}) {
-      let params, uri2;
-      uri2 = ["upload_presets"];
+      let params, uri;
+      uri = ["upload_presets"];
       params = utils.merge(utils.clear_blank(utils.build_upload_params(options)), pickOnlyExistingValues(options, "name", "unsigned", "disallow_public_id", "live"));
-      return call_api("post", uri2, params, callback, options);
+      return call_api("post", uri, params, callback, options);
     };
     exports.root_folders = function root_folders(callback, options = {}) {
-      let uri2, params;
-      uri2 = ["folders"];
+      let uri, params;
+      uri = ["folders"];
       params = pickOnlyExistingValues(options, "next_cursor", "max_results");
-      return call_api("get", uri2, params, callback, options);
+      return call_api("get", uri, params, callback, options);
     };
     exports.sub_folders = function sub_folders(path4, callback, options = {}) {
-      let uri2, params;
-      uri2 = ["folders", path4];
+      let uri, params;
+      uri = ["folders", path4];
       params = pickOnlyExistingValues(options, "next_cursor", "max_results");
-      return call_api("get", uri2, params, callback, options);
+      return call_api("get", uri, params, callback, options);
     };
     exports.create_folder = function create_folder(path4, callback, options = {}) {
-      let uri2;
-      uri2 = ["folders", path4];
-      return call_api("post", uri2, {}, callback, options);
+      let uri;
+      uri = ["folders", path4];
+      return call_api("post", uri, {}, callback, options);
     };
     exports.delete_folder = function delete_folder(path4, callback, options = {}) {
-      let uri2;
-      uri2 = ["folders", path4];
-      return call_api("delete", uri2, {}, callback, options);
+      let uri;
+      uri = ["folders", path4];
+      return call_api("delete", uri, {}, callback, options);
     };
     exports.rename_folder = function rename_folder(old_path, new_path, callback, options = {}) {
-      let uri2;
-      uri2 = ["folders", old_path];
+      let uri;
+      uri = ["folders", old_path];
       let rename_folder_params = {
         to_folder: new_path
       };
       options.content_type = "json";
-      return call_api("put", uri2, rename_folder_params, callback, options);
+      return call_api("put", uri, rename_folder_params, callback, options);
     };
     exports.upload_mappings = function upload_mappings(callback, options = {}) {
       let params;
@@ -98132,15 +99552,15 @@ var require_api = __commonJS({
       return call_api("post", "upload_mappings", params, callback, options);
     };
     function publishResource(byKey, value, callback, options = {}) {
-      let params, resource_type, uri2;
+      let params, resource_type, uri;
       params = pickOnlyExistingValues(options, "type", "invalidate", "overwrite");
       params[byKey] = value;
       resource_type = options.resource_type || "image";
-      uri2 = ["resources", resource_type, "publish_resources"];
+      uri = ["resources", resource_type, "publish_resources"];
       options = extend({
         resource_type
       }, options);
-      return call_api("post", uri2, params, callback, options);
+      return call_api("post", uri, params, callback, options);
     }
     exports.publish_by_prefix = function publish_by_prefix(prefix, callback, options = {}) {
       return publishResource("prefix", prefix, callback, options);
@@ -98283,20 +99703,21 @@ var require_api = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/api_client/call_analysis_api.js
+// artifacts/api-server/node_modules/cloudinary/lib/api_client/call_analysis_api.js
 var require_call_analysis_api = __commonJS({
-  "node_modules/cloudinary/lib/api_client/call_analysis_api.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/api_client/call_analysis_api.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var utils = require_utils6();
     var config = require_config();
     var ensureOption = require_ensureOption().defaults(config());
     var execute_request = require_execute_request();
     var { ensurePresenceOf } = utils;
-    function call_analysis_api(method, uri2, params, callback, options) {
+    function call_analysis_api(method, uri, params, callback, options) {
       ensurePresenceOf({
         method,
-        uri: uri2
+        uri
       });
-      const api_url = utils.base_api_url_v2()(uri2, options);
+      const api_url = utils.base_api_url_v2()(uri, options);
       let auth = {};
       if (options.oauth_token || config().oauth_token) {
         auth = {
@@ -98317,14 +99738,15 @@ var require_call_analysis_api = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/analysis/index.js
+// artifacts/api-server/node_modules/cloudinary/lib/analysis/index.js
 var require_analysis = __commonJS({
-  "node_modules/cloudinary/lib/analysis/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/analysis/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var utils = require_utils6();
     var { call_analysis_api } = require_call_analysis_api();
-    function analyze_uri(uri2, analysis_type, options = {}, callback) {
+    function analyze_uri(uri, analysis_type, options = {}, callback) {
       const params = {
-        uri: uri2,
+        uri,
         analysis_type
       };
       if (analysis_type === "custom") {
@@ -98347,19 +99769,20 @@ var require_analysis = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/api_client/call_account_api.js
+// artifacts/api-server/node_modules/cloudinary/lib/api_client/call_account_api.js
 var require_call_account_api = __commonJS({
-  "node_modules/cloudinary/lib/api_client/call_account_api.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/api_client/call_account_api.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var config = require_config();
     var utils = require_utils6();
     var ensureOption = require_ensureOption().defaults(config());
     var execute_request = require_execute_request();
     var { ensurePresenceOf } = utils;
-    function call_account_api(method, uri2, params, callback, options) {
-      ensurePresenceOf({ method, uri: uri2 });
+    function call_account_api(method, uri, params, callback, options) {
+      ensurePresenceOf({ method, uri });
       const cloudinary2 = ensureOption(options, "upload_prefix", "https://api.cloudinary.com");
       const account_id = ensureOption(options, "account_id");
-      const api_url = [cloudinary2, "v1_1", "provisioning", "accounts", account_id].concat(uri2).join("/");
+      const api_url = [cloudinary2, "v1_1", "provisioning", "accounts", account_id].concat(uri).join("/");
       const auth = {
         key: ensureOption(options, "provisioning_api_key"),
         secret: ensureOption(options, "provisioning_api_secret")
@@ -98370,9 +99793,10 @@ var require_call_account_api = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/provisioning/account.js
+// artifacts/api-server/node_modules/cloudinary/lib/provisioning/account.js
 var require_account = __commonJS({
-  "node_modules/cloudinary/lib/provisioning/account.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/provisioning/account.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var utils = require_utils6();
     var call_account_api = require_call_account_api();
     var { pickOnlyExistingValues } = utils;
@@ -98382,12 +99806,12 @@ var require_account = __commonJS({
         ids,
         prefix
       };
-      let uri2 = ["sub_accounts"];
-      return call_account_api("GET", uri2, params, callback, options);
+      let uri = ["sub_accounts"];
+      return call_account_api("GET", uri, params, callback, options);
     }
     function sub_account(sub_account_id, options = {}, callback) {
-      let uri2 = ["sub_accounts", sub_account_id];
-      return call_account_api("GET", uri2, {}, callback, options);
+      let uri = ["sub_accounts", sub_account_id];
+      return call_account_api("GET", uri, {}, callback, options);
     }
     function create_sub_account(name2, cloud_name, custom_attributes, enabled, base_account, options = {}, callback) {
       let params = {
@@ -98398,12 +99822,12 @@ var require_account = __commonJS({
         base_sub_account_id: base_account
       };
       options.content_type = "json";
-      let uri2 = ["sub_accounts"];
-      return call_account_api("POST", uri2, params, callback, options);
+      let uri = ["sub_accounts"];
+      return call_account_api("POST", uri, params, callback, options);
     }
     function delete_sub_account(sub_account_id, options = {}, callback) {
-      let uri2 = ["sub_accounts", sub_account_id];
-      return call_account_api("DELETE", uri2, {}, callback, options);
+      let uri = ["sub_accounts", sub_account_id];
+      return call_account_api("DELETE", uri, {}, callback, options);
     }
     function update_sub_account(sub_account_id, name2, cloud_name, custom_attributes, enabled, options = {}, callback) {
       let params = {
@@ -98413,19 +99837,19 @@ var require_account = __commonJS({
         enabled
       };
       options.content_type = "json";
-      let uri2 = ["sub_accounts", sub_account_id];
-      return call_account_api("PUT", uri2, params, callback, options);
+      let uri = ["sub_accounts", sub_account_id];
+      return call_account_api("PUT", uri, params, callback, options);
     }
     function user(user_id, options = {}, callback) {
-      let uri2 = ["users", user_id];
-      return call_account_api("GET", uri2, {}, callback, options);
+      let uri = ["users", user_id];
+      return call_account_api("GET", uri, {}, callback, options);
     }
     function users(pending, user_ids, prefix, sub_account_id, options = {}, callback) {
       if (typeof options === "function") {
         callback = options;
         options = {};
       }
-      let uri2 = ["users"];
+      let uri = ["users"];
       let params = {
         ids: user_ids,
         pending,
@@ -98436,10 +99860,10 @@ var require_account = __commonJS({
         to: options.toDate,
         activity: options.activity
       };
-      return call_account_api("GET", uri2, pickOnlyExistingValues(params, "ids", "pending", "prefix", "sub_account_id", "last_login", "from", "to", "activity"), callback, options);
+      return call_account_api("GET", uri, pickOnlyExistingValues(params, "ids", "pending", "prefix", "sub_account_id", "last_login", "from", "to", "activity"), callback, options);
     }
     function create_user(name2, email, role, sub_account_ids, options = {}, callback) {
-      let uri2 = ["users"];
+      let uri = ["users"];
       let params = {
         name: name2,
         email,
@@ -98447,10 +99871,10 @@ var require_account = __commonJS({
         sub_account_ids
       };
       options.content_type = "json";
-      return call_account_api("POST", uri2, params, callback, options);
+      return call_account_api("POST", uri, params, callback, options);
     }
     function update_user(user_id, name2, email, role, sub_account_ids, options = {}, callback) {
-      let uri2 = ["users", user_id];
+      let uri = ["users", user_id];
       let params = {
         name: name2,
         email,
@@ -98458,50 +99882,50 @@ var require_account = __commonJS({
         sub_account_ids
       };
       options.content_type = "json";
-      return call_account_api("PUT", uri2, params, callback, options);
+      return call_account_api("PUT", uri, params, callback, options);
     }
     function delete_user(user_id, options = {}, callback) {
-      let uri2 = ["users", user_id];
-      return call_account_api("DELETE", uri2, {}, callback, options);
+      let uri = ["users", user_id];
+      return call_account_api("DELETE", uri, {}, callback, options);
     }
     function create_user_group(name2, options = {}, callback) {
-      let uri2 = ["user_groups"];
+      let uri = ["user_groups"];
       options.content_type = "json";
       let params = {
         name: name2
       };
-      return call_account_api("POST", uri2, params, callback, options);
+      return call_account_api("POST", uri, params, callback, options);
     }
     function update_user_group(group_id, name2, options = {}, callback) {
-      let uri2 = ["user_groups", group_id];
+      let uri = ["user_groups", group_id];
       let params = {
         name: name2
       };
-      return call_account_api("PUT", uri2, params, callback, options);
+      return call_account_api("PUT", uri, params, callback, options);
     }
     function delete_user_group(group_id, options = {}, callback) {
-      let uri2 = ["user_groups", group_id];
-      return call_account_api("DELETE", uri2, {}, callback, options);
+      let uri = ["user_groups", group_id];
+      return call_account_api("DELETE", uri, {}, callback, options);
     }
     function add_user_to_group(group_id, user_id, options = {}, callback) {
-      let uri2 = ["user_groups", group_id, "users", user_id];
-      return call_account_api("POST", uri2, {}, callback, options);
+      let uri = ["user_groups", group_id, "users", user_id];
+      return call_account_api("POST", uri, {}, callback, options);
     }
     function remove_user_from_group(group_id, user_id, options = {}, callback) {
-      let uri2 = ["user_groups", group_id, "users", user_id];
-      return call_account_api("DELETE", uri2, {}, callback, options);
+      let uri = ["user_groups", group_id, "users", user_id];
+      return call_account_api("DELETE", uri, {}, callback, options);
     }
     function user_group(group_id, options = {}, callback) {
-      let uri2 = ["user_groups", group_id];
-      return call_account_api("GET", uri2, {}, callback, options);
+      let uri = ["user_groups", group_id];
+      return call_account_api("GET", uri, {}, callback, options);
     }
     function user_groups(options = {}, callback) {
-      let uri2 = ["user_groups"];
-      return call_account_api("GET", uri2, {}, callback, options);
+      let uri = ["user_groups"];
+      return call_account_api("GET", uri, {}, callback, options);
     }
     function user_group_users(group_id, options = {}, callback) {
-      let uri2 = ["user_groups", group_id, "users"];
-      return call_account_api("GET", uri2, {}, callback, options);
+      let uri = ["user_groups", group_id, "users"];
+      return call_account_api("GET", uri, {}, callback, options);
     }
     function access_keys(sub_account_id, options = {}, callback) {
       const params = pickOnlyExistingValues({
@@ -98510,8 +99934,8 @@ var require_account = __commonJS({
         sort_by: options.sort_by,
         sort_order: options.sort_order
       }, "page_size", "page", "sort_by", "sort_order");
-      const uri2 = ["sub_accounts", sub_account_id, "access_keys"];
-      return call_account_api("GET", uri2, params, callback, options);
+      const uri = ["sub_accounts", sub_account_id, "access_keys"];
+      return call_account_api("GET", uri, params, callback, options);
     }
     function generate_access_key(sub_account_id, options = {}, callback) {
       const params = pickOnlyExistingValues({
@@ -98519,8 +99943,8 @@ var require_account = __commonJS({
         enabled: options.enabled
       }, "name", "enabled");
       options.content_type = "json";
-      const uri2 = ["sub_accounts", sub_account_id, "access_keys"];
-      return call_account_api("POST", uri2, params, callback, options);
+      const uri = ["sub_accounts", sub_account_id, "access_keys"];
+      return call_account_api("POST", uri, params, callback, options);
     }
     function update_access_key(sub_account_id, api_key, options = {}, callback) {
       const params = pickOnlyExistingValues(
@@ -98534,17 +99958,17 @@ var require_account = __commonJS({
         "dedicated_for"
       );
       options.content_type = "json";
-      const uri2 = ["sub_accounts", sub_account_id, "access_keys", api_key];
-      return call_account_api("PUT", uri2, params, callback, options);
+      const uri = ["sub_accounts", sub_account_id, "access_keys", api_key];
+      return call_account_api("PUT", uri, params, callback, options);
     }
     function delete_access_key(sub_account_id, api_key, options = {}, callback) {
-      const uri2 = ["sub_accounts", sub_account_id, "access_keys", api_key];
-      return call_account_api("DELETE", uri2, {}, callback, options);
+      const uri = ["sub_accounts", sub_account_id, "access_keys", api_key];
+      return call_account_api("DELETE", uri, {}, callback, options);
     }
     function delete_access_key_by_name(sub_account_id, options = {}, callback) {
       const params = { name: options.name };
-      const uri2 = ["sub_accounts", sub_account_id, "access_keys"];
-      return call_account_api("DELETE", uri2, params, callback, options);
+      const uri = ["sub_accounts", sub_account_id, "access_keys"];
+      return call_account_api("DELETE", uri, params, callback, options);
     }
     module.exports = {
       sub_accounts,
@@ -98574,9 +99998,10 @@ var require_account = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/preloaded_file.js
+// artifacts/api-server/node_modules/cloudinary/lib/preloaded_file.js
 var require_preloaded_file = __commonJS({
-  "node_modules/cloudinary/lib/preloaded_file.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/preloaded_file.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var PRELOADED_CLOUDINARY_PATH;
     var config;
     var utils;
@@ -98633,9 +100058,10 @@ var require_preloaded_file = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/generateBreakpoints.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/generateBreakpoints.js
 var require_generateBreakpoints = __commonJS({
-  "node_modules/cloudinary/lib/utils/generateBreakpoints.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/generateBreakpoints.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function generateBreakpoints(srcset) {
       let breakpoints = srcset.breakpoints || [];
       if (breakpoints.length) {
@@ -98664,9 +100090,10 @@ var require_generateBreakpoints = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/utils/srcsetUtils.js
+// artifacts/api-server/node_modules/cloudinary/lib/utils/srcsetUtils.js
 var require_srcsetUtils = __commonJS({
-  "node_modules/cloudinary/lib/utils/srcsetUtils.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/utils/srcsetUtils.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var utils = require_utils6();
     var generateBreakpoints = require_generateBreakpoints();
     var Cache = require_cache();
@@ -98742,9 +100169,10 @@ var require_srcsetUtils = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/v2/api.js
+// artifacts/api-server/node_modules/cloudinary/lib/v2/api.js
 var require_api2 = __commonJS({
-  "node_modules/cloudinary/lib/v2/api.js"(exports) {
+  "artifacts/api-server/node_modules/cloudinary/lib/v2/api.js"(exports) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var api = require_api();
     var v1_adapters = require_utils6().v1_adapters;
     v1_adapters(exports, api, {
@@ -98829,9 +100257,10 @@ var require_api2 = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/v2/uploader.js
+// artifacts/api-server/node_modules/cloudinary/lib/v2/uploader.js
 var require_uploader2 = __commonJS({
-  "node_modules/cloudinary/lib/v2/uploader.js"(exports) {
+  "artifacts/api-server/node_modules/cloudinary/lib/v2/uploader.js"(exports) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var uploader = require_uploader();
     var v1_adapters = require_utils6().v1_adapters;
     v1_adapters(exports, uploader, {
@@ -98870,9 +100299,10 @@ var require_uploader2 = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/v2/search.js
+// artifacts/api-server/node_modules/cloudinary/lib/v2/search.js
 var require_search = __commonJS({
-  "node_modules/cloudinary/lib/v2/search.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/v2/search.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var api = require_api2();
     var config = require_config();
     var {
@@ -99020,9 +100450,10 @@ var require_search = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/v2/search_folders.js
+// artifacts/api-server/node_modules/cloudinary/lib/v2/search_folders.js
 var require_search_folders = __commonJS({
-  "node_modules/cloudinary/lib/v2/search_folders.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/v2/search_folders.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Search = require_search();
     var api = require_api2();
     var SearchFolders = class SearchFolders2 extends Search {
@@ -99044,9 +100475,10 @@ var require_search_folders = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/v2/index.js
+// artifacts/api-server/node_modules/cloudinary/lib/v2/index.js
 var require_v2 = __commonJS({
-  "node_modules/cloudinary/lib/v2/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/v2/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var v1 = require_cloudinary();
     var api = require_api2();
     var uploader = require_uploader2();
@@ -99063,9 +100495,10 @@ var require_v2 = __commonJS({
   }
 });
 
-// node_modules/cloudinary/lib/cloudinary.js
+// artifacts/api-server/node_modules/cloudinary/lib/cloudinary.js
 var require_cloudinary = __commonJS({
-  "node_modules/cloudinary/lib/cloudinary.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/lib/cloudinary.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var _ = require_lodash();
     exports.config = require_config();
     exports.utils = require_utils6();
@@ -99211,16 +100644,18 @@ var require_cloudinary = __commonJS({
   }
 });
 
-// node_modules/cloudinary/cloudinary.js
+// artifacts/api-server/node_modules/cloudinary/cloudinary.js
 var require_cloudinary2 = __commonJS({
-  "node_modules/cloudinary/cloudinary.js"(exports, module) {
+  "artifacts/api-server/node_modules/cloudinary/cloudinary.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_cloudinary();
   }
 });
 
-// node_modules/multer/node_modules/media-typer/index.js
+// artifacts/api-server/node_modules/multer/node_modules/media-typer/index.js
 var require_media_typer2 = __commonJS({
-  "node_modules/multer/node_modules/media-typer/index.js"(exports) {
+  "artifacts/api-server/node_modules/multer/node_modules/media-typer/index.js"(exports) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var paramRegExp = /; *([!#$%&'\*\+\-\.0-9A-Z\^_`a-z\|~]+) *= *("(?:[ !\u0023-\u005b\u005d-\u007e\u0080-\u00ff]|\\[\u0020-\u007e])*"|[!#$%&'\*\+\-\.0-9A-Z\^_`a-z\|~]+) */g;
     var textRegExp = /^[\u0020-\u007e\u0080-\u00ff]+$/;
     var tokenRegExp = /^[!#$%&'\*\+\-\.0-9A-Z\^_`a-z\|~]+$/;
@@ -99342,9 +100777,9 @@ var require_media_typer2 = __commonJS({
   }
 });
 
-// node_modules/mime-db/db.json
+// artifacts/api-server/node_modules/mime-db/db.json
 var require_db6 = __commonJS({
-  "node_modules/mime-db/db.json"(exports, module) {
+  "artifacts/api-server/node_modules/mime-db/db.json"(exports, module) {
     module.exports = {
       "application/1d-interleaved-parityfec": {
         source: "iana"
@@ -107867,18 +109302,20 @@ var require_db6 = __commonJS({
   }
 });
 
-// node_modules/mime-db/index.js
+// artifacts/api-server/node_modules/mime-db/index.js
 var require_mime_db5 = __commonJS({
-  "node_modules/mime-db/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/mime-db/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = require_db6();
   }
 });
 
-// node_modules/mime-types/index.js
+// artifacts/api-server/node_modules/mime-types/index.js
 var require_mime_types5 = __commonJS({
-  "node_modules/mime-types/index.js"(exports) {
+  "artifacts/api-server/node_modules/mime-types/index.js"(exports) {
     "use strict";
-    var db2 = require_mime_db5();
+    init_define_BUNDLED_EMAIL_TEMPLATES();
+    var db = require_mime_db5();
     var extname = __require("path").extname;
     var EXTRACT_TYPE_REGEXP = /^\s*([^;\s]*)(?:;|\s|$)/;
     var TEXT_TYPE_REGEXP = /^text\//i;
@@ -107895,7 +109332,7 @@ var require_mime_types5 = __commonJS({
         return false;
       }
       var match = EXTRACT_TYPE_REGEXP.exec(type);
-      var mime = match && db2[match[1].toLowerCase()];
+      var mime = match && db[match[1].toLowerCase()];
       if (mime && mime.charset) {
         return mime.charset;
       }
@@ -107941,8 +109378,8 @@ var require_mime_types5 = __commonJS({
     }
     function populateMaps(extensions2, types) {
       var preference = ["nginx", "apache", void 0, "iana"];
-      Object.keys(db2).forEach(function forEachMimeType(type) {
-        var mime = db2[type];
+      Object.keys(db).forEach(function forEachMimeType(type) {
+        var mime = db[type];
         var exts = mime.extensions;
         if (!exts || !exts.length) {
           return;
@@ -107951,7 +109388,7 @@ var require_mime_types5 = __commonJS({
         for (var i = 0; i < exts.length; i++) {
           var extension2 = exts[i];
           if (types[extension2]) {
-            var from = preference.indexOf(db2[types[extension2]].source);
+            var from = preference.indexOf(db[types[extension2]].source);
             var to = preference.indexOf(mime.source);
             if (types[extension2] !== "application/octet-stream" && (from > to || from === to && types[extension2].substr(0, 12) === "application/")) {
               continue;
@@ -107964,10 +109401,11 @@ var require_mime_types5 = __commonJS({
   }
 });
 
-// node_modules/multer/node_modules/type-is/index.js
+// artifacts/api-server/node_modules/multer/node_modules/type-is/index.js
 var require_type_is2 = __commonJS({
-  "node_modules/multer/node_modules/type-is/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/multer/node_modules/type-is/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var typer = require_media_typer2();
     var mime = require_mime_types5();
     module.exports = typeofrequest;
@@ -108069,10 +109507,11 @@ var require_type_is2 = __commonJS({
   }
 });
 
-// node_modules/busboy/lib/utils.js
+// artifacts/api-server/node_modules/busboy/lib/utils.js
 var require_utils7 = __commonJS({
-  "node_modules/busboy/lib/utils.js"(exports, module) {
+  "artifacts/api-server/node_modules/busboy/lib/utils.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function parseContentType(str) {
       if (str.length === 0)
         return;
@@ -109756,10 +111195,11 @@ var require_utils7 = __commonJS({
   }
 });
 
-// node_modules/streamsearch/lib/sbmh.js
+// artifacts/api-server/node_modules/streamsearch/lib/sbmh.js
 var require_sbmh = __commonJS({
-  "node_modules/streamsearch/lib/sbmh.js"(exports, module) {
+  "artifacts/api-server/node_modules/streamsearch/lib/sbmh.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function memcmp(buf1, pos1, buf2, pos2, num) {
       for (let i = 0; i < num; ++i) {
         if (buf1[pos1 + i] !== buf2[pos2 + i])
@@ -110153,10 +111593,11 @@ var require_sbmh = __commonJS({
   }
 });
 
-// node_modules/busboy/lib/types/multipart.js
+// artifacts/api-server/node_modules/busboy/lib/types/multipart.js
 var require_multipart = __commonJS({
-  "node_modules/busboy/lib/types/multipart.js"(exports, module) {
+  "artifacts/api-server/node_modules/busboy/lib/types/multipart.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { Readable, Writable } = __require("stream");
     var StreamSearch = require_sbmh();
     var {
@@ -111200,10 +112641,11 @@ var require_multipart = __commonJS({
   }
 });
 
-// node_modules/busboy/lib/types/urlencoded.js
+// artifacts/api-server/node_modules/busboy/lib/types/urlencoded.js
 var require_urlencoded3 = __commonJS({
-  "node_modules/busboy/lib/types/urlencoded.js"(exports, module) {
+  "artifacts/api-server/node_modules/busboy/lib/types/urlencoded.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { Writable } = __require("stream");
     var { getDecoder } = require_utils7();
     var URLEncoded = class extends Writable {
@@ -111747,10 +113189,11 @@ var require_urlencoded3 = __commonJS({
   }
 });
 
-// node_modules/busboy/lib/index.js
+// artifacts/api-server/node_modules/busboy/lib/index.js
 var require_lib7 = __commonJS({
-  "node_modules/busboy/lib/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/busboy/lib/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var { parseContentType } = require_utils7();
     function getInstance(cfg) {
       const headers = cfg.headers;
@@ -111799,9 +113242,10 @@ var require_lib7 = __commonJS({
   }
 });
 
-// node_modules/append-field/lib/parse-path.js
+// artifacts/api-server/node_modules/append-field/lib/parse-path.js
 var require_parse_path = __commonJS({
-  "node_modules/append-field/lib/parse-path.js"(exports, module) {
+  "artifacts/api-server/node_modules/append-field/lib/parse-path.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var reFirstKey = /^[^\[]*/;
     var reDigitPath = /^\[(\d+)\]/;
     var reNormalPath = /^\[([^\]]+)\]/;
@@ -111848,9 +113292,10 @@ var require_parse_path = __commonJS({
   }
 });
 
-// node_modules/append-field/lib/set-value.js
+// artifacts/api-server/node_modules/append-field/lib/set-value.js
 var require_set_value = __commonJS({
-  "node_modules/append-field/lib/set-value.js"(exports, module) {
+  "artifacts/api-server/node_modules/append-field/lib/set-value.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function valueType(value) {
       if (value === void 0) return "undefined";
       if (Array.isArray(value)) return "array";
@@ -111911,9 +113356,10 @@ var require_set_value = __commonJS({
   }
 });
 
-// node_modules/append-field/index.js
+// artifacts/api-server/node_modules/append-field/index.js
 var require_append_field = __commonJS({
-  "node_modules/append-field/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/append-field/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parsePath = require_parse_path();
     var setValue = require_set_value();
     function appendField(store, key, value) {
@@ -111926,9 +113372,10 @@ var require_append_field = __commonJS({
   }
 });
 
-// node_modules/multer/lib/counter.js
+// artifacts/api-server/node_modules/multer/lib/counter.js
 var require_counter = __commonJS({
-  "node_modules/multer/lib/counter.js"(exports, module) {
+  "artifacts/api-server/node_modules/multer/lib/counter.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var EventEmitter7 = __require("events").EventEmitter;
     function Counter() {
       EventEmitter7.call(this);
@@ -111952,9 +113399,10 @@ var require_counter = __commonJS({
   }
 });
 
-// node_modules/multer/lib/multer-error.js
+// artifacts/api-server/node_modules/multer/lib/multer-error.js
 var require_multer_error = __commonJS({
-  "node_modules/multer/lib/multer-error.js"(exports, module) {
+  "artifacts/api-server/node_modules/multer/lib/multer-error.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var util4 = __require("util");
     var errorMessages = {
       LIMIT_PART_COUNT: "Too many parts",
@@ -111983,9 +113431,10 @@ var require_multer_error = __commonJS({
   }
 });
 
-// node_modules/multer/lib/file-appender.js
+// artifacts/api-server/node_modules/multer/lib/file-appender.js
 var require_file_appender = __commonJS({
-  "node_modules/multer/lib/file-appender.js"(exports, module) {
+  "artifacts/api-server/node_modules/multer/lib/file-appender.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function arrayRemove(arr, item) {
       var idx = arr.indexOf(item);
       if (~idx) arr.splice(idx, 1);
@@ -112060,9 +113509,10 @@ var require_file_appender = __commonJS({
   }
 });
 
-// node_modules/multer/lib/remove-uploaded-files.js
+// artifacts/api-server/node_modules/multer/lib/remove-uploaded-files.js
 var require_remove_uploaded_files = __commonJS({
-  "node_modules/multer/lib/remove-uploaded-files.js"(exports, module) {
+  "artifacts/api-server/node_modules/multer/lib/remove-uploaded-files.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function removeUploadedFiles(uploadedFiles, remove, cb) {
       var length = uploadedFiles.length;
       var errors2 = [];
@@ -112090,9 +113540,10 @@ var require_remove_uploaded_files = __commonJS({
   }
 });
 
-// node_modules/multer/lib/validate-limits.js
+// artifacts/api-server/node_modules/multer/lib/validate-limits.js
 var require_validate_limits = __commonJS({
-  "node_modules/multer/lib/validate-limits.js"(exports, module) {
+  "artifacts/api-server/node_modules/multer/lib/validate-limits.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function validateLimits(limits) {
       Object.keys(limits).forEach(function(key) {
         var value = limits[key];
@@ -112105,9 +113556,10 @@ var require_validate_limits = __commonJS({
   }
 });
 
-// node_modules/multer/lib/make-middleware.js
+// artifacts/api-server/node_modules/multer/lib/make-middleware.js
 var require_make_middleware = __commonJS({
-  "node_modules/multer/lib/make-middleware.js"(exports, module) {
+  "artifacts/api-server/node_modules/multer/lib/make-middleware.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var is = require_type_is2();
     var AsyncResource = __require("async_hooks").AsyncResource;
     var Busboy = require_lib7();
@@ -112434,9 +113886,10 @@ var require_make_middleware = __commonJS({
   }
 });
 
-// node_modules/multer/storage/disk.js
+// artifacts/api-server/node_modules/multer/storage/disk.js
 var require_disk = __commonJS({
-  "node_modules/multer/storage/disk.js"(exports, module) {
+  "artifacts/api-server/node_modules/multer/storage/disk.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var fs5 = __require("fs");
     var os3 = __require("os");
     var path4 = __require("path");
@@ -112548,9 +114001,10 @@ var require_disk = __commonJS({
   }
 });
 
-// node_modules/multer/storage/memory.js
+// artifacts/api-server/node_modules/multer/storage/memory.js
 var require_memory = __commonJS({
-  "node_modules/multer/storage/memory.js"(exports, module) {
+  "artifacts/api-server/node_modules/multer/storage/memory.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function MemoryStorage(opts) {
     }
     MemoryStorage.prototype._handleFile = function _handleFile(req, file, cb) {
@@ -112576,9 +114030,10 @@ var require_memory = __commonJS({
   }
 });
 
-// node_modules/multer/index.js
+// artifacts/api-server/node_modules/multer/index.js
 var require_multer = __commonJS({
-  "node_modules/multer/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/multer/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var makeMiddleware = require_make_middleware();
     var diskStorage = require_disk();
     var memoryStorage = require_memory();
@@ -112693,9 +114148,10 @@ var require_multer = __commonJS({
   }
 });
 
-// node_modules/safe-buffer/index.js
+// artifacts/api-server/node_modules/safe-buffer/index.js
 var require_safe_buffer = __commonJS({
-  "node_modules/safe-buffer/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/safe-buffer/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var buffer = __require("buffer");
     var Buffer2 = buffer.Buffer;
     function copyProps(src, dst) {
@@ -112751,9 +114207,10 @@ var require_safe_buffer = __commonJS({
   }
 });
 
-// node_modules/jws/lib/data-stream.js
+// artifacts/api-server/node_modules/jws/lib/data-stream.js
 var require_data_stream = __commonJS({
-  "node_modules/jws/lib/data-stream.js"(exports, module) {
+  "artifacts/api-server/node_modules/jws/lib/data-stream.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safe_buffer().Buffer;
     var Stream2 = __require("stream");
     var util4 = __require("util");
@@ -112799,10 +114256,11 @@ var require_data_stream = __commonJS({
   }
 });
 
-// node_modules/ecdsa-sig-formatter/src/param-bytes-for-alg.js
+// artifacts/api-server/node_modules/ecdsa-sig-formatter/src/param-bytes-for-alg.js
 var require_param_bytes_for_alg = __commonJS({
-  "node_modules/ecdsa-sig-formatter/src/param-bytes-for-alg.js"(exports, module) {
+  "artifacts/api-server/node_modules/ecdsa-sig-formatter/src/param-bytes-for-alg.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     function getParamSize(keySize) {
       var result = (keySize / 8 | 0) + (keySize % 8 === 0 ? 0 : 1);
       return result;
@@ -112823,10 +114281,11 @@ var require_param_bytes_for_alg = __commonJS({
   }
 });
 
-// node_modules/ecdsa-sig-formatter/src/ecdsa-sig-formatter.js
+// artifacts/api-server/node_modules/ecdsa-sig-formatter/src/ecdsa-sig-formatter.js
 var require_ecdsa_sig_formatter = __commonJS({
-  "node_modules/ecdsa-sig-formatter/src/ecdsa-sig-formatter.js"(exports, module) {
+  "artifacts/api-server/node_modules/ecdsa-sig-formatter/src/ecdsa-sig-formatter.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safe_buffer().Buffer;
     var getParamBytesForAlg = require_param_bytes_for_alg();
     var MAX_OCTET = 128;
@@ -112963,10 +114422,11 @@ var require_ecdsa_sig_formatter = __commonJS({
   }
 });
 
-// node_modules/buffer-equal-constant-time/index.js
+// artifacts/api-server/node_modules/buffer-equal-constant-time/index.js
 var require_buffer_equal_constant_time = __commonJS({
-  "node_modules/buffer-equal-constant-time/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/buffer-equal-constant-time/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = __require("buffer").Buffer;
     var SlowBuffer = __require("buffer").SlowBuffer;
     module.exports = bufferEq;
@@ -112997,9 +114457,10 @@ var require_buffer_equal_constant_time = __commonJS({
   }
 });
 
-// node_modules/jwa/index.js
+// artifacts/api-server/node_modules/jwa/index.js
 var require_jwa = __commonJS({
-  "node_modules/jwa/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/jwa/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safe_buffer().Buffer;
     var crypto9 = __require("crypto");
     var formatEcdsa = require_ecdsa_sig_formatter();
@@ -113221,9 +114682,10 @@ var require_jwa = __commonJS({
   }
 });
 
-// node_modules/jws/lib/tostring.js
+// artifacts/api-server/node_modules/jws/lib/tostring.js
 var require_tostring = __commonJS({
-  "node_modules/jws/lib/tostring.js"(exports, module) {
+  "artifacts/api-server/node_modules/jws/lib/tostring.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = __require("buffer").Buffer;
     module.exports = function toString(obj) {
       if (typeof obj === "string")
@@ -113235,9 +114697,10 @@ var require_tostring = __commonJS({
   }
 });
 
-// node_modules/jws/lib/sign-stream.js
+// artifacts/api-server/node_modules/jws/lib/sign-stream.js
 var require_sign_stream = __commonJS({
-  "node_modules/jws/lib/sign-stream.js"(exports, module) {
+  "artifacts/api-server/node_modules/jws/lib/sign-stream.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safe_buffer().Buffer;
     var DataStream2 = require_data_stream();
     var jwa = require_jwa();
@@ -113310,9 +114773,10 @@ var require_sign_stream = __commonJS({
   }
 });
 
-// node_modules/jws/lib/verify-stream.js
+// artifacts/api-server/node_modules/jws/lib/verify-stream.js
 var require_verify_stream = __commonJS({
-  "node_modules/jws/lib/verify-stream.js"(exports, module) {
+  "artifacts/api-server/node_modules/jws/lib/verify-stream.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Buffer2 = require_safe_buffer().Buffer;
     var DataStream2 = require_data_stream();
     var jwa = require_jwa();
@@ -113425,9 +114889,10 @@ var require_verify_stream = __commonJS({
   }
 });
 
-// node_modules/jws/index.js
+// artifacts/api-server/node_modules/jws/index.js
 var require_jws = __commonJS({
-  "node_modules/jws/index.js"(exports) {
+  "artifacts/api-server/node_modules/jws/index.js"(exports) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SignStream = require_sign_stream();
     var VerifyStream = require_verify_stream();
     var ALGORITHMS = [
@@ -113458,9 +114923,10 @@ var require_jws = __commonJS({
   }
 });
 
-// node_modules/jsonwebtoken/decode.js
+// artifacts/api-server/node_modules/jsonwebtoken/decode.js
 var require_decode = __commonJS({
-  "node_modules/jsonwebtoken/decode.js"(exports, module) {
+  "artifacts/api-server/node_modules/jsonwebtoken/decode.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var jws = require_jws();
     module.exports = function(jwt5, options) {
       options = options || {};
@@ -113490,9 +114956,10 @@ var require_decode = __commonJS({
   }
 });
 
-// node_modules/jsonwebtoken/lib/JsonWebTokenError.js
+// artifacts/api-server/node_modules/jsonwebtoken/lib/JsonWebTokenError.js
 var require_JsonWebTokenError = __commonJS({
-  "node_modules/jsonwebtoken/lib/JsonWebTokenError.js"(exports, module) {
+  "artifacts/api-server/node_modules/jsonwebtoken/lib/JsonWebTokenError.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var JsonWebTokenError = function(message, error2) {
       Error.call(this, message);
       if (Error.captureStackTrace) {
@@ -113508,9 +114975,10 @@ var require_JsonWebTokenError = __commonJS({
   }
 });
 
-// node_modules/jsonwebtoken/lib/NotBeforeError.js
+// artifacts/api-server/node_modules/jsonwebtoken/lib/NotBeforeError.js
 var require_NotBeforeError = __commonJS({
-  "node_modules/jsonwebtoken/lib/NotBeforeError.js"(exports, module) {
+  "artifacts/api-server/node_modules/jsonwebtoken/lib/NotBeforeError.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var JsonWebTokenError = require_JsonWebTokenError();
     var NotBeforeError = function(message, date) {
       JsonWebTokenError.call(this, message);
@@ -113523,9 +114991,10 @@ var require_NotBeforeError = __commonJS({
   }
 });
 
-// node_modules/jsonwebtoken/lib/TokenExpiredError.js
+// artifacts/api-server/node_modules/jsonwebtoken/lib/TokenExpiredError.js
 var require_TokenExpiredError = __commonJS({
-  "node_modules/jsonwebtoken/lib/TokenExpiredError.js"(exports, module) {
+  "artifacts/api-server/node_modules/jsonwebtoken/lib/TokenExpiredError.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var JsonWebTokenError = require_JsonWebTokenError();
     var TokenExpiredError = function(message, expiredAt) {
       JsonWebTokenError.call(this, message);
@@ -113538,9 +115007,10 @@ var require_TokenExpiredError = __commonJS({
   }
 });
 
-// node_modules/jsonwebtoken/lib/timespan.js
+// artifacts/api-server/node_modules/jsonwebtoken/lib/timespan.js
 var require_timespan = __commonJS({
-  "node_modules/jsonwebtoken/lib/timespan.js"(exports, module) {
+  "artifacts/api-server/node_modules/jsonwebtoken/lib/timespan.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var ms = require_ms();
     module.exports = function(time, iat) {
       var timestamp = iat || Math.floor(Date.now() / 1e3);
@@ -113559,10 +115029,11 @@ var require_timespan = __commonJS({
   }
 });
 
-// node_modules/semver/internal/constants.js
+// artifacts/api-server/node_modules/semver/internal/constants.js
 var require_constants3 = __commonJS({
-  "node_modules/semver/internal/constants.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/internal/constants.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SEMVER_SPEC_VERSION = "2.0.0";
     var MAX_LENGTH = 256;
     var MAX_SAFE_INTEGER = Number.MAX_SAFE_INTEGER || /* istanbul ignore next */
@@ -113619,20 +115090,22 @@ var require_constants3 = __commonJS({
   }
 });
 
-// node_modules/semver/internal/debug.js
+// artifacts/api-server/node_modules/semver/internal/debug.js
 var require_debug = __commonJS({
-  "node_modules/semver/internal/debug.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/internal/debug.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = typeof process === "object" && process.env && process.env.NODE_DEBUG && /\bsemver\b/i.test(process.env.NODE_DEBUG) ? (...args) => console.error("SEMVER", ...args) : () => {
     };
     module.exports = debug;
   }
 });
 
-// node_modules/semver/internal/re.js
+// artifacts/api-server/node_modules/semver/internal/re.js
 var require_re = __commonJS({
-  "node_modules/semver/internal/re.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/internal/re.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var {
       MAX_SAFE_COMPONENT_LENGTH,
       MAX_SAFE_BUILD_LENGTH,
@@ -113717,10 +115190,11 @@ var require_re = __commonJS({
   }
 });
 
-// node_modules/semver/internal/parse-options.js
+// artifacts/api-server/node_modules/semver/internal/parse-options.js
 var require_parse_options = __commonJS({
-  "node_modules/semver/internal/parse-options.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/internal/parse-options.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var looseOption = Object.freeze({ loose: true });
     var emptyOpts = Object.freeze({});
     var parseOptions = (options) => {
@@ -113736,10 +115210,11 @@ var require_parse_options = __commonJS({
   }
 });
 
-// node_modules/semver/internal/identifiers.js
+// artifacts/api-server/node_modules/semver/internal/identifiers.js
 var require_identifiers = __commonJS({
-  "node_modules/semver/internal/identifiers.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/internal/identifiers.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var numeric = /^[0-9]+$/;
     var compareIdentifiers = (a, b) => {
       if (typeof a === "number" && typeof b === "number") {
@@ -113761,10 +115236,11 @@ var require_identifiers = __commonJS({
   }
 });
 
-// node_modules/semver/classes/semver.js
+// artifacts/api-server/node_modules/semver/classes/semver.js
 var require_semver = __commonJS({
-  "node_modules/semver/classes/semver.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/classes/semver.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var debug = require_debug();
     var { MAX_LENGTH, MAX_SAFE_INTEGER } = require_constants3();
     var { safeRe: re, t } = require_re();
@@ -114053,10 +115529,11 @@ var require_semver = __commonJS({
   }
 });
 
-// node_modules/semver/functions/parse.js
+// artifacts/api-server/node_modules/semver/functions/parse.js
 var require_parse2 = __commonJS({
-  "node_modules/semver/functions/parse.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/parse.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var parse2 = (version2, options, throwErrors = false) => {
       if (version2 instanceof SemVer) {
@@ -114075,10 +115552,11 @@ var require_parse2 = __commonJS({
   }
 });
 
-// node_modules/semver/functions/valid.js
+// artifacts/api-server/node_modules/semver/functions/valid.js
 var require_valid = __commonJS({
-  "node_modules/semver/functions/valid.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/valid.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parse2 = require_parse2();
     var valid = (version2, options) => {
       const v = parse2(version2, options);
@@ -114088,10 +115566,11 @@ var require_valid = __commonJS({
   }
 });
 
-// node_modules/semver/functions/clean.js
+// artifacts/api-server/node_modules/semver/functions/clean.js
 var require_clean = __commonJS({
-  "node_modules/semver/functions/clean.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/clean.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parse2 = require_parse2();
     var clean = (version2, options) => {
       const s = parse2(version2.trim().replace(/^[=v]+/, ""), options);
@@ -114101,10 +115580,11 @@ var require_clean = __commonJS({
   }
 });
 
-// node_modules/semver/functions/inc.js
+// artifacts/api-server/node_modules/semver/functions/inc.js
 var require_inc = __commonJS({
-  "node_modules/semver/functions/inc.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/inc.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var inc = (version2, release, options, identifier, identifierBase) => {
       if (typeof options === "string") {
@@ -114125,10 +115605,11 @@ var require_inc = __commonJS({
   }
 });
 
-// node_modules/semver/functions/diff.js
+// artifacts/api-server/node_modules/semver/functions/diff.js
 var require_diff = __commonJS({
-  "node_modules/semver/functions/diff.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/diff.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parse2 = require_parse2();
     var diff = (version1, version2) => {
       const v1 = parse2(version1, null, true);
@@ -114169,83 +115650,91 @@ var require_diff = __commonJS({
   }
 });
 
-// node_modules/semver/functions/major.js
+// artifacts/api-server/node_modules/semver/functions/major.js
 var require_major = __commonJS({
-  "node_modules/semver/functions/major.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/major.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var major = (a, loose) => new SemVer(a, loose).major;
     module.exports = major;
   }
 });
 
-// node_modules/semver/functions/minor.js
+// artifacts/api-server/node_modules/semver/functions/minor.js
 var require_minor = __commonJS({
-  "node_modules/semver/functions/minor.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/minor.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var minor = (a, loose) => new SemVer(a, loose).minor;
     module.exports = minor;
   }
 });
 
-// node_modules/semver/functions/patch.js
+// artifacts/api-server/node_modules/semver/functions/patch.js
 var require_patch = __commonJS({
-  "node_modules/semver/functions/patch.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/patch.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var patch = (a, loose) => new SemVer(a, loose).patch;
     module.exports = patch;
   }
 });
 
-// node_modules/semver/functions/prerelease.js
+// artifacts/api-server/node_modules/semver/functions/prerelease.js
 var require_prerelease = __commonJS({
-  "node_modules/semver/functions/prerelease.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/prerelease.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parse2 = require_parse2();
     var prerelease = (version2, options) => {
-      const parsed2 = parse2(version2, options);
-      return parsed2 && parsed2.prerelease.length ? parsed2.prerelease : null;
+      const parsed = parse2(version2, options);
+      return parsed && parsed.prerelease.length ? parsed.prerelease : null;
     };
     module.exports = prerelease;
   }
 });
 
-// node_modules/semver/functions/compare.js
+// artifacts/api-server/node_modules/semver/functions/compare.js
 var require_compare = __commonJS({
-  "node_modules/semver/functions/compare.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/compare.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
-    var compare = (a, b, loose) => new SemVer(a, loose).compare(new SemVer(b, loose));
-    module.exports = compare;
+    var compare2 = (a, b, loose) => new SemVer(a, loose).compare(new SemVer(b, loose));
+    module.exports = compare2;
   }
 });
 
-// node_modules/semver/functions/rcompare.js
+// artifacts/api-server/node_modules/semver/functions/rcompare.js
 var require_rcompare = __commonJS({
-  "node_modules/semver/functions/rcompare.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/rcompare.js"(exports, module) {
     "use strict";
-    var compare = require_compare();
-    var rcompare = (a, b, loose) => compare(b, a, loose);
+    init_define_BUNDLED_EMAIL_TEMPLATES();
+    var compare2 = require_compare();
+    var rcompare = (a, b, loose) => compare2(b, a, loose);
     module.exports = rcompare;
   }
 });
 
-// node_modules/semver/functions/compare-loose.js
+// artifacts/api-server/node_modules/semver/functions/compare-loose.js
 var require_compare_loose = __commonJS({
-  "node_modules/semver/functions/compare-loose.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/compare-loose.js"(exports, module) {
     "use strict";
-    var compare = require_compare();
-    var compareLoose = (a, b) => compare(a, b, true);
+    init_define_BUNDLED_EMAIL_TEMPLATES();
+    var compare2 = require_compare();
+    var compareLoose = (a, b) => compare2(a, b, true);
     module.exports = compareLoose;
   }
 });
 
-// node_modules/semver/functions/compare-build.js
+// artifacts/api-server/node_modules/semver/functions/compare-build.js
 var require_compare_build = __commonJS({
-  "node_modules/semver/functions/compare-build.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/compare-build.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var compareBuild = (a, b, loose) => {
       const versionA = new SemVer(a, loose);
@@ -114256,90 +115745,99 @@ var require_compare_build = __commonJS({
   }
 });
 
-// node_modules/semver/functions/sort.js
+// artifacts/api-server/node_modules/semver/functions/sort.js
 var require_sort2 = __commonJS({
-  "node_modules/semver/functions/sort.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/sort.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var compareBuild = require_compare_build();
     var sort = (list, loose) => list.sort((a, b) => compareBuild(a, b, loose));
     module.exports = sort;
   }
 });
 
-// node_modules/semver/functions/rsort.js
+// artifacts/api-server/node_modules/semver/functions/rsort.js
 var require_rsort = __commonJS({
-  "node_modules/semver/functions/rsort.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/rsort.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var compareBuild = require_compare_build();
     var rsort = (list, loose) => list.sort((a, b) => compareBuild(b, a, loose));
     module.exports = rsort;
   }
 });
 
-// node_modules/semver/functions/gt.js
+// artifacts/api-server/node_modules/semver/functions/gt.js
 var require_gt = __commonJS({
-  "node_modules/semver/functions/gt.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/gt.js"(exports, module) {
     "use strict";
-    var compare = require_compare();
-    var gt = (a, b, loose) => compare(a, b, loose) > 0;
+    init_define_BUNDLED_EMAIL_TEMPLATES();
+    var compare2 = require_compare();
+    var gt = (a, b, loose) => compare2(a, b, loose) > 0;
     module.exports = gt;
   }
 });
 
-// node_modules/semver/functions/lt.js
+// artifacts/api-server/node_modules/semver/functions/lt.js
 var require_lt = __commonJS({
-  "node_modules/semver/functions/lt.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/lt.js"(exports, module) {
     "use strict";
-    var compare = require_compare();
-    var lt = (a, b, loose) => compare(a, b, loose) < 0;
+    init_define_BUNDLED_EMAIL_TEMPLATES();
+    var compare2 = require_compare();
+    var lt = (a, b, loose) => compare2(a, b, loose) < 0;
     module.exports = lt;
   }
 });
 
-// node_modules/semver/functions/eq.js
+// artifacts/api-server/node_modules/semver/functions/eq.js
 var require_eq2 = __commonJS({
-  "node_modules/semver/functions/eq.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/eq.js"(exports, module) {
     "use strict";
-    var compare = require_compare();
-    var eq = (a, b, loose) => compare(a, b, loose) === 0;
+    init_define_BUNDLED_EMAIL_TEMPLATES();
+    var compare2 = require_compare();
+    var eq = (a, b, loose) => compare2(a, b, loose) === 0;
     module.exports = eq;
   }
 });
 
-// node_modules/semver/functions/neq.js
+// artifacts/api-server/node_modules/semver/functions/neq.js
 var require_neq = __commonJS({
-  "node_modules/semver/functions/neq.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/neq.js"(exports, module) {
     "use strict";
-    var compare = require_compare();
-    var neq = (a, b, loose) => compare(a, b, loose) !== 0;
+    init_define_BUNDLED_EMAIL_TEMPLATES();
+    var compare2 = require_compare();
+    var neq = (a, b, loose) => compare2(a, b, loose) !== 0;
     module.exports = neq;
   }
 });
 
-// node_modules/semver/functions/gte.js
+// artifacts/api-server/node_modules/semver/functions/gte.js
 var require_gte = __commonJS({
-  "node_modules/semver/functions/gte.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/gte.js"(exports, module) {
     "use strict";
-    var compare = require_compare();
-    var gte = (a, b, loose) => compare(a, b, loose) >= 0;
+    init_define_BUNDLED_EMAIL_TEMPLATES();
+    var compare2 = require_compare();
+    var gte = (a, b, loose) => compare2(a, b, loose) >= 0;
     module.exports = gte;
   }
 });
 
-// node_modules/semver/functions/lte.js
+// artifacts/api-server/node_modules/semver/functions/lte.js
 var require_lte = __commonJS({
-  "node_modules/semver/functions/lte.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/lte.js"(exports, module) {
     "use strict";
-    var compare = require_compare();
-    var lte = (a, b, loose) => compare(a, b, loose) <= 0;
+    init_define_BUNDLED_EMAIL_TEMPLATES();
+    var compare2 = require_compare();
+    var lte = (a, b, loose) => compare2(a, b, loose) <= 0;
     module.exports = lte;
   }
 });
 
-// node_modules/semver/functions/cmp.js
+// artifacts/api-server/node_modules/semver/functions/cmp.js
 var require_cmp = __commonJS({
-  "node_modules/semver/functions/cmp.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/cmp.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var eq = require_eq2();
     var neq = require_neq();
     var gt = require_gt();
@@ -114386,10 +115884,11 @@ var require_cmp = __commonJS({
   }
 });
 
-// node_modules/semver/functions/coerce.js
+// artifacts/api-server/node_modules/semver/functions/coerce.js
 var require_coerce = __commonJS({
-  "node_modules/semver/functions/coerce.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/coerce.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var parse2 = require_parse2();
     var { safeRe: re, t } = require_re();
@@ -114432,10 +115931,11 @@ var require_coerce = __commonJS({
   }
 });
 
-// node_modules/semver/functions/truncate.js
+// artifacts/api-server/node_modules/semver/functions/truncate.js
 var require_truncate = __commonJS({
-  "node_modules/semver/functions/truncate.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/truncate.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var parse2 = require_parse2();
     var constants = require_constants3();
     var SemVer = require_semver();
@@ -114473,10 +115973,11 @@ var require_truncate = __commonJS({
   }
 });
 
-// node_modules/semver/internal/lrucache.js
+// artifacts/api-server/node_modules/semver/internal/lrucache.js
 var require_lrucache = __commonJS({
-  "node_modules/semver/internal/lrucache.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/internal/lrucache.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var LRUCache = class {
       constructor() {
         this.max = 1e3;
@@ -114511,10 +116012,11 @@ var require_lrucache = __commonJS({
   }
 });
 
-// node_modules/semver/internal/trim-comparator-whitespace.js
+// artifacts/api-server/node_modules/semver/internal/trim-comparator-whitespace.js
 var require_trim_comparator_whitespace = __commonJS({
-  "node_modules/semver/internal/trim-comparator-whitespace.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/internal/trim-comparator-whitespace.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var {
       MAX_LENGTH,
       MAX_SAFE_BUILD_LENGTH,
@@ -114702,10 +116204,11 @@ var require_trim_comparator_whitespace = __commonJS({
   }
 });
 
-// node_modules/semver/classes/range.js
+// artifacts/api-server/node_modules/semver/classes/range.js
 var require_range2 = __commonJS({
-  "node_modules/semver/classes/range.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/classes/range.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SPACE_CHARACTERS = /\s+/g;
     var Range = class _Range {
       constructor(range, options) {
@@ -115087,10 +116590,11 @@ var require_range2 = __commonJS({
   }
 });
 
-// node_modules/semver/classes/comparator.js
+// artifacts/api-server/node_modules/semver/classes/comparator.js
 var require_comparator = __commonJS({
-  "node_modules/semver/classes/comparator.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/classes/comparator.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var ANY = /* @__PURE__ */ Symbol("SemVer ANY");
     var Comparator = class _Comparator {
       static get ANY() {
@@ -115200,10 +116704,11 @@ var require_comparator = __commonJS({
   }
 });
 
-// node_modules/semver/functions/satisfies.js
+// artifacts/api-server/node_modules/semver/functions/satisfies.js
 var require_satisfies = __commonJS({
-  "node_modules/semver/functions/satisfies.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/functions/satisfies.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Range = require_range2();
     var satisfies = (version2, range, options) => {
       try {
@@ -115217,20 +116722,22 @@ var require_satisfies = __commonJS({
   }
 });
 
-// node_modules/semver/ranges/to-comparators.js
+// artifacts/api-server/node_modules/semver/ranges/to-comparators.js
 var require_to_comparators = __commonJS({
-  "node_modules/semver/ranges/to-comparators.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/ranges/to-comparators.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Range = require_range2();
     var toComparators = (range, options) => new Range(range, options).set.map((comp) => comp.map((c) => c.value).join(" ").trim().split(" "));
     module.exports = toComparators;
   }
 });
 
-// node_modules/semver/ranges/max-satisfying.js
+// artifacts/api-server/node_modules/semver/ranges/max-satisfying.js
 var require_max_satisfying = __commonJS({
-  "node_modules/semver/ranges/max-satisfying.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/ranges/max-satisfying.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var Range = require_range2();
     var maxSatisfying = (versions, range, options) => {
@@ -115256,10 +116763,11 @@ var require_max_satisfying = __commonJS({
   }
 });
 
-// node_modules/semver/ranges/min-satisfying.js
+// artifacts/api-server/node_modules/semver/ranges/min-satisfying.js
 var require_min_satisfying = __commonJS({
-  "node_modules/semver/ranges/min-satisfying.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/ranges/min-satisfying.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var Range = require_range2();
     var minSatisfying = (versions, range, options) => {
@@ -115285,10 +116793,11 @@ var require_min_satisfying = __commonJS({
   }
 });
 
-// node_modules/semver/ranges/min-version.js
+// artifacts/api-server/node_modules/semver/ranges/min-version.js
 var require_min_version = __commonJS({
-  "node_modules/semver/ranges/min-version.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/ranges/min-version.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var Range = require_range2();
     var gt = require_gt();
@@ -115344,10 +116853,11 @@ var require_min_version = __commonJS({
   }
 });
 
-// node_modules/semver/ranges/valid.js
+// artifacts/api-server/node_modules/semver/ranges/valid.js
 var require_valid2 = __commonJS({
-  "node_modules/semver/ranges/valid.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/ranges/valid.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Range = require_range2();
     var validRange = (range, options) => {
       try {
@@ -115360,10 +116870,11 @@ var require_valid2 = __commonJS({
   }
 });
 
-// node_modules/semver/ranges/outside.js
+// artifacts/api-server/node_modules/semver/ranges/outside.js
 var require_outside = __commonJS({
-  "node_modules/semver/ranges/outside.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/ranges/outside.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var SemVer = require_semver();
     var Comparator = require_comparator();
     var { ANY } = Comparator;
@@ -115429,30 +116940,33 @@ var require_outside = __commonJS({
   }
 });
 
-// node_modules/semver/ranges/gtr.js
+// artifacts/api-server/node_modules/semver/ranges/gtr.js
 var require_gtr = __commonJS({
-  "node_modules/semver/ranges/gtr.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/ranges/gtr.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var outside = require_outside();
     var gtr = (version2, range, options) => outside(version2, range, ">", options);
     module.exports = gtr;
   }
 });
 
-// node_modules/semver/ranges/ltr.js
+// artifacts/api-server/node_modules/semver/ranges/ltr.js
 var require_ltr = __commonJS({
-  "node_modules/semver/ranges/ltr.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/ranges/ltr.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var outside = require_outside();
     var ltr = (version2, range, options) => outside(version2, range, "<", options);
     module.exports = ltr;
   }
 });
 
-// node_modules/semver/ranges/intersects.js
+// artifacts/api-server/node_modules/semver/ranges/intersects.js
 var require_intersects = __commonJS({
-  "node_modules/semver/ranges/intersects.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/ranges/intersects.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Range = require_range2();
     var intersects = (r1, r2, options) => {
       r1 = new Range(r1, options);
@@ -115463,17 +116977,18 @@ var require_intersects = __commonJS({
   }
 });
 
-// node_modules/semver/ranges/simplify.js
+// artifacts/api-server/node_modules/semver/ranges/simplify.js
 var require_simplify = __commonJS({
-  "node_modules/semver/ranges/simplify.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/ranges/simplify.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var satisfies = require_satisfies();
-    var compare = require_compare();
+    var compare2 = require_compare();
     module.exports = (versions, range, options) => {
       const set = [];
       let first = null;
       let prev = null;
-      const v = versions.sort((a, b) => compare(a, b, options));
+      const v = versions.sort((a, b) => compare2(a, b, options));
       for (const version2 of v) {
         const included = satisfies(version2, range, options);
         if (included) {
@@ -115513,15 +117028,16 @@ var require_simplify = __commonJS({
   }
 });
 
-// node_modules/semver/ranges/subset.js
+// artifacts/api-server/node_modules/semver/ranges/subset.js
 var require_subset = __commonJS({
-  "node_modules/semver/ranges/subset.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/ranges/subset.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var Range = require_range2();
     var Comparator = require_comparator();
     var { ANY } = Comparator;
     var satisfies = require_satisfies();
-    var compare = require_compare();
+    var compare2 = require_compare();
     var subset = (sub, dom, options = {}) => {
       if (sub === dom) {
         return true;
@@ -115581,7 +117097,7 @@ var require_subset = __commonJS({
       }
       let gtltComp;
       if (gt && lt) {
-        gtltComp = compare(gt.semver, lt.semver, options);
+        gtltComp = compare2(gt.semver, lt.semver, options);
         if (gtltComp > 0) {
           return null;
         } else if (gtltComp === 0 && (gt.operator !== ">=" || lt.operator !== "<=")) {
@@ -115661,24 +117177,25 @@ var require_subset = __commonJS({
       if (!a) {
         return b;
       }
-      const comp = compare(a.semver, b.semver, options);
+      const comp = compare2(a.semver, b.semver, options);
       return comp > 0 ? a : comp < 0 ? b : b.operator === ">" && a.operator === ">=" ? b : a;
     };
     var lowerLT = (a, b, options) => {
       if (!a) {
         return b;
       }
-      const comp = compare(a.semver, b.semver, options);
+      const comp = compare2(a.semver, b.semver, options);
       return comp < 0 ? a : comp > 0 ? b : b.operator === "<" && a.operator === "<=" ? b : a;
     };
     module.exports = subset;
   }
 });
 
-// node_modules/semver/index.js
+// artifacts/api-server/node_modules/semver/index.js
 var require_semver2 = __commonJS({
-  "node_modules/semver/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/semver/index.js"(exports, module) {
     "use strict";
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var internalRe = require_re();
     var constants = require_constants3();
     var SemVer = require_semver();
@@ -115692,7 +117209,7 @@ var require_semver2 = __commonJS({
     var minor = require_minor();
     var patch = require_patch();
     var prerelease = require_prerelease();
-    var compare = require_compare();
+    var compare2 = require_compare();
     var rcompare = require_rcompare();
     var compareLoose = require_compare_loose();
     var compareBuild = require_compare_build();
@@ -115731,7 +117248,7 @@ var require_semver2 = __commonJS({
       minor,
       patch,
       prerelease,
-      compare,
+      compare: compare2,
       rcompare,
       compareLoose,
       compareBuild,
@@ -115772,25 +117289,28 @@ var require_semver2 = __commonJS({
   }
 });
 
-// node_modules/jsonwebtoken/lib/asymmetricKeyDetailsSupported.js
+// artifacts/api-server/node_modules/jsonwebtoken/lib/asymmetricKeyDetailsSupported.js
 var require_asymmetricKeyDetailsSupported = __commonJS({
-  "node_modules/jsonwebtoken/lib/asymmetricKeyDetailsSupported.js"(exports, module) {
+  "artifacts/api-server/node_modules/jsonwebtoken/lib/asymmetricKeyDetailsSupported.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var semver = require_semver2();
     module.exports = semver.satisfies(process.version, ">=15.7.0");
   }
 });
 
-// node_modules/jsonwebtoken/lib/rsaPssKeyDetailsSupported.js
+// artifacts/api-server/node_modules/jsonwebtoken/lib/rsaPssKeyDetailsSupported.js
 var require_rsaPssKeyDetailsSupported = __commonJS({
-  "node_modules/jsonwebtoken/lib/rsaPssKeyDetailsSupported.js"(exports, module) {
+  "artifacts/api-server/node_modules/jsonwebtoken/lib/rsaPssKeyDetailsSupported.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var semver = require_semver2();
     module.exports = semver.satisfies(process.version, ">=16.9.0");
   }
 });
 
-// node_modules/jsonwebtoken/lib/validateAsymmetricKey.js
+// artifacts/api-server/node_modules/jsonwebtoken/lib/validateAsymmetricKey.js
 var require_validateAsymmetricKey = __commonJS({
-  "node_modules/jsonwebtoken/lib/validateAsymmetricKey.js"(exports, module) {
+  "artifacts/api-server/node_modules/jsonwebtoken/lib/validateAsymmetricKey.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var ASYMMETRIC_KEY_DETAILS_SUPPORTED = require_asymmetricKeyDetailsSupported();
     var RSA_PSS_KEY_DETAILS_SUPPORTED = require_rsaPssKeyDetailsSupported();
     var allowedAlgorithmsForKeys = {
@@ -115841,17 +117361,19 @@ var require_validateAsymmetricKey = __commonJS({
   }
 });
 
-// node_modules/jsonwebtoken/lib/psSupported.js
+// artifacts/api-server/node_modules/jsonwebtoken/lib/psSupported.js
 var require_psSupported = __commonJS({
-  "node_modules/jsonwebtoken/lib/psSupported.js"(exports, module) {
+  "artifacts/api-server/node_modules/jsonwebtoken/lib/psSupported.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var semver = require_semver2();
     module.exports = semver.satisfies(process.version, "^6.12.0 || >=8.0.0");
   }
 });
 
-// node_modules/jsonwebtoken/verify.js
+// artifacts/api-server/node_modules/jsonwebtoken/verify.js
 var require_verify = __commonJS({
-  "node_modules/jsonwebtoken/verify.js"(exports, module) {
+  "artifacts/api-server/node_modules/jsonwebtoken/verify.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var JsonWebTokenError = require_JsonWebTokenError();
     var NotBeforeError = require_NotBeforeError();
     var TokenExpiredError = require_TokenExpiredError();
@@ -116064,9 +117586,10 @@ var require_verify = __commonJS({
   }
 });
 
-// node_modules/lodash.includes/index.js
+// artifacts/api-server/node_modules/lodash.includes/index.js
 var require_lodash2 = __commonJS({
-  "node_modules/lodash.includes/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash.includes/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var INFINITY = 1 / 0;
     var MAX_SAFE_INTEGER = 9007199254740991;
     var MAX_INTEGER = 17976931348623157e292;
@@ -116166,14 +117689,14 @@ var require_lodash2 = __commonJS({
       var Ctor = value && value.constructor, proto = typeof Ctor == "function" && Ctor.prototype || objectProto;
       return value === proto;
     }
-    function includes(collection6, value, fromIndex, guard) {
-      collection6 = isArrayLike(collection6) ? collection6 : values(collection6);
+    function includes(collection, value, fromIndex, guard) {
+      collection = isArrayLike(collection) ? collection : values(collection);
       fromIndex = fromIndex && !guard ? toInteger(fromIndex) : 0;
-      var length = collection6.length;
+      var length = collection.length;
       if (fromIndex < 0) {
         fromIndex = nativeMax(length + fromIndex, 0);
       }
-      return isString(collection6) ? fromIndex <= length && collection6.indexOf(value, fromIndex) > -1 : !!length && baseIndexOf(collection6, value, fromIndex) > -1;
+      return isString(collection) ? fromIndex <= length && collection.indexOf(value, fromIndex) > -1 : !!length && baseIndexOf(collection, value, fromIndex) > -1;
     }
     function isArguments(value) {
       return isArrayLikeObject(value) && hasOwnProperty.call(value, "callee") && (!propertyIsEnumerable.call(value, "callee") || objectToString.call(value) == argsTag);
@@ -116248,9 +117771,10 @@ var require_lodash2 = __commonJS({
   }
 });
 
-// node_modules/lodash.isboolean/index.js
+// artifacts/api-server/node_modules/lodash.isboolean/index.js
 var require_lodash3 = __commonJS({
-  "node_modules/lodash.isboolean/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash.isboolean/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var boolTag = "[object Boolean]";
     var objectProto = Object.prototype;
     var objectToString = objectProto.toString;
@@ -116264,9 +117788,10 @@ var require_lodash3 = __commonJS({
   }
 });
 
-// node_modules/lodash.isinteger/index.js
+// artifacts/api-server/node_modules/lodash.isinteger/index.js
 var require_lodash4 = __commonJS({
-  "node_modules/lodash.isinteger/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash.isinteger/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var INFINITY = 1 / 0;
     var MAX_INTEGER = 17976931348623157e292;
     var NAN = 0 / 0;
@@ -116328,9 +117853,10 @@ var require_lodash4 = __commonJS({
   }
 });
 
-// node_modules/lodash.isnumber/index.js
+// artifacts/api-server/node_modules/lodash.isnumber/index.js
 var require_lodash5 = __commonJS({
-  "node_modules/lodash.isnumber/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash.isnumber/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var numberTag = "[object Number]";
     var objectProto = Object.prototype;
     var objectToString = objectProto.toString;
@@ -116344,9 +117870,10 @@ var require_lodash5 = __commonJS({
   }
 });
 
-// node_modules/lodash.isplainobject/index.js
+// artifacts/api-server/node_modules/lodash.isplainobject/index.js
 var require_lodash6 = __commonJS({
-  "node_modules/lodash.isplainobject/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash.isplainobject/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var objectTag = "[object Object]";
     function isHostObject(value) {
       var result = false;
@@ -116388,9 +117915,10 @@ var require_lodash6 = __commonJS({
   }
 });
 
-// node_modules/lodash.isstring/index.js
+// artifacts/api-server/node_modules/lodash.isstring/index.js
 var require_lodash7 = __commonJS({
-  "node_modules/lodash.isstring/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash.isstring/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var stringTag = "[object String]";
     var objectProto = Object.prototype;
     var objectToString = objectProto.toString;
@@ -116405,9 +117933,10 @@ var require_lodash7 = __commonJS({
   }
 });
 
-// node_modules/lodash.once/index.js
+// artifacts/api-server/node_modules/lodash.once/index.js
 var require_lodash8 = __commonJS({
-  "node_modules/lodash.once/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/lodash.once/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var FUNC_ERROR_TEXT = "Expected a function";
     var INFINITY = 1 / 0;
     var MAX_INTEGER = 17976931348623157e292;
@@ -116486,9 +118015,10 @@ var require_lodash8 = __commonJS({
   }
 });
 
-// node_modules/jsonwebtoken/sign.js
+// artifacts/api-server/node_modules/jsonwebtoken/sign.js
 var require_sign2 = __commonJS({
-  "node_modules/jsonwebtoken/sign.js"(exports, module) {
+  "artifacts/api-server/node_modules/jsonwebtoken/sign.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     var timespan = require_timespan();
     var PS_SUPPORTED = require_psSupported();
     var validateAsymmetricKey = require_validateAsymmetricKey();
@@ -116711,9 +118241,10 @@ var require_sign2 = __commonJS({
   }
 });
 
-// node_modules/jsonwebtoken/index.js
+// artifacts/api-server/node_modules/jsonwebtoken/index.js
 var require_jsonwebtoken = __commonJS({
-  "node_modules/jsonwebtoken/index.js"(exports, module) {
+  "artifacts/api-server/node_modules/jsonwebtoken/index.js"(exports, module) {
+    init_define_BUNDLED_EMAIL_TEMPLATES();
     module.exports = {
       decode: require_decode(),
       verify: require_verify(),
@@ -116725,15 +118256,20 @@ var require_jsonwebtoken = __commonJS({
   }
 });
 
-// src/app.ts
+// artifacts/api-server/src/app.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express10 = __toESM(require_express2(), 1);
 var import_cors = __toESM(require_lib3(), 1);
 var import_cookie_parser = __toESM(require_cookie_parser(), 1);
 
-// src/lib/env.ts
+// artifacts/api-server/src/lib/env.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_dotenv = __toESM(require_dist4(), 1);
 
-// node_modules/zod/v3/external.js
+// artifacts/api-server/node_modules/zod/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
+
+// artifacts/api-server/node_modules/zod/v3/external.js
 var external_exports = {};
 __export(external_exports, {
   BRAND: () => BRAND,
@@ -116844,8 +118380,19 @@ __export(external_exports, {
   util: () => util,
   void: () => voidType
 });
+init_define_BUNDLED_EMAIL_TEMPLATES();
 
-// node_modules/zod/v3/helpers/util.js
+// artifacts/api-server/node_modules/zod/v3/errors.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
+
+// artifacts/api-server/node_modules/zod/v3/locales/en.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
+
+// artifacts/api-server/node_modules/zod/v3/ZodError.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
+
+// artifacts/api-server/node_modules/zod/v3/helpers/util.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var util;
 (function(util4) {
   util4.assertEqual = (_) => {
@@ -116979,7 +118526,7 @@ var getParsedType = (data) => {
   }
 };
 
-// node_modules/zod/v3/ZodError.js
+// artifacts/api-server/node_modules/zod/v3/ZodError.js
 var ZodIssueCode = util.arrayToEnum([
   "invalid_type",
   "invalid_literal",
@@ -117097,7 +118644,7 @@ ZodError.create = (issues) => {
   return error2;
 };
 
-// node_modules/zod/v3/locales/en.js
+// artifacts/api-server/node_modules/zod/v3/locales/en.js
 var errorMap = (issue, _ctx) => {
   let message;
   switch (issue.code) {
@@ -117200,7 +118747,7 @@ var errorMap = (issue, _ctx) => {
 };
 var en_default = errorMap;
 
-// node_modules/zod/v3/errors.js
+// artifacts/api-server/node_modules/zod/v3/errors.js
 var overrideErrorMap = en_default;
 function setErrorMap(map2) {
   overrideErrorMap = map2;
@@ -117209,7 +118756,8 @@ function getErrorMap() {
   return overrideErrorMap;
 }
 
-// node_modules/zod/v3/helpers/parseUtil.js
+// artifacts/api-server/node_modules/zod/v3/helpers/parseUtil.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var makeIssue = (params) => {
   const { data, path: path4, errorMaps, issueData } = params;
   const fullPath = [...path4, ...issueData.path || []];
@@ -117319,14 +118867,18 @@ var isDirty = (x) => x.status === "dirty";
 var isValid = (x) => x.status === "valid";
 var isAsync = (x) => typeof Promise !== "undefined" && x instanceof Promise;
 
-// node_modules/zod/v3/helpers/errorUtil.js
+// artifacts/api-server/node_modules/zod/v3/types.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
+
+// artifacts/api-server/node_modules/zod/v3/helpers/errorUtil.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var errorUtil;
 (function(errorUtil2) {
   errorUtil2.errToObj = (message) => typeof message === "string" ? { message } : message || {};
   errorUtil2.toString = (message) => typeof message === "string" ? message : message?.message;
 })(errorUtil || (errorUtil = {}));
 
-// node_modules/zod/v3/types.js
+// artifacts/api-server/node_modules/zod/v3/types.js
 var ParseInputLazyPath = class {
   constructor(parent, value, path4, key) {
     this._cachedPath = [];
@@ -120774,9 +122326,17 @@ var coerce = {
 };
 var NEVER = INVALID;
 
-// src/lib/env.ts
-(0, import_dotenv.config)({ path: ".env" });
-(0, import_dotenv.config)({ path: ".env.local" });
+// artifacts/api-server/src/lib/env.ts
+var envFilesLoaded = false;
+function loadLocalEnvFiles() {
+  if (envFilesLoaded) return;
+  envFilesLoaded = true;
+  try {
+    (0, import_dotenv.config)({ path: ".env" });
+    (0, import_dotenv.config)({ path: ".env.local" });
+  } catch {
+  }
+}
 var EnvSchema = external_exports.object({
   // Server
   NODE_ENV: external_exports.enum(["development", "production", "test"]).default("development"),
@@ -120797,68 +122357,115 @@ var EnvSchema = external_exports.object({
   // Timezone
   TIMEZONE: external_exports.string().default("Asia/Kolkata"),
   // SMTP Email
-  MAIL_USER: external_exports.string(),
+  MAIL_USER: external_exports.string().optional().default(""),
   MAIL_CODE: external_exports.string().optional().default(""),
   SMTP_HOST: external_exports.string().default("smtp.gmail.com"),
   SMTP_PORT: external_exports.coerce.number().default(465),
-  SHOP_EMAIL: external_exports.string(),
+  SHOP_EMAIL: external_exports.string().optional().default("cherrybrush.in@gmail.com"),
   // Logging
   LOG_LEVEL: external_exports.enum(["trace", "debug", "info", "warn", "error", "fatal"]).default("info")
 });
-var parsed = EnvSchema.safeParse(process.env);
-if (!parsed.success) {
-  console.error("\u274C Invalid environment variables \u2014 server cannot start:\n");
-  const issues = parsed.error.flatten().fieldErrors;
-  for (const [key, messages] of Object.entries(issues)) {
-    console.error(`  ${key}: ${messages?.join(", ")}`);
+var cachedEnv = null;
+function getEnv() {
+  if (cachedEnv) return cachedEnv;
+  loadLocalEnvFiles();
+  const parsed = EnvSchema.safeParse(process.env);
+  if (!parsed.success) {
+    const issues = parsed.error.flatten().fieldErrors;
+    const summary = Object.entries(issues).map(([key, messages]) => `${key}: ${messages?.join(", ")}`).join("; ");
+    console.error("\u274C Invalid environment variables:", summary);
+    throw new Error(`Invalid environment variables: ${summary}`);
   }
-  process.exit(1);
+  cachedEnv = parsed.data;
+  return cachedEnv;
 }
-var env = parsed.data;
-var REFRESH_SECRET = env.REFRESH_JWT_SECRET ?? env.JWT_SECRET;
-
-// src/routes/index.ts
-var import_express9 = __toESM(require_express2(), 1);
-
-// src/routes/health.ts
-var import_express = __toESM(require_express2(), 1);
-
-// src/lib/api-zod/generated/api.ts
-var HealthCheckResponse = objectType({
-  status: stringType()
+var env = new Proxy({}, {
+  get(_target, prop) {
+    return getEnv()[prop];
+  }
 });
+function getRefreshSecret() {
+  const e = getEnv();
+  return e.REFRESH_JWT_SECRET ?? e.JWT_SECRET;
+}
 
-// src/routes/health.ts
-var router = (0, import_express.Router)();
-router.get("/healthz", (_req, res) => {
-  const data = HealthCheckResponse.parse({ status: "ok" });
-  res.json(data);
-});
-var health_default = router;
-
-// src/routes/orders.ts
-var import_express4 = __toESM(require_express2(), 1);
-
-// src/lib/mongo.ts
+// artifacts/api-server/src/lib/mongo.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_mongodb = __toESM(require_lib6(), 1);
-var uri = env.MONGODB_URI;
-var client = null;
+import { AsyncLocalStorage } from "node:async_hooks";
+var requestDbStorage = new AsyncLocalStorage();
+function isCloudflareWorker() {
+  return typeof globalThis.WebSocketPair !== "undefined" || typeof navigator !== "undefined" && navigator.userAgent === "Cloudflare-Workers";
+}
+function runWithRequestDbContext(res, next) {
+  if (!isCloudflareWorker()) {
+    return next();
+  }
+  const store = {
+    client: null,
+    db: null,
+    bookingsDb: null,
+    pendingTasks: /* @__PURE__ */ new Set()
+  };
+  let closed = false;
+  const cleanup = () => {
+    if (closed) return;
+    closed = true;
+    const clientToClose = store.client;
+    if (!clientToClose) return;
+    const tasks = Array.from(store.pendingTasks);
+    Promise.allSettled(tasks).finally(() => {
+      clientToClose.close().catch(() => {
+      });
+    });
+  };
+  res.once("finish", cleanup);
+  res.once("close", cleanup);
+  return requestDbStorage.run(store, next);
+}
+function trackBackgroundTask(promise) {
+  const store = requestDbStorage.getStore();
+  if (store) {
+    store.pendingTasks.add(promise);
+    promise.finally(() => {
+      store.pendingTasks.delete(promise);
+    });
+  }
+  return promise;
+}
+var sharedClient = null;
 async function getClient() {
-  if (!client) {
-    client = new import_mongodb.MongoClient(uri);
-    await client.connect();
+  const store = requestDbStorage.getStore();
+  if (store) {
+    if (!store.client) {
+      store.client = new import_mongodb.MongoClient(env.MONGODB_URI);
+      await store.client.connect();
+    }
+    return store.client;
+  }
+  if (!sharedClient) {
+    sharedClient = new import_mongodb.MongoClient(env.MONGODB_URI);
+    await sharedClient.connect();
     console.log("MongoDB client connected.");
   }
-  return client;
+  return sharedClient;
 }
-var db = null;
+var sharedDb = null;
 async function getDb() {
-  if (!db) {
+  const store = requestDbStorage.getStore();
+  if (store) {
+    if (!store.db) {
+      const c = await getClient();
+      store.db = c.db(env.MONGODB_DB_NAME);
+    }
+    return store.db;
+  }
+  if (!sharedDb) {
     const c = await getClient();
-    db = c.db(env.MONGODB_DB_NAME);
+    sharedDb = c.db(env.MONGODB_DB_NAME);
     console.log("Connected to orderflow DB.");
   }
-  return db;
+  return sharedDb;
 }
 async function getOrdersCollection() {
   return (await getDb()).collection("orders");
@@ -120872,14 +122479,22 @@ async function getProductsCollection() {
 async function getUsersCollection() {
   return (await getDb()).collection("users");
 }
-var bookingsDb = null;
+var sharedBookingsDb = null;
 async function getBookingsDb() {
-  if (!bookingsDb) {
+  const store = requestDbStorage.getStore();
+  if (store) {
+    if (!store.bookingsDb) {
+      const c = await getClient();
+      store.bookingsDb = c.db(env.MONGODB_BOOKINGS_DB_NAME);
+    }
+    return store.bookingsDb;
+  }
+  if (!sharedBookingsDb) {
     const c = await getClient();
-    bookingsDb = c.db(env.MONGODB_BOOKINGS_DB_NAME);
+    sharedBookingsDb = c.db(env.MONGODB_BOOKINGS_DB_NAME);
     console.log("Connected to bookings DB.");
   }
-  return bookingsDb;
+  return sharedBookingsDb;
 }
 async function getBookingsCollection() {
   return (await getBookingsDb()).collection("bookings");
@@ -120891,7 +122506,43 @@ async function getServicesCollection() {
   return (await getBookingsDb()).collection("services");
 }
 
-// src/lib/customers.ts
+// artifacts/api-server/src/routes/index.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
+var import_express9 = __toESM(require_express2(), 1);
+
+// artifacts/api-server/src/routes/health.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
+var import_express = __toESM(require_express2(), 1);
+
+// artifacts/api-server/src/lib/api-zod/index.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
+
+// artifacts/api-server/src/lib/api-zod/generated/api.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
+var HealthCheckResponse = objectType({
+  status: stringType()
+});
+
+// artifacts/api-server/src/lib/api-zod/generated/types/index.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
+
+// artifacts/api-server/src/lib/api-zod/generated/types/healthStatus.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
+
+// artifacts/api-server/src/routes/health.ts
+var router = (0, import_express.Router)();
+router.get("/healthz", (_req, res) => {
+  const data = HealthCheckResponse.parse({ status: "ok" });
+  res.json(data);
+});
+var health_default = router;
+
+// artifacts/api-server/src/routes/orders.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
+var import_express4 = __toESM(require_express2(), 1);
+
+// artifacts/api-server/src/lib/customers.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express2 = __toESM(require_express2(), 1);
 var import_mongodb2 = __toESM(require_lib6(), 1);
 var customerRouter = (0, import_express2.Router)();
@@ -120945,7 +122596,6 @@ function sanitizeCustomerData(data) {
   delete result.customerImages;
   return result;
 }
-var collection = await getCustomersCollection();
 function buildIdFilter(id) {
   if (import_mongodb2.ObjectId.isValid(id) && id.length === 24) {
     return { $or: [{ _id: id }, { _id: new import_mongodb2.ObjectId(id) }] };
@@ -120953,9 +122603,11 @@ function buildIdFilter(id) {
   return { _id: id };
 }
 var getCustomerById = async (id) => {
+  const collection = await getCustomersCollection();
   return collection.findOne(buildIdFilter(id));
 };
 var createCustomer = async (customer) => {
+  const collection = await getCustomersCollection();
   const sanitized = sanitizeCustomerData(customer);
   const create = await collection.insertOne({
     ...sanitized,
@@ -120964,6 +122616,7 @@ var createCustomer = async (customer) => {
   return create.insertedId;
 };
 var updateCustomer = async (id, customer) => {
+  const collection = await getCustomersCollection();
   const isCustomer = await getCustomerById(id);
   if (!isCustomer) return { success: false, error: "Customer not Found!" };
   const sanitized = sanitizeCustomerData(customer);
@@ -120991,18 +122644,25 @@ customerRouter.put(
 );
 var customers_default = customerRouter;
 
-// src/routes/products.ts
+// artifacts/api-server/src/routes/products.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express3 = __toESM(require_express2(), 1);
 
-// src/lib/cloudinary.ts
+// artifacts/api-server/src/lib/cloudinary.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_cloudinary = __toESM(require_cloudinary2(), 1);
 var import_multer = __toESM(require_multer(), 1);
-import_cloudinary.v2.config({
-  cloud_name: env.CLOUDINARY_CLOUD_NAME,
-  api_key: env.CLOUDINARY_API_KEY,
-  api_secret: env.CLOUDINARY_API_SECRET,
-  secure: true
-});
+var cloudinaryConfigured = false;
+function ensureCloudinaryConfigured() {
+  if (cloudinaryConfigured) return;
+  import_cloudinary.v2.config({
+    cloud_name: env.CLOUDINARY_CLOUD_NAME,
+    api_key: env.CLOUDINARY_API_KEY,
+    api_secret: env.CLOUDINARY_API_SECRET,
+    secure: true
+  });
+  cloudinaryConfigured = true;
+}
 var storage = import_multer.default.memoryStorage();
 var upload = (0, import_multer.default)({
   storage,
@@ -121021,6 +122681,7 @@ var upload = (0, import_multer.default)({
   }
 });
 var uploadBufferToCloudinary = (fileBuffer, folder) => {
+  ensureCloudinaryConfigured();
   return new Promise((resolve3, reject) => {
     const uploadStream = import_cloudinary.v2.uploader.upload_stream(
       {
@@ -121070,14 +122731,14 @@ var uploadServiceImages = async (serviceName, files) => {
   return Promise.all(uploadPromises);
 };
 
-// src/routes/products.ts
+// artifacts/api-server/src/routes/products.ts
 var productRouter = (0, import_express3.Router)();
 function genProductId() {
   return `PROD_` + Date.now().toString(36) + Math.random().toString(36).substring(2, 8);
 }
-var collection2 = await getProductsCollection();
 var getProductByName = async (name2) => {
-  return collection2.findOne({
+  const collection = await getProductsCollection();
+  return collection.findOne({
     name: { $regex: new RegExp(`^${name2.trim()}$`, "i") },
     deleted: { $ne: true }
   });
@@ -121115,7 +122776,8 @@ var createProduct = async (productData) => {
     createdAt,
     deleted: false
   };
-  await collection2.insertOne(newProduct);
+  const collection = await getProductsCollection();
+  await collection.insertOne(newProduct);
   return {
     success: true,
     product: newProduct,
@@ -121147,7 +122809,8 @@ productRouter.post(
 );
 productRouter.get("/get-products", async (req, res) => {
   try {
-    const products = await collection2.find({ deleted: { $ne: true } }).sort({ createdAt: -1 }).toArray();
+    const collection = await getProductsCollection();
+    const products = await collection.find({ deleted: { $ne: true } }).sort({ createdAt: -1 }).toArray();
     return res.status(200).json(products);
   } catch (error2) {
     console.error("Error fetching products:", error2);
@@ -121202,7 +122865,8 @@ productRouter.put(
       if (updates.defaultPrice !== void 0 && updates.price === void 0) {
         sanitizedUpdates.price = Number(updates.defaultPrice);
       }
-      const result = await collection2.updateOne(
+      const collection = await getProductsCollection();
+      const result = await collection.updateOne(
         { _id: id },
         { $set: sanitizedUpdates }
       );
@@ -121227,9 +122891,10 @@ productRouter.put(
 );
 productRouter.delete("/products/:id", async (req, res) => {
   try {
+    const collection = await getProductsCollection();
     const { id } = req.params;
     const updatedAt = (/* @__PURE__ */ new Date()).toISOString();
-    const result = await collection2.updateOne(
+    const result = await collection.updateOne(
       { _id: id },
       { $set: { deleted: true, updatedAt } }
     );
@@ -121253,7 +122918,8 @@ productRouter.delete("/products/:id", async (req, res) => {
 });
 var products_default = productRouter;
 
-// src/middlewares/authMiddleware.ts
+// artifacts/api-server/src/middlewares/authMiddleware.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_jsonwebtoken = __toESM(require_jsonwebtoken(), 1);
 var authenticate = async (req, res, next) => {
   const authHeader = req.headers["authorization"];
@@ -121279,14 +122945,14 @@ var authenticate = async (req, res, next) => {
 };
 var authMiddleware_default = authenticate;
 
-// src/routes/orders.ts
+// artifacts/api-server/src/routes/orders.ts
 function genId() {
   return `CB` + Date.now().toString(36) + Math.random().toString(36).substring(2, 8);
 }
 var ordersRouter = (0, import_express4.Router)();
-var collection3 = await getOrdersCollection();
 var getOrderById = async (id) => {
-  return await collection3.findOne({ _id: id });
+  const collection = await getOrdersCollection();
+  return await collection.findOne({ _id: id });
 };
 ordersRouter.post(
   "/upload-customer-images",
@@ -121341,7 +123007,8 @@ ordersRouter.get(
   authMiddleware_default,
   async (req, res) => {
     try {
-      const orders = await collection3.find({ deleted: { $ne: true }, userEmailId: req.user?.emailId }).sort({ createdAt: -1 }).toArray();
+      const collection = await getOrdersCollection();
+      const orders = await collection.find({ deleted: { $ne: true }, userEmailId: req.user?.emailId }).sort({ createdAt: -1 }).toArray();
       return res.json(orders);
     } catch (error2) {
       console.error("Error fetching orders:", error2);
@@ -121354,8 +123021,9 @@ ordersRouter.get(
   authMiddleware_default,
   async (req, res) => {
     try {
+      const collection = await getOrdersCollection();
       const { id } = req.params;
-      const order = await collection3.findOne({
+      const order = await collection.findOne({
         _id: id,
         deleted: { $ne: true }
       });
@@ -121429,7 +123097,8 @@ ordersRouter.post(
         deleted: false,
         userEmailId: user?.emailId || "some@gmail.com"
       };
-      await collection3.insertOne(newOrder);
+      const collection = await getOrdersCollection();
+      await collection.insertOne(newOrder);
       return res.status(201).json({ success: true, id });
     } catch (error2) {
       console.error("Error creating order:", error2);
@@ -121481,7 +123150,8 @@ ordersRouter.put(
             }
           }
         }
-        const update = await collection3.updateOne(
+        const collection = await getOrdersCollection();
+        const update = await collection.updateOne(
           { _id: id },
           { $set: { ...sanitizedOrderData, updatedAt } }
         );
@@ -121501,9 +123171,10 @@ ordersRouter.delete(
   authMiddleware_default,
   async (req, res) => {
     try {
+      const collection = await getOrdersCollection();
       const { id } = req.params;
       const updatedAt = (/* @__PURE__ */ new Date()).toISOString();
-      await collection3.updateOne(
+      await collection.updateOne(
         { _id: id },
         { $set: { deleted: true, updatedAt } }
       );
@@ -121519,9 +123190,10 @@ ordersRouter.put(
   authMiddleware_default,
   async (req, res) => {
     try {
+      const collection = await getOrdersCollection();
       const { id } = req.params;
       const updatedAt = (/* @__PURE__ */ new Date()).toISOString();
-      const order = await collection3.findOne({ _id: id });
+      const order = await collection.findOne({ _id: id });
       if (!order) {
         return res.status(404).json({ success: false, message: `${id} not found` });
       }
@@ -121530,7 +123202,7 @@ ordersRouter.put(
         return res.status(200).json({ success: true, message: `Order ${id} is Completed` });
       }
       const next = order.workingOn ? 0 : 1;
-      await collection3.findOneAndUpdate(
+      await collection.findOneAndUpdate(
         { _id: id },
         { $set: { workingOn: next, updatedAt } }
       );
@@ -121543,10 +123215,1736 @@ ordersRouter.put(
 );
 var orders_default = ordersRouter;
 
-// src/routes/register.ts
+// artifacts/api-server/src/routes/register.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express5 = __toESM(require_express2(), 1);
 var import_jsonwebtoken2 = __toESM(require_jsonwebtoken(), 1);
-import bcrypt from "bcrypt";
+
+// node_modules/bcryptjs/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
+import nodeCrypto from "crypto";
+var randomFallback = null;
+function randomBytes(len) {
+  try {
+    return crypto.getRandomValues(new Uint8Array(len));
+  } catch {
+  }
+  try {
+    return nodeCrypto.randomBytes(len);
+  } catch {
+  }
+  if (!randomFallback) {
+    throw Error(
+      "Neither WebCryptoAPI nor a crypto module is available. Use bcrypt.setRandomFallback to set an alternative"
+    );
+  }
+  return randomFallback(len);
+}
+function setRandomFallback(random) {
+  randomFallback = random;
+}
+function genSaltSync(rounds, seed_length) {
+  rounds = rounds || GENSALT_DEFAULT_LOG2_ROUNDS;
+  if (typeof rounds !== "number")
+    throw Error(
+      "Illegal arguments: " + typeof rounds + ", " + typeof seed_length
+    );
+  if (rounds < 4) rounds = 4;
+  else if (rounds > 31) rounds = 31;
+  var salt = [];
+  salt.push("$2b$");
+  if (rounds < 10) salt.push("0");
+  salt.push(rounds.toString());
+  salt.push("$");
+  salt.push(base64_encode(randomBytes(BCRYPT_SALT_LEN), BCRYPT_SALT_LEN));
+  return salt.join("");
+}
+function genSalt(rounds, seed_length, callback) {
+  if (typeof seed_length === "function")
+    callback = seed_length, seed_length = void 0;
+  if (typeof rounds === "function") callback = rounds, rounds = void 0;
+  if (typeof rounds === "undefined") rounds = GENSALT_DEFAULT_LOG2_ROUNDS;
+  else if (typeof rounds !== "number")
+    throw Error("illegal arguments: " + typeof rounds);
+  function _async(callback2) {
+    nextTick(function() {
+      try {
+        callback2(null, genSaltSync(rounds));
+      } catch (err) {
+        callback2(err);
+      }
+    });
+  }
+  if (callback) {
+    if (typeof callback !== "function")
+      throw Error("Illegal callback: " + typeof callback);
+    _async(callback);
+  } else
+    return new Promise(function(resolve3, reject) {
+      _async(function(err, res) {
+        if (err) {
+          reject(err);
+          return;
+        }
+        resolve3(res);
+      });
+    });
+}
+function hashSync(password, salt) {
+  if (typeof salt === "undefined") salt = GENSALT_DEFAULT_LOG2_ROUNDS;
+  if (typeof salt === "number") salt = genSaltSync(salt);
+  if (typeof password !== "string" || typeof salt !== "string")
+    throw Error("Illegal arguments: " + typeof password + ", " + typeof salt);
+  return _hash(password, salt);
+}
+function hash(password, salt, callback, progressCallback) {
+  function _async(callback2) {
+    if (typeof password === "string" && typeof salt === "number")
+      genSalt(salt, function(err, salt2) {
+        _hash(password, salt2, callback2, progressCallback);
+      });
+    else if (typeof password === "string" && typeof salt === "string")
+      _hash(password, salt, callback2, progressCallback);
+    else
+      nextTick(
+        callback2.bind(
+          this,
+          Error("Illegal arguments: " + typeof password + ", " + typeof salt)
+        )
+      );
+  }
+  if (callback) {
+    if (typeof callback !== "function")
+      throw Error("Illegal callback: " + typeof callback);
+    _async(callback);
+  } else
+    return new Promise(function(resolve3, reject) {
+      _async(function(err, res) {
+        if (err) {
+          reject(err);
+          return;
+        }
+        resolve3(res);
+      });
+    });
+}
+function safeStringCompare(known, unknown) {
+  var diff = known.length ^ unknown.length;
+  for (var i = 0; i < known.length; ++i) {
+    diff |= known.charCodeAt(i) ^ unknown.charCodeAt(i);
+  }
+  return diff === 0;
+}
+function compareSync(password, hash2) {
+  if (typeof password !== "string" || typeof hash2 !== "string")
+    throw Error("Illegal arguments: " + typeof password + ", " + typeof hash2);
+  if (hash2.length !== 60) return false;
+  return safeStringCompare(
+    hashSync(password, hash2.substring(0, hash2.length - 31)),
+    hash2
+  );
+}
+function compare(password, hashValue, callback, progressCallback) {
+  function _async(callback2) {
+    if (typeof password !== "string" || typeof hashValue !== "string") {
+      nextTick(
+        callback2.bind(
+          this,
+          Error(
+            "Illegal arguments: " + typeof password + ", " + typeof hashValue
+          )
+        )
+      );
+      return;
+    }
+    if (hashValue.length !== 60) {
+      nextTick(callback2.bind(this, null, false));
+      return;
+    }
+    hash(
+      password,
+      hashValue.substring(0, 29),
+      function(err, comp) {
+        if (err) callback2(err);
+        else callback2(null, safeStringCompare(comp, hashValue));
+      },
+      progressCallback
+    );
+  }
+  if (callback) {
+    if (typeof callback !== "function")
+      throw Error("Illegal callback: " + typeof callback);
+    _async(callback);
+  } else
+    return new Promise(function(resolve3, reject) {
+      _async(function(err, res) {
+        if (err) {
+          reject(err);
+          return;
+        }
+        resolve3(res);
+      });
+    });
+}
+function getRounds(hash2) {
+  if (typeof hash2 !== "string")
+    throw Error("Illegal arguments: " + typeof hash2);
+  return parseInt(hash2.split("$")[2], 10);
+}
+function getSalt(hash2) {
+  if (typeof hash2 !== "string")
+    throw Error("Illegal arguments: " + typeof hash2);
+  if (hash2.length !== 60)
+    throw Error("Illegal hash length: " + hash2.length + " != 60");
+  return hash2.substring(0, 29);
+}
+function truncates(password) {
+  if (typeof password !== "string")
+    throw Error("Illegal arguments: " + typeof password);
+  return utf8Length(password) > 72;
+}
+var nextTick = typeof setImmediate === "function" ? setImmediate : typeof scheduler === "object" && typeof scheduler.postTask === "function" ? scheduler.postTask.bind(scheduler) : setTimeout;
+function utf8Length(string) {
+  var len = 0, c = 0;
+  for (var i = 0; i < string.length; ++i) {
+    c = string.charCodeAt(i);
+    if (c < 128) len += 1;
+    else if (c < 2048) len += 2;
+    else if ((c & 64512) === 55296 && (string.charCodeAt(i + 1) & 64512) === 56320) {
+      ++i;
+      len += 4;
+    } else len += 3;
+  }
+  return len;
+}
+function utf8Array(string) {
+  var offset = 0, c1, c2;
+  var buffer = new Array(utf8Length(string));
+  for (var i = 0, k = string.length; i < k; ++i) {
+    c1 = string.charCodeAt(i);
+    if (c1 < 128) {
+      buffer[offset++] = c1;
+    } else if (c1 < 2048) {
+      buffer[offset++] = c1 >> 6 | 192;
+      buffer[offset++] = c1 & 63 | 128;
+    } else if ((c1 & 64512) === 55296 && ((c2 = string.charCodeAt(i + 1)) & 64512) === 56320) {
+      c1 = 65536 + ((c1 & 1023) << 10) + (c2 & 1023);
+      ++i;
+      buffer[offset++] = c1 >> 18 | 240;
+      buffer[offset++] = c1 >> 12 & 63 | 128;
+      buffer[offset++] = c1 >> 6 & 63 | 128;
+      buffer[offset++] = c1 & 63 | 128;
+    } else {
+      buffer[offset++] = c1 >> 12 | 224;
+      buffer[offset++] = c1 >> 6 & 63 | 128;
+      buffer[offset++] = c1 & 63 | 128;
+    }
+  }
+  return buffer;
+}
+var BASE64_CODE = "./ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789".split("");
+var BASE64_INDEX = [
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  0,
+  1,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  -1,
+  -1,
+  -1,
+  -1,
+  -1
+];
+function base64_encode(b, len) {
+  var off = 0, rs = [], c1, c2;
+  if (len <= 0 || len > b.length) throw Error("Illegal len: " + len);
+  while (off < len) {
+    c1 = b[off++] & 255;
+    rs.push(BASE64_CODE[c1 >> 2 & 63]);
+    c1 = (c1 & 3) << 4;
+    if (off >= len) {
+      rs.push(BASE64_CODE[c1 & 63]);
+      break;
+    }
+    c2 = b[off++] & 255;
+    c1 |= c2 >> 4 & 15;
+    rs.push(BASE64_CODE[c1 & 63]);
+    c1 = (c2 & 15) << 2;
+    if (off >= len) {
+      rs.push(BASE64_CODE[c1 & 63]);
+      break;
+    }
+    c2 = b[off++] & 255;
+    c1 |= c2 >> 6 & 3;
+    rs.push(BASE64_CODE[c1 & 63]);
+    rs.push(BASE64_CODE[c2 & 63]);
+  }
+  return rs.join("");
+}
+function base64_decode(s, len) {
+  var off = 0, slen = s.length, olen = 0, rs = [], c1, c2, c3, c4, o, code;
+  if (len <= 0) throw Error("Illegal len: " + len);
+  while (off < slen - 1 && olen < len) {
+    code = s.charCodeAt(off++);
+    c1 = code < BASE64_INDEX.length ? BASE64_INDEX[code] : -1;
+    code = s.charCodeAt(off++);
+    c2 = code < BASE64_INDEX.length ? BASE64_INDEX[code] : -1;
+    if (c1 == -1 || c2 == -1) break;
+    o = c1 << 2 >>> 0;
+    o |= (c2 & 48) >> 4;
+    rs.push(String.fromCharCode(o));
+    if (++olen >= len || off >= slen) break;
+    code = s.charCodeAt(off++);
+    c3 = code < BASE64_INDEX.length ? BASE64_INDEX[code] : -1;
+    if (c3 == -1) break;
+    o = (c2 & 15) << 4 >>> 0;
+    o |= (c3 & 60) >> 2;
+    rs.push(String.fromCharCode(o));
+    if (++olen >= len || off >= slen) break;
+    code = s.charCodeAt(off++);
+    c4 = code < BASE64_INDEX.length ? BASE64_INDEX[code] : -1;
+    o = (c3 & 3) << 6 >>> 0;
+    o |= c4;
+    rs.push(String.fromCharCode(o));
+    ++olen;
+  }
+  var res = [];
+  for (off = 0; off < olen; off++) res.push(rs[off].charCodeAt(0));
+  return res;
+}
+var BCRYPT_SALT_LEN = 16;
+var GENSALT_DEFAULT_LOG2_ROUNDS = 10;
+var BLOWFISH_NUM_ROUNDS = 16;
+var MAX_EXECUTION_TIME = 100;
+var P_ORIG = [
+  608135816,
+  2242054355,
+  320440878,
+  57701188,
+  2752067618,
+  698298832,
+  137296536,
+  3964562569,
+  1160258022,
+  953160567,
+  3193202383,
+  887688300,
+  3232508343,
+  3380367581,
+  1065670069,
+  3041331479,
+  2450970073,
+  2306472731
+];
+var S_ORIG = [
+  3509652390,
+  2564797868,
+  805139163,
+  3491422135,
+  3101798381,
+  1780907670,
+  3128725573,
+  4046225305,
+  614570311,
+  3012652279,
+  134345442,
+  2240740374,
+  1667834072,
+  1901547113,
+  2757295779,
+  4103290238,
+  227898511,
+  1921955416,
+  1904987480,
+  2182433518,
+  2069144605,
+  3260701109,
+  2620446009,
+  720527379,
+  3318853667,
+  677414384,
+  3393288472,
+  3101374703,
+  2390351024,
+  1614419982,
+  1822297739,
+  2954791486,
+  3608508353,
+  3174124327,
+  2024746970,
+  1432378464,
+  3864339955,
+  2857741204,
+  1464375394,
+  1676153920,
+  1439316330,
+  715854006,
+  3033291828,
+  289532110,
+  2706671279,
+  2087905683,
+  3018724369,
+  1668267050,
+  732546397,
+  1947742710,
+  3462151702,
+  2609353502,
+  2950085171,
+  1814351708,
+  2050118529,
+  680887927,
+  999245976,
+  1800124847,
+  3300911131,
+  1713906067,
+  1641548236,
+  4213287313,
+  1216130144,
+  1575780402,
+  4018429277,
+  3917837745,
+  3693486850,
+  3949271944,
+  596196993,
+  3549867205,
+  258830323,
+  2213823033,
+  772490370,
+  2760122372,
+  1774776394,
+  2652871518,
+  566650946,
+  4142492826,
+  1728879713,
+  2882767088,
+  1783734482,
+  3629395816,
+  2517608232,
+  2874225571,
+  1861159788,
+  326777828,
+  3124490320,
+  2130389656,
+  2716951837,
+  967770486,
+  1724537150,
+  2185432712,
+  2364442137,
+  1164943284,
+  2105845187,
+  998989502,
+  3765401048,
+  2244026483,
+  1075463327,
+  1455516326,
+  1322494562,
+  910128902,
+  469688178,
+  1117454909,
+  936433444,
+  3490320968,
+  3675253459,
+  1240580251,
+  122909385,
+  2157517691,
+  634681816,
+  4142456567,
+  3825094682,
+  3061402683,
+  2540495037,
+  79693498,
+  3249098678,
+  1084186820,
+  1583128258,
+  426386531,
+  1761308591,
+  1047286709,
+  322548459,
+  995290223,
+  1845252383,
+  2603652396,
+  3431023940,
+  2942221577,
+  3202600964,
+  3727903485,
+  1712269319,
+  422464435,
+  3234572375,
+  1170764815,
+  3523960633,
+  3117677531,
+  1434042557,
+  442511882,
+  3600875718,
+  1076654713,
+  1738483198,
+  4213154764,
+  2393238008,
+  3677496056,
+  1014306527,
+  4251020053,
+  793779912,
+  2902807211,
+  842905082,
+  4246964064,
+  1395751752,
+  1040244610,
+  2656851899,
+  3396308128,
+  445077038,
+  3742853595,
+  3577915638,
+  679411651,
+  2892444358,
+  2354009459,
+  1767581616,
+  3150600392,
+  3791627101,
+  3102740896,
+  284835224,
+  4246832056,
+  1258075500,
+  768725851,
+  2589189241,
+  3069724005,
+  3532540348,
+  1274779536,
+  3789419226,
+  2764799539,
+  1660621633,
+  3471099624,
+  4011903706,
+  913787905,
+  3497959166,
+  737222580,
+  2514213453,
+  2928710040,
+  3937242737,
+  1804850592,
+  3499020752,
+  2949064160,
+  2386320175,
+  2390070455,
+  2415321851,
+  4061277028,
+  2290661394,
+  2416832540,
+  1336762016,
+  1754252060,
+  3520065937,
+  3014181293,
+  791618072,
+  3188594551,
+  3933548030,
+  2332172193,
+  3852520463,
+  3043980520,
+  413987798,
+  3465142937,
+  3030929376,
+  4245938359,
+  2093235073,
+  3534596313,
+  375366246,
+  2157278981,
+  2479649556,
+  555357303,
+  3870105701,
+  2008414854,
+  3344188149,
+  4221384143,
+  3956125452,
+  2067696032,
+  3594591187,
+  2921233993,
+  2428461,
+  544322398,
+  577241275,
+  1471733935,
+  610547355,
+  4027169054,
+  1432588573,
+  1507829418,
+  2025931657,
+  3646575487,
+  545086370,
+  48609733,
+  2200306550,
+  1653985193,
+  298326376,
+  1316178497,
+  3007786442,
+  2064951626,
+  458293330,
+  2589141269,
+  3591329599,
+  3164325604,
+  727753846,
+  2179363840,
+  146436021,
+  1461446943,
+  4069977195,
+  705550613,
+  3059967265,
+  3887724982,
+  4281599278,
+  3313849956,
+  1404054877,
+  2845806497,
+  146425753,
+  1854211946,
+  1266315497,
+  3048417604,
+  3681880366,
+  3289982499,
+  290971e4,
+  1235738493,
+  2632868024,
+  2414719590,
+  3970600049,
+  1771706367,
+  1449415276,
+  3266420449,
+  422970021,
+  1963543593,
+  2690192192,
+  3826793022,
+  1062508698,
+  1531092325,
+  1804592342,
+  2583117782,
+  2714934279,
+  4024971509,
+  1294809318,
+  4028980673,
+  1289560198,
+  2221992742,
+  1669523910,
+  35572830,
+  157838143,
+  1052438473,
+  1016535060,
+  1802137761,
+  1753167236,
+  1386275462,
+  3080475397,
+  2857371447,
+  1040679964,
+  2145300060,
+  2390574316,
+  1461121720,
+  2956646967,
+  4031777805,
+  4028374788,
+  33600511,
+  2920084762,
+  1018524850,
+  629373528,
+  3691585981,
+  3515945977,
+  2091462646,
+  2486323059,
+  586499841,
+  988145025,
+  935516892,
+  3367335476,
+  2599673255,
+  2839830854,
+  265290510,
+  3972581182,
+  2759138881,
+  3795373465,
+  1005194799,
+  847297441,
+  406762289,
+  1314163512,
+  1332590856,
+  1866599683,
+  4127851711,
+  750260880,
+  613907577,
+  1450815602,
+  3165620655,
+  3734664991,
+  3650291728,
+  3012275730,
+  3704569646,
+  1427272223,
+  778793252,
+  1343938022,
+  2676280711,
+  2052605720,
+  1946737175,
+  3164576444,
+  3914038668,
+  3967478842,
+  3682934266,
+  1661551462,
+  3294938066,
+  4011595847,
+  840292616,
+  3712170807,
+  616741398,
+  312560963,
+  711312465,
+  1351876610,
+  322626781,
+  1910503582,
+  271666773,
+  2175563734,
+  1594956187,
+  70604529,
+  3617834859,
+  1007753275,
+  1495573769,
+  4069517037,
+  2549218298,
+  2663038764,
+  504708206,
+  2263041392,
+  3941167025,
+  2249088522,
+  1514023603,
+  1998579484,
+  1312622330,
+  694541497,
+  2582060303,
+  2151582166,
+  1382467621,
+  776784248,
+  2618340202,
+  3323268794,
+  2497899128,
+  2784771155,
+  503983604,
+  4076293799,
+  907881277,
+  423175695,
+  432175456,
+  1378068232,
+  4145222326,
+  3954048622,
+  3938656102,
+  3820766613,
+  2793130115,
+  2977904593,
+  26017576,
+  3274890735,
+  3194772133,
+  1700274565,
+  1756076034,
+  4006520079,
+  3677328699,
+  720338349,
+  1533947780,
+  354530856,
+  688349552,
+  3973924725,
+  1637815568,
+  332179504,
+  3949051286,
+  53804574,
+  2852348879,
+  3044236432,
+  1282449977,
+  3583942155,
+  3416972820,
+  4006381244,
+  1617046695,
+  2628476075,
+  3002303598,
+  1686838959,
+  431878346,
+  2686675385,
+  1700445008,
+  1080580658,
+  1009431731,
+  832498133,
+  3223435511,
+  2605976345,
+  2271191193,
+  2516031870,
+  1648197032,
+  4164389018,
+  2548247927,
+  300782431,
+  375919233,
+  238389289,
+  3353747414,
+  2531188641,
+  2019080857,
+  1475708069,
+  455242339,
+  2609103871,
+  448939670,
+  3451063019,
+  1395535956,
+  2413381860,
+  1841049896,
+  1491858159,
+  885456874,
+  4264095073,
+  4001119347,
+  1565136089,
+  3898914787,
+  1108368660,
+  540939232,
+  1173283510,
+  2745871338,
+  3681308437,
+  4207628240,
+  3343053890,
+  4016749493,
+  1699691293,
+  1103962373,
+  3625875870,
+  2256883143,
+  3830138730,
+  1031889488,
+  3479347698,
+  1535977030,
+  4236805024,
+  3251091107,
+  2132092099,
+  1774941330,
+  1199868427,
+  1452454533,
+  157007616,
+  2904115357,
+  342012276,
+  595725824,
+  1480756522,
+  206960106,
+  497939518,
+  591360097,
+  863170706,
+  2375253569,
+  3596610801,
+  1814182875,
+  2094937945,
+  3421402208,
+  1082520231,
+  3463918190,
+  2785509508,
+  435703966,
+  3908032597,
+  1641649973,
+  2842273706,
+  3305899714,
+  1510255612,
+  2148256476,
+  2655287854,
+  3276092548,
+  4258621189,
+  236887753,
+  3681803219,
+  274041037,
+  1734335097,
+  3815195456,
+  3317970021,
+  1899903192,
+  1026095262,
+  4050517792,
+  356393447,
+  2410691914,
+  3873677099,
+  3682840055,
+  3913112168,
+  2491498743,
+  4132185628,
+  2489919796,
+  1091903735,
+  1979897079,
+  3170134830,
+  3567386728,
+  3557303409,
+  857797738,
+  1136121015,
+  1342202287,
+  507115054,
+  2535736646,
+  337727348,
+  3213592640,
+  1301675037,
+  2528481711,
+  1895095763,
+  1721773893,
+  3216771564,
+  62756741,
+  2142006736,
+  835421444,
+  2531993523,
+  1442658625,
+  3659876326,
+  2882144922,
+  676362277,
+  1392781812,
+  170690266,
+  3921047035,
+  1759253602,
+  3611846912,
+  1745797284,
+  664899054,
+  1329594018,
+  3901205900,
+  3045908486,
+  2062866102,
+  2865634940,
+  3543621612,
+  3464012697,
+  1080764994,
+  553557557,
+  3656615353,
+  3996768171,
+  991055499,
+  499776247,
+  1265440854,
+  648242737,
+  3940784050,
+  980351604,
+  3713745714,
+  1749149687,
+  3396870395,
+  4211799374,
+  3640570775,
+  1161844396,
+  3125318951,
+  1431517754,
+  545492359,
+  4268468663,
+  3499529547,
+  1437099964,
+  2702547544,
+  3433638243,
+  2581715763,
+  2787789398,
+  1060185593,
+  1593081372,
+  2418618748,
+  4260947970,
+  69676912,
+  2159744348,
+  86519011,
+  2512459080,
+  3838209314,
+  1220612927,
+  3339683548,
+  133810670,
+  1090789135,
+  1078426020,
+  1569222167,
+  845107691,
+  3583754449,
+  4072456591,
+  1091646820,
+  628848692,
+  1613405280,
+  3757631651,
+  526609435,
+  236106946,
+  48312990,
+  2942717905,
+  3402727701,
+  1797494240,
+  859738849,
+  992217954,
+  4005476642,
+  2243076622,
+  3870952857,
+  3732016268,
+  765654824,
+  3490871365,
+  2511836413,
+  1685915746,
+  3888969200,
+  1414112111,
+  2273134842,
+  3281911079,
+  4080962846,
+  172450625,
+  2569994100,
+  980381355,
+  4109958455,
+  2819808352,
+  2716589560,
+  2568741196,
+  3681446669,
+  3329971472,
+  1835478071,
+  660984891,
+  3704678404,
+  4045999559,
+  3422617507,
+  3040415634,
+  1762651403,
+  1719377915,
+  3470491036,
+  2693910283,
+  3642056355,
+  3138596744,
+  1364962596,
+  2073328063,
+  1983633131,
+  926494387,
+  3423689081,
+  2150032023,
+  4096667949,
+  1749200295,
+  3328846651,
+  309677260,
+  2016342300,
+  1779581495,
+  3079819751,
+  111262694,
+  1274766160,
+  443224088,
+  298511866,
+  1025883608,
+  3806446537,
+  1145181785,
+  168956806,
+  3641502830,
+  3584813610,
+  1689216846,
+  3666258015,
+  3200248200,
+  1692713982,
+  2646376535,
+  4042768518,
+  1618508792,
+  1610833997,
+  3523052358,
+  4130873264,
+  2001055236,
+  3610705100,
+  2202168115,
+  4028541809,
+  2961195399,
+  1006657119,
+  2006996926,
+  3186142756,
+  1430667929,
+  3210227297,
+  1314452623,
+  4074634658,
+  4101304120,
+  2273951170,
+  1399257539,
+  3367210612,
+  3027628629,
+  1190975929,
+  2062231137,
+  2333990788,
+  2221543033,
+  2438960610,
+  1181637006,
+  548689776,
+  2362791313,
+  3372408396,
+  3104550113,
+  3145860560,
+  296247880,
+  1970579870,
+  3078560182,
+  3769228297,
+  1714227617,
+  3291629107,
+  3898220290,
+  166772364,
+  1251581989,
+  493813264,
+  448347421,
+  195405023,
+  2709975567,
+  677966185,
+  3703036547,
+  1463355134,
+  2715995803,
+  1338867538,
+  1343315457,
+  2802222074,
+  2684532164,
+  233230375,
+  2599980071,
+  2000651841,
+  3277868038,
+  1638401717,
+  4028070440,
+  3237316320,
+  6314154,
+  819756386,
+  300326615,
+  590932579,
+  1405279636,
+  3267499572,
+  3150704214,
+  2428286686,
+  3959192993,
+  3461946742,
+  1862657033,
+  1266418056,
+  963775037,
+  2089974820,
+  2263052895,
+  1917689273,
+  448879540,
+  3550394620,
+  3981727096,
+  150775221,
+  3627908307,
+  1303187396,
+  508620638,
+  2975983352,
+  2726630617,
+  1817252668,
+  1876281319,
+  1457606340,
+  908771278,
+  3720792119,
+  3617206836,
+  2455994898,
+  1729034894,
+  1080033504,
+  976866871,
+  3556439503,
+  2881648439,
+  1522871579,
+  1555064734,
+  1336096578,
+  3548522304,
+  2579274686,
+  3574697629,
+  3205460757,
+  3593280638,
+  3338716283,
+  3079412587,
+  564236357,
+  2993598910,
+  1781952180,
+  1464380207,
+  3163844217,
+  3332601554,
+  1699332808,
+  1393555694,
+  1183702653,
+  3581086237,
+  1288719814,
+  691649499,
+  2847557200,
+  2895455976,
+  3193889540,
+  2717570544,
+  1781354906,
+  1676643554,
+  2592534050,
+  3230253752,
+  1126444790,
+  2770207658,
+  2633158820,
+  2210423226,
+  2615765581,
+  2414155088,
+  3127139286,
+  673620729,
+  2805611233,
+  1269405062,
+  4015350505,
+  3341807571,
+  4149409754,
+  1057255273,
+  2012875353,
+  2162469141,
+  2276492801,
+  2601117357,
+  993977747,
+  3918593370,
+  2654263191,
+  753973209,
+  36408145,
+  2530585658,
+  25011837,
+  3520020182,
+  2088578344,
+  530523599,
+  2918365339,
+  1524020338,
+  1518925132,
+  3760827505,
+  3759777254,
+  1202760957,
+  3985898139,
+  3906192525,
+  674977740,
+  4174734889,
+  2031300136,
+  2019492241,
+  3983892565,
+  4153806404,
+  3822280332,
+  352677332,
+  2297720250,
+  60907813,
+  90501309,
+  3286998549,
+  1016092578,
+  2535922412,
+  2839152426,
+  457141659,
+  509813237,
+  4120667899,
+  652014361,
+  1966332200,
+  2975202805,
+  55981186,
+  2327461051,
+  676427537,
+  3255491064,
+  2882294119,
+  3433927263,
+  1307055953,
+  942726286,
+  933058658,
+  2468411793,
+  3933900994,
+  4215176142,
+  1361170020,
+  2001714738,
+  2830558078,
+  3274259782,
+  1222529897,
+  1679025792,
+  2729314320,
+  3714953764,
+  1770335741,
+  151462246,
+  3013232138,
+  1682292957,
+  1483529935,
+  471910574,
+  1539241949,
+  458788160,
+  3436315007,
+  1807016891,
+  3718408830,
+  978976581,
+  1043663428,
+  3165965781,
+  1927990952,
+  4200891579,
+  2372276910,
+  3208408903,
+  3533431907,
+  1412390302,
+  2931980059,
+  4132332400,
+  1947078029,
+  3881505623,
+  4168226417,
+  2941484381,
+  1077988104,
+  1320477388,
+  886195818,
+  18198404,
+  3786409e3,
+  2509781533,
+  112762804,
+  3463356488,
+  1866414978,
+  891333506,
+  18488651,
+  661792760,
+  1628790961,
+  3885187036,
+  3141171499,
+  876946877,
+  2693282273,
+  1372485963,
+  791857591,
+  2686433993,
+  3759982718,
+  3167212022,
+  3472953795,
+  2716379847,
+  445679433,
+  3561995674,
+  3504004811,
+  3574258232,
+  54117162,
+  3331405415,
+  2381918588,
+  3769707343,
+  4154350007,
+  1140177722,
+  4074052095,
+  668550556,
+  3214352940,
+  367459370,
+  261225585,
+  2610173221,
+  4209349473,
+  3468074219,
+  3265815641,
+  314222801,
+  3066103646,
+  3808782860,
+  282218597,
+  3406013506,
+  3773591054,
+  379116347,
+  1285071038,
+  846784868,
+  2669647154,
+  3771962079,
+  3550491691,
+  2305946142,
+  453669953,
+  1268987020,
+  3317592352,
+  3279303384,
+  3744833421,
+  2610507566,
+  3859509063,
+  266596637,
+  3847019092,
+  517658769,
+  3462560207,
+  3443424879,
+  370717030,
+  4247526661,
+  2224018117,
+  4143653529,
+  4112773975,
+  2788324899,
+  2477274417,
+  1456262402,
+  2901442914,
+  1517677493,
+  1846949527,
+  2295493580,
+  3734397586,
+  2176403920,
+  1280348187,
+  1908823572,
+  3871786941,
+  846861322,
+  1172426758,
+  3287448474,
+  3383383037,
+  1655181056,
+  3139813346,
+  901632758,
+  1897031941,
+  2986607138,
+  3066810236,
+  3447102507,
+  1393639104,
+  373351379,
+  950779232,
+  625454576,
+  3124240540,
+  4148612726,
+  2007998917,
+  544563296,
+  2244738638,
+  2330496472,
+  2058025392,
+  1291430526,
+  424198748,
+  50039436,
+  29584100,
+  3605783033,
+  2429876329,
+  2791104160,
+  1057563949,
+  3255363231,
+  3075367218,
+  3463963227,
+  1469046755,
+  985887462
+];
+var C_ORIG = [
+  1332899944,
+  1700884034,
+  1701343084,
+  1684370003,
+  1668446532,
+  1869963892
+];
+function _encipher(lr, off, P, S) {
+  var n, l = lr[off], r = lr[off + 1];
+  l ^= P[0];
+  n = S[l >>> 24];
+  n += S[256 | l >> 16 & 255];
+  n ^= S[512 | l >> 8 & 255];
+  n += S[768 | l & 255];
+  r ^= n ^ P[1];
+  n = S[r >>> 24];
+  n += S[256 | r >> 16 & 255];
+  n ^= S[512 | r >> 8 & 255];
+  n += S[768 | r & 255];
+  l ^= n ^ P[2];
+  n = S[l >>> 24];
+  n += S[256 | l >> 16 & 255];
+  n ^= S[512 | l >> 8 & 255];
+  n += S[768 | l & 255];
+  r ^= n ^ P[3];
+  n = S[r >>> 24];
+  n += S[256 | r >> 16 & 255];
+  n ^= S[512 | r >> 8 & 255];
+  n += S[768 | r & 255];
+  l ^= n ^ P[4];
+  n = S[l >>> 24];
+  n += S[256 | l >> 16 & 255];
+  n ^= S[512 | l >> 8 & 255];
+  n += S[768 | l & 255];
+  r ^= n ^ P[5];
+  n = S[r >>> 24];
+  n += S[256 | r >> 16 & 255];
+  n ^= S[512 | r >> 8 & 255];
+  n += S[768 | r & 255];
+  l ^= n ^ P[6];
+  n = S[l >>> 24];
+  n += S[256 | l >> 16 & 255];
+  n ^= S[512 | l >> 8 & 255];
+  n += S[768 | l & 255];
+  r ^= n ^ P[7];
+  n = S[r >>> 24];
+  n += S[256 | r >> 16 & 255];
+  n ^= S[512 | r >> 8 & 255];
+  n += S[768 | r & 255];
+  l ^= n ^ P[8];
+  n = S[l >>> 24];
+  n += S[256 | l >> 16 & 255];
+  n ^= S[512 | l >> 8 & 255];
+  n += S[768 | l & 255];
+  r ^= n ^ P[9];
+  n = S[r >>> 24];
+  n += S[256 | r >> 16 & 255];
+  n ^= S[512 | r >> 8 & 255];
+  n += S[768 | r & 255];
+  l ^= n ^ P[10];
+  n = S[l >>> 24];
+  n += S[256 | l >> 16 & 255];
+  n ^= S[512 | l >> 8 & 255];
+  n += S[768 | l & 255];
+  r ^= n ^ P[11];
+  n = S[r >>> 24];
+  n += S[256 | r >> 16 & 255];
+  n ^= S[512 | r >> 8 & 255];
+  n += S[768 | r & 255];
+  l ^= n ^ P[12];
+  n = S[l >>> 24];
+  n += S[256 | l >> 16 & 255];
+  n ^= S[512 | l >> 8 & 255];
+  n += S[768 | l & 255];
+  r ^= n ^ P[13];
+  n = S[r >>> 24];
+  n += S[256 | r >> 16 & 255];
+  n ^= S[512 | r >> 8 & 255];
+  n += S[768 | r & 255];
+  l ^= n ^ P[14];
+  n = S[l >>> 24];
+  n += S[256 | l >> 16 & 255];
+  n ^= S[512 | l >> 8 & 255];
+  n += S[768 | l & 255];
+  r ^= n ^ P[15];
+  n = S[r >>> 24];
+  n += S[256 | r >> 16 & 255];
+  n ^= S[512 | r >> 8 & 255];
+  n += S[768 | r & 255];
+  l ^= n ^ P[16];
+  lr[off] = r ^ P[BLOWFISH_NUM_ROUNDS + 1];
+  lr[off + 1] = l;
+  return lr;
+}
+function _streamtoword(data, offp) {
+  for (var i = 0, word = 0; i < 4; ++i)
+    word = word << 8 | data[offp] & 255, offp = (offp + 1) % data.length;
+  return { key: word, offp };
+}
+function _key(key, P, S) {
+  var offset = 0, lr = [0, 0], plen = P.length, slen = S.length, sw;
+  for (var i = 0; i < plen; i++)
+    sw = _streamtoword(key, offset), offset = sw.offp, P[i] = P[i] ^ sw.key;
+  for (i = 0; i < plen; i += 2)
+    lr = _encipher(lr, 0, P, S), P[i] = lr[0], P[i + 1] = lr[1];
+  for (i = 0; i < slen; i += 2)
+    lr = _encipher(lr, 0, P, S), S[i] = lr[0], S[i + 1] = lr[1];
+}
+function _ekskey(data, key, P, S) {
+  var offp = 0, lr = [0, 0], plen = P.length, slen = S.length, sw;
+  for (var i = 0; i < plen; i++)
+    sw = _streamtoword(key, offp), offp = sw.offp, P[i] = P[i] ^ sw.key;
+  offp = 0;
+  for (i = 0; i < plen; i += 2)
+    sw = _streamtoword(data, offp), offp = sw.offp, lr[0] ^= sw.key, sw = _streamtoword(data, offp), offp = sw.offp, lr[1] ^= sw.key, lr = _encipher(lr, 0, P, S), P[i] = lr[0], P[i + 1] = lr[1];
+  for (i = 0; i < slen; i += 2)
+    sw = _streamtoword(data, offp), offp = sw.offp, lr[0] ^= sw.key, sw = _streamtoword(data, offp), offp = sw.offp, lr[1] ^= sw.key, lr = _encipher(lr, 0, P, S), S[i] = lr[0], S[i + 1] = lr[1];
+}
+function _crypt(b, salt, rounds, callback, progressCallback) {
+  var cdata = C_ORIG.slice(), clen = cdata.length, err;
+  if (rounds < 4 || rounds > 31) {
+    err = Error("Illegal number of rounds (4-31): " + rounds);
+    if (callback) {
+      nextTick(callback.bind(this, err));
+      return;
+    } else throw err;
+  }
+  if (salt.length !== BCRYPT_SALT_LEN) {
+    err = Error(
+      "Illegal salt length: " + salt.length + " != " + BCRYPT_SALT_LEN
+    );
+    if (callback) {
+      nextTick(callback.bind(this, err));
+      return;
+    } else throw err;
+  }
+  rounds = 1 << rounds >>> 0;
+  var P, S, i = 0, j;
+  if (typeof Int32Array === "function") {
+    P = new Int32Array(P_ORIG);
+    S = new Int32Array(S_ORIG);
+  } else {
+    P = P_ORIG.slice();
+    S = S_ORIG.slice();
+  }
+  _ekskey(salt, b, P, S);
+  function next() {
+    if (progressCallback) progressCallback(i / rounds);
+    if (i < rounds) {
+      var start = Date.now();
+      for (; i < rounds; ) {
+        i = i + 1;
+        _key(b, P, S);
+        _key(salt, P, S);
+        if (Date.now() - start > MAX_EXECUTION_TIME) break;
+      }
+    } else {
+      for (i = 0; i < 64; i++)
+        for (j = 0; j < clen >> 1; j++) _encipher(cdata, j << 1, P, S);
+      var ret = [];
+      for (i = 0; i < clen; i++)
+        ret.push((cdata[i] >> 24 & 255) >>> 0), ret.push((cdata[i] >> 16 & 255) >>> 0), ret.push((cdata[i] >> 8 & 255) >>> 0), ret.push((cdata[i] & 255) >>> 0);
+      if (callback) {
+        callback(null, ret);
+        return;
+      } else return ret;
+    }
+    if (callback) nextTick(next);
+  }
+  if (typeof callback !== "undefined") {
+    next();
+  } else {
+    var res;
+    while (true) if (typeof (res = next()) !== "undefined") return res || [];
+  }
+}
+function _hash(password, salt, callback, progressCallback) {
+  var err;
+  if (typeof password !== "string" || typeof salt !== "string") {
+    err = Error("Invalid string / salt: Not a string");
+    if (callback) {
+      nextTick(callback.bind(this, err));
+      return;
+    } else throw err;
+  }
+  var minor, offset;
+  if (salt.charAt(0) !== "$" || salt.charAt(1) !== "2") {
+    err = Error("Invalid salt version: " + salt.substring(0, 2));
+    if (callback) {
+      nextTick(callback.bind(this, err));
+      return;
+    } else throw err;
+  }
+  if (salt.charAt(2) === "$") minor = String.fromCharCode(0), offset = 3;
+  else {
+    minor = salt.charAt(2);
+    if (minor !== "a" && minor !== "b" && minor !== "y" || salt.charAt(3) !== "$") {
+      err = Error("Invalid salt revision: " + salt.substring(2, 4));
+      if (callback) {
+        nextTick(callback.bind(this, err));
+        return;
+      } else throw err;
+    }
+    offset = 4;
+  }
+  if (salt.charAt(offset + 2) > "$") {
+    err = Error("Missing salt rounds");
+    if (callback) {
+      nextTick(callback.bind(this, err));
+      return;
+    } else throw err;
+  }
+  var r1 = parseInt(salt.substring(offset, offset + 1), 10) * 10, r2 = parseInt(salt.substring(offset + 1, offset + 2), 10), rounds = r1 + r2, real_salt = salt.substring(offset + 3, offset + 25);
+  password += minor >= "a" ? "\0" : "";
+  var passwordb = utf8Array(password), saltb = base64_decode(real_salt, BCRYPT_SALT_LEN);
+  function finish(bytes) {
+    var res = [];
+    res.push("$2");
+    if (minor >= "a") res.push(minor);
+    res.push("$");
+    if (rounds < 10) res.push("0");
+    res.push(rounds.toString());
+    res.push("$");
+    res.push(base64_encode(saltb, saltb.length));
+    res.push(base64_encode(bytes, C_ORIG.length * 4 - 1));
+    return res.join("");
+  }
+  if (typeof callback == "undefined")
+    return finish(_crypt(passwordb, saltb, rounds));
+  else {
+    _crypt(
+      passwordb,
+      saltb,
+      rounds,
+      function(err2, bytes) {
+        if (err2) callback(err2, null);
+        else callback(null, finish(bytes));
+      },
+      progressCallback
+    );
+  }
+}
+function encodeBase64(bytes, length) {
+  return base64_encode(bytes, length);
+}
+function decodeBase64(string, length) {
+  return base64_decode(string, length);
+}
+var bcryptjs_default = {
+  setRandomFallback,
+  genSaltSync,
+  genSalt,
+  hashSync,
+  hash,
+  compareSync,
+  compare,
+  getRounds,
+  getSalt,
+  truncates,
+  encodeBase64,
+  decodeBase64
+};
+
+// artifacts/api-server/src/routes/register.ts
 var UserSchema = external_exports.object({
   userName: external_exports.string().min(1, "Name is Required!"),
   hashedPassword: external_exports.string().min(2, "Password cannot be Smaler than 2 Characters"),
@@ -121555,12 +124953,12 @@ var UserSchema = external_exports.object({
   updatedAt: external_exports.string(),
   role: external_exports.literal("user").optional().default("user")
 });
-var collection4 = await getUsersCollection();
 var registerRouter = (0, import_express5.Router)();
 registerRouter.post("/create-user", async (req, res) => {
+  const collection = await getUsersCollection();
   const { userData } = req.body;
   const date = (/* @__PURE__ */ new Date()).toISOString();
-  const hashedPassword = await bcrypt.hash(userData.hashedPassword, 12);
+  const hashedPassword = await bcryptjs_default.hash(userData.hashedPassword, 12);
   userData.hashedPassword = hashedPassword;
   const newData = { ...userData, role: "user", createdAt: date, updatedAt: date };
   const check = UserSchema.safeParse(newData);
@@ -121570,13 +124968,13 @@ registerRouter.post("/create-user", async (req, res) => {
       message: check.error.flatten().fieldErrors || "User Cannot be created with empty data"
     });
   const user = check.data;
-  const isExistingUser = await collection4.findOne({
+  const isExistingUser = await collection.findOne({
     userName: user.userName,
     emailId: user.emailId
   });
   if (isExistingUser)
     return res.status(409).json({ success: false, message: "User Already Exists!" });
-  const createdUser = await collection4.insertOne({ ...user });
+  const createdUser = await collection.insertOne({ ...user });
   if (!createdUser)
     return res.status(500).json({ success: false, message: "Could not create User" });
   const payload = {
@@ -121595,11 +124993,10 @@ registerRouter.post("/create-user", async (req, res) => {
 });
 var register_default = registerRouter;
 
-// src/routes/auth.ts
+// artifacts/api-server/src/routes/auth.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express6 = __toESM(require_express2(), 1);
 var import_jsonwebtoken3 = __toESM(require_jsonwebtoken(), 1);
-import bcrypt2 from "bcrypt";
-var collection5 = await getUsersCollection();
 var authRouter = (0, import_express6.Router)();
 var RefreshTokenSchema = external_exports.object({
   refreshToken: external_exports.string().min(1, "Refresh token is required")
@@ -121621,7 +125018,7 @@ authRouter.post("/refresh", async (req, res) => {
   const { refreshToken } = check.data;
   let decoded;
   try {
-    decoded = import_jsonwebtoken3.default.verify(refreshToken, REFRESH_SECRET);
+    decoded = import_jsonwebtoken3.default.verify(refreshToken, getRefreshSecret());
   } catch {
     return res.status(401).json({
       success: false,
@@ -121638,7 +125035,8 @@ authRouter.post("/refresh", async (req, res) => {
       message: "Invalid refresh token payload"
     });
   }
-  const user = await collection5.findOne({
+  const collection = await getUsersCollection();
+  const user = await collection.findOne({
     $or: orConditions
   });
   if (!user) {
@@ -121672,7 +125070,8 @@ authRouter.post("/login", async (req, res) => {
   }
   const { emailId, password } = check.data;
   console.log(password);
-  const user = await collection5.findOne({
+  const collection = await getUsersCollection();
+  const user = await collection.findOne({
     $or: [...emailId ? [{ emailId }] : []]
   });
   if (!user) {
@@ -121681,7 +125080,7 @@ authRouter.post("/login", async (req, res) => {
       message: "Invalid credentials"
     });
   }
-  const isMatch = await bcrypt2.compare(password, user.hashedPassword);
+  const isMatch = await bcryptjs_default.compare(password, user.hashedPassword);
   if (!isMatch) {
     return res.status(401).json({
       success: false,
@@ -121696,7 +125095,7 @@ authRouter.post("/login", async (req, res) => {
   const accessToken = import_jsonwebtoken3.default.sign(payload, env.JWT_SECRET, {
     expiresIn: "15m"
   });
-  const refreshToken = import_jsonwebtoken3.default.sign(payload, REFRESH_SECRET, {
+  const refreshToken = import_jsonwebtoken3.default.sign(payload, getRefreshSecret(), {
     expiresIn: "7d"
   });
   return res.status(200).json({
@@ -121718,7 +125117,7 @@ var UserSchema2 = external_exports.object({
 authRouter.post("/register", async (req, res) => {
   const { userData } = req.body;
   const date = (/* @__PURE__ */ new Date()).toISOString();
-  const hashedPassword = await bcrypt2.hash(userData.hashedPassword, 12);
+  const hashedPassword = await bcryptjs_default.hash(userData.hashedPassword, 12);
   userData.hashedPassword = hashedPassword;
   const newData = { ...userData, role: "user", createdAt: date, updatedAt: date };
   const check = UserSchema2.safeParse(newData);
@@ -121728,13 +125127,14 @@ authRouter.post("/register", async (req, res) => {
       message: check.error.flatten().fieldErrors || "User Cannot be created with empty data"
     });
   const user = check.data;
-  const isExistingUser = await collection5.findOne({
+  const collection = await getUsersCollection();
+  const isExistingUser = await collection.findOne({
     userName: user.userName,
     emailId: user.emailId
   });
   if (isExistingUser)
     return res.status(409).json({ success: false, message: "User Already Exists!" });
-  const createdUser = await collection5.insertOne({ ...user });
+  const createdUser = await collection.insertOne({ ...user });
   if (!createdUser)
     return res.status(500).json({ success: false, message: "Could not create User" });
   const payload = {
@@ -121747,7 +125147,7 @@ authRouter.post("/register", async (req, res) => {
   const accessToken = import_jsonwebtoken3.default.sign(payload, env.JWT_SECRET, {
     expiresIn: "15m"
   });
-  const refreshToken = import_jsonwebtoken3.default.sign(payload, REFRESH_SECRET, {
+  const refreshToken = import_jsonwebtoken3.default.sign(payload, getRefreshSecret(), {
     expiresIn: "7d"
   });
   return res.status(200).json({
@@ -121760,21 +125160,23 @@ authRouter.post("/register", async (req, res) => {
 });
 var auth_default = authRouter;
 
-// src/routes/booking.ts
+// artifacts/api-server/src/routes/booking.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express7 = __toESM(require_express2(), 1);
 var import_mongodb4 = __toESM(require_lib6(), 1);
 
-// src/lib/adminAuth.ts
+// artifacts/api-server/src/lib/adminAuth.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_jsonwebtoken4 = __toESM(require_jsonwebtoken(), 1);
 var import_mongodb3 = __toESM(require_lib6(), 1);
-var JWT_SECRET = env.JWT_SECRET;
-var REFRESH_JWT_SECRET = REFRESH_SECRET;
-var COOKIE_BASE = {
-  httpOnly: true,
-  secure: env.NODE_ENV === "production",
-  sameSite: "lax",
-  path: "/"
-};
+function getCookieBase() {
+  return {
+    httpOnly: true,
+    secure: env.NODE_ENV === "production",
+    sameSite: "lax",
+    path: "/"
+  };
+}
 function signAdminTokens(admin) {
   const payload = {
     adminId: admin.id,
@@ -121782,27 +125184,29 @@ function signAdminTokens(admin) {
     role: admin.role,
     shopName: admin.shopName
   };
-  const accessToken = import_jsonwebtoken4.default.sign(payload, JWT_SECRET, { expiresIn: "15m" });
-  const refreshToken = import_jsonwebtoken4.default.sign(payload, REFRESH_JWT_SECRET, {
+  const accessToken = import_jsonwebtoken4.default.sign(payload, env.JWT_SECRET, { expiresIn: "15m" });
+  const refreshToken = import_jsonwebtoken4.default.sign(payload, getRefreshSecret(), {
     expiresIn: "7d"
   });
   return { accessToken, refreshToken, payload };
 }
 function setAuthCookies(res, tokens) {
+  const cookieBase = getCookieBase();
   res.cookie("admin_access", tokens.accessToken, {
-    ...COOKIE_BASE,
+    ...cookieBase,
     maxAge: 15 * 60 * 1e3
     // 15 minutes in ms
   });
   res.cookie("admin_refresh", tokens.refreshToken, {
-    ...COOKIE_BASE,
+    ...cookieBase,
     maxAge: 7 * 24 * 60 * 60 * 1e3
     // 7 days in ms
   });
 }
 function clearAuthCookies(res) {
-  res.clearCookie("admin_access", { ...COOKIE_BASE });
-  res.clearCookie("admin_refresh", { ...COOKIE_BASE });
+  const cookieBase = getCookieBase();
+  res.clearCookie("admin_access", { ...cookieBase });
+  res.clearCookie("admin_refresh", { ...cookieBase });
 }
 async function requireAdmin(req, res, next) {
   const authHeader = req.headers.authorization;
@@ -121820,16 +125224,16 @@ async function requireAdmin(req, res, next) {
     });
   }
   try {
-    const decoded = import_jsonwebtoken4.default.verify(token, JWT_SECRET);
+    const decoded = import_jsonwebtoken4.default.verify(token, env.JWT_SECRET);
     if (decoded.role !== "admin") {
       return res.status(403).json({
         success: false,
         message: "Forbidden: Admin privileges required."
       });
     }
-    const adminsCol3 = await getAdminsCollection();
+    const adminsCol = await getAdminsCollection();
     const adminOid = import_mongodb3.ObjectId.isValid(decoded.adminId) ? new import_mongodb3.ObjectId(decoded.adminId) : void 0;
-    const dbAdmin = await adminsCol3.findOne({
+    const dbAdmin = await adminsCol.findOne({
       $or: [
         ...adminOid ? [{ _id: adminOid }] : [],
         { id: decoded.adminId },
@@ -121870,9 +125274,9 @@ async function requireAdmin(req, res, next) {
         message: "Session fully expired. Please log in again."
       });
     }
-    const adminsCol3 = await getAdminsCollection();
+    const adminsCol = await getAdminsCollection();
     const adminOid = import_mongodb3.ObjectId.isValid(decoded.adminId) ? new import_mongodb3.ObjectId(decoded.adminId) : void 0;
-    const dbAdmin = await adminsCol3.findOne({
+    const dbAdmin = await adminsCol.findOne({
       $or: [
         ...adminOid ? [{ _id: adminOid }] : [],
         { id: decoded.adminId },
@@ -121904,25 +125308,35 @@ async function requireAdmin(req, res, next) {
 }
 function verifyRefreshToken(token) {
   try {
-    return import_jsonwebtoken4.default.verify(token, REFRESH_JWT_SECRET);
+    return import_jsonwebtoken4.default.verify(token, getRefreshSecret());
   } catch {
     return null;
   }
 }
 
-// src/lib/mailer.ts
+// artifacts/api-server/src/lib/mailer.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import fs4 from "node:fs";
 import path3 from "node:path";
 import { fileURLToPath } from "node:url";
 
-// ../../node_modules/nodemailer/dist/esm/mailer/index.js
+// node_modules/nodemailer/dist/esm/nodemailer.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
+
+// node_modules/nodemailer/dist/esm/mailer/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import { EventEmitter } from "node:events";
 
-// ../../node_modules/nodemailer/dist/esm/shared/url.js
+// node_modules/nodemailer/dist/esm/shared/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
+
+// node_modules/nodemailer/dist/esm/shared/url.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import net from "node:net";
 import urllib from "node:url";
 
-// ../../node_modules/nodemailer/dist/esm/punycode/index.js
+// node_modules/nodemailer/dist/esm/punycode/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var maxInt = 2147483647;
 var base = 36;
 var tMin = 1;
@@ -122134,7 +125548,7 @@ var toASCII = function(input) {
   });
 };
 
-// ../../node_modules/nodemailer/dist/esm/shared/url.js
+// node_modules/nodemailer/dist/esm/shared/url.js
 var SLASHLESS_AUTHORITY = /^([a-zA-Z][a-zA-Z0-9+.-]*:)(?!\/\/)([\s\S]+)$/;
 function stripSurroundingWhitespace(input) {
   let start = 0;
@@ -122158,21 +125572,21 @@ function invalidUrl(input) {
   return err;
 }
 function legacyParse(input, parseQueryString, whatwgError, slashesDenoteHost) {
-  const parsed2 = urllib.parse(input, parseQueryString, slashesDenoteHost);
+  const parsed = urllib.parse(input, parseQueryString, slashesDenoteHost);
   const authority = AUTHORITY.exec(input.replace(LEGACY_TRIM, ""));
-  if (authority && (authority[1] || parsed2.hostname !== null)) {
+  if (authority && (authority[1] || parsed.hostname !== null)) {
     const written = authority[2].slice(authority[2].lastIndexOf("@") + 1);
-    if (!written || CONTROL_CHARS.test(written) || (parsed2.host || "").toLowerCase() !== toASCII(written.toLowerCase())) {
+    if (!written || CONTROL_CHARS.test(written) || (parsed.host || "").toLowerCase() !== toASCII(written.toLowerCase())) {
       throw whatwgError;
     }
     if (written.charAt(0) === "[" && !net.isIPv6(written.slice(1, written.indexOf("]")))) {
       throw whatwgError;
     }
-  } else if (parsed2.hostname !== null) {
+  } else if (parsed.hostname !== null) {
     throw whatwgError;
   }
-  const legacyAuth = parsed2.auth === null || parsed2.auth === void 0 ? null : parsed2.auth.split(":");
-  const result = parsed2;
+  const legacyAuth = parsed.auth === null || parsed.auth === void 0 ? null : parsed.auth.split(":");
+  const result = parsed;
   result.username = legacyAuth ? legacyAuth.shift() : null;
   result.password = legacyAuth && legacyAuth.length ? legacyAuth.join(":") : null;
   return result;
@@ -122223,20 +125637,20 @@ var parse = (input, parseQueryString) => {
   }
   let query;
   if (parseQueryString) {
-    const parsed2 = /* @__PURE__ */ Object.create(null);
+    const parsed = /* @__PURE__ */ Object.create(null);
     u.searchParams.forEach((value, key) => {
-      if (Object.prototype.hasOwnProperty.call(parsed2, key)) {
-        const existing = parsed2[key];
+      if (Object.prototype.hasOwnProperty.call(parsed, key)) {
+        const existing = parsed[key];
         if (Array.isArray(existing)) {
           existing.push(value);
         } else {
-          parsed2[key] = [existing, value];
+          parsed[key] = [existing, value];
         }
       } else {
-        parsed2[key] = value;
+        parsed[key] = value;
       }
     });
-    query = parsed2;
+    query = parsed;
   } else {
     query = search ? search.slice(1) : null;
   }
@@ -122265,17 +125679,19 @@ var resolve = (from, to) => {
   }
 };
 
-// ../../node_modules/nodemailer/dist/esm/shared/index.js
+// node_modules/nodemailer/dist/esm/shared/index.js
 import util2 from "node:util";
 import fs from "node:fs";
 
-// ../../node_modules/nodemailer/dist/esm/fetch/index.js
+// node_modules/nodemailer/dist/esm/fetch/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import http from "node:http";
 import https from "node:https";
 import zlib from "node:zlib";
 import { PassThrough } from "node:stream";
 
-// ../../node_modules/nodemailer/dist/esm/fetch/cookies.js
+// node_modules/nodemailer/dist/esm/fetch/cookies.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import net2 from "node:net";
 var SESSION_TIMEOUT = 1800;
 var Cookies = class {
@@ -122494,15 +125910,17 @@ var Cookies = class {
 };
 var cookies_default = Cookies;
 
-// ../../node_modules/nodemailer/dist/esm/package-info.js
+// node_modules/nodemailer/dist/esm/package-info.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var name = "nodemailer";
 var version = "10.6.1";
 var homepage = "https://nodemailer.com/";
 
-// ../../node_modules/nodemailer/dist/esm/fetch/index.js
+// node_modules/nodemailer/dist/esm/fetch/index.js
 import net3 from "node:net";
 
-// ../../node_modules/nodemailer/dist/esm/errors.js
+// node_modules/nodemailer/dist/esm/errors.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var ECONNECTION = "ECONNECTION";
 var ETIMEDOUT = "ETIMEDOUT";
 var ESOCKET = "ESOCKET";
@@ -122532,7 +125950,8 @@ var isTransientError = (err) => err.responseCode === 421 || err.code === ECONNEC
 var isPermanentResponseCode = (responseCode) => responseCode >= 500 && responseCode < 600 && responseCode !== 503;
 var ERR_ACCESS_DENIED = "ERR_ACCESS_DENIED";
 
-// ../../node_modules/nodemailer/dist/esm/shared/objects.js
+// node_modules/nodemailer/dist/esm/shared/objects.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var isProtoKey = (key) => key === "__proto__";
 var copyOwnKeys = (target, source, skip) => {
   Object.keys(source || {}).forEach((key) => {
@@ -122544,7 +125963,7 @@ var copyOwnKeys = (target, source, skip) => {
   return target;
 };
 
-// ../../node_modules/nodemailer/dist/esm/fetch/index.js
+// node_modules/nodemailer/dist/esm/fetch/index.js
 var MAX_REDIRECTS = 5;
 var DEFAULT_TIMEOUT = 60 * 1e3;
 var DEFAULT_MAX_TIME = 2 * 60 * 1e3;
@@ -122578,19 +125997,19 @@ function setFetchCode(err) {
   }
 }
 function parseFetchUrl(url) {
-  let parsed2;
+  let parsed;
   try {
-    parsed2 = parse(url);
+    parsed = parse(url);
   } catch (_err) {
     return false;
   }
-  if (parsed2.protocol !== "http:" && parsed2.protocol !== "https:") {
+  if (parsed.protocol !== "http:" && parsed.protocol !== "https:") {
     return false;
   }
-  return parsed2;
+  return parsed;
 }
-function fetchPort(parsed2) {
-  return parsed2.port ? Number(parsed2.port) : parsed2.protocol === "https:" ? 443 : 80;
+function fetchPort(parsed) {
+  return parsed.port ? Number(parsed.port) : parsed.protocol === "https:" ? 443 : 80;
 }
 function nmfetch(url, options) {
   options = options || {};
@@ -122603,8 +126022,8 @@ function nmfetch(url, options) {
     options.deadline = options.maxTime ? Date.now() + options.maxTime : 0;
   }
   const fetchRes = options.fetchRes;
-  const parsed2 = parseFetchUrl(url);
-  if (!parsed2) {
+  const parsed = parseFetchUrl(url);
+  if (!parsed) {
     if (options.body && typeof options.body.destroy === "function") {
       options.body.on("error", () => false);
       options.body.destroy();
@@ -122627,7 +126046,7 @@ function nmfetch(url, options) {
   let finished3 = false;
   let cookies;
   let body;
-  const handler = parsed2.protocol === "https:" ? https : http;
+  const handler = parsed.protocol === "https:" ? https : http;
   const headers = {
     "accept-encoding": "gzip,deflate",
     "user-agent": "nodemailer/" + version
@@ -122641,8 +126060,8 @@ function nmfetch(url, options) {
   if (options.userAgent) {
     headers["user-agent"] = options.userAgent;
   }
-  if (parsed2.auth) {
-    headers.Authorization = "Basic " + Buffer.from(parsed2.auth).toString("base64");
+  if (parsed.auth) {
+    headers.Authorization = "Basic " + Buffer.from(parsed.auth).toString("base64");
   }
   if (cookies = options.cookies.get(url)) {
     headers.cookie = cookies;
@@ -122690,9 +126109,9 @@ function nmfetch(url, options) {
   let req;
   const reqOptions = {
     method,
-    host: parsed2.hostname,
-    path: parsed2.path,
-    port: fetchPort(parsed2),
+    host: parsed.hostname,
+    path: parsed.path,
+    port: fetchPort(parsed),
     headers,
     // Validate TLS certificates by default. Callers that genuinely need to
     // reach a self-signed/internal host opt out explicitly with
@@ -122707,8 +126126,8 @@ function nmfetch(url, options) {
       }
     });
   }
-  if (parsed2.protocol === "https:" && parsed2.hostname && parsed2.hostname !== reqOptions.host && !net3.isIP(parsed2.hostname) && !reqOptions.servername) {
-    reqOptions.servername = parsed2.hostname;
+  if (parsed.protocol === "https:" && parsed.hostname && parsed.hostname !== reqOptions.host && !net3.isIP(parsed.hostname) && !reqOptions.servername) {
+    reqOptions.servername = parsed.hostname;
   }
   try {
     req = handler.request(reqOptions);
@@ -122789,7 +126208,7 @@ function nmfetch(url, options) {
       if (!redirectParsed) {
         return fail(new Error("Unsupported protocol for URL " + redirectUrl), redirectUrl);
       }
-      const crossOrigin = redirectParsed.protocol !== parsed2.protocol || redirectParsed.hostname !== parsed2.hostname || fetchPort(redirectParsed) !== fetchPort(parsed2);
+      const crossOrigin = redirectParsed.protocol !== parsed.protocol || redirectParsed.hostname !== parsed.hostname || fetchPort(redirectParsed) !== fetchPort(parsed);
       if (options.headers && crossOrigin) {
         const sensitive = ["authorization", "cookie", "proxy-authorization"];
         Object.keys(options.headers).forEach((key) => {
@@ -122849,7 +126268,7 @@ nmfetch.DEFAULT_TIMEOUT = DEFAULT_TIMEOUT;
 nmfetch.DEFAULT_MAX_TIME = DEFAULT_MAX_TIME;
 var fetch_default = nmfetch;
 
-// ../../node_modules/nodemailer/dist/esm/shared/index.js
+// node_modules/nodemailer/dist/esm/shared/index.js
 import dns from "node:dns";
 import net4 from "node:net";
 import os from "node:os";
@@ -123171,19 +126590,19 @@ var callbackPromise = (resolve3, reject) => function(...args) {
     resolve3(...args);
   }
 };
-var parseDataURI = (uri2) => {
-  if (typeof uri2 !== "string") {
+var parseDataURI = (uri) => {
+  if (typeof uri !== "string") {
     return null;
   }
-  if (!uri2.startsWith("data:")) {
+  if (!uri.startsWith("data:")) {
     return null;
   }
-  const commaPos = uri2.indexOf(",");
+  const commaPos = uri.indexOf(",");
   if (commaPos === -1) {
     return null;
   }
-  const data = uri2.substring(commaPos + 1);
-  const metaStr = uri2.substring("data:".length, commaPos);
+  const data = uri.substring(commaPos + 1);
+  const metaStr = uri.substring("data:".length, commaPos);
   let encoding;
   const metaEntries = metaStr.split(";");
   if (metaEntries.length > 0) {
@@ -123454,7 +126873,8 @@ function normalizeDomain(domain, toUnicode2) {
   return toUnicode2 ? toUnicode(domain) : toASCII(domain);
 }
 
-// ../../node_modules/nodemailer/dist/esm/mime-funcs/mime-types.js
+// node_modules/nodemailer/dist/esm/mime-funcs/mime-types.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import path from "node:path";
 var defaultMimeType = "application/octet-stream";
 var defaultExtension = "bin";
@@ -125512,8 +128932,8 @@ function detectMimeType(filename) {
   if (!filename) {
     return defaultMimeType;
   }
-  const parsed2 = path.parse(filename);
-  const extension = (parsed2.ext.substr(1) || parsed2.name || "").split("?").shift().trim().toLowerCase();
+  const parsed = path.parse(filename);
+  const extension = (parsed.ext.substr(1) || parsed.name || "").split("?").shift().trim().toLowerCase();
   const value = extensions.has(extension) ? extensions.get(extension) : defaultMimeType;
   if (Array.isArray(value)) {
     return value[0];
@@ -125542,12 +128962,20 @@ function detectExtension(mimeType) {
   }
 }
 
-// ../../node_modules/nodemailer/dist/esm/mime-node/index.js
+// node_modules/nodemailer/dist/esm/mail-composer/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
+
+// node_modules/nodemailer/dist/esm/mime-node/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import crypto2 from "node:crypto";
 import fs2 from "node:fs";
 import { PassThrough as PassThrough2, finished as finished2, pipeline } from "node:stream";
 
-// ../../node_modules/nodemailer/dist/esm/base64/index.js
+// node_modules/nodemailer/dist/esm/mime-funcs/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
+
+// node_modules/nodemailer/dist/esm/base64/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform } from "node:stream";
 function encode2(buffer) {
   if (typeof buffer === "string") {
@@ -125643,7 +129071,8 @@ var Encoder = class extends Transform {
   }
 };
 
-// ../../node_modules/nodemailer/dist/esm/qp/index.js
+// node_modules/nodemailer/dist/esm/qp/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform as Transform2 } from "node:stream";
 var MIN_LINE_LENGTH = 4;
 var QP_RANGES = [
@@ -125847,7 +129276,7 @@ var Encoder2 = class extends Transform2 {
   }
 };
 
-// ../../node_modules/nodemailer/dist/esm/mime-funcs/index.js
+// node_modules/nodemailer/dist/esm/mime-funcs/index.js
 function isPlainText(value, isParam) {
   const re = isParam ? /[\x00-\x1f\x7f"\u0080-\uFFFF]/ : /[\x00-\x08\x0b\x0c\x0e-\x1f\u0080-\uFFFF]/;
   return typeof value === "string" && !re.test(value);
@@ -126372,7 +129801,8 @@ function safeEncodeURIComponent(str) {
   return str.replace(/[\x00-\x1F *'()<>@,;:\\"[\]?=\u007F-\uFFFF]/g, (chr) => encodeURICharComponent(chr));
 }
 
-// ../../node_modules/nodemailer/dist/esm/addressparser/index.js
+// node_modules/nodemailer/dist/esm/addressparser/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var TOKEN_OPERATOR = 1;
 var TOKEN_NO_BREAK = 2;
 var TOKEN_DIRTY = 4;
@@ -127263,7 +130693,8 @@ function addressparser(str, options) {
 }
 var addressparser_default = addressparser;
 
-// ../../node_modules/nodemailer/dist/esm/mime-node/last-newline.js
+// node_modules/nodemailer/dist/esm/mime-node/last-newline.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform as Transform3 } from "node:stream";
 var LastNewline = class extends Transform3 {
   constructor() {
@@ -127292,7 +130723,8 @@ var LastNewline = class extends Transform3 {
   }
 };
 
-// ../../node_modules/nodemailer/dist/esm/mime-node/le-windows.js
+// node_modules/nodemailer/dist/esm/mime-node/le-windows.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform as Transform4 } from "node:stream";
 var LeWindows = class extends Transform4 {
   constructor(options) {
@@ -127329,7 +130761,8 @@ var LeWindows = class extends Transform4 {
   }
 };
 
-// ../../node_modules/nodemailer/dist/esm/mime-node/le-unix.js
+// node_modules/nodemailer/dist/esm/mime-node/le-unix.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform as Transform5 } from "node:stream";
 var LeUnix = class extends Transform5 {
   constructor(options) {
@@ -127359,7 +130792,7 @@ var LeUnix = class extends Transform5 {
   }
 };
 
-// ../../node_modules/nodemailer/dist/esm/mime-node/index.js
+// node_modules/nodemailer/dist/esm/mime-node/index.js
 var FORMATTED_HEADERS = ["From", "Sender", "To", "Cc", "Bcc", "Reply-To", "Date", "References"];
 var ATEXT = "[A-Za-z0-9!#$%&'*+\\-/=?^_`{|}~\\x80-\\uFFFF]";
 var DOT_ATOM = new RegExp("^" + ATEXT + "+(?:\\." + ATEXT + "+)*$");
@@ -128237,9 +131670,9 @@ var MimeNode = class _MimeNode {
         flattened.push(copy);
         continue;
       }
-      const parsed2 = this._normalizeParsedAddresses(addressparser_default(address));
-      for (let i = 0; i < parsed2.length; i++) {
-        flattened.push(parsed2[i]);
+      const parsed = this._normalizeParsedAddresses(addressparser_default(address));
+      for (let i = 0; i < parsed.length; i++) {
+        flattened.push(parsed[i]);
       }
     }
     return flattened;
@@ -128256,15 +131689,15 @@ var MimeNode = class _MimeNode {
    * @return The same array, with every address normalized
    * @internal
    */
-  _normalizeParsedAddresses(parsed2) {
-    parsed2.forEach((entry) => {
+  _normalizeParsedAddresses(parsed) {
+    parsed.forEach((entry) => {
       if (entry.address) {
         entry.address = this._normalizeAddress(entry.address);
       } else if (entry.group) {
         this._normalizeParsedAddresses(entry.group);
       }
     });
-    return parsed2;
+    return parsed;
   }
   /**
    * Parses the addresses of an explicitly set envelope.
@@ -128581,7 +132014,7 @@ var MimeNode = class _MimeNode {
 };
 var mime_node_default = MimeNode;
 
-// ../../node_modules/nodemailer/dist/esm/mail-composer/index.js
+// node_modules/nodemailer/dist/esm/mail-composer/index.js
 function isContentObject(value) {
   const content = value;
   return typeof value === "object" && !!(content.content || content.path || content.href || content.raw);
@@ -129122,7 +132555,11 @@ function otpError(message) {
 }
 var mail_composer_default = MailComposer;
 
-// ../../node_modules/nodemailer/dist/esm/dkim/message-parser.js
+// node_modules/nodemailer/dist/esm/dkim/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
+
+// node_modules/nodemailer/dist/esm/dkim/message-parser.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform as Transform6 } from "node:stream";
 function _trimFieldName(str) {
   let start = 0;
@@ -129260,7 +132697,8 @@ var MessageParser = class extends Transform6 {
 };
 var message_parser_default = MessageParser;
 
-// ../../node_modules/nodemailer/dist/esm/dkim/relaxed-body.js
+// node_modules/nodemailer/dist/esm/dkim/relaxed-body.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform as Transform7 } from "node:stream";
 import crypto3 from "node:crypto";
 var CHAR_CR = 13;
@@ -129382,7 +132820,8 @@ var RelaxedBody = class extends Transform7 {
 };
 var relaxed_body_default = RelaxedBody;
 
-// ../../node_modules/nodemailer/dist/esm/dkim/sign.js
+// node_modules/nodemailer/dist/esm/dkim/sign.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import crypto4 from "node:crypto";
 function unsupportedHashAlgoError(hashAlgo) {
   const err = new Error('Unsupported DKIM hash algorithm "' + hashAlgo + '"');
@@ -129461,7 +132900,7 @@ function relaxedHeaderLine(line) {
   return line.substr(line.indexOf(":") + 1).replace(/\r?\n/g, "").replace(/[ \t]+/g, " ").replace(/^ | $/g, "");
 }
 
-// ../../node_modules/nodemailer/dist/esm/dkim/index.js
+// node_modules/nodemailer/dist/esm/dkim/index.js
 import { PassThrough as PassThrough3 } from "node:stream";
 import fs3 from "node:fs";
 import path2 from "node:path";
@@ -129676,7 +133115,8 @@ var DKIM = class {
 };
 var dkim_default = DKIM;
 
-// ../../node_modules/nodemailer/dist/esm/smtp-connection/http-proxy-client.js
+// node_modules/nodemailer/dist/esm/smtp-connection/http-proxy-client.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import net5 from "node:net";
 import tls from "node:tls";
 var MAX_RESPONSE_HEADER_BYTES = 64 * 1024;
@@ -129808,10 +133248,11 @@ function httpProxyClient(proxyUrl, destinationPort, destinationHost, tlsOptions,
 }
 var http_proxy_client_default = httpProxyClient;
 
-// ../../node_modules/nodemailer/dist/esm/mailer/index.js
+// node_modules/nodemailer/dist/esm/mailer/index.js
 import util3 from "node:util";
 
-// ../../node_modules/nodemailer/dist/esm/mailer/mail-message.js
+// node_modules/nodemailer/dist/esm/mailer/mail-message.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var hasOwn = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key);
 var MailMessage = class {
   constructor(mailer, data) {
@@ -130085,7 +133526,7 @@ var MailMessage = class {
   }
 };
 
-// ../../node_modules/nodemailer/dist/esm/mailer/index.js
+// node_modules/nodemailer/dist/esm/mailer/index.js
 import net6 from "node:net";
 import dns2 from "node:dns";
 import crypto6 from "node:crypto";
@@ -130094,7 +133535,7 @@ function isAbortSignal(value) {
   return typeof value === "object" && value !== null && "aborted" in value && typeof value.addEventListener === "function" && typeof value.removeEventListener === "function";
 }
 var Mail = class extends EventEmitter {
-  constructor(transporter2, options, defaults) {
+  constructor(transporter, options, defaults) {
     super();
     this.options = options || {};
     this._defaults = defaults || {};
@@ -130108,7 +133549,7 @@ var Mail = class extends EventEmitter {
     };
     this.meta = /* @__PURE__ */ new Map();
     this.dkim = this.options.dkim ? new dkim_default(this.options.dkim) : false;
-    this.transporter = transporter2;
+    this.transporter = transporter;
     this.transporter.mailer = this;
     this.logger = getLogger(this.options, {
       component: this.options.component || "mail"
@@ -130475,17 +133916,23 @@ var Mail = class extends EventEmitter {
 };
 var mailer_default = Mail;
 
-// ../../node_modules/nodemailer/dist/esm/smtp-pool/index.js
+// node_modules/nodemailer/dist/esm/smtp-pool/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import { EventEmitter as EventEmitter4 } from "node:events";
 
-// ../../node_modules/nodemailer/dist/esm/smtp-connection/index.js
+// node_modules/nodemailer/dist/esm/smtp-pool/pool-resource.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
+
+// node_modules/nodemailer/dist/esm/smtp-connection/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import { EventEmitter as EventEmitter2 } from "node:events";
 import net7 from "node:net";
 import tls2 from "node:tls";
 import os2 from "node:os";
 import crypto7 from "node:crypto";
 
-// ../../node_modules/nodemailer/dist/esm/smtp-connection/data-stream.js
+// node_modules/nodemailer/dist/esm/smtp-connection/data-stream.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Transform as Transform8 } from "node:stream";
 var INSERT_LF = Buffer.from("\n");
 var INSERT_LF_DOT = Buffer.from("\n.");
@@ -130571,10 +134018,11 @@ var DataStream = class extends Transform8 {
   }
 };
 
-// ../../node_modules/nodemailer/dist/esm/smtp-connection/index.js
+// node_modules/nodemailer/dist/esm/smtp-connection/index.js
 import { PassThrough as PassThrough4 } from "node:stream";
 
-// ../../node_modules/nodemailer/dist/esm/smtp-connection/server-message-id.js
+// node_modules/nodemailer/dist/esm/smtp-connection/server-message-id.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var OUTLOOK_REPLY = /^250 2\.0\.0 OK (<[^<>\s]+\.prod\.outlook\.com>)/i;
 var SES_REPLY = /^250 Ok ([0-9a-f]+(?:-[0-9a-f]+)+)$/i;
 var AWS_REGION = /^[a-z]{2}(?:-[a-z]+)+-\d+$/;
@@ -130602,7 +134050,7 @@ function parseServerMessageId(response, host) {
   return void 0;
 }
 
-// ../../node_modules/nodemailer/dist/esm/smtp-connection/index.js
+// node_modules/nodemailer/dist/esm/smtp-connection/index.js
 var CONNECTION_TIMEOUT = 2 * 60 * 1e3;
 var SOCKET_TIMEOUT = 10 * 60 * 1e3;
 var GREETING_TIMEOUT = 30 * 1e3;
@@ -132336,7 +135784,8 @@ var SMTPConnection = class extends EventEmitter2 {
 };
 var smtp_connection_default = SMTPConnection;
 
-// ../../node_modules/nodemailer/dist/esm/xoauth2/index.js
+// node_modules/nodemailer/dist/esm/xoauth2/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import { Stream } from "node:stream";
 import crypto8 from "node:crypto";
 var XOAuth2 = class extends Stream {
@@ -132667,7 +136116,7 @@ var XOAuth2 = class extends Stream {
 };
 var xoauth2_default = XOAuth2;
 
-// ../../node_modules/nodemailer/dist/esm/smtp-pool/pool-resource.js
+// node_modules/nodemailer/dist/esm/smtp-pool/pool-resource.js
 import { EventEmitter as EventEmitter3 } from "node:events";
 var PoolResource = class extends EventEmitter3 {
   constructor(pool) {
@@ -132964,7 +136413,11 @@ var PoolResource = class extends EventEmitter3 {
   }
 };
 
-// ../../node_modules/nodemailer/dist/esm/well-known/services.js
+// node_modules/nodemailer/dist/esm/well-known/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
+
+// node_modules/nodemailer/dist/esm/well-known/services.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var services = {
   "126": {
     "description": "126 Mail (NetEase)",
@@ -133663,7 +137116,7 @@ var services = {
   }
 };
 
-// ../../node_modules/nodemailer/dist/esm/well-known/index.js
+// node_modules/nodemailer/dist/esm/well-known/index.js
 var normalized = {};
 Object.keys(services).forEach((key) => {
   const service = services[key];
@@ -133693,7 +137146,7 @@ function wellKnown(key) {
   return normalized[key] || false;
 }
 
-// ../../node_modules/nodemailer/dist/esm/smtp-pool/index.js
+// node_modules/nodemailer/dist/esm/smtp-pool/index.js
 var REQUEUE_BASE_DELAY = 50;
 var REQUEUE_MAX_DELAY = 2e3;
 var SMTPPool = class extends EventEmitter4 {
@@ -134251,7 +137704,8 @@ var SMTPPool = class extends EventEmitter4 {
 };
 var smtp_pool_default = SMTPPool;
 
-// ../../node_modules/nodemailer/dist/esm/smtp-transport/index.js
+// node_modules/nodemailer/dist/esm/smtp-transport/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import { EventEmitter as EventEmitter5 } from "node:events";
 var MESSAGE_AUTH_KEYS = ["type", "user", "pass", "accessToken", "refreshToken", "expires"];
 var SMTPTransport = class extends EventEmitter5 {
@@ -134584,7 +138038,8 @@ var SMTPTransport = class extends EventEmitter5 {
 };
 var smtp_transport_default = SMTPTransport;
 
-// ../../node_modules/nodemailer/dist/esm/sendmail-transport/index.js
+// node_modules/nodemailer/dist/esm/sendmail-transport/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import { spawn } from "node:child_process";
 import { pipeline as pipeline2 } from "node:stream";
 var STDIN_ERROR_EXIT_WAIT = 1e3;
@@ -134748,7 +138203,8 @@ var SendmailTransport = class {
 };
 var sendmail_transport_default = SendmailTransport;
 
-// ../../node_modules/nodemailer/dist/esm/stream-transport/index.js
+// node_modules/nodemailer/dist/esm/stream-transport/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var StreamTransport = class {
   constructor(options) {
     options = options || {};
@@ -134836,7 +138292,8 @@ var StreamTransport = class {
 };
 var stream_transport_default = StreamTransport;
 
-// ../../node_modules/nodemailer/dist/esm/json-transport/index.js
+// node_modules/nodemailer/dist/esm/json-transport/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var JSONTransport = class {
   constructor(options) {
     options = options || {};
@@ -134889,7 +138346,8 @@ var JSONTransport = class {
 };
 var json_transport_default = JSONTransport;
 
-// ../../node_modules/nodemailer/dist/esm/ses-transport/index.js
+// node_modules/nodemailer/dist/esm/ses-transport/index.js
+init_define_BUNDLED_EMAIL_TEMPLATES();
 import EventEmitter6 from "node:events";
 function tagSesError(err) {
   if (err && typeof err === "object" && !err.code) {
@@ -135071,34 +138529,34 @@ var SESTransport = class extends EventEmitter6 {
 };
 var ses_transport_default = SESTransport;
 
-// ../../node_modules/nodemailer/dist/esm/nodemailer.js
+// node_modules/nodemailer/dist/esm/nodemailer.js
 var etherealApi = () => (process.env.ETHEREAL_API || "https://api.nodemailer.com").replace(/\/+$/, "");
 var etherealWeb = () => (process.env.ETHEREAL_WEB || "https://ethereal.email").replace(/\/+$/, "");
 var etherealApiKey = () => (process.env.ETHEREAL_API_KEY || "").replace(/\s*/g, "") || null;
 var etherealCache = () => ["true", "yes", "y", "1"].includes((process.env.ETHEREAL_CACHE || "yes").toString().trim().toLowerCase());
 var testAccount = false;
-function createTransport(transporter2, defaults) {
+function createTransport(transporter, defaults) {
   let options;
   if (
     // provided transporter is a configuration object, not transporter plugin
-    typeof transporter2 === "object" && typeof transporter2.send !== "function" || // provided transporter looks like a connection url
-    typeof transporter2 === "string" && /^(smtps?|direct):/i.test(transporter2)
+    typeof transporter === "object" && typeof transporter.send !== "function" || // provided transporter looks like a connection url
+    typeof transporter === "string" && /^(smtps?|direct):/i.test(transporter)
   ) {
-    const urlConfig = typeof transporter2 === "string" ? transporter2 : transporter2.url;
+    const urlConfig = typeof transporter === "string" ? transporter : transporter.url;
     if (urlConfig) {
-      const parsed2 = parseConnectionUrl(urlConfig);
-      options = typeof transporter2 === "object" ? assign(false, copyOwnKeys({}, transporter2, (key) => key === "url"), parsed2) : parsed2;
+      const parsed = parseConnectionUrl(urlConfig);
+      options = typeof transporter === "object" ? assign(false, copyOwnKeys({}, transporter, (key) => key === "url"), parsed) : parsed;
     } else {
-      options = transporter2;
+      options = transporter;
     }
     if (options.pool) {
-      transporter2 = new smtp_pool_default(options);
+      transporter = new smtp_pool_default(options);
     } else if (options.sendmail) {
-      transporter2 = new sendmail_transport_default(options);
+      transporter = new sendmail_transport_default(options);
     } else if (options.streamTransport) {
-      transporter2 = new stream_transport_default(options);
+      transporter = new stream_transport_default(options);
     } else if (options.jsonTransport) {
-      transporter2 = new json_transport_default(options);
+      transporter = new json_transport_default(options);
     } else if (options.SES) {
       const ses = options.SES;
       if (ses.ses && ses.aws) {
@@ -135106,12 +138564,12 @@ function createTransport(transporter2, defaults) {
         error2.code = ECONFIG;
         throw error2;
       }
-      transporter2 = new ses_transport_default(options);
+      transporter = new ses_transport_default(options);
     } else {
-      transporter2 = new smtp_transport_default(options);
+      transporter = new smtp_transport_default(options);
     }
   }
-  return new mailer_default(transporter2, options, defaults);
+  return new mailer_default(transporter, options, defaults);
 }
 function createTestAccount(apiUrl, callback) {
   let promise;
@@ -135204,9 +138662,13 @@ var nodemailer = {
 };
 var nodemailer_default = nodemailer;
 
-// src/lib/mailer.ts
-var currentDir = typeof __dirname !== "undefined" ? __dirname : path3.dirname(fileURLToPath(import.meta.url));
-var transporter = null;
+// artifacts/api-server/src/lib/mailer.ts
+function getCurrentDir() {
+  if (typeof __dirname !== "undefined") return __dirname;
+  if (import.meta.url) return path3.dirname(fileURLToPath(import.meta.url));
+  return process.cwd();
+}
+var sharedTransporter = null;
 function getTransporter() {
   if (!env.MAIL_CODE) {
     console.warn(
@@ -135214,19 +138676,23 @@ function getTransporter() {
     );
     return null;
   }
-  if (!transporter) {
-    transporter = nodemailer_default.createTransport({
-      host: env.SMTP_HOST,
-      port: env.SMTP_PORT,
-      secure: env.SMTP_PORT === 465,
-      // true for 465 (SSL), false for 587 (TLS/STARTTLS)
-      auth: {
-        user: env.MAIL_USER,
-        pass: env.MAIL_CODE
-      }
-    });
+  const create = () => nodemailer_default.createTransport({
+    host: env.SMTP_HOST,
+    port: env.SMTP_PORT,
+    secure: env.SMTP_PORT === 465,
+    // true for 465 (SSL), false for 587 (TLS/STARTTLS)
+    auth: {
+      user: env.MAIL_USER,
+      pass: env.MAIL_CODE
+    }
+  });
+  if (isCloudflareWorker()) {
+    return create();
   }
-  return transporter;
+  if (!sharedTransporter) {
+    sharedTransporter = create();
+  }
+  return sharedTransporter;
 }
 var cachedAdminTemplate = null;
 var cachedCustomerTemplate = null;
@@ -135237,6 +138703,13 @@ function loadTemplate(filename) {
   if (filename.includes("customer") && cachedCustomerTemplate) {
     return cachedCustomerTemplate;
   }
+  if (typeof define_BUNDLED_EMAIL_TEMPLATES_default !== "undefined" && define_BUNDLED_EMAIL_TEMPLATES_default[filename]) {
+    const content = define_BUNDLED_EMAIL_TEMPLATES_default[filename];
+    if (filename.includes("admin")) cachedAdminTemplate = content;
+    if (filename.includes("customer")) cachedCustomerTemplate = content;
+    return content;
+  }
+  const currentDir = getCurrentDir();
   const candidatePaths = [
     path3.join(currentDir, "template", filename),
     path3.join(currentDir, "../template", filename),
@@ -135550,11 +139023,8 @@ async function sendBookingNotifications(params) {
   }
 }
 
-// src/routes/booking.ts
+// artifacts/api-server/src/routes/booking.ts
 var bookingRouter = (0, import_express7.Router)();
-var bookingsCol = await getBookingsCollection();
-var adminsCol = await getAdminsCollection();
-var customersCol = await getCustomersCollection();
 function parseSlotMinutes(timeSlot) {
   const startPart = timeSlot.split(/[-–—]/)[0].trim();
   const match = startPart.match(/^(\d{1,2}):(\d{2})(?:\s*(AM|PM))?$/i);
@@ -135641,6 +139111,7 @@ bookingRouter.post("/bookings/create", async (req, res) => {
       message: "Cannot book a time slot in the past. Please choose an upcoming date and time."
     });
   }
+  const bookingsCol = await getBookingsCollection();
   const conflict = await bookingsCol.findOne({
     shopId: data.shopId,
     date: data.date,
@@ -135668,48 +139139,52 @@ bookingRouter.post("/bookings/create", async (req, res) => {
     status: "CONFIRMED"
   };
   const insertedDoc = await bookingsCol.insertOne(newBooking);
-  (async () => {
-    try {
-      const adminFilter = [{ email: data.shopId }];
-      if (import_mongodb4.ObjectId.isValid(data.shopId)) {
-        adminFilter.push({ _id: new import_mongodb4.ObjectId(data.shopId) });
-      }
-      const admin = await adminsCol.findOne({ $or: adminFilter });
-      const adminEmail = admin?.email || env.MAIL_USER;
-      const shopName = admin?.shopName || "CherryBrush Salon";
-      const shopPhone = admin?.phone;
-      const shopLocation = admin?.location;
-      let targetCustomerEmail = newBooking.customerEmail?.trim();
-      if (!targetCustomerEmail && data.customerPhone) {
-        try {
-          const existingCustomer = await customersCol.findOne({
-            $or: [
-              { phone: data.customerPhone },
-              { "customerData.phone": data.customerPhone }
-            ]
-          });
-          const foundEmail = existingCustomer?.email || existingCustomer?.customerData?.email;
-          if (foundEmail && typeof foundEmail === "string") {
-            targetCustomerEmail = foundEmail.trim();
-          }
-        } catch {
+  trackBackgroundTask(
+    (async () => {
+      try {
+        const adminsCol = await getAdminsCollection();
+        const customersCol = await getCustomersCollection();
+        const adminFilter = [{ email: data.shopId }];
+        if (import_mongodb4.ObjectId.isValid(data.shopId)) {
+          adminFilter.push({ _id: new import_mongodb4.ObjectId(data.shopId) });
         }
+        const admin = await adminsCol.findOne({ $or: adminFilter });
+        const adminEmail = admin?.email || env.MAIL_USER;
+        const shopName = admin?.shopName || "CherryBrush Salon";
+        const shopPhone = admin?.phone;
+        const shopLocation = admin?.location;
+        let targetCustomerEmail = newBooking.customerEmail?.trim();
+        if (!targetCustomerEmail && data.customerPhone) {
+          try {
+            const existingCustomer = await customersCol.findOne({
+              $or: [
+                { phone: data.customerPhone },
+                { "customerData.phone": data.customerPhone }
+              ]
+            });
+            const foundEmail = existingCustomer?.email || existingCustomer?.customerData?.email;
+            if (foundEmail && typeof foundEmail === "string") {
+              targetCustomerEmail = foundEmail.trim();
+            }
+          } catch {
+          }
+        }
+        await sendBookingNotifications({
+          booking: {
+            ...newBooking,
+            customerEmail: targetCustomerEmail
+          },
+          shopName,
+          adminEmail,
+          shopPhone,
+          shopLocation,
+          bookingId: insertedDoc.insertedId.toString()
+        });
+      } catch (err) {
+        console.error("[bookings/create] Email notification error:", err);
       }
-      await sendBookingNotifications({
-        booking: {
-          ...newBooking,
-          customerEmail: targetCustomerEmail
-        },
-        shopName,
-        adminEmail,
-        shopPhone,
-        shopLocation,
-        bookingId: insertedDoc.insertedId.toString()
-      });
-    } catch (err) {
-      console.error("[bookings/create] Email notification error:", err);
-    }
-  })();
+    })()
+  );
   return res.status(201).json({
     success: true,
     message: "Booking confirmed!",
@@ -135726,6 +139201,7 @@ bookingRouter.get(
         message: "Both 'date' (YYYY-MM-DD) and 'shopId' query params are required"
       });
     }
+    const bookingsCol = await getBookingsCollection();
     const bookings = await bookingsCol.find({ date, shopId, deleted: { $ne: true } }).project({ timeSlot: 1, _id: 0 }).toArray();
     return res.status(200).json({
       success: true,
@@ -135741,38 +139217,43 @@ bookingRouter.get(
     const filter = { deleted: { $ne: true } };
     if (date) filter.date = date;
     if (shopId) filter.shopId = shopId;
+    const bookingsCol = await getBookingsCollection();
     const bookings = await bookingsCol.find(filter).sort({ createdAt: -1 }).toArray();
     return res.status(200).json({ success: true, bookings });
   }
 );
 var booking_default = bookingRouter;
 
-// src/routes/admin.ts
+// artifacts/api-server/src/routes/admin.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
 var import_express8 = __toESM(require_express2(), 1);
 var import_mongodb5 = __toESM(require_lib6(), 1);
-import bcrypt3 from "bcrypt";
 
-// src/middlewares/rateLimitMiddleware.ts
+// artifacts/api-server/src/middlewares/rateLimitMiddleware.ts
+init_define_BUNDLED_EMAIL_TEMPLATES();
 function createRateLimiter(options) {
   const windowMs = options?.windowMs ?? 60 * 1e3;
   const max = options?.max ?? 20;
   const message = options?.message ?? "Too many requests. Please try again in a minute.";
   const store = /* @__PURE__ */ new Map();
-  const interval = setInterval(() => {
-    const now = Date.now();
+  let requestsSinceSweep = 0;
+  const purgeExpired = (now) => {
     for (const [ip, entry] of store.entries()) {
       if (now > entry.resetTime) {
         store.delete(ip);
       }
     }
-  }, windowMs);
-  if (interval.unref) {
-    interval.unref();
-  }
+  };
   return (req, res, next) => {
-    const forwarded = req.headers["x-forwarded-for"];
-    const ip = (typeof forwarded === "string" ? forwarded.split(",")[0].trim() : void 0) || req.ip || req.socket.remoteAddress || "unknown-ip";
     const now = Date.now();
+    requestsSinceSweep++;
+    if (requestsSinceSweep >= 100 || store.size > 1e3) {
+      requestsSinceSweep = 0;
+      purgeExpired(now);
+    }
+    const cfIp = req.headers["cf-connecting-ip"];
+    const forwarded = req.headers["x-forwarded-for"];
+    const ip = (typeof cfIp === "string" ? cfIp.trim() : void 0) || (typeof forwarded === "string" ? forwarded.split(",")[0].trim() : void 0) || req.ip || req.socket?.remoteAddress || "unknown-ip";
     let record = store.get(ip);
     if (!record || now > record.resetTime) {
       record = { count: 1, resetTime: now + windowMs };
@@ -135802,7 +139283,7 @@ var authRateLimiter = createRateLimiter({
   message: "Too many attempts from this IP. Please try again after a minute."
 });
 
-// src/routes/admin.ts
+// artifacts/api-server/src/routes/admin.ts
 function toObjectId(id) {
   return import_mongodb5.ObjectId.isValid(id) ? new import_mongodb5.ObjectId(id) : void 0;
 }
@@ -135817,8 +139298,6 @@ function parseIfJson(val) {
   }
   return val;
 }
-var adminsCol2 = await getAdminsCollection();
-var servicesCol = await getServicesCollection();
 function safeAdmin(admin) {
   const { password, ...safe } = admin;
   return safe;
@@ -135892,7 +139371,8 @@ adminRouter.post(
         });
       }
       const data = check.data;
-      const existing = await adminsCol2.findOne({ email: data.email });
+      const adminsCol = await getAdminsCollection();
+      const existing = await adminsCol.findOne({ email: data.email });
       if (existing) {
         return res.status(409).json({
           success: false,
@@ -135909,7 +139389,7 @@ adminRouter.post(
         ...Array.isArray(data.shopImages) ? data.shopImages : [],
         ...uploadedUrls
       ];
-      const hashedPassword = await bcrypt3.hash(data.password, 12);
+      const hashedPassword = await bcryptjs_default.hash(data.password, 12);
       const createdAt = (/* @__PURE__ */ new Date()).toISOString();
       const newAdmin = {
         email: data.email,
@@ -135922,7 +139402,7 @@ adminRouter.post(
         shopImages: finalShopImages,
         createdAt
       };
-      const insertedDoc = await adminsCol2.insertOne(newAdmin);
+      const insertedDoc = await adminsCol.insertOne(newAdmin);
       newAdmin._id = insertedDoc.insertedId.toString();
       return res.status(201).json({
         success: true,
@@ -135947,11 +139427,12 @@ adminRouter.post(
       });
     }
     const { email, password } = check.data;
-    const admin = await adminsCol2.findOne({ email });
+    const adminsCol = await getAdminsCollection();
+    const admin = await adminsCol.findOne({ email });
     if (!admin) {
       return res.status(401).json({ success: false, message: "Invalid credentials" });
     }
-    const isMatch = await bcrypt3.compare(password, admin.password);
+    const isMatch = await bcryptjs_default.compare(password, admin.password);
     if (!isMatch) {
       return res.status(401).json({ success: false, message: "Invalid credentials" });
     }
@@ -135977,13 +139458,13 @@ adminRouter.post(
     });
   }
 );
-var DEFAULT_SHOP_EMAIL = env.SHOP_EMAIL;
 adminRouter.get(
   ["/admin/shop", "/admin/shop/:id", "/admin/get-shop"],
   async (req, res) => {
-    const identifier = (Array.isArray(req.params.id) ? req.params.id[0] : req.params.id) || req.query.email || req.query.id || DEFAULT_SHOP_EMAIL;
+    const adminsCol = await getAdminsCollection();
+    const identifier = (Array.isArray(req.params.id) ? req.params.id[0] : req.params.id) || req.query.email || req.query.id || env.SHOP_EMAIL;
     const oid = toObjectId(identifier);
-    const admin = await adminsCol2.findOne({
+    const admin = await adminsCol.findOne({
       $or: [
         { email: identifier },
         { id: identifier },
@@ -136026,8 +139507,9 @@ adminRouter.put(
           message: "No fields or images provided to update"
         });
       }
+      const adminsCol = await getAdminsCollection();
       const adminUser = req.admin;
-      const targetIdentifier = req.params.id || adminUser?.email || adminUser?.adminId || DEFAULT_SHOP_EMAIL;
+      const targetIdentifier = req.params.id || adminUser?.email || adminUser?.adminId || env.SHOP_EMAIL;
       const toid = toObjectId(targetIdentifier);
       const filter = {
         $or: [
@@ -136040,17 +139522,17 @@ adminRouter.put(
         const shopName = updates.shopName || adminUser?.shopName || "cherrybrush_shop";
         const uploadResults = await uploadShopImages(shopName, files);
         const newUrls = uploadResults.map((r) => r.secure_url);
-        const existingShop = await adminsCol2.findOne(filter);
+        const existingShop = await adminsCol.findOne(filter);
         const currentImages = Array.isArray(updates.shopImages) ? updates.shopImages : existingShop?.shopImages || [];
         updates.shopImages = [...currentImages, ...newUrls];
       }
-      const updateResult = await adminsCol2.updateOne(filter, {
+      const updateResult = await adminsCol.updateOne(filter, {
         $set: { ...updates, updatedAt: (/* @__PURE__ */ new Date()).toISOString() }
       });
       if (updateResult.matchedCount === 0) {
         return res.status(404).json({ success: false, message: "Shop not found" });
       }
-      const updatedShop = await adminsCol2.findOne(filter);
+      const updatedShop = await adminsCol.findOne(filter);
       return res.status(200).json({
         success: true,
         message: "Shop updated successfully",
@@ -136094,8 +139576,10 @@ adminRouter.post(
           message: "shopId is required or you must be logged in as an admin"
         });
       }
+      const adminsCol = await getAdminsCollection();
+      const servicesCol = await getServicesCollection();
       const shopOid = toObjectId(targetShopId);
-      const shop = await adminsCol2.findOne({
+      const shop = await adminsCol.findOne({
         $or: [
           { id: targetShopId },
           ...shopOid ? [{ _id: shopOid }] : [],
@@ -136196,6 +139680,7 @@ adminRouter.get("/admin/services", async (req, res) => {
   if (includeDown !== "true") {
     filter.serviceDown = { $ne: true };
   }
+  const servicesCol = await getServicesCollection();
   const services2 = await servicesCol.find(filter).sort({ createdAt: -1 }).toArray();
   return res.status(200).json({ success: true, services: services2 });
 });
@@ -136217,8 +139702,9 @@ adminRouter.post(
         message: "Refresh token invalid or expired. Please log in again."
       });
     }
+    const adminsCol = await getAdminsCollection();
     const adminOid = toObjectId(decoded.adminId);
-    const admin = await adminsCol2.findOne({
+    const admin = await adminsCol.findOne({
       $or: [
         ...adminOid ? [{ _id: adminOid }] : [],
         { id: decoded.adminId },
@@ -136255,9 +139741,257 @@ adminRouter.post(
     return res.status(200).json({ success: true, message: "Logged out successfully" });
   }
 );
+function normalizeStringArray(val) {
+  if (Array.isArray(val)) {
+    return val.map((v) => String(v).trim()).filter(Boolean);
+  }
+  if (typeof val === "string") {
+    const trimmed = val.trim();
+    if (!trimmed) return [];
+    if (trimmed.startsWith("[")) {
+      const parsed = parseIfJson(trimmed);
+      if (Array.isArray(parsed)) {
+        return parsed.map((v) => String(v).trim()).filter(Boolean);
+      }
+    }
+    return [trimmed];
+  }
+  return [];
+}
+async function findServiceById(svcId) {
+  const servicesCol = await getServicesCollection();
+  const svcOid = toObjectId(svcId);
+  return servicesCol.findOne({
+    $or: [
+      ...svcOid ? [{ _id: svcOid }] : [],
+      { id: svcId },
+      { serviceId: svcId }
+    ]
+  });
+}
+function handleServiceImageUpload(req, res, next) {
+  upload.array("images", 10)(req, res, (err) => {
+    if (err) {
+      return res.status(400).json({
+        success: false,
+        message: err.message || "Invalid image upload"
+      });
+    }
+    next();
+  });
+}
+var ServiceEditSchema = external_exports.object({
+  shopId: external_exports.string().trim().optional(),
+  serviceName: external_exports.string().trim().min(1, "Service name is required"),
+  serviceType: external_exports.string().trim().min(1, "Service type is required"),
+  serviceDuration: external_exports.string().trim().min(1, "Service duration is required"),
+  basePrice: external_exports.union([external_exports.string(), external_exports.number()]).optional().transform((val) => val === void 0 ? "" : String(val).trim()),
+  serviceDown: external_exports.boolean(),
+  serviceOptions: external_exports.record(external_exports.array(ServiceFeatureSchema)).default({})
+});
+adminRouter.post(
+  "/admin/services/edit/:svcId",
+  requireAdmin,
+  handleServiceImageUpload,
+  async (req, res) => {
+    try {
+      const adminUser = req.admin;
+      if (!adminUser || adminUser.role !== "admin") {
+        return res.status(403).json({
+          success: false,
+          message: "Forbidden: Admin privileges required."
+        });
+      }
+      const rawSvcId = Array.isArray(req.params.svcId) ? req.params.svcId[0] : req.params.svcId;
+      const svcId = rawSvcId?.trim();
+      if (!svcId) {
+        return res.status(400).json({
+          success: false,
+          message: "Service ID is required"
+        });
+      }
+      for (const alias of ["serviceId", "id", "_id"]) {
+        const bodyAlias = req.body?.[alias];
+        if (typeof bodyAlias === "string" && bodyAlias.trim() && bodyAlias.trim() !== svcId) {
+          return res.status(400).json({
+            success: false,
+            message: `Mismatched ${alias}: expected ${svcId}`
+          });
+        }
+      }
+      const existingService = await findServiceById(svcId);
+      if (!existingService) {
+        return res.status(404).json({
+          success: false,
+          message: "Service not found"
+        });
+      }
+      const body = { ...req.body };
+      if (typeof body.serviceDown === "string") {
+        const normalizedDown = body.serviceDown.trim().toLowerCase();
+        if (normalizedDown === "true") {
+          body.serviceDown = true;
+        } else if (normalizedDown === "false") {
+          body.serviceDown = false;
+        } else {
+          return res.status(400).json({
+            success: false,
+            message: "serviceDown must be 'true' or 'false'"
+          });
+        }
+      } else if (typeof body.serviceDown !== "boolean") {
+        return res.status(400).json({
+          success: false,
+          message: "serviceDown is required ('true' or 'false')"
+        });
+      }
+      if (body.serviceOptions === void 0 || body.serviceOptions === "" || body.serviceOptions === "null") {
+        body.serviceOptions = {};
+      } else if (typeof body.serviceOptions === "string") {
+        try {
+          const parsedOptions = JSON.parse(body.serviceOptions);
+          body.serviceOptions = parsedOptions === null ? {} : parsedOptions;
+        } catch {
+          return res.status(400).json({
+            success: false,
+            message: "Invalid serviceOptions JSON format"
+          });
+        }
+      }
+      const check = ServiceEditSchema.safeParse(body);
+      if (!check.success) {
+        const errorMessage = check.error.issues.map(
+          (issue) => issue.path.length > 0 ? `${issue.path.join(".")}: ${issue.message}` : issue.message
+        ).join("; ");
+        return res.status(400).json({
+          success: false,
+          message: errorMessage || "Invalid service update payload"
+        });
+      }
+      const data = check.data;
+      let resolvedShopId = existingService.shopId || adminUser.adminId || "";
+      if (data.shopId) {
+        const adminsCol = await getAdminsCollection();
+        const shopOid = toObjectId(data.shopId);
+        const shop = await adminsCol.findOne({
+          $or: [
+            { id: data.shopId },
+            ...shopOid ? [{ _id: shopOid }] : [],
+            { email: data.shopId }
+          ]
+        });
+        if (!shop) {
+          return res.status(404).json({
+            success: false,
+            message: "Shop not found for provided shopId"
+          });
+        }
+        resolvedShopId = (shop.id || shop._id || data.shopId).toString();
+      }
+      const rawKeptImages = req.body.existingImages !== void 0 ? req.body.existingImages : req.body.serviceImages;
+      const keptExistingUrls = normalizeStringArray(rawKeptImages);
+      const files = req.files || [];
+      let newlyUploadedUrls = [];
+      if (files.length > 0) {
+        const uploadResults = await uploadServiceImages(
+          data.serviceName,
+          files
+        );
+        newlyUploadedUrls = uploadResults.map((r) => r.secure_url);
+      }
+      const finalServiceImages = [...keptExistingUrls, ...newlyUploadedUrls];
+      const updatedFields = {
+        serviceName: data.serviceName,
+        serviceType: data.serviceType,
+        serviceDuration: data.serviceDuration,
+        basePrice: data.basePrice,
+        serviceDown: data.serviceDown,
+        serviceImages: finalServiceImages,
+        serviceOptions: data.serviceOptions,
+        shopId: resolvedShopId,
+        updatedAt: (/* @__PURE__ */ new Date()).toISOString()
+      };
+      const servicesCol = await getServicesCollection();
+      const updateResult = await servicesCol.updateOne(
+        { _id: existingService._id },
+        { $set: updatedFields }
+      );
+      if (updateResult.matchedCount === 0) {
+        return res.status(404).json({
+          success: false,
+          message: "Service not found"
+        });
+      }
+      const updatedService = await servicesCol.findOne({
+        _id: existingService._id
+      });
+      return res.status(200).json({
+        success: true,
+        message: "Service updated successfully",
+        service: updatedService
+      });
+    } catch (error2) {
+      console.error("Error editing service:", error2);
+      return res.status(500).json({
+        success: false,
+        message: "Failed to edit service"
+      });
+    }
+  }
+);
+adminRouter.delete(
+  "/admin/services/:svcId",
+  requireAdmin,
+  async (req, res) => {
+    try {
+      const adminUser = req.admin;
+      if (!adminUser || adminUser.role !== "admin") {
+        return res.status(403).json({
+          success: false,
+          message: "Forbidden: Admin privileges required."
+        });
+      }
+      const rawSvcId = Array.isArray(req.params.svcId) ? req.params.svcId[0] : req.params.svcId;
+      const svcId = rawSvcId?.trim();
+      if (!svcId) {
+        return res.status(400).json({
+          success: false,
+          message: "Service ID is required"
+        });
+      }
+      const existingService = await findServiceById(svcId);
+      if (!existingService) {
+        return res.status(404).json({
+          success: false,
+          message: "Service not found"
+        });
+      }
+      const servicesCol = await getServicesCollection();
+      const deleteResult = await servicesCol.deleteOne({
+        _id: existingService._id
+      });
+      if (deleteResult.deletedCount === 0) {
+        return res.status(404).json({
+          success: false,
+          message: "Service not found"
+        });
+      }
+      return res.status(200).json({
+        success: true,
+        message: "Service deleted successfully"
+      });
+    } catch (error2) {
+      console.error("Error deleting service:", error2);
+      return res.status(500).json({
+        success: false,
+        message: "Failed to delete service"
+      });
+    }
+  }
+);
 var admin_default = adminRouter;
 
-// src/routes/index.ts
+// artifacts/api-server/src/routes/index.ts
 var router2 = (0, import_express9.Router)();
 router2.use(health_default);
 router2.use(orders_default);
@@ -136269,13 +140003,16 @@ router2.use(booking_default);
 router2.use(admin_default);
 var routes_default = router2;
 
-// src/app.ts
+// artifacts/api-server/src/app.ts
 var app = (0, import_express10.default)();
-var ALLOWED_ORIGINS = env.ALLOWED_ORIGINS.split(",").map((o) => o.trim());
+app.use((_req, res, next) => {
+  runWithRequestDbContext(res, next);
+});
 app.use(
   (0, import_cors.default)({
     origin: (origin, callback) => {
-      if (!origin || ALLOWED_ORIGINS.includes(origin)) {
+      const allowedOrigins = env.ALLOWED_ORIGINS.split(",").map((o) => o.trim());
+      if (!origin || allowedOrigins.includes(origin)) {
         callback(null, true);
       } else {
         callback(new Error(`CORS: origin '${origin}' not allowed`));

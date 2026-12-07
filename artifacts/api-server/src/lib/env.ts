@@ -12,9 +12,19 @@
 import { config as loadEnv } from "dotenv";
 import { z } from "zod";
 
-// Load env files before Zod validates. .env.local overrides .env on conflict.
-loadEnv({ path: ".env" });
-loadEnv({ path: ".env.local" });
+// Load env files locally if present (.env.local overrides .env).
+// Wrapped in try/catch because Cloudflare Workers has no local .env filesystem.
+let envFilesLoaded = false;
+function loadLocalEnvFiles() {
+  if (envFilesLoaded) return;
+  envFilesLoaded = true;
+  try {
+    loadEnv({ path: ".env" });
+    loadEnv({ path: ".env.local" });
+  } catch {
+    // Ignore when running in edge/serverless runtimes without filesystem access
+  }
+}
 
 const EnvSchema = z.object({
   // Server
@@ -47,11 +57,11 @@ const EnvSchema = z.object({
   TIMEZONE: z.string().default("Asia/Kolkata"),
 
   // SMTP Email
-  MAIL_USER: z.string(),
+  MAIL_USER: z.string().optional().default(""),
   MAIL_CODE: z.string().optional().default(""),
   SMTP_HOST: z.string().default("smtp.gmail.com"),
   SMTP_PORT: z.coerce.number().default(465),
-  SHOP_EMAIL: z.string(),
+  SHOP_EMAIL: z.string().optional().default("cherrybrush.in@gmail.com"),
 
   // Logging
   LOG_LEVEL: z
@@ -59,18 +69,37 @@ const EnvSchema = z.object({
     .default("info"),
 });
 
-const parsed = EnvSchema.safeParse(process.env);
+export type Env = z.infer<typeof EnvSchema>;
 
-if (!parsed.success) {
-  console.error("❌ Invalid environment variables — server cannot start:\n");
-  const issues = parsed.error.flatten().fieldErrors;
-  for (const [key, messages] of Object.entries(issues)) {
-    console.error(`  ${key}: ${messages?.join(", ")}`);
+let cachedEnv: Env | null = null;
+
+/** Lazily parse and validate process.env so Cloudflare Workers secrets/vars
+ *  populated per-isolate/per-request are read without crashing at import time. */
+export function getEnv(): Env {
+  if (cachedEnv) return cachedEnv;
+  loadLocalEnvFiles();
+
+  const parsed = EnvSchema.safeParse(process.env);
+  if (!parsed.success) {
+    const issues = parsed.error.flatten().fieldErrors;
+    const summary = Object.entries(issues)
+      .map(([key, messages]) => `${key}: ${messages?.join(", ")}`)
+      .join("; ");
+    console.error("❌ Invalid environment variables:", summary);
+    throw new Error(`Invalid environment variables: ${summary}`);
   }
-  process.exit(1); // hard crash with a clear message
+
+  cachedEnv = parsed.data;
+  return cachedEnv;
 }
 
-export const env = parsed.data;
+export const env: Env = new Proxy({} as Env, {
+  get(_target, prop: string | symbol) {
+    return getEnv()[prop as keyof Env];
+  },
+});
 
-// Convenience: the refresh secret falls back to JWT_SECRET if not set separately
-export const REFRESH_SECRET = env.REFRESH_JWT_SECRET ?? env.JWT_SECRET;
+export function getRefreshSecret(): string {
+  const e = getEnv();
+  return e.REFRESH_JWT_SECRET ?? e.JWT_SECRET;
+}

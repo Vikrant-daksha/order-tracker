@@ -65,9 +65,8 @@ function genId() {
 
 const ordersRouter: Router = Router();
 
-const collection = await getOrdersCollection();
-
 const getOrderById = async (id: string) => {
+  const collection = await getOrdersCollection();
   return await collection.findOne({ _id: id as any });
 };
 
@@ -151,6 +150,7 @@ ordersRouter.get(
   authenticate,
   async (req: Request, res: Response) => {
     try {
+      const collection = await getOrdersCollection();
       const orders = await collection
         .find({ deleted: { $ne: true }, userEmailId: req.user?.emailId })
         .sort({ createdAt: -1 })
@@ -169,6 +169,7 @@ ordersRouter.get(
   authenticate,
   async (req: Request, res: Response) => {
     try {
+      const collection = await getOrdersCollection();
       const { id } = req.params;
       const order = await collection.findOne({
         _id: id as any,
@@ -273,6 +274,7 @@ ordersRouter.post(
         userEmailId: user?.emailId || "some@gmail.com",
       } as any;
 
+      const collection = await getOrdersCollection();
       await collection.insertOne(newOrder as any);
 
       return res.status(201).json({ success: true, id: id });
@@ -342,6 +344,7 @@ ordersRouter.put(
           }
         }
 
+        const collection = await getOrdersCollection();
         const update = await collection.updateOne(
           { _id: id as any },
           { $set: { ...sanitizedOrderData, updatedAt } },
@@ -366,6 +369,7 @@ ordersRouter.delete(
   authenticate,
   async (req: Request, res: Response) => {
     try {
+      const collection = await getOrdersCollection();
       const { id } = req.params;
       const updatedAt = new Date().toISOString();
 
@@ -388,6 +392,7 @@ ordersRouter.put(
   authenticate,
   async (req: Request, res: Response) => {
     try {
+      const collection = await getOrdersCollection();
       const { id } = req.params;
       const updatedAt = new Date().toISOString();
       const order = await collection.findOne({ _id: id as any });

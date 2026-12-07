@@ -2,7 +2,7 @@ import { Router, Request, Response } from "express";
 import { getUsersCollection } from "../lib/mongo";
 import { z } from "zod";
 import jwt from "jsonwebtoken";
-import bcrypt from "bcrypt";
+import bcrypt from "bcryptjs";
 import { env } from "../lib/env";
 
 const UserSchema = z.object({
@@ -18,11 +18,10 @@ const UserSchema = z.object({
 
 type UserData = z.infer<typeof UserSchema>;
 
-const collection = await getUsersCollection();
-
 const registerRouter: Router = Router();
 
 registerRouter.post("/create-user", async (req: Request, res: Response) => {
+  const collection = await getUsersCollection();
   const { userData } = req.body;
   const date = new Date().toISOString();
 

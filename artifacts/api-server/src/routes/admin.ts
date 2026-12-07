@@ -1,6 +1,6 @@
 import { Router, Request, Response, NextFunction } from "express";
 import { z } from "zod";
-import bcrypt from "bcrypt";
+import bcrypt from "bcryptjs";
 import { ObjectId } from "mongodb";
 import { getAdminsCollection, getServicesCollection } from "../lib/mongo";
 
@@ -38,8 +38,7 @@ function parseIfJson(val: any) {
   return val;
 }
 
-const adminsCol = await getAdminsCollection();
-const servicesCol = await getServicesCollection();
+// Lazy collection helpers (no top-level await so Cloudflare Workers isolates boot cleanly)
 
 // =========================================================================
 // INTERFACES
@@ -194,6 +193,7 @@ adminRouter.post(
       const data = check.data;
 
       // Prevent duplicate emails
+      const adminsCol = await getAdminsCollection();
       const existing = await adminsCol.findOne({ email: data.email });
       if (existing) {
         return res.status(409).json({
@@ -267,6 +267,7 @@ adminRouter.post(
 
     const { email, password } = check.data;
 
+    const adminsCol = await getAdminsCollection();
     const admin: any = await adminsCol.findOne({ email });
     if (!admin) {
       return res
@@ -308,24 +309,23 @@ adminRouter.post(
   },
 );
 
-const DEFAULT_SHOP_EMAIL = env.SHOP_EMAIL;
-
 // =========================================================================
 // 3. GET /admin/shop  (Public — Anyone can view the shop)
 // Public route for customers (and admin) to view the shop storefront.
-// Defaults to "cherrybrush.in@gmail.com" if no id/query provided.
+// Defaults to env.SHOP_EMAIL ("cherrybrush.in@gmail.com") if no id/query provided.
 // Supports: /admin/shop, /admin/shop/:id, /admin/get-shop
 // Password is never included.
 // =========================================================================
 adminRouter.get(
   ["/admin/shop", "/admin/shop/:id", "/admin/get-shop"],
   async (req: Request, res: Response) => {
+    const adminsCol = await getAdminsCollection();
     // req.params.id is string | string[] — coerce to string
     const identifier: string =
       (Array.isArray(req.params.id) ? req.params.id[0] : req.params.id) ||
       (req.query.email as string) ||
       (req.query.id as string) ||
-      DEFAULT_SHOP_EMAIL;
+      env.SHOP_EMAIL;
 
     const oid = toObjectId(identifier);
     const admin: any = await adminsCol.findOne({
@@ -382,12 +382,13 @@ adminRouter.put(
         });
       }
 
+      const adminsCol = await getAdminsCollection();
       const adminUser = (req as any).admin;
       const targetIdentifier =
         req.params.id ||
         adminUser?.email ||
         adminUser?.adminId ||
-        DEFAULT_SHOP_EMAIL;
+        env.SHOP_EMAIL;
 
       const toid = toObjectId(targetIdentifier);
       const filter: Record<string, any> = {
@@ -477,6 +478,8 @@ adminRouter.post(
       }
 
       // Verify the shopId points to a real admin
+      const adminsCol = await getAdminsCollection();
+      const servicesCol = await getServicesCollection();
       const shopOid = toObjectId(targetShopId);
       const shop = await adminsCol.findOne({
         $or: [
@@ -626,6 +629,7 @@ adminRouter.get("/admin/services", async (req: Request, res: Response) => {
     filter.serviceDown = { $ne: true };
   }
 
+  const servicesCol = await getServicesCollection();
   const services = await servicesCol
     .find(filter)
     .sort({ createdAt: -1 })
@@ -665,6 +669,7 @@ adminRouter.post(
     }
 
     // Confirm the admin still exists in the DB (handles deleted / deactivated accounts)
+    const adminsCol = await getAdminsCollection();
     const adminOid = toObjectId(decoded.adminId);
     const admin: any = await adminsCol.findOne({
       $or: [
@@ -736,6 +741,7 @@ function normalizeStringArray(val: unknown): string[] {
 
 /** Look up a service by Mongo _id, id, or serviceId. */
 async function findServiceById(svcId: string) {
+  const servicesCol = await getServicesCollection();
   const svcOid = toObjectId(svcId);
   return servicesCol.findOne({
     $or: [
@@ -894,6 +900,7 @@ adminRouter.post(
       let resolvedShopId: string =
         existingService.shopId || adminUser.adminId || "";
       if (data.shopId) {
+        const adminsCol = await getAdminsCollection();
         const shopOid = toObjectId(data.shopId);
         const shop = await adminsCol.findOne({
           $or: [
@@ -943,6 +950,7 @@ adminRouter.post(
         updatedAt: new Date().toISOString(),
       };
 
+      const servicesCol = await getServicesCollection();
       const updateResult = await servicesCol.updateOne(
         { _id: existingService._id },
         { $set: updatedFields },
@@ -1015,6 +1023,7 @@ adminRouter.delete(
       }
 
       // Step 4: Delete the service
+      const servicesCol = await getServicesCollection();
       const deleteResult = await servicesCol.deleteOne({
         _id: existingService._id,
       });

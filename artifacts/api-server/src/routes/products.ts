@@ -27,13 +27,12 @@ export function genProductId() {
   );
 }
 
-const collection = await getProductsCollection();
-
 // =========================================================================
 // REUSABLE DATABASE HELPERS
 // =========================================================================
 
 export const getProductByName = async (name: string) => {
+  const collection = await getProductsCollection();
   return collection.findOne({
     name: { $regex: new RegExp(`^${name.trim()}$`, "i") },
     deleted: { $ne: true },
@@ -41,6 +40,7 @@ export const getProductByName = async (name: string) => {
 };
 
 export const getProductById = async (id: string) => {
+  const collection = await getProductsCollection();
   return collection.findOne({
     _id: id as any,
     deleted: { $ne: true },
@@ -87,6 +87,7 @@ export const createProduct = async (productData: Partial<Product>) => {
     deleted: false,
   };
 
+  const collection = await getProductsCollection();
   await collection.insertOne(newProduct as any);
 
   return {
@@ -139,6 +140,7 @@ productRouter.post(
 // =========================================================================
 productRouter.get("/get-products", async (req: Request, res: Response) => {
   try {
+    const collection = await getProductsCollection();
     const products = await collection
       .find({ deleted: { $ne: true } })
       .sort({ createdAt: -1 })
@@ -216,6 +218,7 @@ productRouter.put(
         sanitizedUpdates.price = Number(updates.defaultPrice);
       }
 
+      const collection = await getProductsCollection();
       const result = await collection.updateOne(
         { _id: id as any },
         { $set: sanitizedUpdates },
@@ -247,6 +250,7 @@ productRouter.put(
 // =========================================================================
 productRouter.delete("/products/:id", async (req: Request, res: Response) => {
   try {
+    const collection = await getProductsCollection();
     const { id } = req.params;
     const updatedAt = new Date().toISOString();
 

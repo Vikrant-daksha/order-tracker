@@ -2,13 +2,19 @@ import { v2 as cloudinary, UploadApiResponse } from "cloudinary";
 import multer from "multer";
 import { env } from "./env";
 
-// 1. Configure Cloudinary with validated environment variables
-cloudinary.config({
-  cloud_name: env.CLOUDINARY_CLOUD_NAME,
-  api_key: env.CLOUDINARY_API_KEY,
-  api_secret: env.CLOUDINARY_API_SECRET,
-  secure: true,
-});
+let cloudinaryConfigured = false;
+
+/** Lazily configure Cloudinary so env vars are read at request time, not import time. */
+function ensureCloudinaryConfigured() {
+  if (cloudinaryConfigured) return;
+  cloudinary.config({
+    cloud_name: env.CLOUDINARY_CLOUD_NAME,
+    api_key: env.CLOUDINARY_API_KEY,
+    api_secret: env.CLOUDINARY_API_SECRET,
+    secure: true,
+  });
+  cloudinaryConfigured = true;
+}
 
 // 2. Configure Multer to store files in memory (RAM buffer)
 const storage = multer.memoryStorage();
@@ -33,6 +39,7 @@ export const uploadBufferToCloudinary = (
   fileBuffer: Buffer,
   folder: string,
 ): Promise<UploadApiResponse> => {
+  ensureCloudinaryConfigured();
   return new Promise((resolve, reject) => {
     const uploadStream = cloudinary.uploader.upload_stream(
       {

@@ -5,16 +5,13 @@ import {
   getBookingsCollection,
   getAdminsCollection,
   getCustomersCollection,
+  trackBackgroundTask,
 } from "../lib/mongo";
 import { requireAdmin } from "../lib/adminAuth";
 import { env } from "../lib/env";
 import { sendBookingNotifications } from "../lib/mailer";
 
 const bookingRouter: Router = Router();
-
-const bookingsCol = await getBookingsCollection();
-const adminsCol = await getAdminsCollection();
-const customersCol = await getCustomersCollection();
 
 // =========================================================================
 // TIME HELPERS
@@ -191,6 +188,7 @@ bookingRouter.post("/bookings/create", async (req: Request, res: Response) => {
   }
 
   // --- Conflict check: same shop + date + timeSlot already booked? ---
+  const bookingsCol = await getBookingsCollection();
   const conflict = await bookingsCol.findOne({
     shopId: data.shopId,
     date: data.date,
@@ -224,54 +222,58 @@ bookingRouter.post("/bookings/create", async (req: Request, res: Response) => {
   const insertedDoc = await bookingsCol.insertOne(newBooking as any);
 
   // --- Asynchronous Email Notifications (Fire-and-forget) ---
-  (async () => {
-    try {
-      const adminFilter: any[] = [{ email: data.shopId }];
-      if (ObjectId.isValid(data.shopId)) {
-        adminFilter.push({ _id: new ObjectId(data.shopId) });
-      }
-      const admin = await adminsCol.findOne({ $or: adminFilter });
-
-      const adminEmail = admin?.email || env.MAIL_USER;
-      const shopName = admin?.shopName || "CherryBrush Salon";
-      const shopPhone = admin?.phone;
-      const shopLocation = admin?.location;
-
-      // Determine customer email: use booking email if provided, or lookup customer profile by phone
-      let targetCustomerEmail = newBooking.customerEmail?.trim();
-      if (!targetCustomerEmail && data.customerPhone) {
-        try {
-          const existingCustomer = await customersCol.findOne({
-            $or: [
-              { phone: data.customerPhone },
-              { "customerData.phone": data.customerPhone },
-            ],
-          });
-          const foundEmail =
-            existingCustomer?.email || existingCustomer?.customerData?.email;
-          if (foundEmail && typeof foundEmail === "string") {
-            targetCustomerEmail = foundEmail.trim();
-          }
-        } catch {
-          // Ignore lookup errors
+  trackBackgroundTask(
+    (async () => {
+      try {
+        const adminsCol = await getAdminsCollection();
+        const customersCol = await getCustomersCollection();
+        const adminFilter: any[] = [{ email: data.shopId }];
+        if (ObjectId.isValid(data.shopId)) {
+          adminFilter.push({ _id: new ObjectId(data.shopId) });
         }
-      }
+        const admin = await adminsCol.findOne({ $or: adminFilter });
 
-      await sendBookingNotifications({
-        booking: {
-          ...newBooking,
-          customerEmail: targetCustomerEmail,
-        },
-        shopName,
-        adminEmail,
-        shopPhone,
-        shopLocation,
-        bookingId: insertedDoc.insertedId.toString(),
-      });
-    } catch (err) {
-      console.error("[bookings/create] Email notification error:", err);
-    }
-  })();
+        const adminEmail = admin?.email || env.MAIL_USER;
+        const shopName = admin?.shopName || "CherryBrush Salon";
+        const shopPhone = admin?.phone;
+        const shopLocation = admin?.location;
+
+        // Determine customer email: use booking email if provided, or lookup customer profile by phone
+        let targetCustomerEmail = newBooking.customerEmail?.trim();
+        if (!targetCustomerEmail && data.customerPhone) {
+          try {
+            const existingCustomer = await customersCol.findOne({
+              $or: [
+                { phone: data.customerPhone },
+                { "customerData.phone": data.customerPhone },
+              ],
+            });
+            const foundEmail =
+              existingCustomer?.email || existingCustomer?.customerData?.email;
+            if (foundEmail && typeof foundEmail === "string") {
+              targetCustomerEmail = foundEmail.trim();
+            }
+          } catch {
+            // Ignore lookup errors
+          }
+        }
+
+        await sendBookingNotifications({
+          booking: {
+            ...newBooking,
+            customerEmail: targetCustomerEmail,
+          },
+          shopName,
+          adminEmail,
+          shopPhone,
+          shopLocation,
+          bookingId: insertedDoc.insertedId.toString(),
+        });
+      } catch (err) {
+        console.error("[bookings/create] Email notification error:", err);
+      }
+    })(),
+  );
 
   return res.status(201).json({
     success: true,
@@ -300,6 +302,7 @@ bookingRouter.get(
       });
     }
 
+    const bookingsCol = await getBookingsCollection();
     const bookings = await bookingsCol
       .find({ date, shopId, deleted: { $ne: true } })
       .project({ timeSlot: 1, _id: 0 }) // only send timeSlot — no names, phones, cart
@@ -328,6 +331,7 @@ bookingRouter.get(
     if (date) filter.date = date;
     if (shopId) filter.shopId = shopId;
 
+    const bookingsCol = await getBookingsCollection();
     const bookings = await bookingsCol
       .find(filter)
       .sort({ createdAt: -1 })

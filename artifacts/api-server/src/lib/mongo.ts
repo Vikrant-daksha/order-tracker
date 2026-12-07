@@ -1,35 +1,117 @@
+import { AsyncLocalStorage } from "node:async_hooks";
 import { MongoClient, Db, Collection } from "mongodb";
 import { env } from "./env";
 
-// =========================================================================
-// Single shared MongoClient — one TCP connection for the entire process.
-// Previously, `new MongoClient(uri)` was called inside getDb() on every
-// invocation, which constructed a new client object each time. Hoisting it
-// to module scope ensures both databases reuse the same connection pool.
-// =========================================================================
-const uri = env.MONGODB_URI;
-let client: MongoClient | null = null;
+interface RequestDbStore {
+  client: MongoClient | null;
+  db: Db | null;
+  bookingsDb: Db | null;
+  pendingTasks: Set<Promise<unknown>>;
+}
 
-async function getClient(): Promise<MongoClient> {
-  if (!client) {
-    client = new MongoClient(uri);
-    await client.connect();
-    console.log("MongoDB client connected.");
+const requestDbStorage = new AsyncLocalStorage<RequestDbStore>();
+
+export function isCloudflareWorker(): boolean {
+  return (
+    typeof (globalThis as any).WebSocketPair !== "undefined" ||
+    (typeof navigator !== "undefined" &&
+      navigator.userAgent === "Cloudflare-Workers")
+  );
+}
+
+/**
+ * In Cloudflare Workers, TCP sockets cannot be shared across requests.
+ * Wrap each request in an AsyncLocalStorage store and close its client
+ * once both the response and any tracked background tasks finish.
+ */
+export function runWithRequestDbContext(
+  res: { once: (event: string, listener: () => void) => unknown },
+  next: () => void,
+) {
+  if (!isCloudflareWorker()) {
+    return next();
   }
-  return client;
+
+  const store: RequestDbStore = {
+    client: null,
+    db: null,
+    bookingsDb: null,
+    pendingTasks: new Set(),
+  };
+
+  let closed = false;
+  const cleanup = () => {
+    if (closed) return;
+    closed = true;
+    const clientToClose = store.client;
+    if (!clientToClose) return;
+    const tasks = Array.from(store.pendingTasks);
+    Promise.allSettled(tasks).finally(() => {
+      clientToClose.close().catch(() => {});
+    });
+  };
+
+  res.once("finish", cleanup);
+  res.once("close", cleanup);
+
+  return requestDbStorage.run(store, next);
+}
+
+/** Keep the request-scoped MongoClient open until background work finishes. */
+export function trackBackgroundTask<T>(promise: Promise<T>): Promise<T> {
+  const store = requestDbStorage.getStore();
+  if (store) {
+    store.pendingTasks.add(promise);
+    promise.finally(() => {
+      store.pendingTasks.delete(promise);
+    });
+  }
+  return promise;
 }
 
 // =========================================================================
-// ORDERFLOW DATABASE  (existing — untouched logic, bug now fixed)
+// Single shared MongoClient in Node/Vercel; per-request client in Workers.
 // =========================================================================
-let db: Db | null = null;
+let sharedClient: MongoClient | null = null;
+
+async function getClient(): Promise<MongoClient> {
+  const store = requestDbStorage.getStore();
+  if (store) {
+    if (!store.client) {
+      store.client = new MongoClient(env.MONGODB_URI);
+      await store.client.connect();
+    }
+    return store.client;
+  }
+
+  if (!sharedClient) {
+    sharedClient = new MongoClient(env.MONGODB_URI);
+    await sharedClient.connect();
+    console.log("MongoDB client connected.");
+  }
+  return sharedClient;
+}
+
+// =========================================================================
+// ORDERFLOW DATABASE
+// =========================================================================
+let sharedDb: Db | null = null;
 export async function getDb(): Promise<Db> {
-  if (!db) {
+  const store = requestDbStorage.getStore();
+  if (store) {
+    if (!store.db) {
+      const c = await getClient();
+      store.db = c.db(env.MONGODB_DB_NAME);
+    }
+    return store.db;
+  }
+
+  if (!sharedDb) {
     const c = await getClient();
-    db = c.db(env.MONGODB_DB_NAME);
+    sharedDb = c.db(env.MONGODB_DB_NAME);
     console.log("Connected to orderflow DB.");
   }
-  return db;
+  return sharedDb;
 }
 
 export async function getOrdersCollection(): Promise<Collection> {
@@ -53,16 +135,25 @@ export async function getUsersCollection(): Promise<Collection> {
 }
 
 // =========================================================================
-// BOOKINGS DATABASE  (new — separate logical DB, same MongoClient)
+// BOOKINGS DATABASE
 // =========================================================================
-let bookingsDb: Db | null = null;
+let sharedBookingsDb: Db | null = null;
 export async function getBookingsDb(): Promise<Db> {
-  if (!bookingsDb) {
+  const store = requestDbStorage.getStore();
+  if (store) {
+    if (!store.bookingsDb) {
+      const c = await getClient();
+      store.bookingsDb = c.db(env.MONGODB_BOOKINGS_DB_NAME);
+    }
+    return store.bookingsDb;
+  }
+
+  if (!sharedBookingsDb) {
     const c = await getClient();
-    bookingsDb = c.db(env.MONGODB_BOOKINGS_DB_NAME);
+    sharedBookingsDb = c.db(env.MONGODB_BOOKINGS_DB_NAME);
     console.log("Connected to bookings DB.");
   }
-  return bookingsDb;
+  return sharedBookingsDb;
 }
 
 export async function getBookingsCollection(): Promise<Collection> {

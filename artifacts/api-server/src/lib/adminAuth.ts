@@ -1,22 +1,21 @@
 import { Request, Response, NextFunction } from "express";
 import jwt from "jsonwebtoken";
 import { ObjectId } from "mongodb";
-import { env, REFRESH_SECRET } from "./env";
+import { env, getRefreshSecret } from "./env";
 import { getAdminsCollection } from "./mongo";
-
-const JWT_SECRET = env.JWT_SECRET;
-const REFRESH_JWT_SECRET = REFRESH_SECRET;
 
 // Cookie settings shared across all auth helpers.
 // httpOnly  → JS on the page cannot read the cookie (XSS protection).
 // sameSite  → "lax" works for same-site navigation; switch to "none"+secure
 //             if the frontend is on a different domain.
-const COOKIE_BASE = {
-  httpOnly: true,
-  secure: env.NODE_ENV === "production",
-  sameSite: "lax" as const,
-  path: "/",
-};
+function getCookieBase() {
+  return {
+    httpOnly: true,
+    secure: env.NODE_ENV === "production",
+    sameSite: "lax" as const,
+    path: "/",
+  };
+}
 
 // =========================================================================
 // signAdminTokens
@@ -36,9 +35,9 @@ export function signAdminTokens(admin: {
     shopName: admin.shopName,
   };
 
-  const accessToken = jwt.sign(payload, JWT_SECRET, { expiresIn: "15m" });
+  const accessToken = jwt.sign(payload, env.JWT_SECRET, { expiresIn: "15m" });
 
-  const refreshToken = jwt.sign(payload, REFRESH_JWT_SECRET, {
+  const refreshToken = jwt.sign(payload, getRefreshSecret(), {
     expiresIn: "7d",
   });
 
@@ -56,13 +55,14 @@ export function setAuthCookies(
   res: Response,
   tokens: { accessToken: string; refreshToken: string },
 ) {
+  const cookieBase = getCookieBase();
   res.cookie("admin_access", tokens.accessToken, {
-    ...COOKIE_BASE,
+    ...cookieBase,
     maxAge: 15 * 60 * 1000, // 15 minutes in ms
   });
 
   res.cookie("admin_refresh", tokens.refreshToken, {
-    ...COOKIE_BASE,
+    ...cookieBase,
     maxAge: 7 * 24 * 60 * 60 * 1000, // 7 days in ms
   });
 }
@@ -72,8 +72,9 @@ export function setAuthCookies(
 // Clears both auth cookies (used on logout).
 // =========================================================================
 export function clearAuthCookies(res: Response) {
-  res.clearCookie("admin_access", { ...COOKIE_BASE });
-  res.clearCookie("admin_refresh", { ...COOKIE_BASE });
+  const cookieBase = getCookieBase();
+  res.clearCookie("admin_access", { ...cookieBase });
+  res.clearCookie("admin_refresh", { ...cookieBase });
 }
 
 // =========================================================================
@@ -115,7 +116,7 @@ export async function requireAdmin(
 
   try {
     // Happy path — access token is still valid
-    const decoded = jwt.verify(token, JWT_SECRET) as any;
+    const decoded = jwt.verify(token, env.JWT_SECRET) as any;
 
     // RBAC: Ensure token has admin role
     if (decoded.role !== "admin") {
@@ -229,7 +230,7 @@ export async function requireAdmin(
 // =========================================================================
 export function verifyRefreshToken(token: string) {
   try {
-    return jwt.verify(token, REFRESH_JWT_SECRET) as {
+    return jwt.verify(token, getRefreshSecret()) as {
       adminId: string;
       email: string;
       role: string;

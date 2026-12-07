@@ -3,15 +3,20 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import nodemailer, { type Transporter } from "nodemailer";
 import { env } from "./env";
+import { isCloudflareWorker } from "./mongo";
 import type { Booking } from "../routes/booking";
 
-// ESM safe __dirname resolution (works in tsx dev, node, and bundled output)
-const currentDir =
-  typeof __dirname !== "undefined"
-    ? __dirname
-    : path.dirname(fileURLToPath(import.meta.url));
+declare const __BUNDLED_EMAIL_TEMPLATES__:
+  | Record<string, string>
+  | undefined;
 
-let transporter: Transporter | null = null;
+function getCurrentDir(): string {
+  if (typeof __dirname !== "undefined") return __dirname;
+  if (import.meta.url) return path.dirname(fileURLToPath(import.meta.url));
+  return process.cwd();
+}
+
+let sharedTransporter: Transporter | null = null;
 
 function getTransporter(): Transporter | null {
   if (!env.MAIL_CODE) {
@@ -21,8 +26,8 @@ function getTransporter(): Transporter | null {
     return null;
   }
 
-  if (!transporter) {
-    transporter = nodemailer.createTransport({
+  const create = () =>
+    nodemailer.createTransport({
       host: env.SMTP_HOST,
       port: env.SMTP_PORT,
       secure: env.SMTP_PORT === 465, // true for 465 (SSL), false for 587 (TLS/STARTTLS)
@@ -31,9 +36,17 @@ function getTransporter(): Transporter | null {
         pass: env.MAIL_CODE,
       },
     });
+
+  // In Cloudflare Workers, avoid reusing socket-backed instances across requests
+  if (isCloudflareWorker()) {
+    return create();
   }
 
-  return transporter;
+  if (!sharedTransporter) {
+    sharedTransporter = create();
+  }
+
+  return sharedTransporter;
 }
 
 export interface BookingNotificationParams {
@@ -59,6 +72,18 @@ function loadTemplate(filename: string): string {
     return cachedCustomerTemplate;
   }
 
+  // Prefer build-time bundled templates (works in Cloudflare Workers without filesystem)
+  if (
+    typeof __BUNDLED_EMAIL_TEMPLATES__ !== "undefined" &&
+    __BUNDLED_EMAIL_TEMPLATES__[filename]
+  ) {
+    const content = __BUNDLED_EMAIL_TEMPLATES__[filename];
+    if (filename.includes("admin")) cachedAdminTemplate = content;
+    if (filename.includes("customer")) cachedCustomerTemplate = content;
+    return content;
+  }
+
+  const currentDir = getCurrentDir();
   const candidatePaths = [
     path.join(currentDir, "template", filename),
     path.join(currentDir, "../template", filename),
