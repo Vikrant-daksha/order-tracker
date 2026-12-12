@@ -60,6 +60,44 @@ export interface BookingNotificationParams {
  */
 let cachedAdminTemplate: string | null = null;
 let cachedCustomerTemplate: string | null = null;
+let cachedCheckIconBuffer: Buffer | null = null;
+
+// Fallback 56x56 transparent white checkmark PNG for environments without local filesystem access
+const CHECK_ICON_FALLBACK_BASE64 =
+  "iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAYAAACohjseAAAC/UlEQVR4AeyXy2oUQRSGe8SF96W+ge6DoAtX+gJ5AxdCXEjETUDdqEG8QDZCVNCdb6AYMBoXrsUnyAPoWrIMTL4fukJNTfV1qtNVoYZzqFNVXafPV3/PdM2J4ph/MmDqAmcFs4KR70B+RCMXqLG8rGDjFkV+QVYwRoGm0+kl/D6+1FRfcgoCdQuoXfwN/of+HdpKSwoQmJuQfMXP48aeMX7SdNw2GUAgBLcFwCnctondceMkAEs4KefCief5ZDLZV+Dz6AFLOCl32gOwCdx7z/jhUNSAwN2gUsH5lBPcKvO11g2wNlXYyRJum6y94VhbRAlowZ1RkY63Us6siQ6wAW6D71zjY2ng1EYF2AJuTUV38WgAh4DTRkQBOBRcFIBDwrUCpICruE7uF7UgpJNX77nv5PT9Wq7zg9L5O0euGat9RClghat/4zq579LXeZDu4kYuwX0jk++E8hi4J8wtbJWAFKAT+lPrDheItxhXYYT9jRzXWK2X+Fla19aAe+kO9u1XApYJp2VrGp0qtimwNyRrBbdDQt9jKbgN5oJZJSC7qBP6C8+dVFgvSOCuk09w52hde8g9g8LpBpWAmuSGb2k3cdc6QwIn5X6QyAcn5V4zF9xqAXU3IHU0qoNU4bq00ku4KuVWuUdw5UwxjYC6kAIE6StCSu6UALp0zsu5Ojjf5s3l6TvQClDJgdQ7yQepR84LOTac6m4NqItLyHXFjs9BxgCnGjsBagGQegFLTXVtN5BLDXAr5Bj0sbSL6gyoxRSoR/WRYscF+Yuxn0VRKCacsXus/TgzMnCnF6BqotBXtFVK+k4oUu4da47UegOqSiClpH5h1a1zwR2pcqaYhQCVBEh9nx4orvC7XDMKnOpZGFBJANC/Df3zUNe4zrG3mftgBsZogwCqcECk0jLxP/wvvszYJ9pRLRigKAD6THsFv0z8hXZ0CwooGsD+43uKY/DggDFA2TVkQHs3UoyzgimqZtecFbR3I8U4K5iianbNWUF7NwaNB0p+7BU8AAAA//9VU9f1AAAABklEQVQDANnr3nFwMAsHAAAAAElFTkSuQmCC";
+
+function getTemplateCandidatePaths(filename: string): string[] {
+  const currentDir = getCurrentDir();
+  return [
+    path.join(currentDir, "template", filename),
+    path.join(currentDir, "../template", filename),
+    path.join(currentDir, "../src/template", filename),
+    path.join(process.cwd(), "src/template", filename),
+    path.join(process.cwd(), "artifacts/api-server/src/template", filename),
+    path.join(process.cwd(), "dist/template", filename),
+    path.join(process.cwd(), "api/template", filename),
+  ];
+}
+
+function getCheckIconBuffer(): Buffer {
+  if (cachedCheckIconBuffer) return cachedCheckIconBuffer;
+
+  if (!isCloudflareWorker()) {
+    for (const p of getTemplateCandidatePaths("check-icon.png")) {
+      try {
+        if (fs.existsSync(p)) {
+          cachedCheckIconBuffer = fs.readFileSync(p);
+          return cachedCheckIconBuffer;
+        }
+      } catch {
+        // Continue to next path
+      }
+    }
+  }
+
+  cachedCheckIconBuffer = Buffer.from(CHECK_ICON_FALLBACK_BASE64, "base64");
+  return cachedCheckIconBuffer;
+}
 
 function loadTemplate(filename: string): string {
   if (filename.includes("admin") && cachedAdminTemplate) {
@@ -77,18 +115,7 @@ function loadTemplate(filename: string): string {
     return content;
   }
 
-  const currentDir = getCurrentDir();
-  const candidatePaths = [
-    path.join(currentDir, "template", filename),
-    path.join(currentDir, "../template", filename),
-    path.join(currentDir, "../src/template", filename),
-    path.join(process.cwd(), "src/template", filename),
-    path.join(process.cwd(), "artifacts/api-server/src/template", filename),
-    path.join(process.cwd(), "dist/template", filename),
-    path.join(process.cwd(), "api/template", filename),
-  ];
-
-  for (const p of candidatePaths) {
+  for (const p of getTemplateCandidatePaths(filename)) {
     try {
       if (fs.existsSync(p)) {
         const content = fs.readFileSync(p, "utf-8");
@@ -438,13 +465,22 @@ export async function sendBookingNotifications(
         createdAt: booking.createdAt || new Date().toISOString(),
         googleCalendarUrl,
         cart: formattedCart,
-      });
+      }).replace(/src="check-icon\.png"/g, 'src="cid:check-icon"');
 
       const customerMailOptions = {
         from: `"${shopName}" <${env.MAIL_USER}>`,
         to: customerEmail,
         subject: `Appointment Confirmed: ${booking.date} at ${booking.timeSlot} – ${shopName}`,
         html: customerHtml,
+        attachments: [
+          {
+            filename: "check-icon.png",
+            content: getCheckIconBuffer(),
+            contentType: "image/png",
+            cid: "check-icon",
+            contentDisposition: "inline" as const,
+          },
+        ],
         icalEvent: {
           filename: "appointment.ics",
           method: "REQUEST",
